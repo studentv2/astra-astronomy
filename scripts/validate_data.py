@@ -65,6 +65,22 @@ def check_js_balance(path):
         last_nonws = ch; i += 1
     if stack:
         raise SyntaxError(f"Unclosed {stack} in {os.path.basename(path)}")
+    # Strict per-IIFE scope safety checks (prevents ReferenceError in Anki WebView!)
+    iife_starts = [idx for idx, l in enumerate(code.splitlines(), 1) if "(function (root)" in l]
+    if len(iife_starts) >= 4:
+        lines_list = code.splitlines()
+        ui_start = iife_starts[-1]
+        for ln, l in enumerate(lines_list, 1):
+            if ln < ui_start:
+                if re.search(r"\besc\s*\(", l):
+                    raise SyntaxError(f"Scope bug: esc() called outside UI IIFE at line {ln}")
+                if re.search(r"\bisFastMode\s*\(", l):
+                    raise SyntaxError(f"Scope bug: isFastMode() called outside UI IIFE at line {ln}")
+            else:
+                if re.search(r"\bescHtml\s*\(", l):
+                    raise SyntaxError(f"Scope bug: escHtml() called inside UI IIFE at line {ln}")
+    if "var fastOn = isFastMode();" not in code[code.find("function openSettingsModal"):code.find("function openDashboardModal")]:
+        raise SyntaxError("Scope bug: fastOn not declared inside openSettingsModal()")
     return line
 
 def main():

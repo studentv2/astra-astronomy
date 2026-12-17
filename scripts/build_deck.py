@@ -15,8 +15,8 @@ unique per-language IDs so languages never collide in Anki!):
 """
 import os, re, sys, json, time, shutil, zipfile, sqlite3, hashlib, tempfile, argparse
 
-VERSION = "1.2"
-JS_TAG = "v12"
+VERSION = "1.2.1"
+JS_TAG = "v121"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "src", "data")
 LOC_DIR = os.path.join(ROOT, "src", "locales")
@@ -102,15 +102,30 @@ def strip_secondary_ru_blocks(html):
     html = html.replace('data-item-ru="{{NameRU}}"', 'data-item-ru=""')
     return html
 
-def localize_template_html(html, lang_code, tmpl_map, js_filename):
+def localize_template_html(html, lang_code, tmpl_map, js_filename, valid_fields):
     html = strip_secondary_ru_blocks(html)
-    # Switch JS loader to versioned + language-specific filename (prevents Anki stale media cache!)
+    # 1. PROTECT all Anki Mustache tags {{...}} so text translation NEVER corrupts field names!
+    saved_tags = []
+    def _save_tag(m):
+        saved_tags.append(m.group(0))
+        return f"__ASTRA_MTAG_{len(saved_tags)-1}__"
+    html = re.sub(r"\{\{[^}]+\}\}", _save_tag, html)
+
+    # 2. Switch JS loader to versioned + language-specific filename (prevents Anki stale media cache!)
     html = html.replace("_astra-bundle-10.js", js_filename)
-    # Switch primary TTS button language to target language!
+    # 3. Switch primary TTS button language to target language!
     html = html.replace('data-lang="en"', f'data-lang="{lang_code}"')
-    # Translate every template label, prompt, placeholder & title (longest keys first!)
+    # 4. Translate template labels, prompts, placeholders & titles (longest keys first!)
     for src_txt, dst_txt in sorted(tmpl_map.items(), key=lambda x: -len(x[0])):
         html = html.replace(src_txt, dst_txt)
+
+    # 5. Restore Mustache tags and ASSERT every single {{Field}} exists in model fields!
+    for idx, orig_tag in enumerate(saved_tags):
+        html = html.replace(f"__ASTRA_MTAG_{idx}__", orig_tag)
+    for m in re.finditer(r"\{\{[#/^]?([^}]+)\}\}", html):
+        fld = m.group(1).strip()
+        if fld not in valid_fields:
+            raise ValueError(f"Corrupted Mustache tag {{{{{fld}}}}} in lang={lang_code}!")
     return html
 
 def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
@@ -248,8 +263,9 @@ def build_variant(lang_code, out_path=None):
         for t in m["tmpls"]:
             nt = dict(t)
             nt["did"] = did_map.get(t.get("did", 1), 1)
-            nt["qfmt"] = localize_template_html(t["qfmt"], lang_code, ui_cfg["tmpl"], js_out_name)
-            nt["afmt"] = localize_template_html(t["afmt"], lang_code, ui_cfg["tmpl"], js_out_name)
+            valid_flds = {f["name"] for f in nm["flds"]} | {"FrontSide", "Tags", "Type", "Deck", "Subdeck", "Card", "CardFlag"}
+            nt["qfmt"] = localize_template_html(t["qfmt"], lang_code, ui_cfg["tmpl"], js_out_name, valid_flds)
+            nt["afmt"] = localize_template_html(t["afmt"], lang_code, ui_cfg["tmpl"], js_out_name, valid_flds)
             new_tmpls.append(nt)
         nm["tmpls"] = new_tmpls
         models[str(new_mid)] = nm

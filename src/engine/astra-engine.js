@@ -1,5 +1,5 @@
 var A4_LOC = {"code":"ru","bcp47":"ru-RU","label":"Русский / Russian (RU)","searchPh":"Поиск...","autoRe":"^(ru|uk|be|kk)","defaultOn":"auto","wholeSys":"Вся система","ranks":["Звездочёт","Следопыт неба","Звёздный штурман","Орбитальный пилот","Астрофизик","Мастер космоса"],"ach":{"first_light":["Первый свет","Пройдите первую карточку по астрономии"],"streak_5":["Солнечная вспышка","Наберите серию из 5 правильных ответов"],"streak_15":["Сверхновая","Наберите серию из 15 правильных ответов"],"bullseye":["Точно в цель","Наберите 950+ очков в 3D Pinpoint"],"sniper_5":["Орбитальный картограф","Наберите 850+ очков в 5 заданиях Pinpoint"],"star_weaver":["Ткач созвездий","Соберите первое созвездие по звёздам"],"architect":["Звёздный зодчий","Соберите 10 созвездий по звёздам"],"orrery_5":["Пилот оррери","Найдите 5 тел в 3D Солнечной системе"],"inner_4":["Каменные планеты","Откройте Меркурий, Венеру, Землю и Марс"],"giants_4":["Владыки гигантов","Откройте Юпитер, Сатурн, Уран и Нептун"],"solar_9":["Исследователь системы","Откройте Солнце и все 8 планет"],"dwarfs_5":["Охотник пояса Койпера","Откройте все 5 карликовых планет с Хаумеа"],"moons_10":["Покоритель лун","Откройте все 10 спутников Солнечной системы"],"surface_10":["Планетолог","Откройте 10+ ориентиров Луны и Марса"],"zodiac_12":["Хранитель Зодиака","Откройте все 12 созвездий Зодиака"],"stars_15":["Алмазное небо","Откройте 15+ ярчайших звёзд неба"],"deepsky_10":["Глубокий космос","Откройте все 10 объектов глубокого космоса"],"master_80":["Повелитель космоса","Откройте 80+ космических объектов в колоде"]}};
-var A4_UI = {"settings_title":"Astra Settings","voice_label":"Pronunciation Voice","voice_hd":"HD Neural","voice_off":"Offline OS","lat_label":"Sky Observer Latitude","lat_n":"45°N","lat_eq":"0° Eq","lat_s":"35°S","sfx":"Sound Effects (SFX)","haptic":"Haptic Feedback","spin":"Auto-Rotate 3D Planets","fast":"Fast Review Mode (3-sec cards)","typing":"Typing Input Bar","foot":"Astra v1.2 · Interactive 3D Astronomy","tab_globe":"3D Globe","tab_orrery":"Solar System","tab_horizon":"Horizon","tab_sky360":"360° Sky","whole_sys":"Whole Solar System","grp_star":"Star","grp_planet":"Planets","grp_dwarf":"Dwarf Planets","grp_moon":"Moons","orr_moons_exp":"Moons expanded — tap a moon or confirm this planet:","orr_confirm":"Confirm your choice:","orr_select":"Select","orr_system":"System","orr_exact":"Exact match:","orr_tapped":"You tapped","orr_target":"Target is","orr_revealed":"Revealed:","pp_bullseye":"Bullseye!","pp_great":"Great Shot!","pp_close":"Close!","pp_miss":"Keep Looking","pp_revealed":"Revealed","type_exact":"Exact match!","type_close":"Close enough — accepted!","type_bad":"Not quite — try again or flip card.","conn_prompt":"Connect the stars of","conn_hint":"Hint","conn_show":"Show","tab_overview":"Overview","tab_atlas":"Atlas","tab_awards":"Awards","today":"today","streak":"Streak","best":"Best:","pp_avg":"Pinpoint Avg","achievements":"Achievements","unlocked":"unlocked","difficult":"Difficult Items","no_difficult":"' + esc(T('no_difficult', 'No difficult items right now. Clear skies!')) + '","reset_session":"Reset Session","cat_all":"All","cat_world":"Worlds","cat_surface":"Surface","cat_con":"Sky Map","cat_star":"Stars+","search_ph":"Filter by name...","ach_all":"All","ach_earned":"Earned","ach_locked":"Locked","ach_earned_lbl":"Earned:","fallback_2d":"2D Fallback (WebGL unavailable)"};
+var A4_UI = {"settings_title":"Astra Settings","voice_label":"Pronunciation Voice","voice_hd":"HD Neural","voice_off":"Offline OS","lat_label":"Sky Observer Latitude","lat_n":"45°N","lat_eq":"0° Eq","lat_s":"35°S","sfx":"Sound Effects (SFX)","haptic":"Haptic Feedback","spin":"Auto-Rotate 3D Planets","fast":"Fast Review Mode (3-sec cards)","typing":"Typing Input Bar","foot":"Astra v1.2.1 · Interactive 3D Astronomy","tab_globe":"3D Globe","tab_orrery":"Solar System","tab_horizon":"Horizon","tab_sky360":"360° Sky","whole_sys":"Whole Solar System","grp_star":"Star","grp_planet":"Planets","grp_dwarf":"Dwarf Planets","grp_moon":"Moons","orr_moons_exp":"Moons expanded — tap a moon or confirm this planet:","orr_confirm":"Confirm your choice:","orr_select":"Select","orr_system":"System","orr_exact":"Exact match:","orr_tapped":"You tapped","orr_target":"Target is","orr_revealed":"Revealed:","pp_bullseye":"Bullseye!","pp_great":"Great Shot!","pp_close":"Close!","pp_miss":"Keep Looking","pp_revealed":"Revealed","type_exact":"Exact match!","type_close":"Close enough — accepted!","type_bad":"Not quite — try again or flip card.","conn_prompt":"Connect the stars of","conn_hint":"Hint","conn_show":"Show","tab_overview":"Overview","tab_atlas":"Atlas","tab_awards":"Awards","today":"today","streak":"Streak","best":"Best:","pp_avg":"Pinpoint Avg","achievements":"Achievements","unlocked":"unlocked","difficult":"Difficult Items","no_difficult":"No difficult items right now. Clear skies!","reset_session":"Reset Session","cat_all":"All","cat_world":"Worlds","cat_surface":"Surface","cat_con":"Sky Map","cat_star":"Stars+","search_ph":"Filter by name...","ach_all":"All","ach_earned":"Earned","ach_locked":"Locked","ach_earned_lbl":"Earned:","fallback_2d":"2D Fallback (WebGL unavailable)"};
 function T(k, fb) { return (typeof A4_UI !== 'undefined' && A4_UI && A4_UI[k] != null && A4_UI[k] !== '') ? A4_UI[k] : (fb || k); }
 function a4NormSearch(s) {
   var str = String(s || '').toLowerCase().replace(/\u00df/g, 'ss').replace(/\u0451/g, '\u0435');
@@ -873,7 +873,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     if (this.body.id === 'b_enceladus') { this.pitch = -0.22; this.dist = 3.35; }
     if (this.body.id === 'b_haumea') { this.yaw = 0.45; this.pitch = 0.34; this.dist = 4.65; }
     this.spinAngle = 0;
-    var spinPref = !(root.Astra4 && root.Astra4.isAutoRotate && !root.Astra4.isAutoRotate()); var fastOn = isFastMode();
+    var spinPref = !(root.Astra4 && root.Astra4.isAutoRotate && !root.Astra4.isAutoRotate());
     this.autoSpin = spinPref && el.getAttribute('data-spin') !== '0' && this.mode !== 'pinpoint' && !this.targetFid;
     this.tiltRad = (this.mode === 'pinpoint' || this.targetFid) ? 0 : (clamp(this.body.tilt || 0, 0, 180) > 100 ? (180 - this.body.tilt) : (this.body.tilt || 0)) * RAD;
     if (this.body.id === 'b_uranus') this.tiltRad = 97.8 * RAD;
@@ -1492,7 +1492,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
 
   AstraOrreryGL.prototype.updateCrumbs = function () {
     if (!this.crumbsEl) return;
-    var self = this, html = '<button type="button" class="a4-cb" data-to="sys">' + esc(T('tab_orrery', T('tab_orrery', 'Solar System'))) + '</button>';
+    var self = this, html = '<button type="button" class="a4-cb" data-to="sys">' + escHtml(T('tab_orrery', 'Solar System')) + '</button>';
     if (this.focusId !== 'b_sun') {
       var b = A4_BODIES[this.focusId], hide = (this.mode === 'find' && !this.locked);
       if (b && b.orr.p && b.orr.p !== 'b_sun') {
@@ -2167,8 +2167,8 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     if (this.mode !== 'pinpoint') {
       var seg = document.createElement('div'); seg.className = 'a4-seg';
       seg.innerHTML =
-        '<button type="button" class="a4-sgt active" data-m="ground">' + esc(T('tab_horizon', 'Horizon')) + '</button>' +
-        '<button type="button" class="a4-sgt" data-m="sphere">' + esc(T('tab_sky360', '360° Sky')) + '</button>';
+        '<button type="button" class="a4-sgt active" data-m="ground">' + escHtml(T('tab_horizon', 'Horizon')) + '</button>' +
+        '<button type="button" class="a4-sgt" data-m="sphere">' + escHtml(T('tab_sky360', '360° Sky')) + '</button>';
       el.appendChild(seg);
       this.segEl = seg;
       var sbs = seg.querySelectorAll('.a4-sgt');
@@ -5029,9 +5029,10 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
 
     var vMode = getVoiceEngine();
     var lat = getObsLat();
-    var soundOn = isSoundOn();
+    var fastOn = isFastMode();
+    var soundOn = getPref('sound', '1') !== '0';
     var hapOn = isHapticOn();
-    var spinOn = isAutoRotate();
+    var spinOn = getPref('spin', '1') !== '0';
     var typeOn = isTypingOn();
     var ruOn = isShowRu();
 
@@ -5066,7 +5067,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           '<div class="a4-set-row"><span>' + esc(T('fast', 'Fast Review Mode (3-sec cards)')) + '</span><button type="button" class="a4-switch' + (fastOn ? ' on' : '') + '" data-toggle="fast"></button></div>' +
           '<div class="a4-set-row"><span>' + esc(T('typing', 'Typing Input Bar')) + '</span><button type="button" class="a4-switch' + (typeOn ? ' on' : '') + '" data-toggle="typing"></button></div>' +
           ((typeof A4_LOC === 'undefined' || !A4_LOC || A4_LOC.defaultOn !== 'off') ? '<div class="a4-set-row"><span>' + esc((typeof A4_LOC !== 'undefined' && A4_LOC && A4_LOC.label) || 'Russian Translations (RU)') + '</span><button type="button" class="a4-switch' + (ruOn ? ' on' : '') + '" data-toggle="ru"></button></div>' : '') +
-          '<div class="a4-set-foot">' + esc(T('foot', 'Astra v1.2 · Interactive 3D Astronomy')) + '<br>Data &amp; Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope</div>' +
+          '<div class="a4-set-foot">' + esc(T('foot', 'Astra v1.2.1 · Interactive 3D Astronomy')) + '<br>Data &amp; Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope</div>' +
         '</div>' +
       '</div>';
 
@@ -5692,7 +5693,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var ks = Object.keys(req);
       for (var i = 0; i < ks.length; i++) drawn[ks[i]] = req[ks[i]];
       completed = true; hintEdge = null; selIdx = -1;
-      status.innerHTML = '' + escHtml(T('orr_revealed', 'Revealed:')) + ' <b>' + esc(c.en) + '</b>';
+      status.innerHTML = esc(T('orr_revealed', 'Revealed:')) + ' <b>' + esc(c.en) + '</b>';
       playSfx('hint'); paint();
     });
 
@@ -5900,7 +5901,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     seg.className = 'a4-seg a4-wseg';
     seg.innerHTML =
       '<button type="button" class="a4-sgt active" data-wm="globe">' + esc(T('tab_globe', '3D Globe')) + '</button>' +
-      '<button type="button" class="a4-sgt" data-wm="orrery">' + esc(T('tab_orrery', T('tab_orrery', 'Solar System'))) + '</button>';
+      '<button type="button" class="a4-sgt" data-wm="orrery">' + esc(T('tab_orrery', 'Solar System')) + '</button>';
     stageWrap.appendChild(seg);
 
     var orrEl = null;
