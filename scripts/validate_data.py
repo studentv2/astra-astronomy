@@ -132,6 +132,18 @@ def main():
         if len(ui.get("achievements", {})) != len(en_ach): errors.append(f"{fn} missing achievements")
         print(f"[OK] Native edition {code.upper()} ({meta.get('native_name','?'):<9}): {len(lnotes)}/128 notes, {len(ui_pack[code]['js'])} JS UI strings, {len(ui_pack[code]['tmpl'])} template strings")
 
+    ph_caps = json.load(open(os.path.join(LOC_DIR, "photo_captions.json"), encoding="utf-8"))
+    js_src = open(js_path, encoding="utf-8").read()
+    used_t_keys = set(re.findall(r"\bT\('([^']+)'", js_src))
+    for code in sorted(ui_pack.keys()):
+        pc = ph_caps.get(code, {})
+        miss_pc = [k for k in seen_keys if not str(pc.get(k, "")).strip()]
+        if miss_pc:
+            errors.append(f"photo_captions.json [{code}] missing {len(miss_pc)} captions: {miss_pc[:5]}")
+        miss_t = sorted(used_t_keys - set(ui_pack[code]["js"].keys()))
+        if miss_t:
+            errors.append(f"ui_strings.json [{code}].js missing T() keys: {miss_t[:8]}")
+    print(f"[OK] Photo captions: {len(ui_pack)} languages x {len(seen_keys)} captions (100%), {len(used_t_keys)} T() keys verified")
     print(f"[OK] Dataset: {total_notes} notes, {total_cards} cards, {len(ui_pack)} native languages")
     if errors:
         print("\nVALIDATION FAILED:")

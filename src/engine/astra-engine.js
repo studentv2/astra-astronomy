@@ -1,6 +1,9 @@
 var A4_LOC = {"code":"ru","bcp47":"ru-RU","label":"Русский / Russian (RU)","searchPh":"Поиск...","autoRe":"^(ru|uk|be|kk)","defaultOn":"auto","wholeSys":"Вся система","ranks":["Звездочёт","Следопыт неба","Звёздный штурман","Орбитальный пилот","Астрофизик","Мастер космоса"],"ach":{"first_light":["Первый свет","Пройдите первую карточку по астрономии"],"streak_5":["Солнечная вспышка","Наберите серию из 5 правильных ответов"],"streak_15":["Сверхновая","Наберите серию из 15 правильных ответов"],"bullseye":["Точно в цель","Наберите 950+ очков в 3D Pinpoint"],"sniper_5":["Орбитальный картограф","Наберите 850+ очков в 5 заданиях Pinpoint"],"star_weaver":["Ткач созвездий","Соберите первое созвездие по звёздам"],"architect":["Звёздный зодчий","Соберите 10 созвездий по звёздам"],"orrery_5":["Пилот оррери","Найдите 5 тел в 3D Солнечной системе"],"inner_4":["Каменные планеты","Откройте Меркурий, Венеру, Землю и Марс"],"giants_4":["Владыки гигантов","Откройте Юпитер, Сатурн, Уран и Нептун"],"solar_9":["Исследователь системы","Откройте Солнце и все 8 планет"],"dwarfs_5":["Охотник пояса Койпера","Откройте все 5 карликовых планет с Хаумеа"],"moons_10":["Покоритель лун","Откройте все 10 спутников Солнечной системы"],"surface_10":["Планетолог","Откройте 10+ ориентиров Луны и Марса"],"zodiac_12":["Хранитель Зодиака","Откройте все 12 созвездий Зодиака"],"stars_15":["Алмазное небо","Откройте 15+ ярчайших звёзд неба"],"deepsky_10":["Глубокий космос","Откройте все 10 объектов глубокого космоса"],"master_80":["Повелитель космоса","Откройте 80+ космических объектов в колоде"]}};
-var A4_UI = {"settings_title":"Astra Settings","voice_label":"Pronunciation Voice","voice_hd":"HD Neural","voice_off":"Offline OS","lat_label":"Sky Observer Latitude","lat_n":"45°N","lat_eq":"0° Eq","lat_s":"35°S","sfx":"Sound Effects (SFX)","haptic":"Haptic Feedback","spin":"Auto-Rotate 3D Planets","fast":"Fast Review Mode (3-sec cards)","typing":"Typing Input Bar","foot":"Astra v1.2.1 · Interactive 3D Astronomy","tab_globe":"3D Globe","tab_orrery":"Solar System","tab_horizon":"Horizon","tab_sky360":"360° Sky","whole_sys":"Whole Solar System","grp_star":"Star","grp_planet":"Planets","grp_dwarf":"Dwarf Planets","grp_moon":"Moons","orr_moons_exp":"Moons expanded — tap a moon or confirm this planet:","orr_confirm":"Confirm your choice:","orr_select":"Select","orr_system":"System","orr_exact":"Exact match:","orr_tapped":"You tapped","orr_target":"Target is","orr_revealed":"Revealed:","pp_bullseye":"Bullseye!","pp_great":"Great Shot!","pp_close":"Close!","pp_miss":"Keep Looking","pp_revealed":"Revealed","type_exact":"Exact match!","type_close":"Close enough — accepted!","type_bad":"Not quite — try again or flip card.","conn_prompt":"Connect the stars of","conn_hint":"Hint","conn_show":"Show","tab_overview":"Overview","tab_atlas":"Atlas","tab_awards":"Awards","today":"today","streak":"Streak","best":"Best:","pp_avg":"Pinpoint Avg","achievements":"Achievements","unlocked":"unlocked","difficult":"Difficult Items","no_difficult":"No difficult items right now. Clear skies!","reset_session":"Reset Session","cat_all":"All","cat_world":"Worlds","cat_surface":"Surface","cat_con":"Sky Map","cat_star":"Stars+","search_ph":"Filter by name...","ach_all":"All","ach_earned":"Earned","ach_locked":"Locked","ach_earned_lbl":"Earned:","fallback_2d":"2D Fallback (WebGL unavailable)"};
+var A4_UI = {"settings_title":"Astra Settings","voice_label":"Pronunciation Voice","voice_hd":"HD Neural","voice_off":"Offline OS","lat_label":"Sky Observer Latitude","lat_n":"45°N","lat_eq":"0° Eq","lat_s":"35°S","sfx":"Sound Effects (SFX)","haptic":"Haptic Feedback","spin":"Auto-Rotate 3D Planets","fast":"Fast Review Mode (3-sec cards)","typing":"Typing Input Bar","foot":"Astra v1.2.2 · Interactive 3D Astronomy","tab_globe":"3D Globe","tab_orrery":"Solar System","tab_horizon":"Horizon","tab_sky360":"360° Sky","whole_sys":"Whole Solar System","grp_star":"Star","grp_planet":"Planets","grp_dwarf":"Dwarf Planets","grp_moon":"Moons","orr_moons_exp":"Moons expanded — tap a moon or confirm this planet:","orr_confirm":"Confirm your choice:","orr_select":"Select","orr_system":"System","orr_exact":"Exact match:","orr_tapped":"You tapped","orr_target":"Target is","orr_revealed":"Revealed:","pp_bullseye":"Bullseye!","pp_great":"Great Shot!","pp_close":"Close!","pp_miss":"Keep Looking","pp_revealed":"Revealed","type_exact":"Exact match!","type_close":"Close enough — accepted!","type_bad":"Not quite — try again or flip card.","conn_prompt":"Connect the stars of","conn_hint":"Hint","conn_show":"Show","tab_overview":"Overview","tab_atlas":"Atlas","tab_awards":"Awards","today":"today","streak":"Streak","best":"Best:","pp_avg":"Pinpoint Avg","achievements":"Achievements","unlocked":"unlocked","difficult":"Difficult Items","no_difficult":"No difficult items right now. Clear skies!","reset_session":"Reset Session","cat_all":"All","cat_world":"Worlds","cat_surface":"Surface","cat_con":"Sky Map","cat_star":"Stars+","search_ph":"Filter by name...","ach_all":"All","ach_earned":"Earned","ach_locked":"Locked","ach_earned_lbl":"Earned:","fallback_2d":"2D Fallback (WebGL unavailable)","data_credits":"Data & Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope","tt_zoom_in":"Zoom in","tt_zoom_out":"Zoom out","tt_sun_phase":"Sun phase","tt_coord_grid":"Coordinate grid","tt_auto_spin":"Auto-spin","tt_orbit_speed":"Orbit speed","tt_labels":"Labels","tt_whole_sys":"Whole Solar System","tt_search_jump":"Search & jump to any planet or moon","orr_worlds_btn":"Worlds","orr_search_ph":"Search worlds...","tt_subtle_hint":"Subtle line hint","tt_con_lines_hint":"Constellation lines hint","tt_con_lines":"Constellation lines","tt_star_hop":"Play Star-Hop","tt_helper_lines":"Helper lines","tt_ecliptic_eq":"Ecliptic & Equator","tab_photo":"Photo","sky_photo_badge":"Real Astrophotography (tap to zoom)","sky_facing":"Facing","sky_up":"up","sky_sphere_legend":"360° Celestial Sphere","lat_n_short":"N","lat_s_short":"S","dir_n":"N","dir_ne":"NE","dir_e":"E","dir_se":"SE","dir_s":"S","dir_sw":"SW","dir_w":"W","dir_nw":"NW","conn_complete":"Constellation Complete!","conn_connected":"Connected:","conn_lines":"lines","pp_pts":"pts","pp_deg_off":"° off","pp_km_off":"km off","pp_radar_1":"Radar hint","pp_radar_2":"active — tap inside the circle!","orr_found":"Found on 3D Orrery!","orr_highlighted":"Target highlighted in 3D","photo_title":"Real Photograph","photo_custom":"Custom Photo","photo_custom_cap":"Custom Photograph","photo_tap_zoom":"Tap to zoom","lb_zoom":"Zoom","lb_reset":"Reset","lb_close":"Close","hard_badge":"Hard","tt_dashboard":"Astra Studio Dashboard & Collection","tt_close":"Close","tt_clear":"Clear","tt_open_ach":"Open Achievements","tt_close_preview":"Close preview","col_discovered":"Discovered:","col_tap_inspect":"tap to inspect","col_undiscovered":"Undiscovered — review this card to unlock","col_no_match":"No matching objects","ach_unlocked_toast":"Achievement Unlocked","ach_earned_badge":"Earned","ach_empty_filter":"No achievements in this filter yet.","zodiac_lbl":"Zodiac","mag_lbl":"mag","tier_bronze":"Bronze","tier_silver":"Silver","tier_gold":"Gold","tier_mythic":"Mythic","tts_no_voice_pre":"Offline: no","tts_no_voice_post":"voice installed"};
 function T(k, fb) { return (typeof A4_UI !== 'undefined' && A4_UI && A4_UI[k] != null && A4_UI[k] !== '') ? A4_UI[k] : (fb || k); }
+function a4Dirs() {
+  return [T('dir_n','N'),T('dir_ne','NE'),T('dir_e','E'),T('dir_se','SE'),T('dir_s','S'),T('dir_sw','SW'),T('dir_w','W'),T('dir_nw','NW')];
+}
 function a4NormSearch(s) {
   var str = String(s || '').toLowerCase().replace(/\u00df/g, 'ss').replace(/\u0451/g, '\u0435');
   try { if (typeof str.normalize === 'function') str = str.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) {}
@@ -99,7 +102,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
   function compassDir(a, b) {
     var f1 = a[1]*RAD, f2 = b[1]*RAD, dl = (b[0]-a[0])*RAD;
     var brg = (Math.atan2(Math.sin(dl)*Math.cos(f2), Math.cos(f1)*Math.sin(f2)-Math.sin(f1)*Math.cos(f2)*Math.cos(dl))*DEG + 360)%360;
-    return ['N','NE','E','SE','S','SW','W','NW'][Math.round(brg/45)%8];
+    return a4Dirs()[Math.round(brg/45)%8];
   }
 
   // --- GLSL SHADERS (HIGHP FOR ZERO Z-FIGHTING OR BANDING) ---
@@ -916,12 +919,12 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       b.addEventListener('click', function (e) { e.stopPropagation(); fn(b); });
       ctrls.appendChild(b); return b;
     }
-    mkB('+', 'Zoom in', function () { self.flyTo(self.yaw, self.pitch, clamp(self.dist * 0.80, self.minDist, 7.8), 240); });
-    mkB('&minus;', 'Zoom out', function () { self.flyTo(self.yaw, self.pitch, clamp(self.dist / 0.80, self.minDist, 7.8), 240); });
-    if (!this.body.selfLit) mkB('&#9680;', 'Sun phase', function () { self.lightIdx = (self.lightIdx + 1) % LIGHT_PRESETS.length; });
-    mkB('#', 'Coordinate grid', function (b) { self.showGrid = !self.showGrid; b.classList.toggle('active', self.showGrid); });
+    mkB('+', T('tt_zoom_in','Zoom in'), function () { self.flyTo(self.yaw, self.pitch, clamp(self.dist * 0.80, self.minDist, 7.8), 240); });
+    mkB('&minus;', T('tt_zoom_out','Zoom out'), function () { self.flyTo(self.yaw, self.pitch, clamp(self.dist / 0.80, self.minDist, 7.8), 240); });
+    if (!this.body.selfLit) mkB('&#9680;', T('tt_sun_phase','Sun phase'), function () { self.lightIdx = (self.lightIdx + 1) % LIGHT_PRESETS.length; });
+    mkB('#', T('tt_coord_grid','Coordinate grid'), function (b) { self.showGrid = !self.showGrid; b.classList.toggle('active', self.showGrid); });
     if (this.mode !== 'pinpoint') {
-      this.btnSpin = mkB('&#8635;', 'Auto-spin', function (b) { self.autoSpin = !self.autoSpin; b.classList.toggle('active', self.autoSpin); }, this.autoSpin);
+      this.btnSpin = mkB('&#8635;', T('tt_auto_spin','Auto-spin'), function (b) { self.autoSpin = !self.autoSpin; b.classList.toggle('active', self.autoSpin); }, this.autoSpin);
     }
     el.appendChild(ctrls);
 
@@ -1290,18 +1293,18 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       b.addEventListener('click', function (e) { e.stopPropagation(); fn(b); });
       ctrls.appendChild(b); return b;
     }
-    mkB('+', 'Zoom in', function () { self.flyCam(self.yaw, self.pitch, clamp(self.dist * 0.72, self.safeMinDist(), 105), 260); });
-    mkB('&minus;', 'Zoom out', function () {
+    mkB('+', T('tt_zoom_in','Zoom in'), function () { self.flyCam(self.yaw, self.pitch, clamp(self.dist * 0.72, self.safeMinDist(), 105), 260); });
+    mkB('&minus;', T('tt_zoom_out','Zoom out'), function () {
       var nd = clamp(self.dist / 0.72, self.safeMinDist(), 105);
       if (self.focusId !== 'b_sun' && nd > 16.0) self.zoomToSystem();
       else self.flyCam(self.yaw, self.pitch, nd, 260);
     });
-    mkB('1&times;', 'Orbit speed', function (b) {
+    mkB('1&times;', T('tt_orbit_speed','Orbit speed'), function (b) {
       self.speedMode = (self.speedMode + 1) % 3;
       b.innerHTML = self.speedMode === 0 ? '&#9646;&#9646;' : (self.speedMode === 1 ? '1&times;' : '4&times;');
     });
-    if (this.mode === 'explore') mkB('Aa', 'Labels', function (b) { self.showLabels = !self.showLabels; b.classList.toggle('active', self.showLabels); }, true);
-    mkB('&#10226;', 'Whole Solar System', function () { self.zoomToSystem(); });
+    if (this.mode === 'explore') mkB('Aa', T('tt_labels','Labels'), function (b) { self.showLabels = !self.showLabels; b.classList.toggle('active', self.showLabels); }, true);
+    mkB('&#10226;', T('tt_whole_sys','Whole Solar System'), function () { self.zoomToSystem(); });
     el.appendChild(ctrls);
 
     var bar = document.createElement('div'); bar.className = 'a4-orr-bar'; bar.style.display = 'none';
@@ -1310,13 +1313,13 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     // Top-right Search / Quick-Jump Dropdown Navigator (explore mode & unlocked post-quiz)
     var nav = document.createElement('div'); nav.className = 'a4-orr-nav';
     nav.innerHTML =
-      '<button type="button" class="a4-orr-nav-btn" title="Search &amp; jump to any planet or moon">' +
+      '<button type="button" class="a4-orr-nav-btn" title="' + escHtml(T('tt_search_jump','Search & jump to any planet or moon')) + '">' +
         '<svg class="a4-orr-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>' +
-        '<span>Worlds</span><span class="a4-orr-caret">&#9662;</span>' +
+        '<span>' + escHtml(T('orr_worlds_btn','Worlds')) + '</span><span class="a4-orr-caret">&#9662;</span>' +
       '</button>' +
       '<div class="a4-orr-drop" style="display:none">' +
         '<div class="a4-orr-sbox">' +
-          '<input type="text" class="a4-orr-search" placeholder="Search worlds..." autocomplete="off" spellcheck="false">' +
+          '<input type="text" class="a4-orr-search" placeholder="' + escHtml(T('orr_search_ph','Search worlds...')) + '" autocomplete="off" spellcheck="false">' +
         '</div>' +
         '<div class="a4-orr-list"></div>' +
       '</div>';
@@ -2197,23 +2200,23 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       });
       ctrls.appendChild(b); return b;
     }
-    mkB('+', 'Zoom in', function () { self.zoom = clamp(self.zoom * 1.28, self.minZoom(), 5.2); self.paint(); });
-    mkB('&minus;', 'Zoom out', function () { self.zoom = clamp(self.zoom / 1.28, self.minZoom(), 5.2); self.paint(); });
+    mkB('+', T('tt_zoom_in','Zoom in'), function () { self.zoom = clamp(self.zoom * 1.28, self.minZoom(), 5.2); self.paint(); });
+    mkB('&minus;', T('tt_zoom_out','Zoom out'), function () { self.zoom = clamp(self.zoom / 1.28, self.minZoom(), 5.2); self.paint(); });
     if (this.mode === 'recognize' && !this.isBack) {
-      mkB('&#9734;', 'Subtle line hint', function (b) { self.faintHint = !self.faintHint; b.classList.toggle('active', self.faintHint); self.paint(); }, false);
+      mkB('&#9734;', T('tt_subtle_hint','Subtle line hint'), function (b) { self.faintHint = !self.faintHint; b.classList.toggle('active', self.faintHint); self.paint(); }, false);
     } else if (!this.isBack && (this.mode === 'star' || this.mode === 'deepsky')) {
       // Quiz fronts for Bright Star & Deep Sky: allow constellation line hint, NEVER Aa label spoiler!
-      this.btnLines = mkB('&#9734;', 'Constellation lines hint', function (b) { self.showLines = !self.showLines; b.classList.toggle('active', self.showLines); self.paint(); }, this.showLines);
+      this.btnLines = mkB('&#9734;', T('tt_con_lines_hint','Constellation lines hint'), function (b) { self.showLines = !self.showLines; b.classList.toggle('active', self.showLines); self.paint(); }, this.showLines);
     } else if (this.mode !== 'pinpoint') {
-      this.btnLines = mkB('&#9734;', 'Constellation lines', function (b) { self.showLines = !self.showLines; b.classList.toggle('active', self.showLines); self.paint(); }, this.showLines);
+      this.btnLines = mkB('&#9734;', T('tt_con_lines','Constellation lines'), function (b) { self.showLines = !self.showLines; b.classList.toggle('active', self.showLines); self.paint(); }, this.showLines);
       if (this.targetKind === 'con' && this.targetObj && this.targetObj.hopVecs.length) {
-        this.btnHop = mkB('&#10148;', 'Play Star-Hop', function () { self.playStarHop(); }, this.showHop);
+        this.btnHop = mkB('&#10148;', T('tt_star_hop','Play Star-Hop'), function () { self.playStarHop(); }, this.showHop);
       }
-      this.btnLbl = mkB('Aa', 'Labels', function (b) { self.showLabels = !self.showLabels; b.classList.toggle('active', self.showLabels); self.paint(); }, this.showLabels);
+      this.btnLbl = mkB('Aa', T('tt_labels','Labels'), function (b) { self.showLabels = !self.showLabels; b.classList.toggle('active', self.showLabels); self.paint(); }, this.showLabels);
     } else {
-      mkB('&#9734;', 'Helper lines', function (b) { self.showLines = !self.showLines; b.classList.toggle('active', self.showLines); self.paint(); }, false);
+      mkB('&#9734;', T('tt_helper_lines','Helper lines'), function (b) { self.showLines = !self.showLines; b.classList.toggle('active', self.showLines); self.paint(); }, false);
     }
-    mkB('#', 'Ecliptic & Equator', function (b) { self.showGrid = !self.showGrid; b.classList.toggle('active', self.showGrid); self.paint(); }, this.showGrid);
+    mkB('#', T('tt_ecliptic_eq','Ecliptic & Equator'), function (b) { self.showGrid = !self.showGrid; b.classList.toggle('active', self.showGrid); self.paint(); }, this.showGrid);
     el.appendChild(ctrls); this.ctrlsEl = ctrls;
 
     var tip = document.createElement('div'); tip.className = 'a4-tip'; tip.style.display = 'none';
@@ -2224,7 +2227,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     if (!this.segEl || this.segEl.querySelector('[data-m="photo"]')) return;
     var self = this, b = document.createElement('button');
     b.type = 'button'; b.className = 'a4-sgt'; b.setAttribute('data-m', 'photo');
-    b.innerHTML = 'Photo';
+    b.textContent = T('tab_photo','Photo');
     b.addEventListener('click', function (e) {
       e.stopPropagation();
       if (root.Astra4 && root.Astra4.playSfx) root.Astra4.playSfx('tap');
@@ -2245,7 +2248,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       this.photoEl.style.display = 'block';
       this.canvas.style.display = 'none';
       if (this.ctrlsEl) this.ctrlsEl.style.display = 'none';
-      if (this.badgeEl) this.badgeEl.innerHTML = 'Real Astrophotography (tap to zoom)';
+      if (this.badgeEl) this.badgeEl.textContent = T('sky_photo_badge','Real Astrophotography (tap to zoom)');
       return;
     }
     this.photoEl.style.display = 'none';
@@ -2575,12 +2578,12 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     if (this.badgeEl) {
       var deg10px = Math.round(Math.tan(5 * RAD) * 2 * S);
       if (isGround) {
-        var latStr = Math.abs(this.obsLat) + '&deg;' + (this.obsLat >= 0 ? 'N' : 'S');
-        var azDir = ['N','NE','E','SE','S','SW','W','NW'][Math.round(this.az / 45) % 8];
-        this.badgeEl.innerHTML = latStr + ' &middot; Facing <b>' + azDir + '</b> (' + Math.round(this.alt) + '&deg; up) &middot; ' +
+        var latStr = Math.abs(this.obsLat) + '&deg;' + escHtml(this.obsLat >= 0 ? T('lat_n_short','N') : T('lat_s_short','S'));
+        var azDir = a4Dirs()[Math.round(this.az / 45) % 8];
+        this.badgeEl.innerHTML = latStr + ' &middot; ' + escHtml(T('sky_facing','Facing')) + ' <b>' + escHtml(azDir) + '</b> (' + Math.round(this.alt) + '&deg; ' + escHtml(T('sky_up','up')) + ') &middot; ' +
           '<span class="a4-scale-bar" style="width:' + clamp(deg10px, 18, 70) + 'px"></span> 10&deg;';
       } else {
-        this.badgeEl.innerHTML = '360&deg; Celestial Sphere &middot; N &uarr; E &larr;';
+        this.badgeEl.innerHTML = escHtml(T('sky_sphere_legend','360° Celestial Sphere')) + ' &middot; ' + escHtml(T('dir_n','N')) + ' &uarr; ' + escHtml(T('dir_e','E')) + ' &larr;';
       }
     }
 
@@ -2645,7 +2648,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     }
 
     // 3. Compass Markers along horizon
-    var dirs = [[0,'N'],[45,'NE'],[90,'E'],[135,'SE'],[180,'S'],[225,'SW'],[270,'W'],[315,'NW']];
+    var _dl = a4Dirs(); var dirs = [[0,_dl[0]],[45,_dl[1]],[90,_dl[2]],[135,_dl[3]],[180,_dl[4]],[225,_dl[5]],[270,_dl[6]],[315,_dl[7]]];
     ctx.save();
     ctx.textAlign = 'center';
     for (var k = 0; k < dirs.length; k++) {
@@ -2655,7 +2658,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       if (x < 18 || x > W - 18 || y < 44 || y > H - 8) continue;
       var isCard = (dirs[k][0] % 90 === 0);
       ctx.font = (isCard ? '800 11.5px' : '600 9.5px') + ' "Astra IBM Plex Sans", system-ui, sans-serif';
-      ctx.fillStyle = dirs[k][1] === 'N' ? '#F87171' : (isCard ? '#FBBF24' : 'rgba(203,213,225,0.68)');
+      ctx.fillStyle = dirs[k][0] === 0 ? '#F87171' : (isCard ? '#FBBF24' : 'rgba(203,213,225,0.68)');
       ctx.fillText(dirs[k][1], x, Math.min(H - 12, y + 12));
     }
     ctx.restore();
@@ -2765,7 +2768,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
             if (Math.hypot(ht.x-x, ht.y-y) < 30 && self.tipEl) {
               var ru = !document.body.classList.contains('a4-hide-ru') && !(self.el && self.el.closest && self.el.closest('.a4-ru-off'));
               self.tipEl.innerHTML = '<div class="a4-tip-en">' + escHtml(ht.con.en) + ' (' + ht.con.iau + ')</div>' +
-                (ru ? '<div class="a4-tip-ru">' + escHtml(ht.con.ru) + '</div>' : '') +
+                (ru && ht.con.ru ? '<div class="a4-tip-ru">' + escHtml(ht.con.ru) + '</div>' : '') +
                 '<div class="a4-tip-k">' + escHtml(ht.con.br) + '</div>';
               self.tipEl.style.display = 'block'; return;
             }
@@ -3940,10 +3943,10 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
   // 6. ACHIEVEMENTS CATALOG (18 AWARDS) + BESPOKE HERALDIC EMBLEM ENGINE
   // =========================================================================
   var TIER_PALETTE = {
-    bronze: { bg1: '#3b2012', bg2: '#140a05', rim1: '#FDBA74', rim2: '#9A3412', acc: '#FB923C', label: 'Bronze' },
-    silver: { bg1: '#1e293b', bg2: '#090e1a', rim1: '#F8FAFC', rim2: '#64748B', acc: '#93C5FD', label: 'Silver' },
-    gold:   { bg1: '#3a2709', bg2: '#120b03', rim1: '#FEF08A', rim2: '#B45309', acc: '#FACC15', label: 'Gold'   },
-    mythic: { bg1: '#2e1065', bg2: '#08051a', rim1: '#E879F9', rim2: '#38BDF8', acc: '#F0ABFC', label: 'Mythic' }
+    bronze: { bg1: '#3b2012', bg2: '#140a05', rim1: '#FDBA74', rim2: '#9A3412', acc: '#FB923C', label: T('tier_bronze','Bronze') },
+    silver: { bg1: '#1e293b', bg2: '#090e1a', rim1: '#F8FAFC', rim2: '#64748B', acc: '#93C5FD', label: T('tier_silver','Silver') },
+    gold:   { bg1: '#3a2709', bg2: '#120b03', rim1: '#FEF08A', rim2: '#B45309', acc: '#FACC15', label: T('tier_gold','Gold')   },
+    mythic: { bg1: '#2e1065', bg2: '#08051a', rim1: '#E879F9', rim2: '#38BDF8', acc: '#F0ABFC', label: T('tier_mythic','Mythic') }
   };
 
   A4.ACHIEVEMENTS = [
@@ -4543,7 +4546,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       if (btn) {
         btn.classList.remove('is-loading', 'is-speaking');
         btn.classList.add('is-err');
-        btn.title = 'Offline: no ' + langObj.code.toUpperCase() + ' voice installed';
+        btn.title = (T('tts_no_voice_pre','Offline: no') + ' ' + langObj.code.toUpperCase() + (T('tts_no_voice_post','') ? ' ' + T('tts_no_voice_post','') : '')).trim();
         setTimeout(function () { btn.classList.remove('is-err'); }, 850);
       }
       return;
@@ -4745,14 +4748,14 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var cids = Object.keys(A4_CONS);
       for (var k = 0; k < cids.length; k++) {
         var c = A4_CONS[cids[k]];
-        items.push({ key: c.id, kind: 'sky', skyKind: 'con', label: c.en, ru: c.ru, hook: (c.z === 1 ? 'Zodiac · ' : '') + (c.br || ''), data: c });
+        items.push({ key: c.id, kind: 'sky', skyKind: 'con', label: c.en, ru: c.ru, hook: (c.z === 1 ? (T('zodiac_lbl','Zodiac') + ' · ') : '') + (c.br || ''), data: c });
       }
     }
     if (typeof A4_STARS !== 'undefined') {
       var stids = Object.keys(A4_STARS);
       for (var m = 0; m < stids.length; m++) {
         var st = A4_STARS[stids[m]];
-        items.push({ key: st.id, kind: 'sky', skyKind: 'star', label: st.en, ru: st.ru, sp: st.sp, hook: st.con + ' · mag ' + st.mag + ' · ' + st.dist, data: st });
+        items.push({ key: st.id, kind: 'sky', skyKind: 'star', label: st.en, ru: st.ru, sp: st.sp, hook: st.con + ' · ' + T('mag_lbl','mag') + ' ' + st.mag + ' · ' + st.dist, data: st });
       }
     }
     if (typeof A4_DEEPSKY !== 'undefined') {
@@ -4826,7 +4829,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     toast.innerHTML =
       '<canvas class="a4-toast-cv"></canvas>' +
       '<div class="a4-toast-txt">' +
-        '<div class="a4-toast-k">Achievement Unlocked &middot; +' + ach.xp + ' XP</div>' +
+        '<div class="a4-toast-k">' + esc(T('ach_unlocked_toast','Achievement Unlocked')) + ' &middot; +' + ach.xp + ' XP</div>' +
         '<div class="a4-toast-t">' + esc(ach.en) + (isShowRu() && ach.ru ? ' &middot; ' + esc(ach.ru) : '') + '</div>' +
       '</div>';
     document.body.appendChild(toast);
@@ -4980,7 +4983,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       if (!diffEl) {
         diffEl = document.createElement('span');
         diffEl.className = 'a4-diff-pill';
-        diffEl.innerHTML = ic('alert') + '<span>Hard</span>';
+        diffEl.innerHTML = ic('alert') + '<span>' + esc(T('hard_badge','Hard')) + '</span>';
         rightWrap.insertBefore(diffEl, rightWrap.firstChild);
       }
     } else if (diffEl) {
@@ -4995,7 +4998,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       hud = document.createElement('button');
       hud.type = 'button';
       hud.className = 'a4-ses-hud';
-      hud.title = 'Astra Studio Dashboard & Collection';
+      hud.title = T('tt_dashboard','Astra Studio Dashboard & Collection');
       hud.addEventListener('click', function (e) {
         e.preventDefault(); e.stopPropagation();
         playSfx('tap');
@@ -5012,7 +5015,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       gear.type = 'button';
       gear.className = 'a4-gear-btn';
       gear.title = T('settings_title', 'Astra Settings');
-      gear.setAttribute('aria-label', 'Settings');
+      gear.setAttribute('aria-label', T('settings_title','Astra Settings'));
       gear.innerHTML = ic('gear');
       gear.addEventListener('click', function (e) {
         e.preventDefault(); e.stopPropagation();
@@ -5043,7 +5046,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       '<div class="a4-sheet" role="dialog" aria-modal="true">' +
         '<div class="a4-sheet-head">' +
           '<span class="a4-sheet-title">' + ic('gear') + '<span>' + esc(T('settings_title', 'Astra Settings')) + '</span></span>' +
-          '<button type="button" class="a4-icon-close" aria-label="Close">' + ic('x') + '</button>' +
+          '<button type="button" class="a4-icon-close" aria-label="' + esc(T('tt_close','Close')) + '">' + ic('x') + '</button>' +
         '</div>' +
         '<div class="a4-sheet-body">' +
           '<div class="a4-set-block">' +
@@ -5067,7 +5070,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           '<div class="a4-set-row"><span>' + esc(T('fast', 'Fast Review Mode (3-sec cards)')) + '</span><button type="button" class="a4-switch' + (fastOn ? ' on' : '') + '" data-toggle="fast"></button></div>' +
           '<div class="a4-set-row"><span>' + esc(T('typing', 'Typing Input Bar')) + '</span><button type="button" class="a4-switch' + (typeOn ? ' on' : '') + '" data-toggle="typing"></button></div>' +
           ((typeof A4_LOC === 'undefined' || !A4_LOC || A4_LOC.defaultOn !== 'off') ? '<div class="a4-set-row"><span>' + esc((typeof A4_LOC !== 'undefined' && A4_LOC && A4_LOC.label) || 'Russian Translations (RU)') + '</span><button type="button" class="a4-switch' + (ruOn ? ' on' : '') + '" data-toggle="ru"></button></div>' : '') +
-          '<div class="a4-set-foot">' + esc(T('foot', 'Astra v1.2.1 · Interactive 3D Astronomy')) + '<br>Data &amp; Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope</div>' +
+          '<div class="a4-set-foot">' + esc(T('foot', 'Astra v1.2.1 · Interactive 3D Astronomy')) + '<br>' + esc(T('data_credits','Data & Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope')) + '</div>' +
         '</div>' +
       '</div>';
 
@@ -5170,7 +5173,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
 
     var hardHtml = hardList.length
       ? hardList.slice(0, 14).map(function (item) {
-          return '<span class="a4-hard-chip" data-hkey="' + esc(item.key) + '"><span>' + esc(item.label) + '</span><em>' + item.count + '&times;</em><button type="button" class="a4-hard-del" title="Clear">&times;</button></span>';
+          return '<span class="a4-hard-chip" data-hkey="' + esc(item.key) + '"><span>' + esc(item.label) + '</span><em>' + item.count + '&times;</em><button type="button" class="a4-hard-del" title="' + esc(T('tt_clear','Clear')) + '">&times;</button></span>';
         }).join('')
       : '<div class="a4-dash-empty">' + esc(T('no_difficult', 'No difficult items right now. Clear skies!')) + '</div>';
 
@@ -5181,7 +5184,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       '<div class="a4-sheet a4-dash-sheet" role="dialog" aria-modal="true">' +
         '<div class="a4-sheet-head">' +
           '<span class="a4-sheet-title">' + ic('trophy') + '<span>Astra Studio</span></span>' +
-          '<button type="button" class="a4-icon-close" aria-label="Close">' + ic('x') + '</button>' +
+          '<button type="button" class="a4-icon-close" aria-label="' + esc(T('tt_close','Close')) + '">' + ic('x') + '</button>' +
         '</div>' +
         '<div class="a4-sheet-body">' +
           '<div class="a4-mseg a4-mseg-3" data-dtabs="1" style="margin-bottom:12px">' +
@@ -5221,7 +5224,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
                 '<div class="a4-dash-sub">' + esc(T('best', 'Best:')) + ' ' + (ppCnt ? ppBest.toLocaleString() : '&mdash;') + '</div>' +
               '</div>' +
             '</div>' +
-            '<div class="a4-ov-awards" id="a4-ov-awards" title="Open Achievements">' +
+            '<div class="a4-ov-awards" id="a4-ov-awards" title="' + esc(T('tt_open_ach','Open Achievements')) + '">' +
               '<div class="a4-ov-aw-left">' +
                 '<div class="a4-dash-sec-title" style="margin:0">' + esc(T('achievements', 'Achievements')) + '</div>' +
                 '<div class="a4-ov-aw-sub">' + achCount + ' / ' + achList.length + ' ' + esc(T('unlocked', 'unlocked')) + '</div>' +
@@ -5302,7 +5305,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           (ruOn && it.ru ? '<div class="a4-ins-ru">' + esc(it.ru) + '</div>' : '') +
           (it.hook ? '<div class="a4-ins-hook">' + esc(ruOn && it.hookRu ? it.hookRu : it.hook) + '</div>' : '') +
         '</div>' +
-        '<button type="button" class="a4-ins-close" title="Close preview">&times;</button>';
+        '<button type="button" class="a4-ins-close" title="' + esc(T('tt_close_preview','Close preview')) + '">&times;</button>';
       box.style.display = 'flex';
       paintCollectionBadge(box.querySelector('.a4-ins-cv'), it, true, 92);
       box.querySelector('.a4-ins-close').addEventListener('click', function () { box.style.display = 'none'; playSfx('tap'); });
@@ -5325,7 +5328,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var un = 0;
       for (var i = 0; i < list.length; i++) if (colMap[list[i].key]) un++;
       var pct = list.length ? Math.round((un / list.length) * 100) : 0;
-      wrap.querySelector('#a4-col-lbl').textContent = 'Discovered: ' + un + ' / ' + list.length;
+      wrap.querySelector('#a4-col-lbl').textContent = T('col_discovered','Discovered:') + ' ' + un + ' / ' + list.length;
       wrap.querySelector('#a4-col-pct').textContent = pct + '%';
       wrap.querySelector('#a4-col-fill').style.width = pct + '%';
 
@@ -5337,7 +5340,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           var isU = !!colMap[it.key];
           var card = document.createElement('div');
           card.className = 'a4-col-card' + (isU ? ' is-unlocked' : ' is-locked');
-          card.title = isU ? (it.label + (it.ru ? ' (' + it.ru + ') — tap to inspect' : '')) : 'Undiscovered — review this card to unlock';
+          card.title = isU ? (it.label + (it.ru ? ' (' + it.ru + ')' : '') + ' — ' + T('col_tap_inspect','tap to inspect')) : T('col_undiscovered','Undiscovered — review this card to unlock');
           var cv = document.createElement('canvas');
           cv.className = 'a4-col-cv';
           card.appendChild(cv);
@@ -5358,7 +5361,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           paintCollectionBadge(cv, it, isU, 56);
         })(list[j]);
       }
-      if (!list.length) grid.innerHTML = '<div class="a4-dash-empty" style="grid-column:1/-1;text-align:center">No matching objects</div>';
+      if (!list.length) grid.innerHTML = '<div class="a4-dash-empty" style="grid-column:1/-1;text-align:center">' + esc(T('col_no_match','No matching objects')) + '</div>';
     }
 
     function renderAchievements(filter) {
@@ -5402,13 +5405,13 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
             '<div class="a4-ach-desc">' + esc(ruOn && a.descRu ? a.descRu : a.descEn) + '</div>' +
             '<div class="a4-ach-pwrap">' +
               '<div class="a4-ach-ptrack"><div class="a4-ach-pfill" style="width:' + (isU ? 100 : pPct) + '%"></div></div>' +
-              '<span class="a4-ach-pval">' + (isU ? '&#10003; Earned' : (prog + ' / ' + a.goal)) + '</span>' +
+              '<span class="a4-ach-pval">' + (isU ? '&#10003; ' + esc(T('ach_earned_badge','Earned')) : (prog + ' / ' + a.goal)) + '</span>' +
             '</div>' +
           '</div>';
         listEl.appendChild(row);
         if (A4.paintAchievementBadge) A4.paintAchievementBadge(row.querySelector('.a4-ach-cv'), a, isU, 52);
       }
-      if (!filtered.length) listEl.innerHTML = '<div class="a4-dash-empty" style="text-align:center;padding:16px 0">No achievements in this filter yet.</div>';
+      if (!filtered.length) listEl.innerHTML = '<div class="a4-dash-empty" style="text-align:center;padding:16px 0">' + esc(T('ach_empty_filter','No achievements in this filter yet.')) + '</div>';
     }
 
     function switchTab(nm) {
@@ -5646,14 +5649,14 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     function updateStatus() {
       var n = Object.keys(drawn).length;
       if (n >= totalReq) {
-        status.innerHTML = '<b style="color:var(--ok)">&#10003; Constellation Complete!</b> (' + n + '/' + totalReq + ')';
+        status.innerHTML = '<b style="color:var(--ok)">&#10003; ' + esc(T('conn_complete','Constellation Complete!')) + '</b> (' + n + '/' + totalReq + ')';
         if (!completed) {
           completed = true;
           playSfx('win'); vibe('win'); launchConfetti();
           recordResult(cardRoot, true, { xp: 25, kind: 'connect' });
         }
       } else {
-        status.innerHTML = 'Connected: <b>' + n + ' / ' + totalReq + '</b> lines';
+        status.innerHTML = esc(T('conn_connected','Connected:')) + ' <b>' + n + ' / ' + totalReq + '</b> ' + esc(T('conn_lines','lines'));
       }
     }
 
@@ -5713,11 +5716,11 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
         if (btnHint) btnHint.disabled = true;
         if (btnGive) btnGive.disabled = true;
         if (pp.gaveUp) {
-          status.innerHTML = '<span style="color:var(--bad)">Revealed</span> &middot; 0 pts';
+          status.innerHTML = '<span style="color:var(--bad)">' + esc(T('pp_revealed','Revealed')) + '</span> &middot; 0 ' + esc(T('pp_pts','pts'));
           playSfx('miss'); vibe('miss');
           if (!scored) { scored = true; recordResult(cardRoot, false, { ppScore: 0 }); }
         } else {
-          var distTxt = isSky ? (pp.distDeg + '&deg; off') : (pp.distKm.toLocaleString() + ' km off (' + pp.dir + ')');
+          var distTxt = isSky ? (pp.distDeg + esc(T('pp_deg_off','° off'))) : (pp.distKm.toLocaleString() + ' ' + esc(T('pp_km_off','km off')) + ' (' + esc(pp.dir) + ')');
           status.innerHTML = '<b style="color:' + pp.color + '">' + esc(pp.tier) + '</b> &middot; ' + pp.score + '/1000 &middot; ' + distTxt;
           var passed = pp.score >= 600;
           if (pp.score >= 900) { playSfx('win'); vibe('win'); launchConfetti(); }
@@ -5727,7 +5730,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
         }
       } else {
         playSfx('hint'); vibe('hint');
-        status.textContent = 'Radar hint ' + pp.hints + '/2 active — tap inside the circle!';
+        status.textContent = T('pp_radar_1','Radar hint') + ' ' + pp.hints + '/2 ' + T('pp_radar_2','active — tap inside the circle!');
         if (pp.hints >= 2 && btnHint) btnHint.disabled = true;
       }
     });
@@ -5751,11 +5754,11 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var d = e.detail; if (!d) return;
       if (btnGive) btnGive.disabled = true;
       if (d.ok) {
-        if (status) status.innerHTML = '<b style="color:var(--ok)">&#10003; Found on 3D Orrery!</b>';
+        if (status) status.innerHTML = '<b style="color:var(--ok)">&#10003; ' + esc(T('orr_found','Found on 3D Orrery!')) + '</b>';
         playSfx('win'); vibe('win'); launchConfetti();
         if (!scored) { scored = true; recordResult(cardRoot, true, { xp: 20, kind: 'orrery' }); }
       } else {
-        if (status) status.innerHTML = '<span style="color:var(--bad)">Target highlighted in 3D</span>';
+        if (status) status.innerHTML = '<span style="color:var(--bad)">' + esc(T('orr_highlighted','Target highlighted in 3D')) + '</span>';
         playSfx('miss'); vibe('miss');
         if (!scored) { scored = true; recordResult(cardRoot, false); }
       }
@@ -5800,8 +5803,8 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           (credit ? '<small>' + esc(credit) + '</small>' : '') +
         '</div>' +
         '<div class="a4-lb-hud">' +
-          '<button type="button" class="a4-lb-btn" data-lb="zoom">Zoom</button>' +
-          '<button type="button" class="a4-lb-btn" data-lb="close">Close</button>' +
+          '<button type="button" class="a4-lb-btn" data-lb="zoom">' + esc(T('lb_zoom','Zoom')) + '</button>' +
+          '<button type="button" class="a4-lb-btn" data-lb="close">' + esc(T('lb_close','Close')) + '</button>' +
         '</div>' +
       '</div>';
     (document.body || document.documentElement).appendChild(lb);
@@ -5816,7 +5819,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var zoomBtn = lb.querySelector('[data-lb="zoom"]');
     function toggleZoom() {
       var z = lb.classList.toggle('is-zoomed');
-      if (zoomBtn) zoomBtn.textContent = z ? 'Reset' : 'Zoom';
+      if (zoomBtn) zoomBtn.textContent = z ? T('lb_reset','Reset') : T('lb_zoom','Zoom');
       playSfx('tap');
     }
     img.addEventListener('click', function (e) { e.stopPropagation(); toggleZoom(); });
@@ -5837,15 +5840,15 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var manualImg = box.querySelector('.a4-manual-photo img');
     if (manualImg && manualImg.getAttribute('src')) {
       var mSrc = manualImg.getAttribute('src');
-      var mCap = meta.cap || cardRoot.getAttribute('data-item-label') || 'Custom Photograph';
+      var mCap = meta.cap || cardRoot.getAttribute('data-item-label') || T('photo_custom_cap','Custom Photograph');
       box.innerHTML =
         '<div class="a4-photo-head">' +
-          '<span class="a4-photo-title">Real Photograph</span>' +
-          '<span class="a4-photo-cred">Custom Photo</span>' +
+          '<span class="a4-photo-title">' + esc(T('photo_title','Real Photograph')) + '</span>' +
+          '<span class="a4-photo-cred">' + esc(T('photo_custom','Custom Photo')) + '</span>' +
         '</div>' +
         '<div class="a4-photo-frame">' +
           '<img src="' + esc(mSrc) + '" alt="' + esc(mCap) + '" loading="lazy">' +
-          '<span class="a4-photo-zoom-pill">Tap to zoom</span>' +
+          '<span class="a4-photo-zoom-pill">' + esc(T('photo_tap_zoom','Tap to zoom')) + '</span>' +
         '</div>' +
         (mCap ? '<div class="a4-photo-cap">' + esc(mCap) + '</div>' : '');
       box.classList.add('is-ready');
@@ -5853,7 +5856,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       if (mFrame) {
         mFrame.addEventListener('click', function () {
           playSfx('tap');
-          openLightbox(mSrc, mCap, 'Custom Photo');
+          openLightbox(mSrc, mCap, T('photo_custom','Custom Photo'));
         });
       }
       return;
@@ -5869,12 +5872,12 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var cred = meta.cred || 'NASA / ESA';
       box.innerHTML =
         '<div class="a4-photo-head">' +
-          '<span class="a4-photo-title">Real Photograph</span>' +
+          '<span class="a4-photo-title">' + esc(T('photo_title','Real Photograph')) + '</span>' +
           '<span class="a4-photo-cred">' + esc(cred) + '</span>' +
         '</div>' +
         '<div class="a4-photo-frame">' +
           '<img src="' + esc(url) + '" alt="' + esc(cap) + '" loading="lazy">' +
-          '<span class="a4-photo-zoom-pill">Tap to zoom</span>' +
+          '<span class="a4-photo-zoom-pill">' + esc(T('photo_tap_zoom','Tap to zoom')) + '</span>' +
         '</div>' +
         (cap ? '<div class="a4-photo-cap">' + esc(cap) + '</div>' : '');
       box.classList.add('is-ready');

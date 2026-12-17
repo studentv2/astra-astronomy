@@ -2,6 +2,14 @@
 
 All notable changes to **Astra — 3D Astronomy** will be documented in this file.
 
+## [v1.2.2] — 2026-12-17
+### Added & Improved
+- **100% Full Native Localization Across All 6 Languages (`EN`, `RU`, `ES`, `DE`, `FR`, `CS`):**
+  - Translated all **128 astrophotography captions** (`src/locales/photo_captions.json` — 768 total captions) shown on photo cards and fullscreen lightbox.
+  - Translated all **3D canvas HUD labels, localized 8-point compass markers (`С/СВ/В/ЮВ/Ю/ЮЗ/З/СЗ`, `N/NO/O/...`, `S/SV/V/...`), Horizon elevation legends, button tooltips, Pinpoint/Orrery/Connect-the-Stars feedback messages, Photo Lightbox controls, Atlas counters/inspector, Achievement unlock toasts, and tier badges**.
+  - Localized embedded 3D Surface tooltip kinds, Bright Star constellations, and Deep-Sky object types inside the JS catalogs.
+  - Dedicated versioned per-language JS bundles (`_astra-v122-<lang>.js`), unique per-language Model/Deck/Note IDs, and fixed GitHub Actions `gh release create` publishing.
+
 ## [v1.1.0] — 2026-12-17
 ### Added
 - **4 complete new localizations (128/128 notes + 6 Ranks + 18 Achievements each):** Spanish (`es`), German (`de`), French (`fr`), and Czech (`cs`) — complete with native lunar phase mnemonics, localized 3D Orrery & Night Sky HUD labels, and localized typing aliases.

@@ -15,8 +15,8 @@ unique per-language IDs so languages never collide in Anki!):
 """
 import os, re, sys, json, time, shutil, zipfile, sqlite3, hashlib, tempfile, argparse
 
-VERSION = "1.2.1"
-JS_TAG = "v121"
+VERSION = "1.2.2"
+JS_TAG = "v122"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "src", "data")
 LOC_DIR = os.path.join(ROOT, "src", "locales")
@@ -157,8 +157,11 @@ def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
         js_code, count=1
     )
 
-    # Replace primary .en / .hookEn / .hop.en in embedded JS astronomical catalogs with target language
-    # and clear .ru so 3D Orrery, 3D Globe tooltips, Sky labels, Connect-the-Stars & Atlas are 100% native!
+    # Replace primary .en / .hookEn / .hop.en + kind/con/tp + ALL 128 A4_PHOTO_META captions!
+    meta_dict = ui_cfg.get("meta", {})
+    ph_caps_all = json.load(open(os.path.join(LOC_DIR, "photo_captions.json"), encoding="utf-8"))
+    ph_caps_lang = ph_caps_all.get(lang_code, {})
+
     for var in ("A4_BODIES", "A4_SURFACE", "A4_CONS", "A4_STARS", "A4_DEEPSKY"):
         m = re.search(rf"(var {var} = )(\{{.*?\}})(;)", js_code)
         if not m:
@@ -173,7 +176,24 @@ def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
             if isinstance(obj.get("hop"), dict):
                 if tr.get("hop"): obj["hop"]["en"] = tr["hop"]
                 if "ru" in obj["hop"]: obj["hop"]["ru"] = ""
+            if var == "A4_SURFACE" and obj.get("kind") in meta_dict:
+                obj["kind"] = meta_dict[obj["kind"]]
+            if var in ("A4_STARS", "A4_DEEPSKY"):
+                cid = obj.get("cid")
+                if cid and cid in lnotes and lnotes[cid].get("name"):
+                    obj["con"] = lnotes[cid]["name"]
+            if var == "A4_DEEPSKY" and obj.get("tp") in meta_dict:
+                obj["tp"] = meta_dict[obj["tp"]]
         js_code = js_code[:m.start(2)] + json.dumps(cat, ensure_ascii=False, separators=(",", ":")) + js_code[m.end(2):]
+
+    # Localize all 128 astrophotography captions in A4_PHOTO_META!
+    m_pm = re.search(r"(var A4_PHOTO_META = )(\{.*?\})(;)", js_code)
+    if m_pm and ph_caps_lang:
+        pm_cat = json.loads(m_pm.group(2))
+        for pk, pobj in pm_cat.items():
+            if pk in ph_caps_lang and ph_caps_lang[pk]:
+                pobj["cap"] = ph_caps_lang[pk]
+        js_code = js_code[:m_pm.start(2)] + json.dumps(pm_cat, ensure_ascii=False, separators=(",", ":")) + js_code[m_pm.end(2):]
 
     # Replace primary RANKS & A4.ACHIEVEMENTS names/descriptions with target language!
     ranks_loc = ui.get("ranks", [])
