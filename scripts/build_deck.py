@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """
-Astra — 3D Astronomy v1.1: Reproducible Multi-Language Anki Deck Builder (Zero External Dependencies!)
+Astra — 3D Astronomy v1.2: Reproducible Native Multi-Language Anki Deck Builder
+(Zero External Dependencies — Python 3.8+ Standard Library Only!)
 
-Examples:
-    python scripts/build_deck.py --lang en-ru   # Flagship bilingual EN+RU (auto-detects system locale)
-    python scripts/build_deck.py --lang en      # Pure English edition
-    python scripts/build_deck.py --lang ru      # Russian-first edition
-    python scripts/build_deck.py --lang es      # Spanish edition (Español)
-    python scripts/build_deck.py --lang de      # German edition (Deutsch)
-    python scripts/build_deck.py --lang fr      # French edition (Français)
-    python scripts/build_deck.py --lang cs      # Czech edition (Čeština)
-    python scripts/build_deck.py --all          # Build flagship + EN + every locale in src/locales/
+Builds 100% NATIVE monolingual editions (zero English UI leftovers, zero stale JS cache,
+unique per-language IDs so languages never collide in Anki!):
+    python scripts/build_deck.py --lang en     # 100% English
+    python scripts/build_deck.py --lang ru     # 100% Русский
+    python scripts/build_deck.py --lang es     # 100% Español
+    python scripts/build_deck.py --lang de     # 100% Deutsch
+    python scripts/build_deck.py --lang fr     # 100% Français
+    python scripts/build_deck.py --lang cs     # 100% Čeština
+    python scripts/build_deck.py --all         # Build ALL 6 native editions into dist/
 """
 import os, re, sys, json, time, shutil, zipfile, sqlite3, hashlib, tempfile, argparse
 
-VERSION = "1.1"
+VERSION = "1.2"
+JS_TAG = "v12"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "src", "data")
 LOC_DIR = os.path.join(ROOT, "src", "locales")
@@ -34,6 +36,13 @@ TRANS_FIELD_MAP = {
     "Astra — Surface Landmarks": [("Name", "NameRU", "name"), ("FactEN", "FactRU", "fact")],
     "Astra — Night Sky": [("Name", "NameRU", "name"), ("HopEN", "HopRU", "hop"), ("FactEN", "FactRU", "fact")],
     "Astra — Practical Stargazing": [("QuestionEN", "QuestionRU", "question"), ("AnswerEN", "AnswerRU", "answer"), ("ExplainEN", "ExplainRU", "explain")],
+}
+
+META_FIELDS_BY_MODEL = {
+    "Astra — Solar System & Moons": ["TypeEN", "Category", "Parent"],
+    "Astra — Surface Landmarks": ["Kind", "BodyName"],
+    "Astra — Night Sky": ["SubType", "SeasonEN", "BestMonth"],
+    "Astra — Practical Stargazing": ["Category"],
 }
 
 ANKI_SCHEMA_SQL = """
@@ -76,116 +85,176 @@ def anki_csum(s):
     clean = re.sub(r"<[^>]+>", "", s or "").strip()
     return int(hashlib.sha1(clean.encode("utf-8")).hexdigest()[:8], 16)
 
-def patch_js_locale(js_code, lang_mode, loc_obj):
+def shift_id(base_id, offset):
+    if int(base_id) == 1:
+        return 1
+    return int(base_id) + offset * 1000000
+
+def strip_secondary_ru_blocks(html):
+    """Remove secondary .a4-ru duplicate blocks from monolingual templates."""
+    # Remove multi-line <div class="a4-ru-row a4-ru">...</div>
+    html = re.sub(r'\s*<div class="a4-ru-row a4-ru">.*?</div>', '', html, flags=re.S)
+    # Remove single-line <div class="a4-ru">...</div> or <div class="a4-ru" ...>...</div>
+    html = re.sub(r'\s*<div class="a4-ru"[^>]*>[^<]*</div>', '', html)
+    # Remove conditional {{#HopRU}}<div class="a4-ru">...</div>{{/HopRU}} etc.
+    html = re.sub(r'\s*\{\{#\w+RU\}\}.*?\{\{/\w+RU\}\}', '', html, flags=re.S)
+    # Clear data-item-ru="{{NameRU}}"
+    html = html.replace('data-item-ru="{{NameRU}}"', 'data-item-ru=""')
+    return html
+
+def localize_template_html(html, lang_code, tmpl_map, js_filename):
+    html = strip_secondary_ru_blocks(html)
+    # Switch JS loader to versioned + language-specific filename (prevents Anki stale media cache!)
+    html = html.replace("_astra-bundle-10.js", js_filename)
+    # Switch primary TTS button language to target language!
+    html = html.replace('data-lang="en"', f'data-lang="{lang_code}"')
+    # Translate every template label, prompt, placeholder & title (longest keys first!)
+    for src_txt, dst_txt in sorted(tmpl_map.items(), key=lambda x: -len(x[0])):
+        html = html.replace(src_txt, dst_txt)
+    return html
+
+def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
     meta = loc_obj.get("_meta", {})
     ui = loc_obj.get("ui", {})
-    lcode = meta.get("code", "en").lower()
-    lcode_up = lcode.upper()
-    native = meta.get("native_name", meta.get("name", "English"))
+    lnotes = loc_obj.get("notes", {})
+    bcp47 = meta.get("bcp47", f"{lang_code}-{lang_code.upper()}")
 
-    if lang_mode == "en":
-        loc_cfg = {
-            "code": "en", "bcp47": "en-US",
-            "label": "Secondary Language", "searchPh": "Filter by name...",
-            "autoRe": "^$", "defaultOn": "off",
-            "wholeSys": "", "ranks": [], "ach": {}
-        }
-    elif lang_mode == "en-ru":
-        loc_cfg = {
-            "code": "ru", "bcp47": "ru-RU",
-            "label": "Русский / Russian (RU)", "searchPh": "Поиск...",
-            "autoRe": meta.get("auto_detect_regex", "^(ru|uk|be|kk)"),
-            "defaultOn": "auto",
-            "wholeSys": ui.get("whole_solar_system", ""),
-            "ranks": ui.get("ranks", []),
-            "ach": ui.get("achievements", {})
-        }
-    else:
-        loc_cfg = {
-            "code": lcode,
-            "bcp47": meta.get("bcp47", f"{lcode}-{lcode_up}"),
-            "label": f"{native} ({lcode_up})",
-            "searchPh": meta.get("search_placeholder", "Search..."),
-            "autoRe": meta.get("auto_detect_regex", f"^{lcode}"),
-            "defaultOn": "on",
-            "wholeSys": ui.get("whole_solar_system", ""),
-            "ranks": ui.get("ranks", []),
-            "ach": ui.get("achievements", {})
-        }
-
+    # Monolingual config: defaultOn='off' hides the redundant secondary-language toggle in Settings!
+    loc_cfg = {
+        "code": lang_code,
+        "bcp47": bcp47,
+        "label": "",
+        "searchPh": ui_cfg["js"]["search_ph"],
+        "autoRe": "^$",
+        "defaultOn": "off",
+        "wholeSys": "",
+        "ranks": [],
+        "ach": {},
+    }
     js_code = re.sub(
         r"var A4_LOC = \{[^\n]*\};",
         "var A4_LOC = " + json.dumps(loc_cfg, ensure_ascii=False, separators=(",", ":")) + ";",
         js_code, count=1
     )
+    js_code = re.sub(
+        r"var A4_UI = \{[^\n]*\};",
+        "var A4_UI = " + json.dumps(ui_cfg["js"], ensure_ascii=False, separators=(",", ":")) + ";",
+        js_code, count=1
+    )
 
-    # Patch embedded JS astronomical catalogs cleanly for every build (including clearing RU on pure EN!)
-    lnotes = loc_obj.get("notes", {})
-    if lang_mode not in ("en-ru", "ru"):
-        for var in ("A4_BODIES", "A4_SURFACE", "A4_CONS", "A4_STARS", "A4_DEEPSKY"):
-            m = re.search(rf"(var {var} = )(\{{.*?\}})(;)", js_code)
-            if not m:
-                continue
-            cat = json.loads(m.group(2))
-            for k, obj in cat.items():
-                if lang_mode == "en":
-                    if "ru" in obj: obj["ru"] = ""
-                    if "hookRu" in obj: obj["hookRu"] = ""
-                    if isinstance(obj.get("hop"), dict) and "ru" in obj["hop"]: obj["hop"]["ru"] = ""
-                else:
-                    tr = lnotes.get(k, {})
-                    if "ru" in obj: obj["ru"] = tr.get("name", "")
-                    if "hookRu" in obj: obj["hookRu"] = tr.get("hook", "")
-                    if isinstance(obj.get("hop"), dict) and "ru" in obj["hop"]: obj["hop"]["ru"] = tr.get("hop", "")
-            js_code = js_code[:m.start(2)] + json.dumps(cat, ensure_ascii=False, separators=(",", ":")) + js_code[m.end(2):]
+    # Replace primary .en / .hookEn / .hop.en in embedded JS astronomical catalogs with target language
+    # and clear .ru so 3D Orrery, 3D Globe tooltips, Sky labels, Connect-the-Stars & Atlas are 100% native!
+    for var in ("A4_BODIES", "A4_SURFACE", "A4_CONS", "A4_STARS", "A4_DEEPSKY"):
+        m = re.search(rf"(var {var} = )(\{{.*?\}})(;)", js_code)
+        if not m:
+            continue
+        cat = json.loads(m.group(2))
+        for k, obj in cat.items():
+            tr = lnotes.get(k, {})
+            if tr.get("name"): obj["en"] = tr["name"]
+            if "ru" in obj: obj["ru"] = ""
+            if tr.get("hook") and "hookEn" in obj: obj["hookEn"] = tr["hook"]
+            if "hookRu" in obj: obj["hookRu"] = ""
+            if isinstance(obj.get("hop"), dict):
+                if tr.get("hop"): obj["hop"]["en"] = tr["hop"]
+                if "ru" in obj["hop"]: obj["hop"]["ru"] = ""
+        js_code = js_code[:m.start(2)] + json.dumps(cat, ensure_ascii=False, separators=(",", ":")) + js_code[m.end(2):]
+
+    # Replace primary RANKS & A4.ACHIEVEMENTS names/descriptions with target language!
+    ranks_loc = ui.get("ranks", [])
+    if len(ranks_loc) == 6:
+        rank_mins = [0, 150, 400, 850, 1500, 2500]
+        rank_objs = [{"min": rank_mins[i], "name": ranks_loc[i], "ru": ""} for i in range(6)]
+        js_code = re.sub(
+            r"var RANKS = \[.*?\];",
+            "var RANKS = " + json.dumps(rank_objs, ensure_ascii=False) + ";",
+            js_code, count=1, flags=re.S
+        )
+
+    ach_loc = ui.get("achievements", {})
+    if ach_loc:
+        ach_m = re.search(r"(A4\.ACHIEVEMENTS = \[)(.*?)(\];)", js_code, flags=re.S)
+        if ach_m:
+            body = ach_m.group(2)
+            for aid, pair in ach_loc.items():
+                # Update en & descEn for this achievement ID, keep ru/descRu empty
+                pat = rf"(\{{\s*id:\s*'{re.escape(aid)}'.*?en:\s*')([^']*)('.*?descEn:\s*')([^']*)(')"
+                t_name = pair[0].replace("\\", "\\\\").replace("'", "\\'")
+                t_desc = pair[1].replace("\\", "\\\\").replace("'", "\\'")
+                body = re.sub(pat, lambda mm, tn=t_name, td=t_desc: mm.group(1) + tn + mm.group(3) + td + mm.group(5), body, count=1)
+            js_code = js_code[:ach_m.start(2)] + body + js_code[ach_m.end(2):]
+
     return js_code
 
-def patch_models_locale(models, lang_mode, loc_obj, card_css):
-    meta = loc_obj.get("_meta", {})
-    lcode = meta.get("code", "ru").lower()
-    lcode_up = lcode.upper()
-
-    for m in models.values():
-        m["css"] = card_css
-        for t in m["tmpls"]:
-            for k in ("qfmt", "afmt"):
-                h = t[k]
-                if lang_mode == "en":
-                    h = re.sub(r"\s*\(EN or RU\)", "", h)
-                elif lang_mode not in ("en-ru", "ru"):
-                    h = h.replace('data-lang="ru"', f'data-lang="{lcode}"')
-                    h = h.replace("(EN or RU)", f"(EN or {lcode_up})")
-                    h = h.replace("(RU)", f"({lcode_up})")
-                t[k] = h
-    return models
-
-def build_variant(lang_mode, out_path=None):
+def build_variant(lang_code, out_path=None):
     os.makedirs(DIST_DIR, exist_ok=True)
-    col_meta = json.load(open(os.path.join(DATA_DIR, "col_meta.json"), encoding="utf-8"))
-    decks = json.load(open(os.path.join(DATA_DIR, "decks.json"), encoding="utf-8"))
-    models = json.load(open(os.path.join(DATA_DIR, "models.json"), encoding="utf-8"))
-    manifest = json.load(open(os.path.join(DATA_DIR, "media_manifest.json"), encoding="utf-8"))
+    ui_pack = json.load(open(os.path.join(LOC_DIR, "ui_strings.json"), encoding="utf-8"))
+    if lang_code not in ui_pack:
+        raise ValueError(f"Language '{lang_code}' not configured in src/locales/ui_strings.json")
+    ui_cfg = ui_pack[lang_code]
+    offset = ui_cfg["lang_offset"]
+
+    loc_file = os.path.join(LOC_DIR, f"{lang_code}.json")
+    loc_obj = json.load(open(loc_file, encoding="utf-8"))
     en_notes = json.load(open(os.path.join(LOC_DIR, "en.json"), encoding="utf-8"))["notes"]
+
+    col_meta = json.load(open(os.path.join(DATA_DIR, "col_meta.json"), encoding="utf-8"))
+    orig_decks = json.load(open(os.path.join(DATA_DIR, "decks.json"), encoding="utf-8"))
+    orig_models = json.load(open(os.path.join(DATA_DIR, "models.json"), encoding="utf-8"))
+    manifest = json.load(open(os.path.join(DATA_DIR, "media_manifest.json"), encoding="utf-8"))
     card_css = open(os.path.join(ENG_DIR, "card.css"), encoding="utf-8").read()
-    js_code = open(os.path.join(ENG_DIR, manifest["js_bundle"]), encoding="utf-8").read()
+    js_src = open(os.path.join(ENG_DIR, manifest["js_bundle"]), encoding="utf-8").read()
 
-    if lang_mode == "en":
-        loc_obj = {"_meta": {"code": "en", "bcp47": "en-US", "name": "English", "native_name": "English"}, "ui": {}, "notes": {}}
-        suffix = "_EN"
-    elif lang_mode == "en-ru":
-        loc_obj = json.load(open(os.path.join(LOC_DIR, "ru.json"), encoding="utf-8"))
-        suffix = ""
-    else:
-        loc_file = os.path.join(LOC_DIR, f"{lang_mode}.json")
-        if not os.path.isfile(loc_file):
-            raise FileNotFoundError(f"Locale file not found: {loc_file}")
-        loc_obj = json.load(open(loc_file, encoding="utf-8"))
-        suffix = f"_{lang_mode.upper()}"
-
-    js_built = patch_js_locale(js_code, lang_mode, loc_obj)
-    models = patch_models_locale(models, lang_mode, loc_obj, card_css)
+    # Unique versioned + language-specific JS filename so Anki NEVER serves cached old JS!
+    js_out_name = f"_astra-{JS_TAG}-{lang_code}.js"
+    js_built = build_localized_js(js_src, lang_code, loc_obj, ui_cfg)
 
     now_ts = int(time.time())
+
+    # 1. Build localized Decks with deterministic per-language Deck IDs
+    decks = {}
+    did_map = {1: 1}
+    root_name = ui_cfg["deck_root"]
+    for did_str, d in orig_decks.items():
+        old_did = int(did_str)
+        new_did = shift_id(old_did, offset)
+        did_map[old_did] = new_did
+        nd = dict(d)
+        nd["id"] = new_did
+        nd["mod"] = now_ts
+        if old_did != 1:
+            parts = d["name"].split("::")
+            if len(parts) == 1:
+                nd["name"] = root_name
+            else:
+                chap = parts[1][:2]
+                nd["name"] = f"{root_name}::{ui_cfg['decks'][chap]}"
+        decks[str(new_did)] = nd
+
+    # 2. Build localized Models with deterministic per-language Model IDs & 100% native HTML templates
+    models = {}
+    mid_map = {}
+    for mid_str, m in orig_models.items():
+        old_mid = int(mid_str)
+        new_mid = shift_id(old_mid, offset)
+        mid_map[old_mid] = new_mid
+        nm = dict(m)
+        nm["id"] = new_mid
+        nm["mod"] = now_ts
+        nm["name"] = ui_cfg["models"][mid_str]
+        nm["did"] = did_map.get(m.get("did", 1), 1)
+        nm["css"] = card_css
+        new_tmpls = []
+        for t in m["tmpls"]:
+            nt = dict(t)
+            nt["did"] = did_map.get(t.get("did", 1), 1)
+            nt["qfmt"] = localize_template_html(t["qfmt"], lang_code, ui_cfg["tmpl"], js_out_name)
+            nt["afmt"] = localize_template_html(t["afmt"], lang_code, ui_cfg["tmpl"], js_out_name)
+            new_tmpls.append(nt)
+        nm["tmpls"] = new_tmpls
+        models[str(new_mid)] = nm
+
+    # 3. Populate SQLite DB with 100% native fields & localized metadata
     work = tempfile.mkdtemp(prefix="astra_bld_")
     dbp = os.path.join(work, "collection.anki21")
     conn = sqlite3.connect(dbp)
@@ -205,31 +274,39 @@ def build_variant(lang_mode, out_path=None):
     )
 
     lnotes = loc_obj.get("notes", {})
+    meta_dict = ui_cfg.get("meta", {})
     n_cnt, c_cnt = 0, 0
     for nf in NOTE_FILES:
         items = json.load(open(os.path.join(DATA_DIR, nf), encoding="utf-8"))
         for it in items:
-            mid = str(it["mid"])
-            m = models[mid]
-            mname = m["name"]
+            old_mid = int(it["mid"])
+            orig_mname = orig_models[str(old_mid)]["name"]
+            new_mid = mid_map[old_mid]
+            m = models[str(new_mid)]
             flds = [f["name"] for f in m["flds"]]
             fvals = dict(it["fields"])
-            ek = en_notes.get(it["key"], {})
             tr = lnotes.get(it["key"], {})
+            ek = en_notes.get(it["key"], {})
 
-            for en_f, ru_f, lkey in TRANS_FIELD_MAP[mname]:
-                if ek.get(lkey):
-                    fvals[en_f] = ek[lkey]
-                fvals[ru_f] = "" if lang_mode == "en" else tr.get(lkey, "")
+            # Put target language directly into PRIMARY fields (Name, HookEN, FactEN, HopEN, QuestionEN, AnswerEN, ExplainEN)
+            # and clear secondary *RU fields so there are ZERO bilingual duplicates!
+            for pri_f, sec_f, lkey in TRANS_FIELD_MAP[orig_mname]:
+                if tr.get(lkey):
+                    fvals[pri_f] = tr[lkey]
+                fvals[sec_f] = ""
 
+            # Translate metadata fields (TypeEN, Category, Parent, Kind, BodyName, SubType, SeasonEN, BestMonth)
+            for mf in META_FIELDS_BY_MODEL[orig_mname]:
+                raw_v = fvals.get(mf, "")
+                if raw_v in meta_dict:
+                    fvals[mf] = meta_dict[raw_v]
+
+            # Accepted typing answers: native aliases first, plus English scientific fallback aliases for convenience
             if "Accepted" in fvals:
-                base_en = list(ek.get("accepted", []))
-                if lang_mode == "en":
-                    fvals["Accepted"] = "|".join(base_en)
-                else:
-                    loc_al = list(tr.get("accepted", []))
-                    merged = base_en + [a for a in loc_al if a not in base_en]
-                    fvals["Accepted"] = "|".join(merged)
+                loc_al = list(tr.get("accepted", []))
+                en_al = list(ek.get("accepted", []))
+                merged = loc_al + [a for a in en_al if a not in loc_al]
+                fvals["Accepted"] = "|".join(merged)
 
             ordered_vals = [fvals.get(fn, "") for fn in flds]
             fstr = "\x1f".join(ordered_vals)
@@ -237,15 +314,20 @@ def build_variant(lang_mode, out_path=None):
             csum = anki_csum(sfld)
             tags_str = " " + " ".join(it["tags"]) + " "
 
+            new_nid = shift_id(it["id"], offset)
+            new_guid = f"{it['guid']}_{lang_code}"
+
             cur.execute(
                 "INSERT INTO notes VALUES (?,?,?,?,?,?,?,?,?,0,'')",
-                (it["id"], it["guid"], int(mid), now_ts, -1, tags_str, fstr, sfld, csum),
+                (new_nid, new_guid, new_mid, now_ts, -1, tags_str, fstr, sfld, csum),
             )
             n_cnt += 1
             for c in it["cards"]:
+                new_cid = shift_id(c["id"], offset)
+                new_did = did_map[int(c["did"])]
                 cur.execute(
                     "INSERT INTO cards VALUES (?,?,?,?,?,-1,0,0,?,0,0,0,0,0,0,0,0,'')",
-                    (c["id"], it["id"], c["did"], c["ord"], now_ts, c["due"]),
+                    (new_cid, new_nid, new_did, c["ord"], now_ts, c["due"]),
                 )
                 c_cnt += 1
 
@@ -256,7 +338,7 @@ def build_variant(lang_mode, out_path=None):
     shutil.rmtree(work, ignore_errors=True)
 
     if not out_path:
-        out_path = os.path.join(DIST_DIR, f"Astra_3D_Astronomy_v{VERSION}{suffix}.apkg")
+        out_path = os.path.join(DIST_DIR, f"Astra_3D_Astronomy_v{VERSION}_{lang_code.upper()}.apkg")
 
     media_map = {}
     with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zout:
@@ -264,32 +346,31 @@ def build_variant(lang_mode, out_path=None):
         zout.writestr("collection.anki2", db_bytes)
         for entry in manifest["files"]:
             idx, fn = entry["index"], entry["filename"]
-            media_map[idx] = fn
             if fn == manifest["js_bundle"]:
+                media_map[idx] = js_out_name
                 zout.writestr(idx, js_built.encode("utf-8"), compress_type=zipfile.ZIP_DEFLATED)
             else:
+                media_map[idx] = fn
                 src_p = os.path.join(MED_DIR, fn)
                 comp = zipfile.ZIP_STORED if fn.endswith(".jpg") else zipfile.ZIP_DEFLATED
                 zout.write(src_p, idx, compress_type=comp)
         zout.writestr("media", json.dumps(media_map, ensure_ascii=False).encode("utf-8"))
 
     sz_mb = os.path.getsize(out_path) / (1024 * 1024)
-    print(f"[BUILT] {os.path.relpath(out_path, ROOT):<42} ({sz_mb:.2f} MB) — {n_cnt} notes, {c_cnt} cards [lang={lang_mode}]")
+    print(f"[BUILT] {os.path.relpath(out_path, ROOT):<42} ({sz_mb:.2f} MB) — {n_cnt} notes, {c_cnt} cards [js={js_out_name}]")
     return out_path
 
 def main():
-    p = argparse.ArgumentParser(description="Build Astra — 3D Astronomy Anki decks from open JSON sources.")
-    p.add_argument("--lang", default="en-ru", help="Locale code: en-ru (default), en, ru, es, de, fr, cs, or any src/locales/<code>.json")
-    p.add_argument("--all", action="store_true", help="Build flagship en-ru, en, and every locale in src/locales/")
+    p = argparse.ArgumentParser(description="Build 100% native Astra — 3D Astronomy Anki decks.")
+    p.add_argument("--lang", default="en", help="Language code: en, ru, es, de, fr, cs")
+    p.add_argument("--all", action="store_true", help="Build all configured native language editions")
     p.add_argument("--out", default=None, help="Optional custom output .apkg path")
     args = p.parse_args()
 
     if args.all:
-        build_variant("en-ru")
-        build_variant("en")
-        for fn in sorted(os.listdir(LOC_DIR)):
-            if fn.endswith(".json") and not fn.startswith("_") and fn != "en.json":
-                build_variant(fn[:-5])
+        ui_pack = json.load(open(os.path.join(LOC_DIR, "ui_strings.json"), encoding="utf-8"))
+        for code in sorted(ui_pack.keys()):
+            build_variant(code)
     else:
         build_variant(args.lang, args.out)
 

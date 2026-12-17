@@ -1,4 +1,6 @@
 var A4_LOC = {"code":"ru","bcp47":"ru-RU","label":"Русский / Russian (RU)","searchPh":"Поиск...","autoRe":"^(ru|uk|be|kk)","defaultOn":"auto","wholeSys":"Вся система","ranks":["Звездочёт","Следопыт неба","Звёздный штурман","Орбитальный пилот","Астрофизик","Мастер космоса"],"ach":{"first_light":["Первый свет","Пройдите первую карточку по астрономии"],"streak_5":["Солнечная вспышка","Наберите серию из 5 правильных ответов"],"streak_15":["Сверхновая","Наберите серию из 15 правильных ответов"],"bullseye":["Точно в цель","Наберите 950+ очков в 3D Pinpoint"],"sniper_5":["Орбитальный картограф","Наберите 850+ очков в 5 заданиях Pinpoint"],"star_weaver":["Ткач созвездий","Соберите первое созвездие по звёздам"],"architect":["Звёздный зодчий","Соберите 10 созвездий по звёздам"],"orrery_5":["Пилот оррери","Найдите 5 тел в 3D Солнечной системе"],"inner_4":["Каменные планеты","Откройте Меркурий, Венеру, Землю и Марс"],"giants_4":["Владыки гигантов","Откройте Юпитер, Сатурн, Уран и Нептун"],"solar_9":["Исследователь системы","Откройте Солнце и все 8 планет"],"dwarfs_5":["Охотник пояса Койпера","Откройте все 5 карликовых планет с Хаумеа"],"moons_10":["Покоритель лун","Откройте все 10 спутников Солнечной системы"],"surface_10":["Планетолог","Откройте 10+ ориентиров Луны и Марса"],"zodiac_12":["Хранитель Зодиака","Откройте все 12 созвездий Зодиака"],"stars_15":["Алмазное небо","Откройте 15+ ярчайших звёзд неба"],"deepsky_10":["Глубокий космос","Откройте все 10 объектов глубокого космоса"],"master_80":["Повелитель космоса","Откройте 80+ космических объектов в колоде"]}};
+var A4_UI = {"settings_title":"Astra Settings","voice_label":"Pronunciation Voice","voice_hd":"HD Neural","voice_off":"Offline OS","lat_label":"Sky Observer Latitude","lat_n":"45°N","lat_eq":"0° Eq","lat_s":"35°S","sfx":"Sound Effects (SFX)","haptic":"Haptic Feedback","spin":"Auto-Rotate 3D Planets","fast":"Fast Review Mode (3-sec cards)","typing":"Typing Input Bar","foot":"Astra v1.2 · Interactive 3D Astronomy","tab_globe":"3D Globe","tab_orrery":"Solar System","tab_horizon":"Horizon","tab_sky360":"360° Sky","whole_sys":"Whole Solar System","grp_star":"Star","grp_planet":"Planets","grp_dwarf":"Dwarf Planets","grp_moon":"Moons","orr_moons_exp":"Moons expanded — tap a moon or confirm this planet:","orr_confirm":"Confirm your choice:","orr_select":"Select","orr_system":"System","orr_exact":"Exact match:","orr_tapped":"You tapped","orr_target":"Target is","orr_revealed":"Revealed:","pp_bullseye":"Bullseye!","pp_great":"Great Shot!","pp_close":"Close!","pp_miss":"Keep Looking","pp_revealed":"Revealed","type_exact":"Exact match!","type_close":"Close enough — accepted!","type_bad":"Not quite — try again or flip card.","conn_prompt":"Connect the stars of","conn_hint":"Hint","conn_show":"Show","tab_overview":"Overview","tab_atlas":"Atlas","tab_awards":"Awards","today":"today","streak":"Streak","best":"Best:","pp_avg":"Pinpoint Avg","achievements":"Achievements","unlocked":"unlocked","difficult":"Difficult Items","no_difficult":"' + esc(T('no_difficult', 'No difficult items right now. Clear skies!')) + '","reset_session":"Reset Session","cat_all":"All","cat_world":"Worlds","cat_surface":"Surface","cat_con":"Sky Map","cat_star":"Stars+","search_ph":"Filter by name...","ach_all":"All","ach_earned":"Earned","ach_locked":"Locked","ach_earned_lbl":"Earned:","fallback_2d":"2D Fallback (WebGL unavailable)"};
+function T(k, fb) { return (typeof A4_UI !== 'undefined' && A4_UI && A4_UI[k] != null && A4_UI[k] !== '') ? A4_UI[k] : (fb || k); }
 function a4NormSearch(s) {
   var str = String(s || '').toLowerCase().replace(/\u00df/g, 'ss').replace(/\u0451/g, '\u0435');
   try { if (typeof str.normalize === 'function') str = str.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) {}
@@ -1051,7 +1053,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
         ctx.beginPath(); ctx.arc(0, 0, r2 * 1.65, 0, Math.PI * 2); ctx.strokeStyle = 'rgba(226,210,175,0.55)'; ctx.lineWidth = r2 * 0.24; ctx.stroke(); ctx.restore();
       }
       ctx.fillStyle = 'rgba(148,163,184,0.75)'; ctx.font = '600 10px sans-serif'; ctx.textAlign = 'left';
-      ctx.fillText('2D Fallback (WebGL unavailable)', 10, this.h - 10);
+      ctx.fillText(T('fallback_2d', '2D Fallback (WebGL unavailable)'), 10, this.h - 10);
     }
     if (this.showGrid) {
       ctx.lineWidth = 0.75; var latG, lonG, p, st;
@@ -1135,7 +1137,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var rawDeg = sphereAngleDeg(ll, target.ll), effDeg = Math.max(0, rawDeg - (target.rDeg||4)*0.65);
     var km = Math.round(effDeg*RAD*(this.body.r||1737.4));
     var score = effDeg <= 1.5 ? 1000 : Math.max(0, Math.round(1000*Math.exp(-effDeg/26)));
-    var tier = effDeg <= 3 ? 'Bullseye!' : (effDeg <= 12 ? 'Great Shot!' : (effDeg <= 28 ? 'Close!' : 'Keep Looking'));
+    var tier = effDeg <= 3 ? T('pp_bullseye','Bullseye!') : (effDeg <= 12 ? T('pp_great','Great Shot!') : (effDeg <= 28 ? T('pp_close','Close!') : T('pp_miss','Keep Looking')));
     var col = effDeg <= 3 ? '#22C55E' : (effDeg <= 14 ? '#38BDF8' : (effDeg <= 32 ? '#F59E0B' : '#F43F5E'));
     this.pp.locked = true; this.pp.guessLL = ll; this.pp.distDeg = Math.round(rawDeg*10)/10;
     this.pp.distKm = km; this.pp.score = score; this.pp.tier = tier; this.pp.dir = compassDir(ll, target.ll);
@@ -1155,7 +1157,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
   AstraPlanetGL.prototype.pinpointGiveUp = function () {
     if (this.mode !== 'pinpoint' || !this.pp || this.pp.locked) return;
     var target = A4_SURFACE[this.targetFid]; if (!target) return;
-    this.pp.locked = true; this.pp.gaveUp = true; this.pp.score = 0; this.pp.tier = 'Revealed';
+    this.pp.locked = true; this.pp.gaveUp = true; this.pp.score = 0; this.pp.tier = T('pp_revealed', 'Revealed');
     this.pp.color = '#F43F5E'; this.pp.radarCenter = null; this.selectedFid = this.targetFid;
     this.flyTo(target.ll[0]*RAD, target.ll[1]*RAD, 2.5, 460); this.showTip(target);
     try { this.el.dispatchEvent(new CustomEvent('astra-pinpoint-update', { detail: this.pp, bubbles: true })); } catch (e) {}
@@ -1377,17 +1379,17 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var ruOn = !document.body.classList.contains('a4-hide-ru') && !(this.el && this.el.closest && this.el.closest('.a4-ru-off'));
 
     var GROUPS = [
-      { key: 'star',   title: 'Star',          ids: ['b_sun'] },
-      { key: 'planet', title: 'Planets',       ids: ['b_mercury','b_venus','b_earth','b_mars','b_jupiter','b_saturn','b_uranus','b_neptune'] },
-      { key: 'dwarf',  title: 'Dwarf Planets', ids: ['b_ceres','b_pluto','b_haumea','b_makemake','b_eris'] },
-      { key: 'moon',   title: 'Moons',         ids: ['b_moon','b_phobos','b_io','b_europa','b_ganymede','b_callisto','b_titan','b_enceladus','b_triton','b_charon'] }
+      { key: 'star',   title: T('grp_star', 'Star'),          ids: ['b_sun'] },
+      { key: 'planet', title: T('grp_planet', 'Planets'),       ids: ['b_mercury','b_venus','b_earth','b_mars','b_jupiter','b_saturn','b_uranus','b_neptune'] },
+      { key: 'dwarf',  title: T('grp_dwarf', 'Dwarf Planets'), ids: ['b_ceres','b_pluto','b_haumea','b_makemake','b_eris'] },
+      { key: 'moon',   title: T('grp_moon', 'Moons'),         ids: ['b_moon','b_phobos','b_io','b_europa','b_ganymede','b_callisto','b_titan','b_enceladus','b_triton','b_charon'] }
     ];
 
     var html = '';
     if (!q) {
       html += '<button type="button" class="a4-orr-item a4-orr-sys' + (this.focusId === 'b_sun' && !this.expandedHostId && this.dist > 15 ? ' is-cur' : '') + '" data-bid="__sys__">' +
         '<span class="a4-orr-dot" style="background:linear-gradient(135deg,#F59E0B,#38BDF8)"></span>' +
-        '<span class="a4-orr-nm"><b>Whole Solar System</b>' + (ruOn && typeof A4_LOC !== 'undefined' && A4_LOC && A4_LOC.wholeSys ? ' <small>' + escHtml(A4_LOC.wholeSys) + '</small>' : '') + '</span>' +
+        '<span class="a4-orr-nm"><b>' + escHtml(T('whole_sys', 'Whole Solar System')) + '</b>' + (ruOn && typeof A4_LOC !== 'undefined' && A4_LOC && A4_LOC.wholeSys ? ' <small>' + escHtml(A4_LOC.wholeSys) + '</small>' : '') + '</span>' +
       '</button>';
     }
 
@@ -1490,7 +1492,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
 
   AstraOrreryGL.prototype.updateCrumbs = function () {
     if (!this.crumbsEl) return;
-    var self = this, html = '<button type="button" class="a4-cb" data-to="sys">Solar System</button>';
+    var self = this, html = '<button type="button" class="a4-cb" data-to="sys">' + esc(T('tab_orrery', T('tab_orrery', 'Solar System'))) + '</button>';
     if (this.focusId !== 'b_sun') {
       var b = A4_BODIES[this.focusId], hide = (this.mode === 'find' && !this.locked);
       if (b && b.orr.p && b.orr.p !== 'b_sun') {
@@ -1513,8 +1515,8 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var self = this; this.selectedId = bid;
     var hasM = !!(A4_CHILDREN[bid] && A4_CHILDREN[bid].length);
     this.barEl.innerHTML =
-      '<span class="a4-orr-msg">' + (hasM ? 'Moons expanded — tap a moon or confirm this planet:' : 'Confirm your choice:') + '</span>' +
-      '<div class="a4-orr-acts"><button type="button" class="a4-btn-go" id="a4-ook">&#10003; Select</button><button type="button" class="a4-btn-dim" id="a4-obk">System</button></div>';
+      '<span class="a4-orr-msg">' + (hasM ? T('orr_moons_exp', 'Moons expanded — tap a moon or confirm this planet:') : T('orr_confirm', 'Confirm your choice:')) + '</span>' +
+      '<div class="a4-orr-acts"><button type="button" class="a4-btn-go" id="a4-ook">&#10003; ' + escHtml(T('orr_select', 'Select')) + '</button><button type="button" class="a4-btn-dim" id="a4-obk">' + escHtml(T('orr_system', 'System')) + '</button></div>';
     this.barEl.style.display = 'flex';
     this.barEl.querySelector('#a4-ook').addEventListener('click', function (e) { e.stopPropagation(); self.submitFind(bid); });
     this.barEl.querySelector('#a4-obk').addEventListener('click', function (e) { e.stopPropagation(); self.zoomToSystem(); });
@@ -1526,9 +1528,9 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var ok = (pickedId === this.targetId), picked = A4_BODIES[pickedId], target = A4_BODIES[this.targetId];
     var ru = !document.body.classList.contains('a4-hide-ru') && !(this.el && this.el.closest && this.el.closest('.a4-ru-off'));
     if (ok) {
-      this.barEl.innerHTML = '<span class="a4-orr-msg a4-ok">&#10003; Exact match: <b>' + escHtml(target.en) + '</b>' + (ru ? ' (' + escHtml(target.ru) + ')' : '') + '</span>';
+      this.barEl.innerHTML = '<span class="a4-orr-msg a4-ok">&#10003; ' + escHtml(T('orr_exact', 'Exact match:')) + ' <b>' + escHtml(target.en) + '</b>' + (ru && target.ru ? ' (' + escHtml(target.ru) + ')' : '') + '</span>';
     } else {
-      this.barEl.innerHTML = '<span class="a4-orr-msg a4-bad">&#10007; You tapped <b>' + escHtml(picked ? picked.en : '?') + '</b>. Target is <b>' + escHtml(target.en) + '</b> — ' + escHtml(ru ? target.hookRu : target.hookEn) + '</span>';
+      this.barEl.innerHTML = '<span class="a4-orr-msg a4-bad">&#10007; ' + escHtml(T('orr_tapped', 'You tapped')) + ' <b>' + escHtml(picked ? picked.en : '?') + '</b>. ' + escHtml(T('orr_target', 'Target is')) + ' <b>' + escHtml(target.en) + '</b> — ' + escHtml(ru ? target.hookRu : target.hookEn) + '</span>';
       this.focusBody(this.targetId);
     }
     this.barEl.style.display = 'flex'; this.updateCrumbs(); this.updateNavVisibility();
@@ -1539,7 +1541,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     if (this.locked || !this.targetId) return;
     this.locked = true; this.showLabels = true; var target = A4_BODIES[this.targetId];
     this.focusBody(this.targetId);
-    this.barEl.innerHTML = '<span class="a4-orr-msg">Revealed: <b>' + escHtml(target.en) + '</b></span>';
+    this.barEl.innerHTML = '<span class="a4-orr-msg">' + escHtml(T('orr_revealed', 'Revealed:')) + ' <b>' + escHtml(target.en) + '</b></span>';
     this.barEl.style.display = 'flex'; this.updateCrumbs(); this.updateNavVisibility();
     try { this.el.dispatchEvent(new CustomEvent('astra-orrery-result', { detail: { ok: false, gaveUp: true, targetId: this.targetId }, bubbles: true })); } catch (e) {}
   };
@@ -1700,7 +1702,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
         ctx.fillStyle = fb.col || '#94a3b8'; ctx.fill();
       }
       ctx.fillStyle = 'rgba(148,163,184,0.75)'; ctx.font = '600 10px sans-serif'; ctx.textAlign = 'left';
-      ctx.fillText('2D Fallback (WebGL unavailable)', 10, this.h - 10);
+      ctx.fillText(T('fallback_2d', '2D Fallback (WebGL unavailable)'), 10, this.h - 10);
     }
     if (!this.screenHits) return;
     var ru = !document.body.classList.contains('a4-hide-ru') && !(this.el && this.el.closest && this.el.closest('.a4-ru-off')), placed = [];
@@ -2165,8 +2167,8 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     if (this.mode !== 'pinpoint') {
       var seg = document.createElement('div'); seg.className = 'a4-seg';
       seg.innerHTML =
-        '<button type="button" class="a4-sgt active" data-m="ground">Horizon</button>' +
-        '<button type="button" class="a4-sgt" data-m="sphere">360&deg; Sky</button>';
+        '<button type="button" class="a4-sgt active" data-m="ground">' + esc(T('tab_horizon', 'Horizon')) + '</button>' +
+        '<button type="button" class="a4-sgt" data-m="sphere">' + esc(T('tab_sky360', '360° Sky')) + '</button>';
       el.appendChild(seg);
       this.segEl = seg;
       var sbs = seg.querySelectorAll('.a4-sgt');
@@ -2351,7 +2353,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
   AstraSkyV4.prototype.pinpointGiveUp = function () {
     if (this.mode !== 'pinpoint' || !this.pp || this.pp.locked || !this.targetObj) return;
     var tl = this.targetKind === 'con' ? this.targetObj.c : [this.targetObj.ra, this.targetObj.dec];
-    this.pp.locked = true; this.pp.gaveUp = true; this.pp.score = 0; this.pp.tier = 'Revealed';
+    this.pp.locked = true; this.pp.gaveUp = true; this.pp.score = 0; this.pp.tier = T('pp_revealed', 'Revealed');
     this.pp.color = '#F43F5E'; this.pp.radarVecs = null; this.showLines = true; this.showLabels = true;
     if (this.targetKind === 'con') this.showHop = true;
     this.animateSphere(tl[0], clamp(tl[1], -84, 84), 1.75, 460);
@@ -5009,7 +5011,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       gear = document.createElement('button');
       gear.type = 'button';
       gear.className = 'a4-gear-btn';
-      gear.title = 'Astra Settings';
+      gear.title = T('settings_title', 'Astra Settings');
       gear.setAttribute('aria-label', 'Settings');
       gear.innerHTML = ic('gear');
       gear.addEventListener('click', function (e) {
@@ -5039,32 +5041,32 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     wrap.innerHTML =
       '<div class="a4-sheet" role="dialog" aria-modal="true">' +
         '<div class="a4-sheet-head">' +
-          '<span class="a4-sheet-title">' + ic('gear') + '<span>Astra Settings</span></span>' +
+          '<span class="a4-sheet-title">' + ic('gear') + '<span>' + esc(T('settings_title', 'Astra Settings')) + '</span></span>' +
           '<button type="button" class="a4-icon-close" aria-label="Close">' + ic('x') + '</button>' +
         '</div>' +
         '<div class="a4-sheet-body">' +
           '<div class="a4-set-block">' +
-            '<div class="a4-set-label">Pronunciation Voice</div>' +
+            '<div class="a4-set-label">' + esc(T('voice_label', 'Pronunciation Voice')) + '</div>' +
             '<div class="a4-mseg" data-seg="voice">' +
-              '<button type="button" class="a4-mseg-btn' + (vMode === 'hd' ? ' active' : '') + '" data-val="hd">HD Neural</button>' +
-              '<button type="button" class="a4-mseg-btn' + (vMode === 'offline' ? ' active' : '') + '" data-val="offline">Offline OS</button>' +
+              '<button type="button" class="a4-mseg-btn' + (vMode === 'hd' ? ' active' : '') + '" data-val="hd">' + esc(T('voice_hd', 'HD Neural')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn' + (vMode === 'offline' ? ' active' : '') + '" data-val="offline">' + esc(T('voice_off', 'Offline OS')) + '</button>' +
             '</div>' +
           '</div>' +
           '<div class="a4-set-block">' +
-            '<div class="a4-set-label">Sky Observer Latitude</div>' +
+            '<div class="a4-set-label">' + esc(T('lat_label', 'Sky Observer Latitude')) + '</div>' +
             '<div class="a4-mseg a4-mseg-3" data-seg="lat">' +
-              '<button type="button" class="a4-mseg-btn' + (lat === 45 ? ' active' : '') + '" data-val="45">45&deg;N</button>' +
-              '<button type="button" class="a4-mseg-btn' + (lat === 0 ? ' active' : '') + '" data-val="0">0&deg; Eq</button>' +
-              '<button type="button" class="a4-mseg-btn' + (lat === -35 ? ' active' : '') + '" data-val="-35">35&deg;S</button>' +
+              '<button type="button" class="a4-mseg-btn' + (lat === 45 ? ' active' : '') + '" data-val="45">' + esc(T('lat_n', '45°N')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn' + (lat === 0 ? ' active' : '') + '" data-val="0">' + esc(T('lat_eq', '0° Eq')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn' + (lat === -35 ? ' active' : '') + '" data-val="-35">' + esc(T('lat_s', '35°S')) + '</button>' +
             '</div>' +
           '</div>' +
-          '<div class="a4-set-row"><span>Sound Effects (SFX)</span><button type="button" class="a4-switch' + (soundOn ? ' on' : '') + '" data-toggle="sound"></button></div>' +
-          '<div class="a4-set-row"><span>Haptic Feedback</span><button type="button" class="a4-switch' + (hapOn ? ' on' : '') + '" data-toggle="haptic"></button></div>' +
-          '<div class="a4-set-row"><span>Auto-Rotate 3D Planets</span><button type="button" class="a4-switch' + (spinOn ? ' on' : '') + '" data-toggle="spin"></button></div>' +
-          '<div class="a4-set-row"><span>Fast Review Mode (3-sec cards)</span><button type="button" class="a4-switch' + (fastOn ? ' on' : '') + '" data-toggle="fast"></button></div>' +
-          '<div class="a4-set-row"><span>Typing Input Bar</span><button type="button" class="a4-switch' + (typeOn ? ' on' : '') + '" data-toggle="typing"></button></div>' +
+          '<div class="a4-set-row"><span>' + esc(T('sfx', 'Sound Effects (SFX)')) + '</span><button type="button" class="a4-switch' + (soundOn ? ' on' : '') + '" data-toggle="sound"></button></div>' +
+          '<div class="a4-set-row"><span>' + esc(T('haptic', 'Haptic Feedback')) + '</span><button type="button" class="a4-switch' + (hapOn ? ' on' : '') + '" data-toggle="haptic"></button></div>' +
+          '<div class="a4-set-row"><span>' + esc(T('spin', 'Auto-Rotate 3D Planets')) + '</span><button type="button" class="a4-switch' + (spinOn ? ' on' : '') + '" data-toggle="spin"></button></div>' +
+          '<div class="a4-set-row"><span>' + esc(T('fast', 'Fast Review Mode (3-sec cards)')) + '</span><button type="button" class="a4-switch' + (fastOn ? ' on' : '') + '" data-toggle="fast"></button></div>' +
+          '<div class="a4-set-row"><span>' + esc(T('typing', 'Typing Input Bar')) + '</span><button type="button" class="a4-switch' + (typeOn ? ' on' : '') + '" data-toggle="typing"></button></div>' +
           ((typeof A4_LOC === 'undefined' || !A4_LOC || A4_LOC.defaultOn !== 'off') ? '<div class="a4-set-row"><span>' + esc((typeof A4_LOC !== 'undefined' && A4_LOC && A4_LOC.label) || 'Russian Translations (RU)') + '</span><button type="button" class="a4-switch' + (ruOn ? ' on' : '') + '" data-toggle="ru"></button></div>' : '') +
-          '<div class="a4-set-foot">Astra v1.1 &middot; Interactive 3D Astronomy<br>Data &amp; Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope</div>' +
+          '<div class="a4-set-foot">' + esc(T('foot', 'Astra v1.2 · Interactive 3D Astronomy')) + '<br>Data &amp; Imagery: NASA, ESA, ESO, NOIRLab, Solar System Scope</div>' +
         '</div>' +
       '</div>';
 
@@ -5169,7 +5171,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       ? hardList.slice(0, 14).map(function (item) {
           return '<span class="a4-hard-chip" data-hkey="' + esc(item.key) + '"><span>' + esc(item.label) + '</span><em>' + item.count + '&times;</em><button type="button" class="a4-hard-del" title="Clear">&times;</button></span>';
         }).join('')
-      : '<div class="a4-dash-empty">No difficult items right now. Clear skies!</div>';
+      : '<div class="a4-dash-empty">' + esc(T('no_difficult', 'No difficult items right now. Clear skies!')) + '</div>';
 
     var wrap = document.createElement('div');
     wrap.id = 'a4-dash-modal';
@@ -5182,9 +5184,9 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
         '</div>' +
         '<div class="a4-sheet-body">' +
           '<div class="a4-mseg a4-mseg-3" data-dtabs="1" style="margin-bottom:12px">' +
-            '<button type="button" class="a4-mseg-btn' + (startTab === 'overview' ? ' active' : '') + '" data-dtab="overview">Overview</button>' +
-            '<button type="button" class="a4-mseg-btn' + (startTab === 'collection' ? ' active' : '') + '" data-dtab="collection">Atlas (' + unlockedCount + '/' + catalog.length + ')</button>' +
-            '<button type="button" class="a4-mseg-btn' + (startTab === 'achievements' ? ' active' : '') + '" data-dtab="achievements">Awards (' + achCount + '/' + achList.length + ')</button>' +
+            '<button type="button" class="a4-mseg-btn' + (startTab === 'overview' ? ' active' : '') + '" data-dtab="overview">' + esc(T('tab_overview', 'Overview')) + '</button>' +
+            '<button type="button" class="a4-mseg-btn' + (startTab === 'collection' ? ' active' : '') + '" data-dtab="collection">' + esc(T('tab_atlas', 'Atlas')) + ' (' + unlockedCount + '/' + catalog.length + ')</button>' +
+            '<button type="button" class="a4-mseg-btn' + (startTab === 'achievements' ? ' active' : '') + '" data-dtab="achievements">' + esc(T('tab_awards', 'Awards')) + ' (' + achCount + '/' + achList.length + ')</button>' +
           '</div>' +
 
           // TAB 1: OVERVIEW
@@ -5192,7 +5194,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
             '<div class="a4-rank-bar">' +
               '<div style="flex:1">' +
                 '<div style="display:flex;justify-content:space-between;align-items:baseline">' +
-                  '<span class="a4-rank-title">' + esc(rk.cur.name) + (isShowRu() ? ' &middot; ' + esc(rk.cur.ru) : '') + '</span>' +
+                  '<span class="a4-rank-title">' + esc(rk.cur.name) + (isShowRu() && rk.cur.ru ? ' &middot; ' + esc(rk.cur.ru) : '') + '</span>' +
                   '<span class="a4-rank-xp">' + xp.toLocaleString() + ' XP' + (rk.next ? (' / ' + rk.next.min) : '') + '</span>' +
                 '</div>' +
                 '<div class="a4-xp-track"><div class="a4-xp-fill" style="width:' + rk.pct + '%"></div></div>' +
@@ -5205,44 +5207,44 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
                   '<circle class="a4-ring-fg" cx="30" cy="30" r="' + r + '" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + dashOff.toFixed(1) + '"/>' +
                 '</svg>' +
                 '<div class="a4-dash-val">' + (tot ? (acc + '%') : '&mdash;') + '</div>' +
-                '<div class="a4-dash-lbl">' + ok + ' / ' + tot + ' today</div>' +
+                '<div class="a4-dash-lbl">' + ok + ' / ' + tot + ' ' + esc(T('today', 'today')) + '</div>' +
               '</div>' +
               '<div class="a4-dash-card">' +
                 '<div class="a4-dash-val">' + st + '</div>' +
-                '<div class="a4-dash-lbl">Streak</div>' +
-                '<div class="a4-dash-sub">Best: ' + bestSt + '</div>' +
+                '<div class="a4-dash-lbl">' + esc(T('streak', 'Streak')) + '</div>' +
+                '<div class="a4-dash-sub">' + esc(T('best', 'Best:')) + ' ' + bestSt + '</div>' +
               '</div>' +
               '<div class="a4-dash-card">' +
                 '<div class="a4-dash-val">' + (ppCnt ? ppAvg.toLocaleString() : '&mdash;') + '</div>' +
-                '<div class="a4-dash-lbl">Pinpoint Avg</div>' +
-                '<div class="a4-dash-sub">Best: ' + (ppCnt ? ppBest.toLocaleString() : '&mdash;') + '</div>' +
+                '<div class="a4-dash-lbl">' + esc(T('pp_avg', 'Pinpoint Avg')) + '</div>' +
+                '<div class="a4-dash-sub">' + esc(T('best', 'Best:')) + ' ' + (ppCnt ? ppBest.toLocaleString() : '&mdash;') + '</div>' +
               '</div>' +
             '</div>' +
             '<div class="a4-ov-awards" id="a4-ov-awards" title="Open Achievements">' +
               '<div class="a4-ov-aw-left">' +
-                '<div class="a4-dash-sec-title" style="margin:0">Achievements</div>' +
-                '<div class="a4-ov-aw-sub">' + achCount + ' / ' + achList.length + ' unlocked</div>' +
+                '<div class="a4-dash-sec-title" style="margin:0">' + esc(T('achievements', 'Achievements')) + '</div>' +
+                '<div class="a4-ov-aw-sub">' + achCount + ' / ' + achList.length + ' ' + esc(T('unlocked', 'unlocked')) + '</div>' +
               '</div>' +
               '<div class="a4-ov-aw-icons" id="a4-ov-aw-icons"></div>' +
             '</div>' +
-            '<div class="a4-dash-sec-title">Difficult Items (' + hardList.length + ')</div>' +
+            '<div class="a4-dash-sec-title">' + esc(T('difficult', 'Difficult Items')) + ' (' + hardList.length + ')</div>' +
             '<div class="a4-hard-list">' + hardHtml + '</div>' +
             '<div class="a4-dash-foot">' +
-              '<button type="button" class="a4-btn a4-dash-reset">Reset Session</button>' +
+              '<button type="button" class="a4-btn a4-dash-reset">' + esc(T('reset_session', 'Reset Session')) + '</button>' +
             '</div>' +
           '</div>' +
 
           // TAB 2: DETAILED COSMIC ATLAS / COLLECTION (112 UNIQUE ICONS!)
           '<div class="a4-dpanel' + (startTab === 'collection' ? ' active' : '') + '" data-dpanel="collection">' +
             '<div class="a4-mseg a4-mseg-5" data-cfilter="1">' +
-              '<button type="button" class="a4-mseg-btn active" data-cat="all">All</button>' +
-              '<button type="button" class="a4-mseg-btn" data-cat="world">Worlds</button>' +
-              '<button type="button" class="a4-mseg-btn" data-cat="surface">Surface</button>' +
-              '<button type="button" class="a4-mseg-btn" data-cat="con">Sky Map</button>' +
-              '<button type="button" class="a4-mseg-btn" data-cat="star">Stars+</button>' +
+              '<button type="button" class="a4-mseg-btn active" data-cat="all">' + esc(T('cat_all', 'All')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn" data-cat="world">' + esc(T('cat_world', 'Worlds')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn" data-cat="surface">' + esc(T('cat_surface', 'Surface')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn" data-cat="con">' + esc(T('cat_con', 'Sky Map')) + '</button>' +
+              '<button type="button" class="a4-mseg-btn" data-cat="star">' + esc(T('cat_star', 'Stars+')) + '</button>' +
             '</div>' +
             '<div class="a4-col-sbar">' +
-              '<input type="text" class="a4-col-search" id="a4-col-search" placeholder="' + (isShowRu() ? ('Filter by name / ' + ((typeof A4_LOC !== 'undefined' && A4_LOC && A4_LOC.searchPh) || 'Поиск...')) : 'Filter by name...') + '" autocomplete="off" spellcheck="false">' +
+              '<input type="text" class="a4-col-search" id="a4-col-search" placeholder="' + esc(T('search_ph', 'Filter by name...')) + '" autocomplete="off" spellcheck="false">' +
             '</div>' +
             '<div class="a4-col-prog"><span id="a4-col-lbl"></span><span id="a4-col-pct"></span></div>' +
             '<div class="a4-xp-track"><div class="a4-xp-fill" id="a4-col-fill" style="width:0%"></div></div>' +
@@ -5253,9 +5255,9 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
           // TAB 3: ACHIEVEMENTS GALLERY (18 TIERED EMBLEMS!)
           '<div class="a4-dpanel' + (startTab === 'achievements' ? ' active' : '') + '" data-dpanel="achievements">' +
             '<div class="a4-mseg a4-mseg-3" data-afilter="1">' +
-              '<button type="button" class="a4-mseg-btn active" data-af="all">All (' + achList.length + ')</button>' +
-              '<button type="button" class="a4-mseg-btn" data-af="unlocked">Earned (' + achCount + ')</button>' +
-              '<button type="button" class="a4-mseg-btn" data-af="locked">Locked (' + (achList.length - achCount) + ')</button>' +
+              '<button type="button" class="a4-mseg-btn active" data-af="all">' + esc(T('ach_all', 'All')) + ' (' + achList.length + ')</button>' +
+              '<button type="button" class="a4-mseg-btn" data-af="unlocked">' + esc(T('ach_earned', 'Earned')) + ' (' + achCount + ')</button>' +
+              '<button type="button" class="a4-mseg-btn" data-af="locked">' + esc(T('ach_locked', 'Locked')) + ' (' + (achList.length - achCount) + ')</button>' +
             '</div>' +
             '<div class="a4-col-prog"><span id="a4-ach-lbl"></span><span id="a4-ach-pct"></span></div>' +
             '<div class="a4-xp-track"><div class="a4-xp-fill a4-xp-gold" id="a4-ach-fill" style="width:0%"></div></div>' +
@@ -5363,7 +5365,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var totalXpEarned = 0;
       for (var k = 0; k < achList.length; k++) if (achEarned[achList[k].id]) totalXpEarned += achList[k].xp;
       var pct = achList.length ? Math.round((achCount / achList.length) * 100) : 0;
-      wrap.querySelector('#a4-ach-lbl').textContent = 'Earned: ' + achCount + ' / ' + achList.length + ' (+' + totalXpEarned + ' XP)';
+      wrap.querySelector('#a4-ach-lbl').textContent = T('ach_earned_lbl', 'Earned:') + ' ' + achCount + ' / ' + achList.length + ' (+' + totalXpEarned + ' XP)';
       wrap.querySelector('#a4-ach-pct').textContent = pct + '%';
       wrap.querySelector('#a4-ach-fill').style.width = pct + '%';
 
@@ -5542,12 +5544,12 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var maxTol = val.length <= 4 ? 0 : (val.length <= 7 ? 1 : 2);
       if (best <= maxTol) {
         fb.className = 'a4-type-fb ok';
-        fb.textContent = best === 0 ? 'Exact match!' : 'Close enough — accepted!';
+        fb.textContent = best === 0 ? T('type_exact', 'Exact match!') : T('type_close', 'Close enough — accepted!');
         playSfx('hit'); vibe('hit');
         if (!scored) { scored = true; recordResult(cardRoot, true, { xp: 15 }); }
       } else {
         fb.className = 'a4-type-fb bad';
-        fb.textContent = 'Not quite — try again or flip card.';
+        fb.textContent = T('type_bad', 'Not quite — try again or flip card.');
         playSfx('miss'); vibe('miss');
         if (!scored) { scored = true; recordResult(cardRoot, false); }
       }
@@ -5569,8 +5571,8 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
 
     var hud = document.createElement('div'); hud.className = 'a4-hud-bar';
     hud.innerHTML =
-      '<div class="a4-hud-status">Connect the stars of <b>' + esc(c.en) + '</b></div>' +
-      '<div class="a4-hud-btns"><button type="button" class="a4-btn" data-act="hint">Hint</button><button type="button" class="a4-btn" data-act="reveal">Show</button></div>';
+      '<div class="a4-hud-status">' + esc(T('conn_prompt', 'Connect the stars of')) + ' <b>' + esc(c.en) + '</b></div>' +
+      '<div class="a4-hud-btns"><button type="button" class="a4-btn" data-act="hint">' + esc(T('conn_hint', 'Hint')) + '</button><button type="button" class="a4-btn" data-act="reveal">' + esc(T('conn_show', 'Show')) + '</button></div>';
     el.appendChild(hud);
 
     var ctx = cv.getContext('2d'), status = hud.querySelector('.a4-hud-status');
@@ -5690,7 +5692,7 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
       var ks = Object.keys(req);
       for (var i = 0; i < ks.length; i++) drawn[ks[i]] = req[ks[i]];
       completed = true; hintEdge = null; selIdx = -1;
-      status.innerHTML = 'Revealed: <b>' + esc(c.en) + '</b>';
+      status.innerHTML = '' + escHtml(T('orr_revealed', 'Revealed:')) + ' <b>' + esc(c.en) + '</b>';
       playSfx('hint'); paint();
     });
 
@@ -5897,8 +5899,8 @@ var A4_BG_STARS = [[20.8,48.8,5.0,4],[111.3,-13.3,4.1,2],[194.0,-67.7,4.4,2],[12
     var seg = document.createElement('div');
     seg.className = 'a4-seg a4-wseg';
     seg.innerHTML =
-      '<button type="button" class="a4-sgt active" data-wm="globe">3D Globe</button>' +
-      '<button type="button" class="a4-sgt" data-wm="orrery">Solar System</button>';
+      '<button type="button" class="a4-sgt active" data-wm="globe">' + esc(T('tab_globe', '3D Globe')) + '</button>' +
+      '<button type="button" class="a4-sgt" data-wm="orrery">' + esc(T('tab_orrery', T('tab_orrery', 'Solar System'))) + '</button>';
     stageWrap.appendChild(seg);
 
     var orrEl = null;

@@ -11,7 +11,7 @@
 
 ---
 
-## What's Inside (v1.1 Standard — 128 Notes · 216 Cards)
+## What's Inside (v1.2 Standard — 128 Notes · 216 Cards)
 
 | Chapter | Contents & Interactive Modes | Cards |
 |---|---|---:|
@@ -25,19 +25,19 @@
 
 ---
 
-## Available Languages (v1.1)
+## Available Languages (v1.2)
 
 Every language build includes 100% translated cards (128/128), localized 3D Orrery, Night-Sky HUD, Ranks & Achievements, native lunar phase mnemonics, **Unicode diacritic-insensitive typing & search** (e.g. `Velka medvedice` matches `Velká medvědice`, `Grosser Bar` matches `Großer Bär`), and **native multi-language TTS pronunciation**:
 
 | Language | Build File | Notes |
 |---|---|---|
-| **English + Russian (Auto)** | `Astra_3D_Astronomy_v1.1.apkg` | Flagship AnkiWeb edition (auto-detects system locale, toggleable in ⚙) |
-| **English (Pure EN)** | `Astra_3D_Astronomy_v1.1_EN.apkg` | Clean English-only interface & typing |
-| **Русский (Russian)** | `Astra_3D_Astronomy_v1.1_RU.apkg` | Russian enabled by default (EN toggleable) |
-| **Español (Spanish)** | `Astra_3D_Astronomy_v1.1_ES.apkg` | Full Spanish (`la Luna es mentirosa` mnemonic, native ES audio) |
-| **Deutsch (German)** | `Astra_3D_Astronomy_v1.1_DE.apkg` | Full German (`Klammer auf/zu` mnemonic, `ß`/`äöü`-forgiving typing, native DE audio) |
-| **Français (French)** | `Astra_3D_Astronomy_v1.1_FR.apkg` | Full French (`Lune menteuse p/d` mnemonic, native FR audio) |
-| **Čeština (Czech)** | `Astra_3D_Astronomy_v1.1_CS.apkg` | Full Czech (`D = dorůstá, C = couvá` mnemonic, háčky/čárky-forgiving typing, native CS audio) |
+| **English + Russian (Auto)** | `Astra_3D_Astronomy_v1.2_EN.apkg` | Flagship AnkiWeb edition (auto-detects system locale, toggleable in ⚙) |
+| **English (Pure EN)** | `Astra_3D_Astronomy_v1.2_EN.apkg` | Clean English-only interface & typing |
+| **Русский (Russian)** | `Astra_3D_Astronomy_v1.2_RU.apkg` | Russian enabled by default (EN toggleable) |
+| **Español (Spanish)** | `Astra_3D_Astronomy_v1.2_ES.apkg` | Full Spanish (`la Luna es mentirosa` mnemonic, native ES audio) |
+| **Deutsch (German)** | `Astra_3D_Astronomy_v1.2_DE.apkg` | Full German (`Klammer auf/zu` mnemonic, `ß`/`äöü`-forgiving typing, native DE audio) |
+| **Français (French)** | `Astra_3D_Astronomy_v1.2_FR.apkg` | Full French (`Lune menteuse p/d` mnemonic, native FR audio) |
+| **Čeština (Czech)** | `Astra_3D_Astronomy_v1.2_CS.apkg` | Full Czech (`D = dorůstá, C = couvá` mnemonic, háčky/čárky-forgiving typing, native CS audio) |
 
 *Want to add Polish, Portuguese, Italian, Chinese, Ukrainian, or Dutch? See [CONTRIBUTING.md](CONTRIBUTING.md) — adding a new language takes ~15 minutes!*
 

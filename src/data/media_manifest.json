@@ -1,10 +1,10 @@
 {
-  "js_bundle": "_astra-bundle-10.js",
+  "js_bundle": "astra-engine.js",
   "files": [
     {
       "index": "0",
-      "filename": "_astra-bundle-10.js",
-      "size": 417023
+      "filename": "astra-engine.js",
+      "size": 423186
     },
     {
       "index": "1",
