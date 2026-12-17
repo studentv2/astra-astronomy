@@ -144,6 +144,11 @@ def main():
         if miss_t:
             errors.append(f"ui_strings.json [{code}].js missing T() keys: {miss_t[:8]}")
     print(f"[OK] Photo captions: {len(ui_pack)} languages x {len(seen_keys)} captions (100%), {len(used_t_keys)} T() keys verified")
+    # Guard against accidental empty/truncated documentation files
+    for req_doc in ("README.md", "CONTRIBUTING.md", "CHANGELOG.md", "ROADMAP.md", os.path.join("docs", "ANKIWEB_DESCRIPTION.html")):
+        dp = os.path.join(ROOT, req_doc)
+        if not os.path.isfile(dp) or os.path.getsize(dp) < 500:
+            errors.append(f"Documentation file missing or truncated (<500 bytes): {req_doc}")
     print(f"[OK] Dataset: {total_notes} notes, {total_cards} cards, {len(ui_pack)} native languages")
     if errors:
         print("\nVALIDATION FAILED:")
