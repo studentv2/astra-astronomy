@@ -1,0 +1,838 @@
+{
+  "1984729550001": {
+    "id": 1984729550001,
+    "name": "Astra — Solar System & Moons",
+    "type": 0,
+    "mod": 1797520263,
+    "usn": -1,
+    "sortf": 1,
+    "did": 1984729550000,
+    "css": "__USE_SRC_ENGINE_CARD_CSS__",
+    "latexPre": "",
+    "latexPost": "",
+    "latexsvg": false,
+    "flds": [
+      {
+        "name": "BodyId",
+        "ord": 0,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Name",
+        "ord": 1,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "NameRU",
+        "ord": 2,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Accepted",
+        "ord": 3,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Category",
+        "ord": 4,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "TypeEN",
+        "ord": 5,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Parent",
+        "ord": 6,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "HookEN",
+        "ord": 7,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "HookRU",
+        "ord": 8,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "FactEN",
+        "ord": 9,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "FactRU",
+        "ord": 10,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Distance",
+        "ord": 11,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "TempC",
+        "ord": 12,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "DayLen",
+        "ord": 13,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "YearLen",
+        "ord": 14,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "AtmoEN",
+        "ord": 15,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Moons",
+        "ord": 16,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "TiltDeg",
+        "ord": 17,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "GravityG",
+        "ord": 18,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "HasSurface",
+        "ord": 19,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Photo",
+        "ord": 20,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      }
+    ],
+    "tmpls": [
+      {
+        "name": "01 Find in 3D Solar System",
+        "ord": 0,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-item-key=\"{{BodyId}}\" data-item-kind=\"world\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">3D Orrery</span>\n      <span class=\"a4-meta-pill\">{{TypeEN}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-sub\">Find this world in the 3D Solar System (tap a planet to zoom into its moons)</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"orrery\" data-mode=\"find\" data-target=\"{{BodyId}}\"></div>\n    </div>\n    <div class=\"a4-hud-bar\" data-a4=\"orr-hud\">\n      <div class=\"a4-hud-status\">Tap a body to zoom in, then confirm your pick.</div>\n      <div class=\"a4-hud-btns\"><button type=\"button\" class=\"a4-btn\" data-act=\"giveup\">Reveal</button></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{BodyId}}\" data-item-kind=\"world\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">3D Orrery</span>\n      <span class=\"a4-meta-pill\">{{Category}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{TypeEN}} &middot; {{Parent}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"view\" data-show-features=\"{{#HasSurface}}1{{/HasSurface}}\"></div>\n    </div>\n    <div class=\"a4-section\">\n      <div class=\"a4-hook\">\n        <div>{{HookEN}}</div>\n        <div class=\"a4-ru\">{{HookRU}}</div>\n      </div>\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Distance</div><div class=\"a4-stat-v\">{{Distance}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Temperature</div><div class=\"a4-stat-v\">{{TempC}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Day / Year</div><div class=\"a4-stat-v\">{{DayLen}} &middot; {{YearLen}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Moons / Gravity</div><div class=\"a4-stat-v\">{{Moons}} &middot; {{GravityG}} g</div></div>\n      </div>\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      {{#HasSurface}}\n      <div class=\"a4-chips-k\">Explore Surface Landmarks (Tap to fly)</div>\n      <div class=\"a4-chips\" id=\"a4-surf-chips\"></div>\n      <script>(function(){\n        var box=document.getElementById(\"a4-surf-chips\");\n        if(!box||typeof A4_SURF_BY_BODY===\"undefined\")return;\n        var list=A4_SURF_BY_BODY[\"{{BodyId}}\"]||[];\n        box.innerHTML=list.map(function(fid){var f=A4_SURFACE[fid];return f?'<button type=\"button\" class=\"a4-chip\" data-fid=\"'+fid+'\">'+f.en+'</button>':'';}).join(\"\");\n      })();</script>\n      {{/HasSurface}}\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{BodyId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      },
+      {
+        "name": "02 Close-Up 3D Globe → Name",
+        "ord": 1,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-item-key=\"{{BodyId}}\" data-item-kind=\"world\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">3D Globe</span>\n      <span class=\"a4-meta-pill\">{{Category}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"view\"></div>\n    </div>\n    <div class=\"a4-type-wrap\" data-a4=\"typing\" data-accepted=\"{{Accepted}}\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Name this world (EN or RU)...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{BodyId}}\" data-item-kind=\"world\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">3D Globe</span>\n      <span class=\"a4-meta-pill\">{{Category}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{TypeEN}} &middot; {{Parent}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"view\" data-show-features=\"{{#HasSurface}}1{{/HasSurface}}\"></div>\n    </div>\n    <div class=\"a4-section\">\n      <div class=\"a4-hook\">\n        <div>{{HookEN}}</div>\n        <div class=\"a4-ru\">{{HookRU}}</div>\n      </div>\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Distance</div><div class=\"a4-stat-v\">{{Distance}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Temperature</div><div class=\"a4-stat-v\">{{TempC}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Day / Year</div><div class=\"a4-stat-v\">{{DayLen}} &middot; {{YearLen}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Moons / Gravity</div><div class=\"a4-stat-v\">{{Moons}} &middot; {{GravityG}} g</div></div>\n      </div>\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      {{#HasSurface}}\n      <div class=\"a4-chips-k\">Explore Surface Landmarks (Tap to fly)</div>\n      <div class=\"a4-chips\" id=\"a4-surf-chips\"></div>\n      <script>(function(){\n        var box=document.getElementById(\"a4-surf-chips\");\n        if(!box||typeof A4_SURF_BY_BODY===\"undefined\")return;\n        var list=A4_SURF_BY_BODY[\"{{BodyId}}\"]||[];\n        box.innerHTML=list.map(function(fid){var f=A4_SURFACE[fid];return f?'<button type=\"button\" class=\"a4-chip\" data-fid=\"'+fid+'\">'+f.en+'</button>':'';}).join(\"\");\n      })();</script>\n      {{/HasSurface}}\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{BodyId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      }
+    ],
+    "req": [
+      [
+        0,
+        "all",
+        [
+          0
+        ]
+      ],
+      [
+        1,
+        "all",
+        [
+          0
+        ]
+      ]
+    ],
+    "tags": [],
+    "vers": []
+  },
+  "1984729550002": {
+    "id": 1984729550002,
+    "name": "Astra — Surface Landmarks",
+    "type": 0,
+    "mod": 1797520263,
+    "usn": -1,
+    "sortf": 3,
+    "did": 1984729550000,
+    "css": "__USE_SRC_ENGINE_CARD_CSS__",
+    "latexPre": "",
+    "latexPost": "",
+    "latexsvg": false,
+    "flds": [
+      {
+        "name": "FeatureId",
+        "ord": 0,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "BodyId",
+        "ord": 1,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "BodyName",
+        "ord": 2,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Name",
+        "ord": 3,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "NameRU",
+        "ord": 4,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Accepted",
+        "ord": 5,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Kind",
+        "ord": 6,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Coords",
+        "ord": 7,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "FactEN",
+        "ord": 8,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "FactRU",
+        "ord": 9,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Photo",
+        "ord": 10,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      }
+    ],
+    "tmpls": [
+      {
+        "name": "01 Surface Pin → Landmark",
+        "ord": 0,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-item-key=\"{{FeatureId}}\" data-item-kind=\"surface\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Surface Pin</span>\n      <span class=\"a4-meta-pill\">{{BodyName}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"view\" data-feature=\"{{FeatureId}}\" data-show-features=\"1\" data-hide-label=\"1\"></div>\n    </div>\n    <div class=\"a4-type-wrap\" data-a4=\"typing\" data-accepted=\"{{Accepted}}\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Name the highlighted landmark (EN or RU)...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{FeatureId}}\" data-item-kind=\"surface\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Surface Pin</span>\n      <span class=\"a4-meta-pill\">{{BodyName}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{BodyName}} &middot; {{Kind}} &middot; {{Coords}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"view\" data-feature=\"{{FeatureId}}\" data-show-features=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{FeatureId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      },
+      {
+        "name": "02 Surface Pinpoint (3D Globe)",
+        "ord": 1,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-item-key=\"{{FeatureId}}\" data-item-kind=\"surface\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Surface Pinpoint</span>\n      <span class=\"a4-meta-pill\">{{BodyName}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-sub\">Rotate the 3D globe and tap the exact location ({{Kind}})</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"pinpoint\" data-feature=\"{{FeatureId}}\"></div>\n    </div>\n    <div class=\"a4-hud-bar\" data-a4=\"pp-hud\">\n      <div class=\"a4-hud-status\">Tap the globe to drop your pin.</div>\n      <div class=\"a4-hud-btns\">\n        <button type=\"button\" class=\"a4-btn\" data-act=\"hint\">Radar Hint</button>\n        <button type=\"button\" class=\"a4-btn\" data-act=\"giveup\">Reveal</button>\n      </div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{FeatureId}}\" data-item-kind=\"surface\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Surface Pinpoint</span>\n      <span class=\"a4-meta-pill\">{{BodyName}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{BodyName}} &middot; {{Kind}} &middot; {{Coords}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"planet\" data-body=\"{{BodyId}}\" data-mode=\"view\" data-feature=\"{{FeatureId}}\" data-show-features=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{FeatureId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      }
+    ],
+    "req": [
+      [
+        0,
+        "all",
+        [
+          0
+        ]
+      ],
+      [
+        1,
+        "all",
+        [
+          0
+        ]
+      ]
+    ],
+    "tags": [],
+    "vers": []
+  },
+  "1984729550003": {
+    "id": 1984729550003,
+    "name": "Astra — Night Sky",
+    "type": 0,
+    "mod": 1797520263,
+    "usn": -1,
+    "sortf": 1,
+    "did": 1984729550000,
+    "css": "__USE_SRC_ENGINE_CARD_CSS__",
+    "latexPre": "",
+    "latexPost": "",
+    "latexsvg": false,
+    "flds": [
+      {
+        "name": "TargetId",
+        "ord": 0,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Name",
+        "ord": 1,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "NameRU",
+        "ord": 2,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Accepted",
+        "ord": 3,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Code",
+        "ord": 4,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "SubType",
+        "ord": 5,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Constellation",
+        "ord": 6,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "SeasonEN",
+        "ord": 7,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "BestMonth",
+        "ord": 8,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "BrightestOrMag",
+        "ord": 9,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "DistOrDS",
+        "ord": 10,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "HopFrom",
+        "ord": 11,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "HopEN",
+        "ord": 12,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "HopRU",
+        "ord": 13,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "FactEN",
+        "ord": 14,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "FactRU",
+        "ord": 15,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "IsCon",
+        "ord": 16,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "IsTier1",
+        "ord": 17,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "IsStar",
+        "ord": 18,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "IsDS",
+        "ord": 19,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Photo",
+        "ord": 20,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      }
+    ],
+    "tmpls": [
+      {
+        "name": "01 View from Earth → Constellation",
+        "ord": 0,
+        "qfmt": "{{#IsCon}}\n<div class=\"a4\" data-side=\"front\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">View from Earth</span>\n      <span class=\"a4-meta-pill\">{{SeasonEN}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"recognize\" data-target=\"{{TargetId}}\"></div>\n    </div>\n    <div class=\"a4-type-wrap\" data-a4=\"typing\" data-accepted=\"{{Accepted}}\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Name this constellation (EN or RU)...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>\n{{/IsCon}}",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">View from Earth</span>\n      <span class=\"a4-meta-pill\">{{SeasonEN}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{SubType}}{{#Code}} &middot; {{Code}}{{/Code}}{{#SeasonEN}} &middot; {{SeasonEN}}{{/SeasonEN}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"view\" data-target=\"{{TargetId}}\" data-back=\"1\" data-hop=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      {{#HopEN}}\n      <div class=\"a4-hop-box\">\n        <div class=\"a4-hop-k\">How to Find &middot; {{HopFrom}}</div>\n        <div>{{HopEN}}</div>\n        <div class=\"a4-ru\">{{HopRU}}</div>\n      </div>\n      {{/HopEN}}\n      {{#IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Best Viewing</div><div class=\"a4-stat-v\">{{BestMonth}} &middot; {{SeasonEN}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Brightest Star</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Notable Objects</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      {{^IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Constellation</div><div class=\"a4-stat-v\">{{Constellation}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Apparent Brightness</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Distance &amp; Visibility</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{TargetId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      },
+      {
+        "name": "02 Connect the Stars (Draw)",
+        "ord": 1,
+        "qfmt": "{{#IsTier1}}\n<div class=\"a4\" data-side=\"front\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Connect the Stars</span>\n      <span class=\"a4-meta-pill\">{{SeasonEN}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-sub\">Tap pairs of stars to draw the constellation stick figure</div>\n    </div>\n    <div data-a4=\"connect\" data-target=\"{{TargetId}}\"></div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>\n{{/IsTier1}}",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Connect the Stars</span>\n      <span class=\"a4-meta-pill\">{{Code}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{SubType}}{{#Code}} &middot; {{Code}}{{/Code}}{{#SeasonEN}} &middot; {{SeasonEN}}{{/SeasonEN}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"view\" data-target=\"{{TargetId}}\" data-back=\"1\" data-hop=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      {{#HopEN}}\n      <div class=\"a4-hop-box\">\n        <div class=\"a4-hop-k\">How to Find &middot; {{HopFrom}}</div>\n        <div>{{HopEN}}</div>\n        <div class=\"a4-ru\">{{HopRU}}</div>\n      </div>\n      {{/HopEN}}\n      {{#IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Best Viewing</div><div class=\"a4-stat-v\">{{BestMonth}} &middot; {{SeasonEN}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Brightest Star</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Notable Objects</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      {{^IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Constellation</div><div class=\"a4-stat-v\">{{Constellation}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Apparent Brightness</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Distance &amp; Visibility</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{TargetId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      },
+      {
+        "name": "03 Sky Pinpoint (3D Sky)",
+        "ord": 2,
+        "qfmt": "{{#IsCon}}\n<div class=\"a4\" data-side=\"front\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Sky Pinpoint</span>\n      <span class=\"a4-meta-pill\">{{SeasonEN}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-sub\">Rotate the 360&deg; night sky and tap where this constellation lies</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"pinpoint\" data-target=\"{{TargetId}}\"></div>\n    </div>\n    <div class=\"a4-hud-bar\" data-a4=\"pp-hud\">\n      <div class=\"a4-hud-status\">Tap the celestial sphere to place your marker.</div>\n      <div class=\"a4-hud-btns\">\n        <button type=\"button\" class=\"a4-btn\" data-act=\"hint\">Radar Hint</button>\n        <button type=\"button\" class=\"a4-btn\" data-act=\"giveup\">Reveal</button>\n      </div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>\n{{/IsCon}}",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Sky Pinpoint</span>\n      <span class=\"a4-meta-pill\">{{Code}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{SubType}}{{#Code}} &middot; {{Code}}{{/Code}}{{#SeasonEN}} &middot; {{SeasonEN}}{{/SeasonEN}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"view\" data-target=\"{{TargetId}}\" data-back=\"1\" data-hop=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      {{#HopEN}}\n      <div class=\"a4-hop-box\">\n        <div class=\"a4-hop-k\">How to Find &middot; {{HopFrom}}</div>\n        <div>{{HopEN}}</div>\n        <div class=\"a4-ru\">{{HopRU}}</div>\n      </div>\n      {{/HopEN}}\n      {{#IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Best Viewing</div><div class=\"a4-stat-v\">{{BestMonth}} &middot; {{SeasonEN}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Brightest Star</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Notable Objects</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      {{^IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Constellation</div><div class=\"a4-stat-v\">{{Constellation}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Apparent Brightness</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Distance &amp; Visibility</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{TargetId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      },
+      {
+        "name": "04 Sky → Bright Star",
+        "ord": 3,
+        "qfmt": "{{#IsStar}}\n<div class=\"a4\" data-side=\"front\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Bright Star</span>\n      <span class=\"a4-meta-pill\">{{Constellation}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"star\" data-target=\"{{TargetId}}\"></div>\n    </div>\n    <div class=\"a4-type-wrap\" data-a4=\"typing\" data-accepted=\"{{Accepted}}\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Name the marked bright star (EN or RU)...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>\n{{/IsStar}}",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Bright Star</span>\n      <span class=\"a4-meta-pill\">{{Constellation}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{SubType}}{{#Code}} &middot; {{Code}}{{/Code}}{{#SeasonEN}} &middot; {{SeasonEN}}{{/SeasonEN}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"view\" data-target=\"{{TargetId}}\" data-back=\"1\" data-hop=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      {{#HopEN}}\n      <div class=\"a4-hop-box\">\n        <div class=\"a4-hop-k\">How to Find &middot; {{HopFrom}}</div>\n        <div>{{HopEN}}</div>\n        <div class=\"a4-ru\">{{HopRU}}</div>\n      </div>\n      {{/HopEN}}\n      {{#IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Best Viewing</div><div class=\"a4-stat-v\">{{BestMonth}} &middot; {{SeasonEN}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Brightest Star</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Notable Objects</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      {{^IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Constellation</div><div class=\"a4-stat-v\">{{Constellation}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Apparent Brightness</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Distance &amp; Visibility</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{TargetId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      },
+      {
+        "name": "05 Sky → Deep Sky Object",
+        "ord": 4,
+        "qfmt": "{{#IsDS}}\n<div class=\"a4\" data-side=\"front\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Deep Sky</span>\n      <span class=\"a4-meta-pill\">{{SubType}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"deepsky\" data-target=\"{{TargetId}}\"></div>\n    </div>\n    <div class=\"a4-type-wrap\" data-a4=\"typing\" data-accepted=\"{{Accepted}}\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Name this deep sky object (EN or RU)...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>\n{{/IsDS}}",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{TargetId}}\" data-item-kind=\"sky\" data-item-label=\"{{Name}}\" data-item-ru=\"{{NameRU}}\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Deep Sky</span>\n      <span class=\"a4-meta-pill\">{{Code}}</span>\n    </div>\n  </div>\n\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\">{{Name}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Name}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{NameRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{NameRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n      <div class=\"a4-badge\">{{SubType}}{{#Code}} &middot; {{Code}}{{/Code}}{{#SeasonEN}} &middot; {{SeasonEN}}{{/SeasonEN}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\">\n      <div data-a4=\"sky\" data-mode=\"view\" data-target=\"{{TargetId}}\" data-back=\"1\" data-hop=\"1\"></div>\n    </div>\n    <div class=\"a4-section\">\n      {{#HopEN}}\n      <div class=\"a4-hop-box\">\n        <div class=\"a4-hop-k\">How to Find &middot; {{HopFrom}}</div>\n        <div>{{HopEN}}</div>\n        <div class=\"a4-ru\">{{HopRU}}</div>\n      </div>\n      {{/HopEN}}\n      {{#IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Best Viewing</div><div class=\"a4-stat-v\">{{BestMonth}} &middot; {{SeasonEN}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Brightest Star</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Notable Objects</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      {{^IsCon}}\n      <div class=\"a4-grid\">\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Constellation</div><div class=\"a4-stat-v\">{{Constellation}}</div></div>\n        <div class=\"a4-stat\"><div class=\"a4-stat-k\">Apparent Brightness</div><div class=\"a4-stat-v\">{{BrightestOrMag}}</div></div>\n      </div>\n      {{#DistOrDS}}\n      <div class=\"a4-notable\">\n        <div class=\"a4-notable-k\">Distance &amp; Visibility</div>\n        <div>{{DistOrDS}}</div>\n      </div>\n      {{/DistOrDS}}\n      {{/IsCon}}\n      <div class=\"a4-fact\">\n        <div>{{FactEN}}</div>\n        <div class=\"a4-ru\">{{FactRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{TargetId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      }
+    ],
+    "req": [
+      [
+        0,
+        "all",
+        [
+          0,
+          16
+        ]
+      ],
+      [
+        1,
+        "all",
+        [
+          0,
+          17
+        ]
+      ],
+      [
+        2,
+        "all",
+        [
+          0,
+          16
+        ]
+      ],
+      [
+        3,
+        "all",
+        [
+          0,
+          18
+        ]
+      ],
+      [
+        4,
+        "all",
+        [
+          0,
+          19
+        ]
+      ]
+    ],
+    "tags": [],
+    "vers": []
+  },
+  "1984729550004": {
+    "id": 1984729550004,
+    "name": "Astra — Practical Stargazing",
+    "type": 0,
+    "mod": 1797520263,
+    "usn": -1,
+    "sortf": 2,
+    "did": 1984729550000,
+    "css": "__USE_SRC_ENGINE_CARD_CSS__",
+    "latexPre": "",
+    "latexPost": "",
+    "latexsvg": false,
+    "flds": [
+      {
+        "name": "ItemId",
+        "ord": 0,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Category",
+        "ord": 1,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "QuestionEN",
+        "ord": 2,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "QuestionRU",
+        "ord": 3,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "AnswerEN",
+        "ord": 4,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "AnswerRU",
+        "ord": 5,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Accepted",
+        "ord": 6,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "ExplainEN",
+        "ord": 7,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "ExplainRU",
+        "ord": 8,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      },
+      {
+        "name": "Photo",
+        "ord": 9,
+        "sticky": false,
+        "rtl": false,
+        "font": "Arial",
+        "size": 16,
+        "media": []
+      }
+    ],
+    "tmpls": [
+      {
+        "name": "01 Practical Q → A",
+        "ord": 0,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-item-key=\"{{ItemId}}\" data-item-kind=\"practical\" data-item-label=\"{{Category}}: {{QuestionEN}}\" data-item-ru=\"\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Practical Stargazing</span>\n      <span class=\"a4-meta-pill\">{{Category}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\">\n      <div class=\"a4-en\" style=\"font-size:19px\">{{QuestionEN}}</div>\n      <div class=\"a4-ru\" style=\"margin-top:7px\">{{QuestionRU}}</div>\n    </div>\n    <div class=\"a4-type-wrap\" data-a4=\"typing\" data-accepted=\"{{Accepted}}\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Quick answer or flip card...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-item-key=\"{{ItemId}}\" data-item-kind=\"practical\" data-item-label=\"{{Category}}: {{QuestionEN}}\" data-item-ru=\"\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Practical Stargazing</span>\n      <span class=\"a4-meta-pill\">{{Category}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\" style=\"padding-bottom:12px\">\n      <div class=\"a4-sub\" style=\"margin-top:0;font-weight:600\">{{QuestionEN}}</div>\n      <div class=\"a4-ru\" style=\"font-size:13px;margin-top:3px\">{{QuestionRU}}</div>\n    </div>\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\" style=\"font-size:19px\">{{AnswerEN}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{AnswerEN}}\" data-lang=\"en\" title=\"Pronounce (EN)\"></button>\n      </div>\n      <div class=\"a4-ru-row a4-ru\">\n        <span>{{AnswerRU}}</span>\n        <button type=\"button\" class=\"a4-tts-btn a4-tts-sm\" data-tts=\"{{AnswerRU}}\" data-lang=\"ru\" title=\"Pronounce (RU)\"></button>\n      </div>\n    </div>\n    <div class=\"a4-section\">\n      <div class=\"a4-fact\">\n        <div>{{ExplainEN}}</div>\n        <div class=\"a4-ru\">{{ExplainRU}}</div>\n      </div>\n      <div class=\"a4-photo-box\" data-a4=\"real-photo\" data-photo-key=\"{{ItemId}}\">{{#Photo}}<div class=\"a4-manual-photo\">{{Photo}}</div>{{/Photo}}</div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bqfmt": "",
+        "bafmt": "",
+        "did": null,
+        "bfont": "",
+        "bsize": 0
+      }
+    ],
+    "req": [
+      [
+        0,
+        "all",
+        [
+          0
+        ]
+      ]
+    ],
+    "tags": [],
+    "vers": []
+  }
+}

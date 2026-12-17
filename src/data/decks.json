@@ -1,0 +1,234 @@
+{
+  "1": {
+    "id": 1,
+    "name": "Default",
+    "mod": 1797351969,
+    "usn": 0,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550000": {
+    "id": 1984729550000,
+    "name": "Astra — 3D Astronomy",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": true,
+    "browserCollapsed": false,
+    "desc": "<a href=\"https://github.com/studentv2/astra-astronomy\"><b>FULL DESCRIPTION</b></a> | <a href=\"https://github.com/studentv2/astra-astronomy/releases\"><b>RELEASE NOTES</b></a> | <a href=\"https://github.com/studentv2/astra-astronomy/blob/main/CONTRIBUTING.md\"><b>CONTRIBUTING</b></a>\n\n<b>Astra — Interactive 3D Astronomy v1.1</b> turns Anki Desktop and AnkiDroid into a pocket 3D planetarium (100% offline, 2K 3D maps &amp; NASA/ESA/NOIRLab photos included):\n\n- <b>24 Solar System Worlds</b> — Sun, 8 planets, 5 dwarf planets (including ringed triaxial Haumea), and 10 major moons (including 3D Phobos) with real-time WebGL shaders &amp; 3D Solar System Orrery (48 cards)\n- <b>14 Moon &amp; Mars Surface Landmarks</b> — craters, volcanoes, canyons, and Apollo/rover landing sites with a 3D Surface Pinpoint game (28 cards)\n- <b>38 Major Constellations</b> — 12 Essential guideposts (with Connect-the-Stars drawing) + 12 Zodiac, Ophiuchus &amp; 13 more in upright Horizon &amp; 360&deg; Sky views (88 cards)\n- <b>26 Brightest Stars &amp; 10 Deep-Sky Objects</b> — Top 25 stars + Polaris and 10 naked-eye/binocular galaxies, nebulae &amp; star clusters (36 cards)\n- <b>16 Practical Stargazing Rules</b> — celestial navigation, Moon phases, eclipses, meteor showers, magnitudes &amp; star colors (16 cards)\n- for a total of <b>128 unique notes</b>, <b>216 cards</b>, <b>24 2K 3D maps</b>, <b>87 verified astrophotographs</b>, <b>112 Atlas badges</b>, and <b>18 tiered Achievements</b>.\n\nThe deck is <a href=\"https://github.com/studentv2/astra-astronomy/releases\">available</a> in <b>English</b>, <b>Russian</b>, <b>Spanish</b>, <b>German</b>, <b>French</b>, and <b>Czech</b> — with native voice pronunciation, diacritic-insensitive typing checks, <b>Fast Review Mode</b> (3-second daily reviews), <b>Observer Latitude</b> switch (45&deg;N / 0&deg; / 35&deg;S), and automatic 2D WebGL fallback.\n\nYou can use Anki's <b>Filtered Decks</b> to focus on any subset by tag (e.g. <code>tag:Astra::Zodiac</code>, <code>tag:Astra::Hemisphere::North</code>, <code>tag:Astra::Season::Winter</code>) or card mode (e.g. <code>card:\"02 Connect the Stars (Draw)\"</code>).\n\nThis deck is <b>maintained on GitHub</b>. If you spot a mistake, want to add a new language translation, or have suggestions for Astra Extended (all 88 IAU constellations &amp; Messier 110), please open an issue or pull request!",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550100": {
+    "id": 1984729550100,
+    "name": "Astra — 3D Astronomy::01 Solar System",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "Sun, 8 planets, and 5 dwarf planets — 3D Orrery locate & close-up 3D Globe recognition (28 cards).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550200": {
+    "id": 1984729550200,
+    "name": "Astra — 3D Astronomy::02 Moons & Surface",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "10 major Solar System moons + 14 iconic Moon & Mars landmarks with 3D Surface Pinpoint (48 cards).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550300": {
+    "id": 1984729550300,
+    "name": "Astra — 3D Astronomy::03 Night Sky — Essential",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "12 essential guidepost constellations: Horizon recognition, Connect-the-Stars drawing & 360° Sky Pinpoint (36 cards).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550400": {
+    "id": 1984729550400,
+    "name": "Astra — 3D Astronomy::04 Night Sky — Extended",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "12 Zodiac constellations + Ophiuchus + 13 major Northern & Southern constellations (52 cards).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550500": {
+    "id": 1984729550500,
+    "name": "Astra — 3D Astronomy::05 Bright Stars & Deep Sky",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "Top 25 brightest stars + Polaris (26) and 10 naked-eye/binocular galaxies, nebulae & clusters (36 cards).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550600": {
+    "id": 1984729550600,
+    "name": "Astra — 3D Astronomy::06 Practical Stargazing",
+    "mod": 1797520263,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "16 practical skywatching essentials: celestial navigation, Moon phases, eclipses, meteor showers & magnitudes (16 cards).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  }
+}

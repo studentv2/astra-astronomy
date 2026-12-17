@@ -1,0 +1,1130 @@
+[
+  {
+    "id": 1799255000001,
+    "guid": "astra10_2_a4_a3_body_b_sun",
+    "mid": 1984729550001,
+    "key": "b_sun",
+    "tags": [
+      "Astra::SolarSystem",
+      "Astra::Star"
+    ],
+    "fields": {
+      "BodyId": "b_sun",
+      "Name": "Sun",
+      "NameRU": "Солнце",
+      "Accepted": "Sun|The Sun|Sol|Солнце",
+      "Category": "star",
+      "TypeEN": "G-type Main-Sequence Star",
+      "Parent": "Milky Way (Orion Arm)",
+      "HookEN": "Blazing golden plasma sphere with bright granulation cells & glowing corona",
+      "HookRU": "Раскалённый шар плазмы с зернистой фотосферой и солнечной короной",
+      "FactEN": "Holds 99.86% of the Solar System's mass and fuses ~600 million tons of hydrogen into helium every second. Photons born in the core take ~100,000 years to escape to the surface, then just 8 min 20 sec to reach Earth.",
+      "FactRU": "Содержит 99,86% массы Солнечной системы и каждую секунду сжигает ~600 млн тонн водорода. Фотоны выбираются из ядра к поверхности ~100 000 лет, а затем долетают до Земли всего за 8 мин 20 с.",
+      "Distance": "0 AU (150M km from Earth)",
+      "TempC": "5,500 °C (surface) · 15M °C (core)",
+      "DayLen": "25.4 d (equator)",
+      "YearLen": "230M yr (galactic)",
+      "AtmoEN": "73% Hydrogen, 25% Helium plasma",
+      "Moons": "8 planets",
+      "TiltDeg": "7.25",
+      "GravityG": "27.9",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000001,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000002,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 15
+      }
+    ]
+  },
+  {
+    "id": 1799255000002,
+    "guid": "astra10__a3_body_b_mercury",
+    "mid": 1984729550001,
+    "key": "b_mercury",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_mercury",
+      "Name": "Mercury",
+      "NameRU": "Меркурий",
+      "Accepted": "Mercury|Меркурий",
+      "Category": "planet",
+      "TypeEN": "Terrestrial Planet",
+      "Parent": "Sun (1st planet)",
+      "HookEN": "1st planet · Airless, heavily cratered grey world scarred by towering tectonic cliffs",
+      "HookRU": "1-я планета · Безвоздушный серый мир в кратерах и гигантских уступах",
+      "FactEN": "Fastest orbit (88 days), yet NOT the hottest planet — with no atmosphere to trap heat, temperatures swing 610 °C between scorching noon (+430 °C) and freezing night (−180 °C). Its iron core makes up ~85% of its radius.",
+      "FactRU": "Самая быстрая планета (год — 88 суток), но НЕ самая горячая: без атмосферы перепад температур достигает 610 °C (от +430 °C днём до −180 °C ночью). Железное ядро занимает ~85% её радиуса.",
+      "Distance": "0.39 AU (58M km)",
+      "TempC": "-180 °C to +430 °C",
+      "DayLen": "58.6 Earth days",
+      "YearLen": "88 Earth days",
+      "AtmoEN": "Virtually none (thin exosphere)",
+      "Moons": "0",
+      "TiltDeg": "0.03",
+      "GravityG": "0.38",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000003,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 2
+      },
+      {
+        "id": 1799355000004,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000003,
+    "guid": "astra10_a4_a3_body_b_venus",
+    "mid": 1984729550001,
+    "key": "b_venus",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_venus",
+      "Name": "Venus",
+      "NameRU": "Венера",
+      "Accepted": "Venus|Венера",
+      "Category": "planet",
+      "TypeEN": "Terrestrial Planet",
+      "Parent": "Sun (2nd planet)",
+      "HookEN": "2nd planet · Featureless creamy-golden cloud shroud — brightest 'star' in Earth's sky",
+      "HookRU": "2-я планета · Сплошное кремово-золотое покрывало облаков — ярчайшая «звезда» у горизонта",
+      "FactEN": "Runaway CO₂ greenhouse traps 92 bar of pressure (like 900 m underwater) and bakes the surface at +465 °C — hot enough to melt lead. Spins backwards so slowly that one solar day (117 Earth days) is half its year.",
+      "FactRU": "Парниковый эффект CO₂ создаёт давление 92 бара (как на глубине 900 м в океане) и жар +465 °C — плавит свинец. Вращается в обратную сторону: Солнце здесь встаёт на западе, а звёздные сутки длиннее года.",
+      "Distance": "0.72 AU (108M km)",
+      "TempC": "+465 °C (hottest planet!)",
+      "DayLen": "243 Earth days (retrograde!)",
+      "YearLen": "225 Earth days",
+      "AtmoEN": "96.5% CO₂, sulfuric acid clouds (92 bar)",
+      "Moons": "0",
+      "TiltDeg": "177.4",
+      "GravityG": "0.9",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000005,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000006,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 17
+      }
+    ]
+  },
+  {
+    "id": 1799255000004,
+    "guid": "astra10_a4_a3_body_b_earth",
+    "mid": 1984729550001,
+    "key": "b_earth",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_earth",
+      "Name": "Earth",
+      "NameRU": "Земля",
+      "Accepted": "Earth|Terra|Земля",
+      "Category": "planet",
+      "TypeEN": "Terrestrial Planet",
+      "Parent": "Sun (3rd planet)",
+      "HookEN": "3rd planet · Deep blue oceans, green-brown continents, white polar caps & swirling clouds",
+      "HookRU": "3-я планета · Синие океаны, материки, белые полярные шапки и спирали циклонов",
+      "FactEN": "Densest planet in the Solar System (5.51 g/cm³). A strong magnetic field shields its oxygen-nitrogen atmosphere from solar wind, while plate tectonics and liquid water recycle carbon to keep climate stable.",
+      "FactRU": "Самая плотная планета системы (5,51 г/см³). Магнитное поле защищает атмосферу от солнечного ветра, а тектоника плит и жидкие океаны стабилизируют климат миллиарды лет.",
+      "Distance": "1.00 AU (149.6M km)",
+      "TempC": "+15 °C avg (-89 to +56 °C)",
+      "DayLen": "23h 56m 4s",
+      "YearLen": "365.25 days",
+      "AtmoEN": "78% Nitrogen, 21% Oxygen",
+      "Moons": "1 (Moon)",
+      "TiltDeg": "23.44",
+      "GravityG": "1.0",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000007,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 4
+      },
+      {
+        "id": 1799355000008,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000005,
+    "guid": "astra10__a4_a3_body_b_mars",
+    "mid": 1984729550001,
+    "key": "b_mars",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_mars",
+      "Name": "Mars",
+      "NameRU": "Марс",
+      "Accepted": "Mars|Марс",
+      "Category": "planet",
+      "TypeEN": "Terrestrial Planet",
+      "Parent": "Sun (4th planet)",
+      "HookEN": "4th planet · Rusty orange-red desert with dark basalt plains & bright white polar caps",
+      "HookRU": "4-я планета · Ржаво-красная пустыня с тёмными базальтовыми равнинами и белыми полярными шапками",
+      "FactEN": "Iron-oxide dust paints the sky butterscotch and feeds planet-wide dust storms. Despite half Earth's diameter, its dry land area matches all Earth's continents — home to Olympus Mons (21.9 km) and 4,000 km Valles Marineris.",
+      "FactRU": "Пыль оксида железа окрашивает небо в рыжеватый оттенок и поднимается в глобальные бури. Хотя Марс вдвое меньше Земли, площадь его суши равна всем земным материкам — здесь стоят вулкан Олимп (21,9 км) и каньон Долины Маринер.",
+      "Distance": "1.52 AU (228M km)",
+      "TempC": "-63 °C avg (-140 to +20 °C)",
+      "DayLen": "24h 37m (1 Sol)",
+      "YearLen": "687 Earth days (1.88 yr)",
+      "AtmoEN": "95% CO₂, ultra-thin (0.006 bar)",
+      "Moons": "2 (Phobos, Deimos)",
+      "TiltDeg": "25.19",
+      "GravityG": "0.38",
+      "HasSurface": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000009,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000010,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 19
+      }
+    ]
+  },
+  {
+    "id": 1799255000006,
+    "guid": "astra10__a3_body_b_jupiter",
+    "mid": 1984729550001,
+    "key": "b_jupiter",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_jupiter",
+      "Name": "Jupiter",
+      "NameRU": "Юпитер",
+      "Accepted": "Jupiter|Юпитер",
+      "Category": "planet",
+      "TypeEN": "Gas Giant",
+      "Parent": "Sun (5th planet)",
+      "HookEN": "5th planet · Striped cream-and-rust gas giant stamped with the Great Red Spot",
+      "HookRU": "5-я планета · Полосатый гигант в кремово-рыжих поясах с Большим Красным Пятном",
+      "FactEN": "More than twice as massive as all other planets combined, yet finishes a rotation in under 10 hours — flattening its poles noticeably. Its Great Red Spot is a centuries-old anticyclone wider than Earth; any binoculars reveal its 4 Galilean moons.",
+      "FactRU": "Вдвое массивнее всех остальных планет вместе взятых, но делает оборот за 9 ч 55 мин — из-за этого заметно сплюснут у полюсов. Большое Красное Пятно — вековой антициклон шире Земли, а 4 Галилеевых спутника видны в любой бинокль.",
+      "Distance": "5.20 AU (778M km)",
+      "TempC": "-110 °C (cloud tops)",
+      "DayLen": "9h 55m (fastest spin!)",
+      "YearLen": "11.86 Earth years",
+      "AtmoEN": "90% Hydrogen, 10% Helium",
+      "Moons": "95 (Io, Europa, Ganymede, Callisto...)",
+      "TiltDeg": "3.13",
+      "GravityG": "2.53",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000011,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 6
+      },
+      {
+        "id": 1799355000012,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000007,
+    "guid": "astra10_4_a3_body_b_saturn",
+    "mid": 1984729550001,
+    "key": "b_saturn",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_saturn",
+      "Name": "Saturn",
+      "NameRU": "Сатурн",
+      "Accepted": "Saturn|Сатурн",
+      "Category": "planet",
+      "TypeEN": "Gas Giant",
+      "Parent": "Sun (6th planet)",
+      "HookEN": "6th planet · Butterscotch bands encircled by brilliant icy rings & the dark Cassini Division",
+      "HookRU": "6-я планета · Золотистые облачные полосы и широкие ледяные кольца со щелью Кассини",
+      "FactEN": "Lowest density of any planet (0.69 g/cm³ — lighter than water!). Its dazzling ring system spans 280,000 km across yet averages only 10–30 meters thick, while a permanent 30,000 km hexagonal jet stream crowns the north pole.",
+      "FactRU": "Единственная планета плотностью ниже воды (0,69 г/см³). Её кольца раскинулись на 280 000 км при толщине всего 10–30 метров, а вокруг северного полюса бушует устойчивый гигантский шестиугольник.",
+      "Distance": "9.58 AU (1.43B km)",
+      "TempC": "-140 °C (cloud tops)",
+      "DayLen": "10h 33m",
+      "YearLen": "29.45 Earth years",
+      "AtmoEN": "96% Hydrogen, 3% Helium",
+      "Moons": "146+ (Titan, Enceladus...)",
+      "TiltDeg": "26.73",
+      "GravityG": "1.07",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000013,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000014,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 21
+      }
+    ]
+  },
+  {
+    "id": 1799255000008,
+    "guid": "astra10_4_a3_body_b_uranus",
+    "mid": 1984729550001,
+    "key": "b_uranus",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_uranus",
+      "Name": "Uranus",
+      "NameRU": "Уран",
+      "Accepted": "Uranus|Уран",
+      "Category": "planet",
+      "TypeEN": "Ice Giant",
+      "Parent": "Sun (7th planet)",
+      "HookEN": "7th planet · Pale cyan-turquoise ice giant tipped 98° on its side with faint vertical rings",
+      "HookRU": "7-я планета · Бледно-бирюзовый ледяной гигант на боку (наклон 98°) с тонкими кольцами",
+      "FactEN": "Probably knocked sideways by a giant protoplanetary impact — each pole endures 42 years of continuous sunlight followed by 42 years of dark winter. Coldest planetary atmosphere (−224 °C); its moons are named after Shakespeare & Pope characters.",
+      "FactRU": "Вероятно, опрокинут на бок древним мегастолкновением: полярный день и полярная ночь здесь длятся по 42 года. Обладает самой холодной атмосферой (−224 °C), а его спутники названы в честь героев Шекспира.",
+      "Distance": "19.2 AU (2.87B km)",
+      "TempC": "-195 °C (coldest min: -224 °C)",
+      "DayLen": "17h 14m (retrograde)",
+      "YearLen": "84 Earth years",
+      "AtmoEN": "83% H₂, 15% He, 2.3% Methane (cyan tint)",
+      "Moons": "28 (Miranda, Ariel, Titania...)",
+      "TiltDeg": "97.77",
+      "GravityG": "0.89",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000015,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 8
+      },
+      {
+        "id": 1799355000016,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000009,
+    "guid": "astra10__a3_body_b_neptune",
+    "mid": 1984729550001,
+    "key": "b_neptune",
+    "tags": [
+      "Astra::Planet",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_neptune",
+      "Name": "Neptune",
+      "NameRU": "Нептун",
+      "Accepted": "Neptune|Нептун",
+      "Category": "planet",
+      "TypeEN": "Ice Giant",
+      "Parent": "Sun (8th planet)",
+      "HookEN": "8th planet · Deep cobalt-blue ice giant streaked with bright high-altitude methane clouds",
+      "HookRU": "8-я планета · Глубокий кобальтово-синий гигант с белыми полосами метановых облаков",
+      "FactEN": "First planet found by mathematics (1846) from gravitational tugs on Uranus before anyone saw it. Radiates 2.6× more internal heat than it receives from the distant Sun, driving supersonic winds up to 2,100 km/h.",
+      "FactRU": "Первая планета, вычисленная математически (1846) по возмущениям орбиты Урана. Излучает в 2,6 раза больше собственного тепла, чем получает от Солнца, разгоняя сверхзвуковые ветры до 2 100 км/ч.",
+      "Distance": "30.1 AU (4.50B km)",
+      "TempC": "-200 °C (cloud tops)",
+      "DayLen": "16h 06m",
+      "YearLen": "164.8 Earth years",
+      "AtmoEN": "80% H₂, 19% He, 1.5% Methane",
+      "Moons": "16 (Triton...)",
+      "TiltDeg": "28.32",
+      "GravityG": "1.14",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000017,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000018,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 23
+      }
+    ]
+  },
+  {
+    "id": 1799255000010,
+    "guid": "astra10_a4_a3_body_b_pluto",
+    "mid": 1984729550001,
+    "key": "b_pluto",
+    "tags": [
+      "Astra::Dwarf",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_pluto",
+      "Name": "Pluto",
+      "NameRU": "Плутон",
+      "Accepted": "Pluto|Плутон",
+      "Category": "dwarf",
+      "TypeEN": "Dwarf Planet",
+      "Parent": "Kuiper Belt",
+      "HookEN": "Kuiper Belt · Ochre-tan dwarf world stamped with a bright cream Heart (Tombaugh Regio)",
+      "HookRU": "Пояс Койпера · Охристо-бежевый мир со знаменитым светлым «сердцем» (область Томбо)",
+      "FactEN": "Smaller than Earth's Moon, yet geologically alive: New Horizons (2015) revealed convecting nitrogen-ice glaciers in Sputnik Planitia, towering water-ice mountains, and a blue hazy atmosphere that freezes onto the ground as Pluto recedes.",
+      "FactRU": "Меньше земной Луны, но геологически живой: зонд New Horizons (2015) снял здесь ледники из азотного льда в равнине Спутника, горы из водяного льда и голубую дымку атмосферы.",
+      "Distance": "39.5 AU (5.9B km)",
+      "TempC": "-229 °C",
+      "DayLen": "6.4 Earth days",
+      "YearLen": "248 Earth years",
+      "AtmoEN": "Thin Nitrogen, Methane & CO haze",
+      "Moons": "5 (Charon...)",
+      "TiltDeg": "122.5",
+      "GravityG": "0.06",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000019,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 10
+      },
+      {
+        "id": 1799355000020,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000011,
+    "guid": "astra10_a4_a3_body_b_ceres",
+    "mid": 1984729550001,
+    "key": "b_ceres",
+    "tags": [
+      "Astra::Dwarf",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_ceres",
+      "Name": "Ceres",
+      "NameRU": "Церера",
+      "Accepted": "Ceres|Церера",
+      "Category": "dwarf",
+      "TypeEN": "Dwarf Planet",
+      "Parent": "Main Asteroid Belt",
+      "HookEN": "Main Asteroid Belt · Cratered grey dwarf planet dotted with bright white salt deposits",
+      "HookRU": "Главный пояс астероидов · Серый мир в кратерах с яркими белыми соляными пятнами",
+      "FactEN": "Holds roughly a third of the Asteroid Belt's mass and is the only dwarf planet in the inner Solar System. NASA's Dawn orbiter traced the dazzling white spots in Occator Crater to salty brines oozing up from a subsurface ocean remnant.",
+      "FactRU": "Вмещает около трети массы всего пояса астероидов — единственная карликовая планета во внутренней Солнечной системе. Зонд Dawn доказал, что яркие пятна в кратере Оккатор — соляные корки от рассолов из недр.",
+      "Distance": "2.77 AU (414M km)",
+      "TempC": "-105 °C",
+      "DayLen": "9h 04m",
+      "YearLen": "4.6 Earth years",
+      "AtmoEN": "Transient water vapor plumes",
+      "Moons": "0",
+      "TiltDeg": "4.0",
+      "GravityG": "0.03",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000021,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000022,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 25
+      }
+    ]
+  },
+  {
+    "id": 1799255000012,
+    "guid": "astra10__a4_a3_body_b_eris",
+    "mid": 1984729550001,
+    "key": "b_eris",
+    "tags": [
+      "Astra::Dwarf",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_eris",
+      "Name": "Eris",
+      "NameRU": "Эрида",
+      "Accepted": "Eris|Эрида",
+      "Category": "dwarf",
+      "TypeEN": "Dwarf Planet",
+      "Parent": "Scattered Disc (Beyond Kuiper Belt)",
+      "HookEN": "Scattered Disc · Dazzling frost-white dwarf world (artist's impression — unvisited by spacecraft)",
+      "HookRU": "Рассеянный диск · Ослепительно-белый ледяной мир (реконструкция — зонды сюда не долетали)",
+      "FactEN": "27% more massive than Pluto; its 2005 discovery forced the IAU to define 'dwarf planet'. Its snow-bright albedo (~96%) comes from its thin methane atmosphere freezing into fresh frost far from the Sun (up to 97 AU).",
+      "FactRU": "На 27% массивнее Плутона — именно её открытие в 2005 г. заставило МАС ввести статус карликовой планеты. Ослепительно-белый блеск (альбедо ~96%) даёт вымерзшая в свежий иней метановая атмосфера.",
+      "Distance": "67.8 AU (avg)",
+      "TempC": "-243 °C",
+      "DayLen": "15.8 days",
+      "YearLen": "559 Earth years",
+      "AtmoEN": "Frozen methane frost (sublimates at perihelion)",
+      "Moons": "1 (Dysnomia)",
+      "TiltDeg": "44.0",
+      "GravityG": "0.08",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000023,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 12
+      },
+      {
+        "id": 1799355000024,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000013,
+    "guid": "astra10_a3_body_b_makemake",
+    "mid": 1984729550001,
+    "key": "b_makemake",
+    "tags": [
+      "Astra::Dwarf",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_makemake",
+      "Name": "Makemake",
+      "NameRU": "Макемаке",
+      "Accepted": "Makemake|Макемаке",
+      "Category": "dwarf",
+      "TypeEN": "Dwarf Planet",
+      "Parent": "Kuiper Belt",
+      "HookEN": "Kuiper Belt · Reddish-tan methane-frosted dwarf world (artist's impression — unvisited)",
+      "HookRU": "Пояс Койпера · Красновато-коричневый ледяной мир (реконструкция — зонды не долетали)",
+      "FactEN": "Second-brightest Kuiper Belt object after Pluto, tinted reddish-brown by cosmic-ray-baked organics (tholins) over frozen methane. Discovered near Easter 2005 and named for the Rapa Nui creator deity; orbits with tiny dark moon MK 2.",
+      "FactRU": "Второй по яркости объект пояса Койпера после Плутона: рыжеватый оттенок дают органические толины поверх метанового льда. Открыт перед Пасхой 2005 г. и назван в честь бога-творца острова Пасхи.",
+      "Distance": "45.4 AU",
+      "TempC": "-239 °C",
+      "DayLen": "22h 50m",
+      "YearLen": "306 Earth years",
+      "AtmoEN": "None detected (frozen methane/ethane)",
+      "Moons": "1 (MK2)",
+      "TiltDeg": "29.0",
+      "GravityG": "0.05",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000025,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000026,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 27
+      }
+    ]
+  },
+  {
+    "id": 1799255000014,
+    "guid": "astra10__a4_a3_body_b_moon",
+    "mid": 1984729550001,
+    "key": "b_moon",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_moon",
+      "Name": "Moon",
+      "NameRU": "Луна",
+      "Accepted": "Moon|The Moon|Luna|Луна",
+      "Category": "moon",
+      "TypeEN": "Natural Satellite",
+      "Parent": "Earth",
+      "HookEN": "Earth's Moon · Bright cratered highlands contrasted by dark basaltic lava 'seas' (maria)",
+      "HookRU": "Спутник Земли · Светлые горные кратеры и тёмные базальтовые равнины («моря»)",
+      "FactEN": "Tidally locked so one face always points at Earth, slowly drifting away at 3.8 cm/year. Drives ocean tides, stabilizes Earth's 23.4° axial tilt, and remains the only world beyond Earth walked on by humans (12 Apollo astronauts).",
+      "FactRU": "Всегда повёрнута к нам одной стороной и удаляется на 3,8 см в год. Управляет приливами, удерживает наклон земной оси от хаотических колебаний и остаётся единственным миром вне Земли, где побывал человек.",
+      "Distance": "384,400 km from Earth",
+      "TempC": "-173 °C to +127 °C",
+      "DayLen": "27.3 days (tidally locked)",
+      "YearLen": "27.3 days orbit",
+      "AtmoEN": "None (vacuum)",
+      "Moons": "—",
+      "TiltDeg": "6.68",
+      "GravityG": "0.17",
+      "HasSurface": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000027,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000028,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 25
+      }
+    ]
+  },
+  {
+    "id": 1799255000015,
+    "guid": "astra10_42_a4_a3_body_b_io",
+    "mid": 1984729550001,
+    "key": "b_io",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_io",
+      "Name": "Io",
+      "NameRU": "Ио",
+      "Accepted": "Io|Ио",
+      "Category": "moon",
+      "TypeEN": "Volcanic Moon",
+      "Parent": "Jupiter (Galilean)",
+      "HookEN": "Jupiter's 1st Galilean moon · Vivid yellow-orange sulfur 'pizza' pocked with dark calderas",
+      "HookRU": "1-й Галилеев спутник · Жёлто-оранжевая «пицца» из серы с тёмными кальдерами вулканов",
+      "FactEN": "Most volcanically active body in the Solar System (400+ active volcanoes) — squeezed relentlessly by Jupiter's tidal gravity and orbital resonance with Europa & Ganymede. Plumes shoot sulfur snow up to 500 km into space.",
+      "FactRU": "Самый вулканически активный мир системы (>400 вулканов): приливы Юпитера и резонанс с Европой и Ганимедом буквально разминают его недра, выбрасывая столбы серы на высоту до 500 км.",
+      "Distance": "421,700 km from Jupiter",
+      "TempC": "-143 °C (lava: +1,600 °C)",
+      "DayLen": "1.77 days",
+      "YearLen": "1.77 days orbit",
+      "AtmoEN": "Ultra-thin Sulfur Dioxide (SO₂)",
+      "Moons": "—",
+      "TiltDeg": "0.05",
+      "GravityG": "0.18",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000029,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 2
+      },
+      {
+        "id": 1799355000030,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000016,
+    "guid": "astra10_4_a3_body_b_europa",
+    "mid": 1984729550001,
+    "key": "b_europa",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_europa",
+      "Name": "Europa",
+      "NameRU": "Европа",
+      "Accepted": "Europa|Европа|Европа (спутник)",
+      "Category": "moon",
+      "TypeEN": "Icy Ocean Moon",
+      "Parent": "Jupiter (Galilean)",
+      "HookEN": "Jupiter's 2nd Galilean moon · Smooth white water-ice shell laced with rusty-red fractures",
+      "HookRU": "2-й Галилеев спутник · Гладкий белый ледяной панцирь в сети рыжих разломов",
+      "FactEN": "Smoothest solid world in the Solar System — almost no craters because tectonic ice resurfacing wipes them away. Beneath its 15–25 km ice crust sloshes a global salty ocean holding twice as much liquid water as all of Earth's oceans.",
+      "FactRU": "Самая гладкая твёрдая поверхность в системе: ледяная кора толщиной 15–25 км постоянно обновляется. Под ней плещется глобальный солёный океан с объёмом воды вдвое больше всех океанов Земли — цель миссии Europa Clipper.",
+      "Distance": "671,000 km from Jupiter",
+      "TempC": "-171 °C",
+      "DayLen": "3.55 days",
+      "YearLen": "3.55 days orbit",
+      "AtmoEN": "Trace Oxygen (O₂)",
+      "Moons": "—",
+      "TiltDeg": "0.1",
+      "GravityG": "0.13",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000031,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000032,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 27
+      }
+    ]
+  },
+  {
+    "id": 1799255000017,
+    "guid": "astra10_a3_body_b_ganymede",
+    "mid": 1984729550001,
+    "key": "b_ganymede",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_ganymede",
+      "Name": "Ganymede",
+      "NameRU": "Ганимед",
+      "Accepted": "Ganymede|Ганимед",
+      "Category": "moon",
+      "TypeEN": "Largest Moon in Solar System",
+      "Parent": "Jupiter (Galilean)",
+      "HookEN": "Jupiter's 3rd Galilean moon · Patchwork of dark ancient crust & pale grooved icy bands",
+      "HookRU": "3-й Галилеев спутник · Контраст тёмных древних равнин и светлых бороздчатых полос",
+      "FactEN": "Largest moon in the entire Solar System — 8% wider than planet Mercury! It is also the ONLY moon known to generate its own intrinsic magnetic field, complete with miniature auroras around its poles.",
+      "FactRU": "Крупнейший спутник Солнечной системы — на 8% шире планеты Меркурий! Единственный известный спутник с собственным магнитным полем, порождающим полярные сияния у его полюсов.",
+      "Distance": "1.07M km from Jupiter",
+      "TempC": "-163 °C",
+      "DayLen": "7.15 days",
+      "YearLen": "7.15 days orbit",
+      "AtmoEN": "Trace Oxygen (O₂)",
+      "Moons": "—",
+      "TiltDeg": "0.2",
+      "GravityG": "0.15",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000033,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 4
+      },
+      {
+        "id": 1799355000034,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000018,
+    "guid": "astra10_a3_body_b_callisto",
+    "mid": 1984729550001,
+    "key": "b_callisto",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_callisto",
+      "Name": "Callisto",
+      "NameRU": "Каллисто",
+      "Accepted": "Callisto|Каллисто",
+      "Category": "moon",
+      "TypeEN": "Cratered Icy Moon",
+      "Parent": "Jupiter (Galilean)",
+      "HookEN": "Jupiter's 4th Galilean moon · Dark charcoal-brown sphere speckled with bright icy impacts",
+      "HookRU": "4-й Галилеев спутник · Тёмно-бурая древняя кора, усыпанная светлыми точками кратеров",
+      "FactEN": "Oldest, most heavily cratered surface in the Solar System — virtually unchanged for 4 billion years. Because it orbits well outside Jupiter's lethal radiation belts, mission planners view it as the safest future base in the Jovian system.",
+      "FactRU": "Самая древняя и изрытая кратерами поверхность системы, не менявшаяся ~4 млрд лет. Орбита лежит вне жёстких радиационных поясов Юпитера — лучший кандидат для будущей базы в системе гиганта.",
+      "Distance": "1.88M km from Jupiter",
+      "TempC": "-139 °C",
+      "DayLen": "16.7 days",
+      "YearLen": "16.7 days orbit",
+      "AtmoEN": "Trace CO₂ & O₂",
+      "Moons": "—",
+      "TiltDeg": "0.2",
+      "GravityG": "0.13",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000035,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000036,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 29
+      }
+    ]
+  },
+  {
+    "id": 1799255000019,
+    "guid": "astra10_a4_a3_body_b_titan",
+    "mid": 1984729550001,
+    "key": "b_titan",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_titan",
+      "Name": "Titan",
+      "NameRU": "Титан",
+      "Accepted": "Titan|Титан",
+      "Category": "moon",
+      "TypeEN": "Atmosphere & Lake Moon",
+      "Parent": "Saturn",
+      "HookEN": "Saturn's largest moon · Solid opaque amber-orange nitrogen haze hiding the surface",
+      "HookRU": "Крупнейший спутник Сатурна · Плотная янтарно-оранжевая дымка, скрывающая поверхность",
+      "FactEN": "Only moon with a dense atmosphere (1.5 bar — thicker than Earth's!) and the ONLY other world with liquid rain, rivers, and seas on its surface — filled with liquid methane & ethane at −179 °C. Target of NASA's Dragonfly rotorcraft.",
+      "FactRU": "Единственный спутник с плотной атмосферой (1,5 бара — плотнее земной!) и единственный мир кроме Земли с реками, дождями и морями на поверхности — только из жидкого метана при −179 °C.",
+      "Distance": "1.22M km from Saturn",
+      "TempC": "-179 °C",
+      "DayLen": "15.9 days",
+      "YearLen": "15.9 days orbit",
+      "AtmoEN": "95% Nitrogen, 5% Methane (1.45 bar — thicker than Earth!)",
+      "Moons": "—",
+      "TiltDeg": "0.3",
+      "GravityG": "0.14",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000037,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 6
+      },
+      {
+        "id": 1799355000038,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000020,
+    "guid": "astra10_3_body_b_enceladus",
+    "mid": 1984729550001,
+    "key": "b_enceladus",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_enceladus",
+      "Name": "Enceladus",
+      "NameRU": "Энцелад",
+      "Accepted": "Enceladus|Энцелад",
+      "Category": "moon",
+      "TypeEN": "Cryovolcanic Moon",
+      "Parent": "Saturn",
+      "HookEN": "Saturn's inner icy moon · Dazzling snow-white orb scored by blue 'tiger stripes' at the south pole",
+      "HookRU": "Ледяной спутник Сатурна · Ослепительно-белый шар с синими «тигровыми полосами» на южном полюсе",
+      "FactEN": "Most reflective body in the Solar System (~99% albedo), freshly coated by ice grains erupting from warm south-polar saltwater geysers. Those plumes feed Saturn's diffuse E ring and contain hydrogen & complex organics.",
+      "FactRU": "Самое светлое тело системы (отражает ~99% света): поверхность постоянно присыпает свежим снегом из солёных гейзеров южного полюса, питающих кольцо E Сатурна и несущих органические молекулы.",
+      "Distance": "238,000 km from Saturn",
+      "TempC": "-198 °C",
+      "DayLen": "1.37 days",
+      "YearLen": "1.37 days orbit",
+      "AtmoEN": "Water-vapor geyser plumes",
+      "Moons": "—",
+      "TiltDeg": "0.0",
+      "GravityG": "0.011",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000039,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000040,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 31
+      }
+    ]
+  },
+  {
+    "id": 1799255000021,
+    "guid": "astra10_4_a3_body_b_triton",
+    "mid": 1984729550001,
+    "key": "b_triton",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_triton",
+      "Name": "Triton",
+      "NameRU": "Тритон",
+      "Accepted": "Triton|Тритон",
+      "Category": "moon",
+      "TypeEN": "Captured Kuiper Moon",
+      "Parent": "Neptune",
+      "HookEN": "Neptune's largest moon · Pinkish-cream nitrogen frost with 'cantaloupe terrain' & dark geyser streaks",
+      "HookRU": "Крупнейший спутник Нептуна · Розоватый азотный иней, «дынный рельеф» и тёмные полосы гейзеров",
+      "FactEN": "Only large moon orbiting backwards (retrograde) — smoking-gun proof it is a captured Kuiper Belt twin of Pluto. At −235 °C, sunlight still powers dark nitrogen-ice geysers; tidal drag will eventually pull it apart into a ring.",
+      "FactRU": "Единственный крупный спутник с обратным движением по орбите — захваченный Нептуном двойник Плутона из пояса Койпера. Даже при −235 °C здесь бьют азотные гейзеры, а через миллиарды лет приливы разорвут его в кольцо.",
+      "Distance": "354,800 km from Neptune",
+      "TempC": "-235 °C",
+      "DayLen": "5.88 days (retrograde!)",
+      "YearLen": "5.88 days orbit",
+      "AtmoEN": "Thin Nitrogen & Methane",
+      "Moons": "—",
+      "TiltDeg": "157.0",
+      "GravityG": "0.08",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000041,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 8
+      },
+      {
+        "id": 1799355000042,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000022,
+    "guid": "astra10_4_a3_body_b_phobos",
+    "mid": 1984729550001,
+    "key": "b_phobos",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_phobos",
+      "Name": "Phobos",
+      "NameRU": "Фобос",
+      "Accepted": "Phobos|Фобос",
+      "Category": "moon",
+      "TypeEN": "Inner Martian Moon",
+      "Parent": "Mars",
+      "HookEN": "Mars's inner moon · Dark dusty potato-shaped rock dominated by giant Stickney Crater",
+      "HookRU": "Ближний спутник Марса · Тёмно-бурая глыба неправильной формы с огромным кратером Стикни",
+      "FactEN": "Skims just 6,000 km above Mars — orbiting faster than Mars rotates, so it rises in the WEST and sets in the EAST twice a day! Slowly spiraling inward (~1.8 m/century) toward breakup into a future Martian ring in ~50 million years.",
+      "FactRU": "Летит всего в 6 000 км над Марсом — быстрее вращения самой планеты, поэтому встаёт на западе и садится на востоке дважды в сутки. Постепенно снижается и через ~50 млн лет распадётся в кольцо.",
+      "Distance": "9,376 km from Mars",
+      "TempC": "-40 °C",
+      "DayLen": "7h 39m",
+      "YearLen": "7h 39m orbit",
+      "AtmoEN": "None",
+      "Moons": "—",
+      "TiltDeg": "0.0",
+      "GravityG": "0.0006",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000043,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000044,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 33
+      }
+    ]
+  },
+  {
+    "id": 1799255000023,
+    "guid": "astra10_4_a3_body_b_charon",
+    "mid": 1984729550001,
+    "key": "b_charon",
+    "tags": [
+      "Astra::Moon",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_charon",
+      "Name": "Charon",
+      "NameRU": "Харон",
+      "Accepted": "Charon|Харон",
+      "Category": "moon",
+      "TypeEN": "Binary Companion Moon",
+      "Parent": "Pluto",
+      "HookEN": "Pluto's giant partner · Pale grey icy sphere crowned with a rusty-red north pole (Mordor Macula)",
+      "HookRU": "Спутник-напарник Плутона · Светло-серый ледяной шар с тёмно-красной полярной шапкой «Мордор»",
+      "FactEN": "Half Pluto's width and 12% its mass — so hefty that both worlds orbit a shared center of gravity in empty space (a true binary system) and stay mutually tidally locked. Its red polar cap is methane escaped from Pluto's atmosphere.",
+      "FactRU": "Вдвое меньше Плутона: оба тела вращаются вокруг общей точки в пустом космосе и всегда смотрят друг на друга одной стороной. Красная шапка «Мордор» на полюсе — замёрзший метан, сбежавший из атмосферы Плутона.",
+      "Distance": "19,591 km from Pluto",
+      "TempC": "-220 °C",
+      "DayLen": "6.4 days (mutually locked)",
+      "YearLen": "6.4 days orbit",
+      "AtmoEN": "None",
+      "Moons": "—",
+      "TiltDeg": "0.0",
+      "GravityG": "0.03",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000045,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 10
+      },
+      {
+        "id": 1799355000046,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000116,
+    "guid": "astra10__a46_body_b_haumea",
+    "mid": 1984729550001,
+    "key": "b_haumea",
+    "tags": [
+      "Astra::Dwarf",
+      "Astra::SolarSystem"
+    ],
+    "fields": {
+      "BodyId": "b_haumea",
+      "Name": "Haumea",
+      "NameRU": "Хаумеа",
+      "Accepted": "Haumea|Хаумеа",
+      "Category": "dwarf",
+      "TypeEN": "Dwarf Planet",
+      "Parent": "Kuiper Belt",
+      "HookEN": "Kuiper Belt · Egg-shaped fast-spinning icy dwarf planet (3.9h day!) with a faint ring & dark red spot",
+      "HookRU": "Пояс Койпера · Вытянутая быстро вращающаяся карликовая планета (сутки 3,9 ч!) с тонким кольцом и красным пятном",
+      "FactEN": "One of the fastest-spinning large bodies in the Solar System: a 3.9-hour day stretches Haumea into an elongated rugby ball (2,100 × 1,680 × 1,074 km). In 2017 astronomers discovered a thin icy ring around it, making it the first known ringed Kuiper Belt object, alongside a dazzling water-ice crust marked by a mysterious dark red spot.",
+      "FactRU": "Одно из самых быстро вращающихся крупных тел Солнечной системы: сутки длиной 3,9 часа растянули Хаумеа в «дыню» (2 100 × 1 680 × 1 074 км). В 2017 году у неё открыли тонкое ледяное кольцо — первое известное у объектов пояса Койпера. Поверхность покрыта сверкающим кристаллическим водяным льдом с загадочным тёмно-красным пятном.",
+      "Distance": "43.1 AU (6.45B km)",
+      "TempC": "-241 °C",
+      "DayLen": "3h 55m",
+      "YearLen": "284 Earth years",
+      "AtmoEN": "None detected (crystalline water-ice crust)",
+      "Moons": "2 (Hiʻiaka & Namaka) + Ring",
+      "TiltDeg": "28.2",
+      "GravityG": "0.04",
+      "HasSurface": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000203,
+        "did": 1984729550100,
+        "ord": 0,
+        "due": 14
+      },
+      {
+        "id": 1799355000204,
+        "did": 1984729550100,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  }
+]

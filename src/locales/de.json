@@ -1,0 +1,1191 @@
+{
+  "_meta": {
+    "code": "de",
+    "bcp47": "de-DE",
+    "name": "German",
+    "native_name": "Deutsch",
+    "search_placeholder": "Suchen...",
+    "auto_detect_regex": "^de",
+    "direction": "ltr",
+    "translators": [
+      "studentv2"
+    ]
+  },
+  "ui": {
+    "whole_solar_system": "Ganzes System",
+    "ranks": [
+      "Sternengucker",
+      "Himmelspfadfinder",
+      "Sternennavigator",
+      "Orbitalpilot",
+      "Astrophysiker",
+      "Kosmosmeister"
+    ],
+    "achievements": {
+      "first_light": [
+        "Erstes Licht",
+        "Schließe deine erste Astronomie-Karte ab"
+      ],
+      "streak_5": [
+        "Sonneneruption",
+        "Erreiche eine Serie von 5 richtigen Antworten"
+      ],
+      "streak_15": [
+        "Supernova",
+        "Erreiche eine Serie von 15 richtigen Antworten"
+      ],
+      "bullseye": [
+        "Laserpräzision",
+        "Erziele 950+ Punkte bei einer 3D-Pinpoint-Karte"
+      ],
+      "sniper_5": [
+        "Orbitalkartograf",
+        "Erziele 850+ Punkte in 5 Pinpoint-Aufgaben"
+      ],
+      "star_weaver": [
+        "Sternenweber",
+        "Löse ein Sternbilder-Verbinden-Rätsel"
+      ],
+      "architect": [
+        "Himmelsarchitekt",
+        "Löse 10 Sternbilder-Verbinden-Rätsel"
+      ],
+      "orrery_5": [
+        "Orrery-Pilot",
+        "Finde 5 Welten im 3D-Sonnensystem"
+      ],
+      "inner_4": [
+        "Gesteinswelten",
+        "Entdecke Merkur, Venus, Erde & Mars"
+      ],
+      "giants_4": [
+        "Herren der Riesen",
+        "Entdecke Jupiter, Saturn, Uranus & Neptun"
+      ],
+      "solar_9": [
+        "Systemforscher",
+        "Entdecke die Sonne & alle 8 Planeten"
+      ],
+      "dwarfs_5": [
+        "Kuipergürtel-Jäger",
+        "Entdecke alle 5 Zwergplaneten inkl. Haumea"
+      ],
+      "moons_10": [
+        "Mondreisender",
+        "Entdecke alle 10 Monde des Sonnensystems"
+      ],
+      "surface_10": [
+        "Planetengeologe",
+        "Entdecke 10+ Mond- & Mars-Wahrzeichen"
+      ],
+      "zodiac_12": [
+        "Hüter des Tierkreises",
+        "Entdecke alle 12 Tierkreissternbilder"
+      ],
+      "stars_15": [
+        "Diamanthimmel",
+        "Entdecke 15+ hellste Sterne"
+      ],
+      "deepsky_10": [
+        "Deep-Sky-Reisender",
+        "Entdecke alle 10 Deep-Sky-Objekte"
+      ],
+      "master_80": [
+        "Meister des Kosmos",
+        "Entdecke 80+ Objekte in Astra Studio"
+      ]
+    }
+  },
+  "notes": {
+    "b_sun": {
+      "name": "Sonne",
+      "hook": "Glühende goldene Plasmakugel mit heller Granulation und leuchtender Korona",
+      "fact": "Vereint 99,86 % der Masse des Sonnensystems und verschmilzt ~600 Mio. Tonnen Wasserstoff pro Sekunde. Photonen brauchen ~100 000 Jahre aus dem Kern an die Oberfläche, aber nur 8 Min. 20 Sek. bis zur Erde.",
+      "accepted": [
+        "Sonne",
+        "Die Sonne"
+      ]
+    },
+    "b_mercury": {
+      "name": "Merkur",
+      "hook": "1. Planet · Luftlose, kraterübersäte graue Welt mit gewaltigen tektonischen Steilstufen",
+      "fact": "Schnellste Umlaufbahn (88 Tage), aber NICHT der heißeste Planet: Ohne Atmosphäre schwankt die Temperatur um 610 °C (+430 °C mittags bis −180 °C nachts). Sein Eisenkern macht ~85 % seines Radius aus.",
+      "accepted": [
+        "Merkur"
+      ]
+    },
+    "b_venus": {
+      "name": "Venus",
+      "hook": "2. Planet · Dichte creme-goldene Wolkendecke — hellster «Stern» am Himmel",
+      "fact": "Ein extremer CO₂-Treibhauseffekt erzeugt 92 Bar Druck (wie 900 m unter Wasser) und +465 °C — heiß genug, um Blei zu schmelzen. Sie rotiert rückwärts so langsam, dass ein Sonnentag 117 Erdtage dauert.",
+      "accepted": [
+        "Venus"
+      ]
+    },
+    "b_earth": {
+      "name": "Erde",
+      "hook": "3. Planet · Tiefblaue Ozeane, Kontinente, weiße Polkappen und wirbelnde Wolkenbänder",
+      "fact": "Dichtester Planet des Sonnensystems (5,51 g/cm³). Ein starkes Magnetfeld schützt die Atmosphäre vor dem Sonnenwind, während Plattentektonik und flüssiges Wasser das Klima stabilisieren.",
+      "accepted": [
+        "Erde",
+        "Die Erde"
+      ]
+    },
+    "b_mars": {
+      "name": "Mars",
+      "hook": "4. Planet · Rostrote Wüstenwelt mit dunklen Basaltebenen und weißen Polkappen",
+      "fact": "Eisenoxidstaub färbt den Himmel ockerfarben und speist globale Staubstürme. Trotz halben Erddurchmessers entspricht seine Landfläche allen Kontinenten der Erde — Heimat von Olympus Mons (21,9 km) und Valles Marineris.",
+      "accepted": [
+        "Mars"
+      ]
+    },
+    "b_jupiter": {
+      "name": "Jupiter",
+      "hook": "5. Planet · Gestreifter Gasriese in Creme- und Rosttönen mit dem Großen Roten Fleck",
+      "fact": "Mehr als doppelt so massereich wie alle anderen Planeten zusammen, rotiert aber in unter 10 Stunden. Sein Großer Roter Fleck ist ein jahrhundertealter Sturm breiter als die Erde; jedes Fernglas zeigt die 4 Galileischen Monde.",
+      "accepted": [
+        "Jupiter"
+      ]
+    },
+    "b_saturn": {
+      "name": "Saturn",
+      "hook": "6. Planet · Goldgelbe Wolkenbänder umgeben von strahlenden Eisringen und der Cassini-Teilung",
+      "fact": "Geringste Dichte aller Planeten (0,69 g/cm³ — leichter als Wasser!). Sein Ringsystem misst 280 000 km im Durchmesser, ist aber meist nur 10–30 m dick; am Nordpol wirbelt ein stabiles 30 000-km-Sechseck.",
+      "accepted": [
+        "Saturn"
+      ]
+    },
+    "b_uranus": {
+      "name": "Uranus",
+      "hook": "7. Planet · Blass-türkiser Eisriese, um 98° auf die Seite gekippt, mit feinen vertikalen Ringen",
+      "fact": "Wahrscheinlich durch eine gewaltige Urkollision umgekippt: Jeder Pol erlebt 42 Jahre Dauersonne und 42 Jahre Polarnacht. Kälteste Planetenatmosphäre (−224 °C); seine Monde tragen Namen aus Werken Shakespeares.",
+      "accepted": [
+        "Uranus"
+      ]
+    },
+    "b_neptune": {
+      "name": "Neptun",
+      "hook": "8. Planet · Tief kobaltblauer Eisriese mit hellen Methanwolken in großer Höhe",
+      "fact": "Erster mathematisch vorhergesagter Planet (1846) anhand von Bahnstörungen des Uranus. Strahlt 2,6-mal mehr Eigenwärme ab als er von der Sonne erhält und treibt Überschallwinde bis 2 100 km/h an.",
+      "accepted": [
+        "Neptun"
+      ]
+    },
+    "b_pluto": {
+      "name": "Pluto",
+      "hook": "Kuipergürtel · Ockerfarbene Zwergwelt mit hellem «Herz» (Tombaugh Regio)",
+      "fact": "Kleiner als der Erdmond, aber geologisch aktiv: New Horizons (2015) entdeckte Stickstoffeis-Gletscher in Sputnik Planitia, Berge aus Wassereis und eine bläuliche Dunstschicht.",
+      "accepted": [
+        "Pluto"
+      ]
+    },
+    "b_ceres": {
+      "name": "Ceres",
+      "hook": "Asteroidengürtel · Kraterreicher grauer Zwergplanet mit strahlend weißen Salzablagerungen",
+      "fact": "Enthält rund ein Drittel der Masse des Asteroidengürtels und ist der einzige Zwergplanet im inneren Sonnensystem. Die Sonde Dawn wies im Occator-Krater Salze aus unterirdischer Sole nach.",
+      "accepted": [
+        "Ceres"
+      ]
+    },
+    "b_eris": {
+      "name": "Eris",
+      "hook": "Gestreute Scheibe · Blendend weiße Eiswelt (Künstlerdarstellung — noch unbesucht)",
+      "fact": "27 % massereicher als Pluto; ihre Entdeckung 2005 zwang die IAU zur Definition «Zwergplanet». Ihr schneeheller Glanz (~96 % Albedo) stammt von ausgefrorenem Methanreif.",
+      "accepted": [
+        "Eris"
+      ]
+    },
+    "b_makemake": {
+      "name": "Makemake",
+      "hook": "Kuipergürtel · Rötlich-braune Zwergwelt unter Methanfrost (Künstlerdarstellung)",
+      "fact": "Zweithellstes Kuipergürtel-Objekt nach Pluto, rötlich gefärbt durch organische Tholine über gefrorenem Methan. Um Ostern 2005 entdeckt und nach dem Schöpfergott der Osterinsel benannt.",
+      "accepted": [
+        "Makemake"
+      ]
+    },
+    "b_moon": {
+      "name": "Mond",
+      "hook": "Erdmond · Helle kraterreiche Hochländer im Kontrast zu dunklen Basalt-«Meeren» (Maria)",
+      "fact": "Zeigt der Erde stets dieselbe Seite und entfernt sich um 3,8 cm pro Jahr. Steuert die Gezeiten, stabilisiert die Erdachse (23,4°) und ist die einzige außerirdische Welt, die Menschen betreten haben.",
+      "accepted": [
+        "Mond",
+        "Der Mond",
+        "Erdmond"
+      ]
+    },
+    "b_io": {
+      "name": "Io",
+      "hook": "1. Galileischer Mond · Schwefelgelbe «Pizza»-Welt voller dunkler Vulkankalderen",
+      "fact": "Vulkanisch aktivster Körper im Sonnensystem (>400 aktive Vulkane), durchgewalkt von Jupiters Gezeitenkräften. Schwefelfontänen schießen bis zu 500 km hoch ins All.",
+      "accepted": [
+        "Io"
+      ]
+    },
+    "b_europa": {
+      "name": "Europa",
+      "hook": "2. Galileischer Mond · Glatte weiße Wassereiskruste, durchzogen von rostbraunen Rissen",
+      "fact": "Glatteste feste Oberfläche des Sonnensystems. Unter der 15–25 km dicken Eiskruste liegt ein globaler Salzwasserozean mit doppelt so viel Wasser wie alle Ozeane der Erde zusammen.",
+      "accepted": [
+        "Europa"
+      ]
+    },
+    "b_ganymede": {
+      "name": "Ganymed",
+      "hook": "3. Galileischer Mond · Kontrast aus dunkler Urkruste und hellen gefurchten Eisbändern",
+      "fact": "Größter Mond des gesamten Sonnensystems — 8 % breiter als der Planet Merkur! Zudem der EINZIGE Mond mit eigenem Magnetfeld samt Polarlichtern.",
+      "accepted": [
+        "Ganymed"
+      ]
+    },
+    "b_callisto": {
+      "name": "Kallisto",
+      "hook": "4. Galileischer Mond · Dunkelgraue Urkruste gesprenkelt mit hellen Eiseinschlägen",
+      "fact": "Älteste und am stärksten verkraterte Oberfläche im Sonnensystem (~4 Mrd. Jahre unverändert). Liegt außerhalb von Jupiters tödlichen Strahlungsgürteln — ideal für eine künftige Basis.",
+      "accepted": [
+        "Kallisto",
+        "Callisto"
+      ]
+    },
+    "b_titan": {
+      "name": "Titan",
+      "hook": "Größter Saturnmond · Dichter bernsteinfarbener Stickstoffdunst verhüllt die Oberfläche",
+      "fact": "Einziger Mond mit dichter Atmosphäre (1,5 Bar) und neben der Erde die EINZIGE Welt mit Regen, Flüssen und Meeren an der Oberfläche — aus flüssigem Methan bei −179 °C.",
+      "accepted": [
+        "Titan"
+      ]
+    },
+    "b_enceladus": {
+      "name": "Enceladus",
+      "hook": "Eismond des Saturn · Schneeweiße Kugel mit blauen «Tigerstreifen» am Südpol",
+      "fact": "Reflektierendster Körper im Sonnensystem (~99 % Albedo), frisch bestäubt von salzigen Eisgeysiren am Südpol, die Saturns E-Ring speisen und organische Moleküle enthalten.",
+      "accepted": [
+        "Enceladus"
+      ]
+    },
+    "b_triton": {
+      "name": "Triton",
+      "hook": "Größter Neptunmond · Rosafarbener Stickstofffrost, «Melonenhaut»-Gelände und Geysirstreifen",
+      "fact": "Einziger großer Mond mit rückläufiger Umlaufbahn — Beweis für einen eingefangenen Pluto-Zwilling aus dem Kuipergürtel. Selbst bei −235 °C brechen hier dunkle Stickstoffgeysire aus.",
+      "accepted": [
+        "Triton"
+      ]
+    },
+    "b_phobos": {
+      "name": "Phobos",
+      "hook": "Innerer Marsmond · Dunkler kartoffelförmiger Brocken, dominiert vom riesigen Krater Stickney",
+      "fact": "Kreist nur 6 000 km über dem Mars — schneller als der Mars rotiert, weshalb er zweimal täglich im WESTEN auf- und im OSTEN untergeht. In ~50 Mio. Jahren wird er zu einem Ring zerrissen.",
+      "accepted": [
+        "Phobos"
+      ]
+    },
+    "b_charon": {
+      "name": "Charon",
+      "hook": "Plutos Riesenpartner · Hellgraue Eiskugel mit rostrotem Nordpol (Mordor Macula)",
+      "fact": "Halb so groß wie Pluto: Beide umkreisen einen gemeinsamen Schwerpunkt im freien Raum und wenden sich stets dieselbe Seite zu. Die rote Polkappe besteht aus entwichenem Pluto-Methan.",
+      "accepted": [
+        "Charon"
+      ]
+    },
+    "sf_tranquility": {
+      "name": "Meer der Ruhe (Apollo 11)",
+      "fact": "Dunkle Basaltebene, in der Neil Armstrong und Buzz Aldrin am 20. Juli 1969 erstmals den Mond betraten.",
+      "accepted": [
+        "Meer der Ruhe",
+        "Mare Tranquillitatis",
+        "Apollo 11"
+      ]
+    },
+    "sf_tycho": {
+      "name": "Krater Tycho",
+      "fact": "Heller, junger 85-km-Krater im südlichen Mondhochland, dessen Strahlensystem sich über 1 500 km erstreckt — leicht im Fernglas sichtbar.",
+      "accepted": [
+        "Krater Tycho",
+        "Tycho"
+      ]
+    },
+    "sf_copernicus": {
+      "name": "Krater Kopernikus",
+      "fact": "Spitzname «Monarch des Mondes»: markanter 93-km-Krater mit Terrassenwänden, Zentralbergen und hellen Auswurfstrahlen.",
+      "accepted": [
+        "Krater Kopernikus",
+        "Kopernikus"
+      ]
+    },
+    "sf_imbrium": {
+      "name": "Regenmeer (Mare Imbrium)",
+      "fact": "Eines der größten Einschlagsbecken des Sonnensystems (1 145 km breit), erkundet von Lunochod 1 und Apollo 15.",
+      "accepted": [
+        "Regenmeer",
+        "Mare Imbrium"
+      ]
+    },
+    "sf_procellarum": {
+      "name": "Ozean der Stürme",
+      "fact": "Der EINZIGE «Ozean» des Mondes: eine 2 500 km breite Lavafläche am Westrand der erdzugewandten Seite (Apollo 12 & Luna 9).",
+      "accepted": [
+        "Ozean der Stürme",
+        "Ozean der Sturme",
+        "Oceanus Procellarum"
+      ]
+    },
+    "sf_crisium": {
+      "name": "Meer der Gefahren (Mare Crisium)",
+      "fact": "Markantes dunkles ovales Becken isoliert am nordöstlichen Mondrand — eines der einfachsten Ziele fürs bloße Auge.",
+      "accepted": [
+        "Meer der Gefahren",
+        "Mare Crisium"
+      ]
+    },
+    "sf_clavius": {
+      "name": "Krater Clavius",
+      "fact": "Riesiger 231-km-Urkrater nahe dem Südpol mit einer charakteristischen Kette kleinerer Krater im Inneren; 2020 wies die NASA hier Wassermoleküle nach.",
+      "accepted": [
+        "Krater Clavius",
+        "Clavius"
+      ]
+    },
+    "sf_spa": {
+      "name": "Südpol-Aitken-Becken (Rückseite)",
+      "fact": "Gigantisches 2 500 km breites, 8 km tiefes Einschlagsbecken auf der Mondrückseite — Ziel der Missionen Chang'e 4 und Chang'e 6.",
+      "accepted": [
+        "Südpol-Aitken-Becken",
+        "Sudpol Aitken Becken",
+        "Aitken-Becken"
+      ]
+    },
+    "sf_olympus": {
+      "name": "Olympus Mons",
+      "fact": "Höchster Vulkan und Berg des Sonnensystems: 21,9 km hoch (2,5× Mount Everest!) bei einem Basisdurchmesser von 600 km (Größe Frankreichs).",
+      "accepted": [
+        "Olympus Mons",
+        "Olymp"
+      ]
+    },
+    "sf_marineris": {
+      "name": "Valles Marineris",
+      "fact": "Größtes Grabenbruchsystem des Sonnensystems: 4 000 km lang und bis zu 7 km tief — würde von Lissabon bis zum Ural reichen.",
+      "accepted": [
+        "Valles Marineris"
+      ]
+    },
+    "sf_hellas": {
+      "name": "Hellas Planitia",
+      "fact": "Riesiges 2 300-km-Einschlagsbecken auf der Südhalbkugel des Mars, 7,2 km tief — hier herrscht der höchste Luftdruck auf dem Planeten.",
+      "accepted": [
+        "Hellas Planitia",
+        "Hellas-Becken",
+        "Hellas"
+      ]
+    },
+    "sf_jezero": {
+      "name": "Jezero-Krater (Perseverance)",
+      "fact": "45 km breiter urzeitlicher Seeboden mit erhaltenem Flussdelta, in dem NASA-Rover Perseverance und Helikopter Ingenuity nach Spuren alten Lebens suchten.",
+      "accepted": [
+        "Jezero-Krater",
+        "Jezero"
+      ]
+    },
+    "sf_gale": {
+      "name": "Gale-Krater & Mount Sharp (Curiosity)",
+      "fact": "154 km großer Krater mit dem 5,5 km hohen geschichteten Zentralberg Mount Sharp — seit 2012 Einsatzgebiet des NASA-Rovers Curiosity.",
+      "accepted": [
+        "Gale-Krater",
+        "Gale",
+        "Mount Sharp"
+      ]
+    },
+    "sf_polar_n": {
+      "name": "Planum Boreum (Nordpolkappe)",
+      "fact": "Spiralförmige Kappe aus Wassereis (~1 000 km breit, 2 km dick), die jeden Marswinter zusätzlich von einer Schicht Trockeneis (CO₂) überzogen wird.",
+      "accepted": [
+        "Nordpolkappe",
+        "Planum Boreum"
+      ]
+    },
+    "con_uma": {
+      "name": "Großer Bär (Großer Wagen)",
+      "hop": "Starte hier! Verlängere die hintere Kastenwand des Großen Wagens (Merak → Dubhe) 5× nach oben zum Polarstern — oder folge dem Deichselbogen zu Arktur.",
+      "fact": "Drittgrößtes Sternbild am Himmel; der Große Wagen ist nur sein heller Kern. Im Deichselknick bilden Mizar und Alkor den klassischen «Augenprüfer».",
+      "accepted": [
+        "Großer Bär",
+        "Grosser Bar",
+        "Großer Wagen",
+        "Grosser Wagen"
+      ]
+    },
+    "con_umi": {
+      "name": "Kleiner Bär (Kleiner Wagen)",
+      "hop": "Verlängere die vordere Kastenwand des Großen Wagens (Merak → Dubhe) 5× gerade nach oben — du landest exakt auf Polaris an der Deichselspitze.",
+      "fact": "Polaris ist nur der 46.-hellste Stern, steht aber nur 0,7° vom Nordpol der Himmelskugel entfernt. Seine Höhe über dem Horizont in Grad entspricht deiner geografischen Breite.",
+      "accepted": [
+        "Kleiner Bär",
+        "Kleiner Bar",
+        "Kleiner Wagen"
+      ]
+    },
+    "con_ori": {
+      "name": "Orion",
+      "hop": "Im Winter unverkennbar: 3 Gürtelsterne in einer Reihe zwischen dem roten Beteigeuze oben und dem blauen Rigel unten. Der Gürtel weist zu Sirius und Aldebaran/Plejaden.",
+      "fact": "Der Himmelsäquator verläuft mitten durch Orions Gürtel, sodass er fast weltweit sichtbar ist. Der mittlere «Stern» im Schwert ist der Orionnebel (M42).",
+      "accepted": [
+        "Orion",
+        "Der Jäger"
+      ]
+    },
+    "con_cas": {
+      "name": "Kassiopeia",
+      "hop": "Blicke über den Polarstern genau gegenüber dem Großen Wagen: Dort liegt ein klares «W» (oder «M») in der Milchstraße. Das tiefere V weist auf die Andromedagalaxie.",
+      "fact": "Das markante Himmels-W steht dem Großen Wagen gegenüber — ideal zum Nordfinden, wenn der Wagen tief steht. Das rechte V zeigt direkt auf M31.",
+      "accepted": [
+        "Kassiopeia"
+      ]
+    },
+    "con_cyg": {
+      "name": "Schwan",
+      "hop": "Suche im Sommer hoch oben das Sommerdreieck: Deneb bildet seine Nordostecke und den Schwanz des «Kreuzes des Nordens» mitten in der Milchstraße.",
+      "fact": "Deneb leuchtet ~200 000-mal heller als die Sonne. Am Schnabel glänzt Albireo, der schönste Farbkontrast-Doppelstern für kleine Teleskope (Gold und Saphirblau).",
+      "accepted": [
+        "Schwan",
+        "Der Schwan",
+        "Kreuz des Nordens"
+      ]
+    },
+    "con_lyr": {
+      "name": "Leier",
+      "hop": "Suche an Sommerabenden nahe dem Zenit die blendend blauweiße Wega (5.-hellster Stern) samt einem kleinen Parallelogramm aus 4 Sternen daneben.",
+      "fact": "Dominiert von Wega (nur 25 Lichtjahre entfernt, historischer Nullpunkt der Helligkeitsskala). Durch die Präzession wird Wega um 13 727 n. Chr. unser neuer Polarstern.",
+      "accepted": [
+        "Leier",
+        "Die Leier"
+      ]
+    },
+    "con_aql": {
+      "name": "Adler",
+      "hop": "Atair bildet die scharfe Südspitze des Sommerdreiecks — sofort erkennbar an zwei symmetrischen Begleitsternen (Tarazed & Alschain), die genau auf Wega zeigen.",
+      "fact": "Atair liegt nur 16,7 Lichtjahre entfernt und rotiert so rasend schnell (~9 Stunden), dass er am Äquator um 20 % abgeplattet ist.",
+      "accepted": [
+        "Adler",
+        "Der Adler"
+      ]
+    },
+    "con_tau": {
+      "name": "Stier",
+      "hop": "Folge dem Orion-Gürtel nach rechts oben direkt zum orangen Aldebaran (im V der Hyaden) — und ein Stück weiter zu den funkelnden Plejaden.",
+      "fact": "Heimat der beiden besten Freisicht-Sternhaufen (Plejaden & Hyaden) sowie des Krebsnebels (M1, Supernova 1054). Aldebaran steht nur zufällig vor den Hyaden.",
+      "accepted": [
+        "Stier",
+        "Der Stier"
+      ]
+    },
+    "con_gem": {
+      "name": "Zwillinge",
+      "hop": "Ziehe im Orion eine Diagonale von Rigel durch Beteigeuze nach links oben — du triffst genau auf das helle Zwillingspaar Kastor und Pollux.",
+      "fact": "Kastor ist in Wahrheit ein Sechsfachsternsystem, und im Dezember entspringen den Zwillingen die Geminiden — der stärkste Meteorstrom des Jahres.",
+      "accepted": [
+        "Zwillinge",
+        "Die Zwillinge"
+      ]
+    },
+    "con_leo": {
+      "name": "Löwe",
+      "hop": "Verlängere die Kastenwand des Großen Wagens nach UNTEN («Wasser aus dem Wagen auf den Rücken des Löwen») zur markanten Sichel mit Regulus.",
+      "fact": "Eines der wenigen Sternbilder, das wirklich seinem Namen ähnelt: ein liegender Löwe mit umgekehrtem Fragezeichen («Sichel») als Mähne.",
+      "accepted": [
+        "Löwe",
+        "Lowe",
+        "Der Löwe"
+      ]
+    },
+    "con_sco": {
+      "name": "Skorpion",
+      "hop": "Suche im Sommer tief im Süden einen dramatischen Angelhaken mit dem roten Überriesen Antares («Gegen-Mars») im Herzen und drei Scherensternen rechts.",
+      "fact": "Markant geformt mit dem roten Überriesen Antares (~700× Sonnendurchmesser). Weil Skorpion und Orion auf gegenüberliegenden Himmelsseiten stehen, sieht man sie nie zusammen.",
+      "accepted": [
+        "Skorpion",
+        "Der Skorpion"
+      ]
+    },
+    "con_sgr": {
+      "name": "Schütze",
+      "hop": "Links (östlich) vom Skorpionstachel liegt der berühmte «Teekessel» — das leuchtende Band der Milchstraße steigt wie Dampf aus seiner Tülle empor!",
+      "fact": "Der Blick über die Tülle des Schützen-Teekessels zielt direkt ins Zentrum unserer Milchstraße (~26 000 Lj.) und auf das Schwarze Loch Sagittarius A*.",
+      "accepted": [
+        "Schütze",
+        "Schutze",
+        "Teekessel"
+      ]
+    },
+    "con_cma": {
+      "name": "Großer Hund",
+      "hop": "Verlängere Orions Gürtel nach links unten — unübersehbar funkelt dort Sirius, der hellste Stern des gesamten Nachthimmels.",
+      "fact": "Heimat von Sirius (8,6 Lichtjahre), doppelt so hell wie Canopus. Sein morgendlicher Aufgang kündigte im alten Ägypten die Nilflut an und prägte den Begriff «Hundstage».",
+      "accepted": [
+        "Großer Hund",
+        "Grosser Hund"
+      ]
+    },
+    "con_cmi": {
+      "name": "Kleiner Hund",
+      "hop": "Ergänze links von Beteigeuze und über Sirius das fast gleichseitige Winterdreieck — in seiner Ostecke leuchtet Prokyon mit Begleiter Gomeisa.",
+      "fact": "Besteht aus einer schlichten Linie zweier Sterne; «Prokyon» bedeutet griechisch «vor dem Hund», weil er kurz vor Sirius aufgeht.",
+      "accepted": [
+        "Kleiner Hund"
+      ]
+    },
+    "con_boo": {
+      "name": "Bärenhüter",
+      "hop": "Folge dem Bogen der Großen-Wagen-Deichsel abwärts direkt in den goldorangen Arktur an der Spitze des großen Drachenvierecks.",
+      "fact": "Arktur ist der hellste Stern des gesamten Nordhimmels (37 Lichtjahre) und ein uralter Besucher aus dem galaktischen Halo.",
+      "accepted": [
+        "Bärenhüter",
+        "Barenhuter",
+        "Bootes"
+      ]
+    },
+    "con_aur": {
+      "name": "Fuhrmann",
+      "hop": "Direkt über Orion und Stier prangt im Winter ein klares Fünfeck, gekrönt von der hellen goldgelben Capella (6.-hellster Stern am Himmel).",
+      "fact": "Capella ist ein Vierfachsystem aus zwei gelben Riesen und zwei Roten Zwergen; der untere Stern (Elnath) bildet zugleich eine Hornspitze des Stiers.",
+      "accepted": [
+        "Fuhrmann",
+        "Der Fuhrmann"
+      ]
+    },
+    "con_per": {
+      "name": "Perseus",
+      "hop": "Folge der Milchstraße vom linken Rand der Kassiopeia-«W» hinab Richtung Plejaden — genau dazwischen liegen Mirfak und der blinkende Algol.",
+      "fact": "Heimat des «Teufelssterns» Algol, der alle 2,87 Tage durch einen Begleiter merklich abdunkelt — sowie Radiant der berühmten Perseiden im August.",
+      "accepted": [
+        "Perseus"
+      ]
+    },
+    "con_and": {
+      "name": "Andromeda",
+      "hop": "Starte an Alpheratz (Nordostecke des Pegasus-Quadrats), gehe zwei Sterne weiter zu Mirach und zwei schwache Sterne hinauf bis zum Nebelfleck der Andromedagalaxie.",
+      "fact": "Heimat von M31 (Andromedagalaxie, 2,54 Mio. Lj.) — das fernste Objekt, das man mit bloßem Auge (am besten indirekt sehend) leicht erkennt.",
+      "accepted": [
+        "Andromeda"
+      ]
+    },
+    "con_peg": {
+      "name": "Pegasus",
+      "hop": "Gehe im Herbst von der rechten Seite der Kassiopeia gerade nach Süden zum riesigen, innen fast sternleeren Herbstviereck (Pegasus-Quadrat).",
+      "fact": "Bei 51 Pegasi wurde 1995 der erste Exoplanet um einen sonnenähnlichen Stern entdeckt (Physik-Nobelpreis 2019).",
+      "accepted": [
+        "Pegasus",
+        "Herbstviereck"
+      ]
+    },
+    "con_dra": {
+      "name": "Drache",
+      "hop": "Der Schwanz des Drachen schlängelt sich direkt zwischen Großem und Kleinem Wagen hindurch und windet sich S-förmig bis zum Rauten-Kopf über Wega.",
+      "fact": "Der Drachenstern Thuban war vor ~4 700 Jahren der Polarstern — die Große Pyramide von Gizeh wurde nach ihm ausgerichtet.",
+      "accepted": [
+        "Drache",
+        "Der Drache"
+      ]
+    },
+    "con_cru": {
+      "name": "Kreuz des Südens",
+      "hop": "Die beiden hellen Zeigersterne (Alpha & Beta Centauri) weisen direkt darauf; verlängere die lange Achse 4,5× nach Süden zum Himmelssüdpol.",
+      "fact": "Das kleinste aller 88 Sternbilder, aber eines der hellsten — abgebildet auf den Flaggen von Australien, Neuseeland, Brasilien, Samoa und Papua-Neuguinea.",
+      "accepted": [
+        "Kreuz des Südens",
+        "Kreuz des Sudens"
+      ]
+    },
+    "con_cen": {
+      "name": "Zentaur",
+      "hop": "Das strahlende Paar Alpha & Beta Centauri steht direkt neben dem Kreuz des Südens — Alpha Centauri ist der dritthellste Stern und nächster Nachbar der Sonne.",
+      "fact": "Heimat von Proxima Centauri (4,24 Lichtjahre — nächster Stern zur Sonne) und Omega Centauri, einem Freisicht-Kugelsternhaufen aus 10 Millionen Sternen.",
+      "accepted": [
+        "Zentaur",
+        "Centaurus"
+      ]
+    },
+    "con_ari": {
+      "name": "Widder",
+      "hop": "Auf halbem Weg zwischen den Plejaden (Stier) und dem Pegasus-Quadrat liegt ein kompakter Bogen aus drei Sternen, angeführt vom orangen Hamal.",
+      "fact": "Vor 2 000 Jahren lag hier der Frühlingspunkt («Widderpunkt»); durch die Präzession der Erdachse ist er inzwischen in die Fische gewandert.",
+      "accepted": [
+        "Widder",
+        "Der Widder"
+      ]
+    },
+    "con_cnc": {
+      "name": "Krebs",
+      "hop": "Das lichtschwächste Tierkreissternbild: Schwenke ein Fernglas genau in die Mitte zwischen Pollux (Zwillinge) und Regulus (Löwe) für den Sternhaufen Krippe (M44).",
+      "fact": "Gab dem nördlichen Wendekreis (Wendekreis des Krebses, 23,4° N) seinen Namen, weil die Sonne dort in der Antike zur Sommersonnenwende stand.",
+      "accepted": [
+        "Krebs",
+        "Der Krebs"
+      ]
+    },
+    "con_vir": {
+      "name": "Jungfrau",
+      "hop": "Verlängere den Deichselbogen des Großen Wagens über Arktur weiter nach Süden bis zur blauweißen Spica im zweitgrößten Sternbild des Himmels.",
+      "fact": "Zweitgrößtes Sternbild; beherbergt den Virgo-Galaxienhaufen mit M87, deren supermassereiches Schwarzes Loch als erstes fotografiert wurde.",
+      "accepted": [
+        "Jungfrau",
+        "Die Jungfrau"
+      ]
+    },
+    "con_lib": {
+      "name": "Waage",
+      "hop": "Zwischen der blauen Spica und den Scheren des Skorpions liegt die klare Raute der Waage — in der Antike galten diese Sterne als Scheren des Skorpions.",
+      "fact": "Das EINZIGE Tierkreissternbild, das einen leblosen Gegenstand zeigt; sein hellster Stern Zubeneschamali wird oft als leicht grünlich wahrgenommen.",
+      "accepted": [
+        "Waage",
+        "Die Waage"
+      ]
+    },
+    "con_cap": {
+      "name": "Steinbock",
+      "hop": "Gehe von Atair (Sommerdreieck) nach Südosten, um ein breites, nach Süden weisendes Dreieck («lächelndes Boot») zu entdecken.",
+      "fact": "Namensgeber des südlichen Wendekreises (23,4° S) — und genau im Steinbock wurde 1846 der Planet Neptun entdeckt!",
+      "accepted": [
+        "Steinbock",
+        "Der Steinbock"
+      ]
+    },
+    "con_aqr": {
+      "name": "Wassermann",
+      "hop": "Gehe von Pegasus nach Süden Richtung einsamem Fomalhaut: Dazwischen sitzt das kompakte 4-Sterne-Y des «Wasserkrugs».",
+      "fact": "Heimat von TRAPPIST-1 (7 erdgroße Exoplaneten), des Helixnebels und der Mai-Eta-Aquariiden vom Halleyschen Kometen.",
+      "accepted": [
+        "Wassermann",
+        "Der Wassermann"
+      ]
+    },
+    "con_psc": {
+      "name": "Fische",
+      "hop": "Suche zuerst das Pegasus-Quadrat: Direkt unter seiner Unterkante schwebt der blasse «Reif» (Westlicher Fisch), verbunden über zwei Bänder am Knoten Alrescha.",
+      "fact": "Heute liegt der Frühlingspunkt in den Fischen — damit markieren sie den astronomischen Beginn des Tierkreisjahres.",
+      "accepted": [
+        "Fische",
+        "Die Fische"
+      ]
+    },
+    "con_oph": {
+      "name": "Schlangenträger",
+      "hop": "Blicke direkt über (nördlich von) dem roten Antares im Skorpion: Der Schlangenträger ragt wie ein großes Haus mit der hellen Spitze Rasalhague auf.",
+      "fact": "Das «13. Tierkreissternbild»: Die Sonne verbringt 18 Tage im Schlangenträger (30. Nov.–17. Dez.) — über 2,5-mal länger als im Skorpion (7 Tage)!",
+      "accepted": [
+        "Schlangenträger",
+        "Schlangentrager",
+        "Ophiuchus"
+      ]
+    },
+    "con_her": {
+      "name": "Herkules",
+      "hop": "Etwa ein Drittel des Weges von Wega zu Arktur bildet das schiefe 4-Sterne-Trapez («Keystone») den Rumpf des Herkules — am Westrand glimmt M13.",
+      "fact": "Unser gesamtes Sonnensystem rast mit ~20 km/s Richtung Herkules (Sonnenapex), und M13 vereint 300 000 uralte Sterne.",
+      "accepted": [
+        "Herkules"
+      ]
+    },
+    "con_crb": {
+      "name": "Nördliche Krone",
+      "hop": "Zwischen Bärenhüter und Herkules schmiegt sich dieser hübsche Halbkreis aus 7 Sternen mit dem Juwel Gemma (Alphecca) in der Mitte.",
+      "fact": "Heimat der wiederkehrenden Nova T Coronae Borealis, die etwa alle 80 Jahre explodiert und kurzzeitig so hell wie der Polarstern wird.",
+      "accepted": [
+        "Nördliche Krone",
+        "Nordliche Krone"
+      ]
+    },
+    "con_cep": {
+      "name": "Kepheus",
+      "hop": "Gleich neben Kassiopeia Richtung Polarstern liegt das «Haus vom Nikolaus» — seine Dachspitze (Errai) zeigt direkt auf Polaris.",
+      "fact": "Delta Cephei gab den Cepheiden ihren Namen — pulsierenden «Standardkerzen», mit denen Entfernungen zu anderen Galaxien gemessen wurden.",
+      "accepted": [
+        "Kepheus",
+        "Cepheus"
+      ]
+    },
+    "con_del": {
+      "name": "Delfin",
+      "hop": "Eine Faustbreit links oberhalb von Atair springt im Sommer ein winziger, unverwechselbarer Delfin aus kompakter Raute und Schwanzstern.",
+      "fact": "1814 verewigte ein schelmischer Astronom seinen latinisierten Namen (Nicolaus Venator) rückwärts als offizielle Sternnamen Sualocin und Rotanev!",
+      "accepted": [
+        "Delfin",
+        "Delphin"
+      ]
+    },
+    "con_psa": {
+      "name": "Südlicher Fisch",
+      "hop": "Folge der Westkante des Pegasus-Quadrats (Scheat → Markab) gerade hinab zum Südhorizont direkt auf den einsamen hellen Fomalhaut.",
+      "fact": "Fomalhaut heißt «einsamer Herbststern», weil er in einer weiten, sternarmen Region des südlichen Herbsthimmels nur 25 Lichtjahre entfernt strahlt.",
+      "accepted": [
+        "Südlicher Fisch",
+        "Sudlicher Fisch"
+      ]
+    },
+    "con_car": {
+      "name": "Kiel des Schiffs (Carina)",
+      "hop": "Südlich von ~35° N steht genau südlich von Sirius der blendende Canopus — der zweithellste Stern des gesamten Nachthimmels.",
+      "fact": "Teil des antiken Schiffs Argo: beherbergt Canopus (Navigationsstern für Raumsonden) und den gigantischen Carinanebel mit JWSTs «Kosmischen Klippen».",
+      "accepted": [
+        "Kiel des Schiffs",
+        "Schiffskiel",
+        "Carina"
+      ]
+    },
+    "con_eri": {
+      "name": "Eridanus",
+      "hop": "Beginnt bei Cursa gleich rechts oberhalb von Rigel (Orion) und windet sich als langer Himmelsfluss weit nach Süden bis zum blauen Achernar.",
+      "fact": "Achernar dreht sich so rasend schnell, dass sein Äquator 56 % breiter ist als die Polachse — der abgeplattetste helle Stern überhaupt!",
+      "accepted": [
+        "Eridanus"
+      ]
+    },
+    "con_hya": {
+      "name": "Wasserschlange (Hydra)",
+      "hop": "Südwestlich unter Regulus (Löwe) glimmt der einsame orange Alphard; der kleine Kopf liegt unter dem Krebs, der Schwanz zieht sich über 100° weit ostwärts.",
+      "fact": "Das GRÖSSTE aller 88 Sternbilder (1 303 Quadratgrad) — es überspannt mehr als ein Viertel des gesamten Himmels!",
+      "accepted": [
+        "Wasserschlange",
+        "Hydra"
+      ]
+    },
+    "st_sirius": {
+      "name": "Sirius",
+      "fact": "Hellster Stern am irdischen Nachthimmel (doppelt so hell wie Canopus) — ein blauweißer Doppelstern in nur 8,6 Lichtjahren Entfernung mit dem Weißen Zwerg Sirius B.",
+      "accepted": [
+        "Sirius"
+      ]
+    },
+    "st_canopus": {
+      "name": "Canopus",
+      "fact": "Zweithellster Stern des Himmels: ein 10 000× sonnenheller Überriese, der Raumsonden als wichtigster optischer Navigationsstern dient.",
+      "accepted": [
+        "Canopus",
+        "Kanopus"
+      ]
+    },
+    "st_alphacen": {
+      "name": "Alpha Centauri (Rigil Kentaurus)",
+      "fact": "Nächstes Sternsystem der Sonne (mit Proxima Centauri in 4,24 Lj.) — sein Hauptstern ist ein Sonnenzwilling und weist direkt zum Kreuz des Südens.",
+      "accepted": [
+        "Alpha Centauri",
+        "Toliman"
+      ]
+    },
+    "st_arcturus": {
+      "name": "Arktur",
+      "fact": "Hellster Stern des Nordhimmels — ein oranger Riese, mühelos zu finden entlang dem Bogen der Großen-Wagen-Deichsel.",
+      "accepted": [
+        "Arktur",
+        "Arkturus"
+      ]
+    },
+    "st_vega": {
+      "name": "Wega",
+      "fact": "Blauweißer Eckpunkt des Sommerdreiecks (25 Lj.); historischer Nullpunkt der Helligkeitsskala und unser künftiger Polarstern in ~12 000 Jahren.",
+      "accepted": [
+        "Wega",
+        "Vega"
+      ]
+    },
+    "st_capella": {
+      "name": "Capella",
+      "fact": "Sechsthellster Stern und nördlichster Stern erster Größe — in Wahrheit ein Vierfachsystem aus zwei gelben Riesen und zwei Roten Zwergen.",
+      "accepted": [
+        "Capella",
+        "Kapella"
+      ]
+    },
+    "st_rigel": {
+      "name": "Rigel",
+      "fact": "Strahlender blauer Überriese am Fuß des Orion — ~120 000-mal leuchtkräftiger als die Sonne trotz 860 Lichtjahren Entfernung.",
+      "accepted": [
+        "Rigel"
+      ]
+    },
+    "st_procyon": {
+      "name": "Prokyon",
+      "fact": "Einer unserer nächsten hellen Nachbarn (11,5 Lj.) — bildet zusammen mit Beteigeuze und Sirius das Winterdreieck.",
+      "accepted": [
+        "Prokyon",
+        "Procyon"
+      ]
+    },
+    "st_achernar": {
+      "name": "Achernar",
+      "fact": "Heißester und abgeplattetster heller Stern am Himmel — sein Äquator wölbt sich durch rasante Rotation 56 % weiter aus als die Pole.",
+      "accepted": [
+        "Achernar"
+      ]
+    },
+    "st_betelgeuse": {
+      "name": "Beteigeuze",
+      "fact": "Gigantischer Roter Überriese an Orions Schulter (~760× Sonnendurchmesser — würde die Marsbahn verschlingen), ein künftiger Supernova-Kandidat.",
+      "accepted": [
+        "Beteigeuze"
+      ]
+    },
+    "st_altair": {
+      "name": "Atair",
+      "fact": "Südspitze des Sommerdreiecks und einer der nächsten Sterne (16,7 Lj.) — rotiert alle 9 Stunden einmal um die eigene Achse.",
+      "accepted": [
+        "Atair",
+        "Altair"
+      ]
+    },
+    "st_aldebaran": {
+      "name": "Aldebaran",
+      "fact": "Arabisch für «Der Nachfolger» (folgt den Plejaden) — ein oranger Riese als Auge des Stiers, nur halb so weit entfernt wie die Hyaden hinter ihm.",
+      "accepted": [
+        "Aldebaran"
+      ]
+    },
+    "st_antares": {
+      "name": "Antares",
+      "fact": "Griechisch für «Gegen-Mars» — ein riesiger Roter Überriese im Herzen des Skorpions, dessen Farbe mit Mars wetteifert.",
+      "accepted": [
+        "Antares"
+      ]
+    },
+    "st_spica": {
+      "name": "Spica",
+      "fact": "Blauweißer enger Doppelstern in der Jungfrau — zwei massereiche Sterne umkreisen sich alle 4 Tage und verformen sich eiförmig.",
+      "accepted": [
+        "Spica",
+        "Spika"
+      ]
+    },
+    "st_deneb": {
+      "name": "Deneb",
+      "fact": "Schwanz des Schwans und fernster Stern 1. Größe (~2 600 Lj.) — ein extrem leuchtkräftiger blauer Überriese (~200 000× Sonne).",
+      "accepted": [
+        "Deneb"
+      ]
+    },
+    "st_polaris": {
+      "name": "Polarstern (Polaris)",
+      "fact": "Anker des Nordhimmels (innerhalb 0,7° des Nordpols) — ein gelber Cepheiden-Dreifachstern; nur Rang 46 nach Helligkeit, aber weltberühmt.",
+      "accepted": [
+        "Polarstern",
+        "Polaris",
+        "Nordstern"
+      ]
+    },
+    "ds_m45": {
+      "name": "Plejaden (Siebengestirn)",
+      "fact": "Oft für einen Mini-Wagen gehalten: junger blauer Sternhaufen in einer leuchtenden Staubwolke. In Japan als «Subaru» bekannt.",
+      "accepted": [
+        "Plejaden",
+        "Siebengestirn",
+        "M45"
+      ]
+    },
+    "ds_m42": {
+      "name": "Orionnebel",
+      "fact": "Nächste große Sternentstehungsregion zur Erde — Wasserstoffwolken, beleuchtet vom jungen Trapez-Quartett, schon im kleinen Fernglas ein leuchtender Fächer.",
+      "accepted": [
+        "Orionnebel",
+        "M42"
+      ]
+    },
+    "ds_m31": {
+      "name": "Andromedagalaxie",
+      "fact": "Unsere riesige Nachbarspirale überspannt 6 Vollmondbreiten am Himmel und rast mit ~110 km/s auf die Milchstraße zu (Verschmelzung in ~4,5 Mrd. Jahren).",
+      "accepted": [
+        "Andromedagalaxie",
+        "Andromedanebel",
+        "M31"
+      ]
+    },
+    "ds_lmc": {
+      "name": "Große Magellansche Wolke",
+      "fact": "Hellste Begleitgalaxie unserer Milchstraße — Schauplatz der Supernova 1987A, der nächsten beobachteten Supernova seit Erfindung des Teleskops.",
+      "accepted": [
+        "Große Magellansche Wolke",
+        "Grosse Magellansche Wolke",
+        "GMW"
+      ]
+    },
+    "ds_hyades": {
+      "name": "Hyaden",
+      "fact": "Nächstgelegener offener Sternhaufen zur Erde (153 Lj.) — bildet den markanten V-förmigen Kopf des Stiers (Aldebaran liegt zufällig davor).",
+      "accepted": [
+        "Hyaden"
+      ]
+    },
+    "ds_m44": {
+      "name": "Krippe (Praesepe)",
+      "fact": "Antikes griechisches Wetterorakel («verschwindet die Krippe, naht ein Sturm») — jedes Fernglas löst sie in Dutzende funkelnde Sterne auf.",
+      "accepted": [
+        "Krippe",
+        "Praesepe",
+        "Bienenkorbhaufen",
+        "M44"
+      ]
+    },
+    "ds_dbl": {
+      "name": "Doppelsternhaufen im Perseus",
+      "fact": "Zwei junge Überriesen-Sternhaufen Seite an Seite zwischen Kassiopeia und Perseus — eines der schönsten Fernglasziele des Nordhimmels.",
+      "accepted": [
+        "Doppelsternhaufen im Perseus",
+        "Doppelsternhaufen",
+        "h und chi Persei"
+      ]
+    },
+    "ds_m13": {
+      "name": "Herkuleshaufen (M13)",
+      "fact": "300 000 uralte Sterne in einer Kugel von 145 Lichtjahren — Ziel der berühmten Arecibo-Radiobotschaft von 1974 an Außerirdische.",
+      "accepted": [
+        "Herkuleshaufen",
+        "M13"
+      ]
+    },
+    "pr_planet_vs_star": {
+      "question": "Wie unterscheidet man einen Planeten mit bloßem Auge von einem Stern?",
+      "answer": "Planeten leuchten ruhig; Sterne funkeln (szintillieren)",
+      "explain": "Sterne sind so weit weg, dass sie als winzige Lichtpunkte durch Luftturbulenzen flackern. Helle Planeten zeigen eine kleine Scheibe, deren Licht sich mittelt — und sie stehen stets nahe der Ekliptik.",
+      "accepted": [
+        "Planeten funkeln nicht",
+        "ruhiges Licht",
+        "Sterne funkeln"
+      ]
+    },
+    "pr_moon_waxing": {
+      "question": "Wie erkennt man auf der Nordhalbkugel sofort, ob der Mond zunimmt oder abnimmt?",
+      "answer": "Rechts beleuchtet (Klammer zu «)») = Zunehmend · Links beleuchtet (Klammer auf «(») = Abnehmend",
+      "explain": "Klassische Merkregel: «Klammer auf ( = abnehmend, Klammer zu ) = zunehmend» — oder die Schreibschrift-Regel (links gekrümmt wie kleines a = abnehmend, rechts wie z = zunehmend). Auf der Südhalbkugel umgekehrt!",
+      "accepted": [
+        "Klammer auf abnehmend Klammer zu zunehmend",
+        "rechts zunehmend links abnehmend"
+      ]
+    },
+    "pr_solar_eclipse": {
+      "question": "Wie stehen die Himmelskörper und welche Mondphase herrscht bei einer Sonnenfinsternis?",
+      "answer": "Sonne → Mond → Erde (Neumond)",
+      "explain": "Ein kosmischer Zufall: Die Sonne ist ~400× größer als der Mond UND ~400× weiter entfernt — daher wirken beide am Himmel exakt gleich groß (0,5°).",
+      "accepted": [
+        "Neumond",
+        "Sonne Mond Erde"
+      ]
+    },
+    "pr_lunar_eclipse": {
+      "question": "Wie stehen die Körper bei einer Mondfinsternis — und warum wird der Mond «blutrot»?",
+      "answer": "Sonne → Erde → Mond (Vollmond); die Erdatmosphäre bricht rotes Sonnenuntergangslicht auf den Mond",
+      "explain": "Die Erdatmosphäre streut blaues Licht weg und lenkt rotes Licht in den Kernschatten — alle Sonnenauf- und -untergänge der Erde leuchten gleichzeitig auf dem Mond.",
+      "accepted": [
+        "Vollmond",
+        "Blutmond"
+      ]
+    },
+    "pr_why_not_monthly": {
+      "question": "Warum gibt es nicht jeden Monat eine Sonnen- und Mondfinsternis?",
+      "answer": "Die Mondbahn ist um ~5° gegen die Erdbahn (Ekliptik) geneigt",
+      "explain": "Meist zieht der Neu- oder Vollmond leicht ober- oder unterhalb des Schattens vorbei. Finsternisse geschehen nur in zwei «Finsternis-Saisons» pro Jahr nahe den Bahnknoten.",
+      "accepted": [
+        "5 Grad Neigung",
+        "geneigte Mondbahn",
+        "5 Grad"
+      ]
+    },
+    "pr_perseids": {
+      "question": "Wann erreichen die Perseiden ihr Maximum — und warum sind sie der beste Einsteiger-Meteorstrom?",
+      "answer": "11.–13. August (bis zu ~100 Meteore/Stunde in warmen Sommernächten)",
+      "explain": "Staub des Kometen Swift-Tuttle verglüht mit 59 km/s in der Atmosphäre. Am besten nach Mitternacht abseits von Stadtlichtern beobachten — ohne Teleskop, nach 20 Min. Dunkeladaption.",
+      "accepted": [
+        "12. August",
+        "11.-13. August",
+        "August"
+      ]
+    },
+    "pr_geminids": {
+      "question": "Welcher Dezember-Meteorstrom ist tatsächlich der stärkste und zuverlässigste des ganzen Jahres?",
+      "answer": "Die Geminiden (Maximum 13.–14. Dezember, bis ~120 helle, langsame Meteore/h)",
+      "explain": "Anders als Kometenströme stammen die Geminiden vom felsigen Asteroiden 3200 Phaethon — ihre dichteren Teilchen erzeugen helle, bunte Sternschnuppen schon vor Mitternacht.",
+      "accepted": [
+        "Geminiden"
+      ]
+    },
+    "pr_quadrantids": {
+      "question": "Welcher intensive Winter-Meteorstrom startet jeden Januar mit einem messerscharfen 6-Stunden-Maximum?",
+      "answer": "Die Quadrantiden (Maximum 3.–4. Januar, bis ~100–120/h)",
+      "explain": "Benannt nach dem historischen Sternbild Mauerquadrant (Quadrans Muralis, heute Teil des Bärenhüters nahe der Großen-Wagen-Deichsel).",
+      "accepted": [
+        "Quadrantiden"
+      ]
+    },
+    "pr_find_north": {
+      "question": "Wie findet man nachts ohne Kompass oder Handy exakt Norden UND die eigene Breite?",
+      "answer": "Großer-Wagen-Kasten (Merak → Dubhe ×5) → Polarstern; seine Höhe über dem Horizont = geografische Breite",
+      "explain": "Die geballte Faust am ausgestreckten Arm deckt ~10° Himmel ab: Zähle Fäuste vom Horizont bis Polaris (4,5 Fäuste ≈ 45° N).",
+      "accepted": [
+        "Polarstern",
+        "Polaris"
+      ]
+    },
+    "pr_find_south": {
+      "question": "Es gibt KEINEN hellen Südpolarstern — wie findet man auf der Südhalbkugel exakt Süden?",
+      "answer": "Lange Achse des Kreuzes des Südens 4,5× nach Süden verlängern, dann senkrecht zum Horizont loten",
+      "explain": "Zur Kontrolle fällt man das Mittellot zwischen Alpha und Beta Centauri: Der Schnittpunkt mit der Kreuzachse markiert exakt den Himmelssüdpol.",
+      "accepted": [
+        "Kreuz des Südens",
+        "Kreuz des Sudens"
+      ]
+    },
+    "pr_ecliptic": {
+      "question": "Was ist die Ekliptik — und warum stehen Sonne, Mond und alle 8 Planeten immer in ihrer Nähe?",
+      "answer": "Die scheinbare jährliche Sonnenbahn am Himmel — die projizierte Ebene der Erdbahn",
+      "explain": "Um 23,4° gegen den Himmelsäquator geneigt. Da alle Planeten aus einer flachen Urscheibe entstanden, bewegen sie sich stets im schmalen Tierkreisband (±8°).",
+      "accepted": [
+        "Ekliptik",
+        "Erdbahnebene"
+      ]
+    },
+    "pr_13_zodiac": {
+      "question": "Warum wandert die Sonne astronomisch durch 13 Sternbilder statt 12?",
+      "answer": "Der Schlangenträger (30. Nov.–17. Dez.) ist das 13. Ekliptiksternbild; die Babylonier teilten das Jahr in 12 glatte 30°-Zeichen",
+      "explain": "Die Sonne bleibt 18 Tage im Schlangenträger — mehr als 2,5× länger als im Skorpion (7 Tage). Zudem hat die Präzession die echten Sternbilder fast einen Monat von den Horoskopen verschoben.",
+      "accepted": [
+        "Schlangenträger",
+        "Schlangentrager",
+        "Ophiuchus"
+      ]
+    },
+    "pr_seasons": {
+      "question": "Warum gibt es Sommer und Winter auf der Erde? (Größter Astronomie-Mythos!)",
+      "answer": "Wegen der 23,4°-Neigung der Erdachse (NICHT wegen der Entfernung zur Sonne!)",
+      "explain": "Bester Beweis: Die Erde ist der Sonne Anfang Januar AM NÄCHSTEN (Perihel) — mitten im Nordwinter! Die Achsneigung bestimmt Einfallswinkel und Tageslänge.",
+      "accepted": [
+        "Neigung der Erdachse",
+        "Erdachsenneigung",
+        "Achsneigung",
+        "23,4"
+      ]
+    },
+    "pr_solstice_equinox": {
+      "question": "Was passiert zu Tagundnachtgleichen (20. März, 22. Sept.) vs. Sonnenwenden (21. Juni, 21. Dez.)?",
+      "answer": "Äquinoktium = ~12 h Tag/Nacht weltweit (Sonne über Äquator) · Sonnenwende = längster/kürzester Tag (Sonne über Wendekreisen ±23,4°)",
+      "explain": "Zur Tagundnachtgleiche geht die Sonne fast überall auf der Erde exakt im Osten auf und exakt im Westen unter.",
+      "accepted": [
+        "Tagundnachtgleiche Sonnenwende",
+        "Äquinoktium Solstitium"
+      ]
+    },
+    "pr_star_colors": {
+      "question": "Welche Sterne sind heißer: blauweiße Sterne (wie Rigel) oder rote Sterne (wie Beteigeuze)?",
+      "answer": "Blauweiße Sterne sind am heißesten (10 000–40 000 °C); rote Sterne sind am kühlsten (~3 000 °C)",
+      "explain": "Genau umgekehrt zum Wasserhahn — wie bei einer Gasflamme, deren blauer Kern heißer brennt als gelb-orange. Spektralklassen O–B–A–F–G–K–M («Oh Be A Fine Girl/Guy, Kiss Me»); unsere Sonne ist G2 (~5 500 °C).",
+      "accepted": [
+        "blauweiße sind heißer",
+        "blaue",
+        "blau"
+      ]
+    },
+    "pr_magnitude": {
+      "question": "Welcher Stern ist in Sternkatalogen heller: Magnitude −1,5 (Sirius) oder Magnitude +6,0?",
+      "answer": "Kleinere (und negative!) Zahlen sind HELLER: mag −1,5 (Sirius) ist ~1 000× heller als mag +6,0",
+      "explain": "Erbe von Hipparchs «1. Klasse»: 1 Magnitude entspricht Faktor 2,512, 5 Magnituden genau Faktor 100. Bei dunklem Himmel sieht das Auge Sterne bis ~+6,0.",
+      "accepted": [
+        "kleiner ist heller",
+        "negativ ist heller",
+        "Sirius"
+      ]
+    },
+    "b_haumea": {
+      "name": "Haumea",
+      "hook": "Kuipergürtel · Eiförmiger, blitzschnell rotierender Zwergplanet (3,9-h-Tag!) mit Ring und rotem Fleck",
+      "fact": "Durch die rasante 3,9-Stunden-Rotation zu einem Ellipsoid (2 100 × 1 680 × 1 074 km) gestreckt. 2017 wurde ein dünner Eisring entdeckt — der erste bekannte bei einem Kuipergürtel-Objekt.",
+      "accepted": [
+        "Haumea"
+      ]
+    },
+    "st_hadar": {
+      "name": "Hadar (Beta Centauri)",
+      "fact": "Dreifachsystem blauweißer Riesen, das zusammen mit Alpha Centauri die berühmten «Southern Pointers» zum Kreuz des Südens bildet.",
+      "accepted": [
+        "Hadar",
+        "Beta Centauri",
+        "Agena"
+      ]
+    },
+    "st_acrux": {
+      "name": "Acrux",
+      "fact": "Südlichster Stern erster Größe am Fuß des Kreuzes des Südens — verewigt auf den Flaggen Australiens, Neuseelands und Brasiliens.",
+      "accepted": [
+        "Acrux",
+        "Alpha Crucis"
+      ]
+    },
+    "st_pollux": {
+      "name": "Pollux",
+      "fact": "Nächstgelegener Riesenstern zur Sonne (33,8 Lj.) — ein oranger Riese, heller als sein Zwilling Kastor, umkreist von einem Gasriesen-Exoplaneten.",
+      "accepted": [
+        "Pollux"
+      ]
+    },
+    "st_fomalhaut": {
+      "name": "Fomalhaut",
+      "fact": "Als «Einsamer Herbststern» bekannt — umgeben von einem eindrucksvollen eisigen Trümmerring, direkt vom Hubble-Teleskop aufgenommen.",
+      "accepted": [
+        "Fomalhaut"
+      ]
+    },
+    "st_mimosa": {
+      "name": "Mimosa (Becrux)",
+      "fact": "Glühend heißer (27 000 K) blauweißer Riese am Ostarm des Kreuzes des Südens — einer der heißesten Sterne erster Größe.",
+      "accepted": [
+        "Mimosa",
+        "Becrux",
+        "Beta Crucis"
+      ]
+    },
+    "st_regulus": {
+      "name": "Regulus",
+      "fact": "«Herz des Löwen» («Kleiner König») fast exakt auf der Ekliptik — rotiert so schnell (15,9 Stunden), dass er stark abgeplattet ist.",
+      "accepted": [
+        "Regulus"
+      ]
+    },
+    "st_adhara": {
+      "name": "Adhara",
+      "fact": "Hellste Extrem-UV-Quelle am irdischen Himmel — vor 4,7 Mio. Jahren zog Adhara in nur 34 Lj. vorbei und überstrahlte Sirius mit mag −4!",
+      "accepted": [
+        "Adhara"
+      ]
+    },
+    "st_castor": {
+      "name": "Kastor",
+      "fact": "Sieht fürs bloße Auge wie ein einzelner weißer Stern aus, ist aber ein faszinierendes Sechsfachsystem aus drei Doppelsternpaaren!",
+      "accepted": [
+        "Kastor",
+        "Castor"
+      ]
+    },
+    "st_shaula": {
+      "name": "Shaula",
+      "fact": "Arabisch für «Der erhobene Schwanz» — bildet zusammen mit Lesath die berühmten «Katzenaugen» genau am Stachel des Skorpions.",
+      "accepted": [
+        "Shaula"
+      ]
+    },
+    "st_bellatrix": {
+      "name": "Bellatrix",
+      "fact": "Lateinisch für «Kriegerin» — die klare blauweiße Westschulter des Orion im starken Farbkontrast zu Beteigeuze gegenüber.",
+      "accepted": [
+        "Bellatrix"
+      ]
+    },
+    "ds_smc": {
+      "name": "Kleine Magellansche Wolke",
+      "fact": "Irreguläre Zwerggalaxie mit ~3 Mrd. Sternen, die die Milchstraße neben der Großen Wolke umkreist und über eine Gasbrücke mit ihr verbunden ist.",
+      "accepted": [
+        "Kleine Magellansche Wolke",
+        "KMW"
+      ]
+    },
+    "ds_omega": {
+      "name": "Omega Centauri",
+      "fact": "Größter und hellster Kugelsternhaufen unserer Galaxie (~10 Millionen Sterne!) — vermutlich der nackte Kern einer verschluckten Zwerggalaxie.",
+      "accepted": [
+        "Omega Centauri"
+      ]
+    }
+  }
+}

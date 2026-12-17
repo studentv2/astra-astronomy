@@ -1,0 +1,44 @@
+name: Validate & Build Astra Decks
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate JSON data, GUIDs, locales & JS engine
+        run: python scripts/validate_data.py
+
+      - name: Build all deck variants (.apkg)
+        run: python scripts/build_deck.py --all
+
+      - name: Upload built decks as workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: astra-apkg-builds
+          path: dist/*.apkg
+
+      - name: Publish GitHub Release on version tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.apkg
+            CREDITS_AND_LICENSES.txt
+          generate_release_notes: true

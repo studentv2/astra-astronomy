@@ -1,0 +1,8 @@
+# Built decks & caches
+dist/
+*.apkg
+astra_hd_cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

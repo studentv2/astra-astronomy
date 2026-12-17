@@ -1,0 +1,1207 @@
+{
+  "_meta": {
+    "code": "fr",
+    "bcp47": "fr-FR",
+    "name": "French",
+    "native_name": "Français",
+    "search_placeholder": "Rechercher...",
+    "auto_detect_regex": "^fr",
+    "direction": "ltr",
+    "translators": [
+      "studentv2"
+    ]
+  },
+  "ui": {
+    "whole_solar_system": "Tout le système",
+    "ranks": [
+      "Observateur",
+      "Éclaireur céleste",
+      "Navigateur stellaire",
+      "Pilote orbital",
+      "Astrophysicien",
+      "Maître cosmique"
+    ],
+    "achievements": {
+      "first_light": [
+        "Première lumière",
+        "Terminez votre première carte d'astronomie"
+      ],
+      "streak_5": [
+        "Éruption solaire",
+        "Atteignez une série de 5 bonnes réponses"
+      ],
+      "streak_15": [
+        "Supernova",
+        "Atteignez une série de 15 bonnes réponses"
+      ],
+      "bullseye": [
+        "Précision laser",
+        "Obtenez 950+ points en 3D Pinpoint"
+      ],
+      "sniper_5": [
+        "Cartographe orbital",
+        "Obtenez 850+ points sur 5 défis Pinpoint"
+      ],
+      "star_weaver": [
+        "Tisseur d'étoiles",
+        "Terminez un tracé de constellation"
+      ],
+      "architect": [
+        "Architecte céleste",
+        "Terminez 10 tracés de constellations"
+      ],
+      "orrery_5": [
+        "Pilote de l'orrery",
+        "Repérez 5 astres dans le Système solaire 3D"
+      ],
+      "inner_4": [
+        "Mondes rocheux",
+        "Découvrez Mercure, Vénus, Terre et Mars"
+      ],
+      "giants_4": [
+        "Seigneurs des géantes",
+        "Découvrez Jupiter, Saturne, Uranus et Neptune"
+      ],
+      "solar_9": [
+        "Explorateur du système",
+        "Découvrez le Soleil et les 8 planètes"
+      ],
+      "dwarfs_5": [
+        "Chasseur de Kuiper",
+        "Découvrez les 5 planètes naines dont Hauméa"
+      ],
+      "moons_10": [
+        "Voyageur lunaire",
+        "Découvrez les 10 lunes du Système solaire"
+      ],
+      "surface_10": [
+        "Géologue planétaire",
+        "Découvrez 10+ repères sur la Lune et Mars"
+      ],
+      "zodiac_12": [
+        "Gardien du Zodiaque",
+        "Découvrez les 12 constellations du Zodiaque"
+      ],
+      "stars_15": [
+        "Ciel de diamants",
+        "Découvrez 15+ étoiles les plus brillantes"
+      ],
+      "deepsky_10": [
+        "Voyageur du ciel profond",
+        "Découvrez les 10 objets du ciel profond"
+      ],
+      "master_80": [
+        "Maître du cosmos",
+        "Découvrez 80+ objets dans Astra Studio"
+      ]
+    }
+  },
+  "notes": {
+    "b_sun": {
+      "name": "Soleil",
+      "hook": "Sphère ardente de plasma doré à granulation brillante et couronne lumineuse",
+      "fact": "Concentre 99,86 % de la masse du Système solaire et fusionne ~600 millions de tonnes d'hydrogène par seconde. Les photons mettent ~100 000 ans à quitter le cœur, mais seulement 8 min 20 s pour atteindre la Terre.",
+      "accepted": [
+        "Soleil",
+        "Le Soleil"
+      ]
+    },
+    "b_mercury": {
+      "name": "Mercure",
+      "hook": "1re planète · Monde gris sans atmosphère, criblé de cratères et de falaises tectoniques",
+      "fact": "Orbite la plus rapide (88 jours), mais PAS la plus chaude : sans atmosphère, la température oscille de 610 °C (+430 °C le jour à −180 °C la nuit). Son noyau de fer occupe ~85 % de son rayon.",
+      "accepted": [
+        "Mercure"
+      ]
+    },
+    "b_venus": {
+      "name": "Vénus",
+      "hook": "2e planète · Voile uniforme de nuages crème-dorés — l'« étoile » la plus brillante du ciel",
+      "fact": "Un effet de serre emballé au CO₂ crée 92 bars de pression (comme à 900 m sous l'eau) et +465 °C, de quoi faire fondre le plomb. Sa rotation rétrograde est si lente qu'un jour solaire dure 117 jours terrestres.",
+      "accepted": [
+        "Vénus",
+        "Venus"
+      ]
+    },
+    "b_earth": {
+      "name": "Terre",
+      "hook": "3e planète · Océans bleus, continents, calottes polaires blanches et spirales nuageuses",
+      "fact": "Planète la plus dense du Système solaire (5,51 g/cm³). Son champ magnétique protège l'atmosphère du vent solaire, tandis que la tectonique des plaques et l'eau liquide stabilisent le climat.",
+      "accepted": [
+        "Terre",
+        "La Terre"
+      ]
+    },
+    "b_mars": {
+      "name": "Mars",
+      "hook": "4e planète · Désert rouge rouille aux plaines basaltiques sombres et calottes polaires blanches",
+      "fact": "La poussière d'oxyde de fer teinte le ciel d'ocre et nourrit des tempêtes globales. Malgré un diamètre moitié moindre, sa surface sèche égale tous les continents terrestres — abritant Olympus Mons (21,9 km) et Valles Marineris.",
+      "accepted": [
+        "Mars"
+      ]
+    },
+    "b_jupiter": {
+      "name": "Jupiter",
+      "hook": "5e planète · Géante gazeuse à bandes crème et rouille marquée par la Grande Tache rouge",
+      "fact": "Plus de deux fois plus massive que toutes les autres planètes réunies, mais tourne en moins de 10 heures. Sa Grande Tache rouge est un anticyclone plus large que la Terre ; des jumelles révèlent ses 4 lunes galiléennes.",
+      "accepted": [
+        "Jupiter"
+      ]
+    },
+    "b_saturn": {
+      "name": "Saturne",
+      "hook": "6e planète · Bandes dorées ceintes de brillants anneaux de glace et de la division de Cassini",
+      "fact": "Densité la plus faible de toutes les planètes (0,69 g/cm³ — plus légère que l'eau !). Ses anneaux s'étendent sur 280 000 km pour 10–30 m d'épaisseur, et un hexagone de 30 000 km couronne son pôle Nord.",
+      "accepted": [
+        "Saturne"
+      ]
+    },
+    "b_uranus": {
+      "name": "Uranus",
+      "hook": "7e planète · Géante de glaces bleu-turquoise basculée à 98° sur le côté aux anneaux verticaux",
+      "fact": "Probablement renversée par une collision géante : chaque pôle subit 42 ans de soleil continu suivis de 42 ans de nuit. Atmosphère planétaire la plus froide (−224 °C) ; ses lunes portent des noms de Shakespeare.",
+      "accepted": [
+        "Uranus"
+      ]
+    },
+    "b_neptune": {
+      "name": "Neptune",
+      "hook": "8e planète · Géante de glaces bleu cobalt striée de brillants nuages de méthane en altitude",
+      "fact": "Première planète découverte par le calcul (1846) d'après les perturbations d'Uranus. Rayonne 2,6 fois plus de chaleur interne qu'elle n'en reçoit du Soleil, alimentant des vents supersoniques de 2 100 km/h.",
+      "accepted": [
+        "Neptune"
+      ]
+    },
+    "b_pluto": {
+      "name": "Pluton",
+      "hook": "Ceinture de Kuiper · Planète naine ocre marquée d'un brillant « cœur » (Tombaugh Regio)",
+      "fact": "Plus petite que notre Lune, mais géologiquement vivante : New Horizons (2015) a révélé des glaciers d'azote solide dans Sputnik Planitia, des montagnes de glace d'eau et une brume bleutée.",
+      "accepted": [
+        "Pluton"
+      ]
+    },
+    "b_ceres": {
+      "name": "Cérès",
+      "hook": "Ceinture d'astéroïdes · Planète naine grise cratérisée ponctuée de taches de sel blanches",
+      "fact": "Rassemble environ un tiers de la masse de la ceinture d'astéroïdes et est la seule planète naine du Système solaire interne. La sonde Dawn a montré que les taches du cratère Occator sont des dépôts de saumure.",
+      "accepted": [
+        "Cérès",
+        "Ceres"
+      ]
+    },
+    "b_eris": {
+      "name": "Éris",
+      "hook": "Disque épars · Monde nain blanc glacé (vue d'artiste — jamais visité par une sonde)",
+      "fact": "27 % plus massive que Pluton ; sa découverte en 2005 a poussé l'UAI à définir le statut de planète naine. Son albédo neigeux (~96 %) vient de son atmosphère de méthane gelée en givre frais.",
+      "accepted": [
+        "Éris",
+        "Eris"
+      ]
+    },
+    "b_makemake": {
+      "name": "Makémaké",
+      "hook": "Ceinture de Kuiper · Monde nain rougeâtre givré de méthane (vue d'artiste)",
+      "fact": "Deuxième objet le plus brillant de la ceinture de Kuiper après Pluton, teinté de rouge-brun par des tholines organiques. Découvert près de Pâques 2005 et nommé d'après le dieu créateur de Rapa Nui.",
+      "accepted": [
+        "Makémaké",
+        "Makemake"
+      ]
+    },
+    "b_moon": {
+      "name": "Lune",
+      "hook": "Satellite de la Terre · Hauts plateaux clairs cratérisés et « mers » basaltiques sombres",
+      "fact": "Présente toujours la même face à la Terre et s'éloigne de 3,8 cm/an. Elle génère les marées, stabilise l'inclinaison de 23,4° de l'axe terrestre et reste le seul astre foulé par l'être humain.",
+      "accepted": [
+        "Lune",
+        "La Lune"
+      ]
+    },
+    "b_io": {
+      "name": "Io",
+      "hook": "1re lune galiléenne · « Pizza » jaune-orange de soufre ponctuée de caldeiras sombres",
+      "fact": "Corps le plus volcanique du Système solaire (>400 volcans actifs), malaxé par les forces de marée de Jupiter. Ses panaches de soufre jaillissent jusqu'à 500 km d'altitude.",
+      "accepted": [
+        "Io"
+      ]
+    },
+    "b_europa": {
+      "name": "Europe",
+      "hook": "2e lune galiléenne · Coquille lisse de glace blanche sillonnée de fractures rougeâtres",
+      "fact": "Surface solide la plus lisse du Système solaire. Sous sa croûte de glace de 15–25 km se cache un océan salé global contenant deux fois plus d'eau liquide que tous les océans terrestres.",
+      "accepted": [
+        "Europe"
+      ]
+    },
+    "b_ganymede": {
+      "name": "Ganymède",
+      "hook": "3e lune galiléenne · Patchwork de croûte ancienne sombre et de bandes glacées claires sillonnées",
+      "fact": "Plus grande lune de tout le Système solaire — 8 % plus large que Mercure ! C'est aussi la SEULE lune connue possédant son propre champ magnétique et de petites aurores polaires.",
+      "accepted": [
+        "Ganymède",
+        "Ganymede"
+      ]
+    },
+    "b_callisto": {
+      "name": "Callisto",
+      "hook": "4e lune galiléenne · Sphère brun-gris sombre mouchetée de brillants impacts glacés",
+      "fact": "Surface la plus ancienne et la plus cratérisée du Système solaire (~4 milliards d'années sans changement). Située hors des ceintures de radiations de Jupiter, c'est le site le plus sûr pour une future base.",
+      "accepted": [
+        "Callisto"
+      ]
+    },
+    "b_titan": {
+      "name": "Titan",
+      "hook": "Plus grande lune de Saturne · Brume opaque orange-ambre d'azote masquant la surface",
+      "fact": "Seule lune dotée d'une atmosphère dense (1,5 bar) et SEUL autre monde avec pluies, rivières et mers en surface — de méthane et d'éthane liquides à −179 °C. Cible du drone Dragonfly de la NASA.",
+      "accepted": [
+        "Titan"
+      ]
+    },
+    "b_enceladus": {
+      "name": "Encelade",
+      "hook": "Lune glacée de Saturne · Globe blanc neige zébré de « rayures de tigre » bleues au pôle Sud",
+      "fact": "Corps le plus réfléchissant du Système solaire (~99 % d'albédo), recouvert de neige fraîche issue de geysers salés au pôle Sud qui alimentent l'anneau E et contiennent des molécules organiques.",
+      "accepted": [
+        "Encelade"
+      ]
+    },
+    "b_triton": {
+      "name": "Triton",
+      "hook": "Plus grande lune de Neptune · Givre rosé d'azote, terrain « peau de melon » et traces de geysers",
+      "fact": "Seule grande lune à orbite rétrograde — preuve qu'elle est une jumelle de Pluton capturée dans la ceinture de Kuiper. À −235 °C, des geysers d'azote y jaillissent encore.",
+      "accepted": [
+        "Triton"
+      ]
+    },
+    "b_phobos": {
+      "name": "Phobos",
+      "hook": "Lune intérieure de Mars · Bloc sombre irrégulier dominé par le gigantesque cratère Stickney",
+      "fact": "Frôle Mars à 6 000 km seulement — orbitant plus vite que Mars ne tourne, il se lève à l'OUEST et se couche à l'EST deux fois par jour ! Il se disloquera en anneau dans ~50 millions d'années.",
+      "accepted": [
+        "Phobos"
+      ]
+    },
+    "b_charon": {
+      "name": "Charon",
+      "hook": "Partenaire géant de Pluton · Sphère glacée gris clair coiffée d'un pôle Nord rougeâtre (Mordor)",
+      "fact": "Moitié de la taille de Pluton : les deux astres tournent autour d'un centre commun dans le vide et se montrent toujours la même face. Sa calotte rouge est du méthane échappé de Pluton.",
+      "accepted": [
+        "Charon"
+      ]
+    },
+    "sf_tranquility": {
+      "name": "Mer de la Tranquillité (Apollo 11)",
+      "fact": "Plaine sombre de lave basaltique où Neil Armstrong et Buzz Aldrin ont marché pour la première fois sur la Lune le 20 juillet 1969.",
+      "accepted": [
+        "Mer de la Tranquillité",
+        "Mer de la Tranquillite",
+        "Apollo 11"
+      ]
+    },
+    "sf_tycho": {
+      "name": "Cratère Tycho",
+      "fact": "Jeune cratère brillant de 85 km dans le sud lunaire dont les rayons d'éjectas s'étirent sur plus de 1 500 km — facile à repérer aux jumelles.",
+      "accepted": [
+        "Cratère Tycho",
+        "Tycho"
+      ]
+    },
+    "sf_copernicus": {
+      "name": "Cratère Copernic",
+      "fact": "Surnommé le « Monarque de la Lune » : spectaculaire cratère de 93 km aux remparts en terrasses, pics centraux et rayons brillants.",
+      "accepted": [
+        "Cratère Copernic",
+        "Copernic"
+      ]
+    },
+    "sf_imbrium": {
+      "name": "Mer des Pluies (Mare Imbrium)",
+      "fact": "L'un des plus grands bassins d'impact du Système solaire (1 145 km de large), exploré par Lunokhod 1 et Apollo 15.",
+      "accepted": [
+        "Mer des Pluies",
+        "Mare Imbrium"
+      ]
+    },
+    "sf_procellarum": {
+      "name": "Océan des Tempêtes",
+      "fact": "Le SEUL « océan » lunaire : une immense étendue de lave de 2 500 km sur le bord ouest de la face visible (Apollo 12 et Luna 9).",
+      "accepted": [
+        "Océan des Tempêtes",
+        "Ocean des Tempetes",
+        "Oceanus Procellarum"
+      ]
+    },
+    "sf_crisium": {
+      "name": "Mer des Crises (Mare Crisium)",
+      "fact": "Mer ovale sombre isolée près du limbe nord-est lunaire — l'un des repères les plus faciles à voir à l'œil nu.",
+      "accepted": [
+        "Mer des Crises",
+        "Mare Crisium"
+      ]
+    },
+    "sf_clavius": {
+      "name": "Cratère Clavius",
+      "fact": "Énorme cratère ancien de 231 km près du pôle Sud contenant un célèbre arc de petits cratères ; la NASA y a confirmé des molécules d'eau en 2020.",
+      "accepted": [
+        "Cratère Clavius",
+        "Clavius"
+      ]
+    },
+    "sf_spa": {
+      "name": "Bassin Pôle Sud-Aitken (Face cachée)",
+      "fact": "Colossal bassin d'impact de 2 500 km de large et 8 km de profondeur sur la face cachée — cible des missions Chang'e 4 et Chang'e 6.",
+      "accepted": [
+        "Bassin Pôle Sud-Aitken",
+        "Pole Sud Aitken",
+        "Aitken"
+      ]
+    },
+    "sf_olympus": {
+      "name": "Olympus Mons (Mont Olympe)",
+      "fact": "Plus haut volcan et montagne planétaire du Système solaire : culmine à 21,9 km (2,5× l'Everest !) sur une base de 600 km grande comme la France.",
+      "accepted": [
+        "Olympus Mons",
+        "Mont Olympe",
+        "Olympe"
+      ]
+    },
+    "sf_marineris": {
+      "name": "Valles Marineris",
+      "fact": "Le plus grandiose canyon du Système solaire : 4 000 km de long et jusqu'à 7 km de profondeur (de Lisbonne à l'Oural !).",
+      "accepted": [
+        "Valles Marineris"
+      ]
+    },
+    "sf_hellas": {
+      "name": "Hellas Planitia (Bassin d'Hellas)",
+      "fact": "Immense bassin d'impact de 2 300 km dans l'hémisphère sud martien, profond de 7,2 km — où la pression atmosphérique est la plus élevée de Mars.",
+      "accepted": [
+        "Hellas Planitia",
+        "Bassin d'Hellas",
+        "Hellas"
+      ]
+    },
+    "sf_jezero": {
+      "name": "Cratère Jezero (Perseverance)",
+      "fact": "Ancien lac de 45 km avec un delta préservé où le rover Perseverance et l'hélicoptère Ingenuity ont cherché des traces de vie ancienne.",
+      "accepted": [
+        "Cratère Jezero",
+        "Jezero"
+      ]
+    },
+    "sf_gale": {
+      "name": "Cratère Gale et Mont Sharp (Curiosity)",
+      "fact": "Cratère de 154 km dominé par le Mont Sharp (5,5 km), exploré depuis 2012 par le rover nucléaire Curiosity de la NASA.",
+      "accepted": [
+        "Cratère Gale",
+        "Gale",
+        "Mont Sharp"
+      ]
+    },
+    "sf_polar_n": {
+      "name": "Planum Boreum (Calotte polaire nord)",
+      "fact": "Calotte en spirale de glace d'eau (~1 000 km de large, 2 km d'épaisseur) saupoudrée chaque hiver martien de glace carbonique (CO₂).",
+      "accepted": [
+        "Calotte polaire nord",
+        "Planum Boreum"
+      ]
+    },
+    "con_uma": {
+      "name": "Grande Ourse",
+      "hop": "Commencez ici ! Prolongez le bord avant de la Casserole (Merak → Dubhe) 5× vers l'étoile Polaire, ou suivez l'arc du manche vers Arcturus.",
+      "fact": "Troisième plus grande constellation du ciel ; la Grande Casserole n'est que son cœur brillant. Au coude du manche, Mizar et Alcor forment un test visuel classique.",
+      "accepted": [
+        "Grande Ourse",
+        "La Grande Ourse",
+        "Grande Casserole"
+      ]
+    },
+    "con_umi": {
+      "name": "Petite Ourse",
+      "hop": "Prolongez 5 fois le bord avant de la Grande Casserole (Merak → Dubhe) pour tomber directement sur Polaris au bout du manche de la Petite Ourse.",
+      "fact": "Polaris n'est que la 46e étoile la plus brillante, mais se trouve à 0,7° de l'axe terrestre. Sa hauteur en degrés sur l'horizon nord donne exactement votre latitude.",
+      "accepted": [
+        "Petite Ourse",
+        "La Petite Ourse",
+        "Petite Casserole"
+      ]
+    },
+    "con_ori": {
+      "name": "Orion",
+      "hop": "Immanquable en hiver : 3 étoiles alignées (Baudrier) entre la rouge Bételgeuse en haut et le bleu Rigel en bas. Le Baudrier pointe vers Sirius et Aldébaran/Pléiades.",
+      "fact": "L'équateur céleste traverse le Baudrier d'Orion, le rendant visible de presque toute la Terre. L'« étoile » centrale de son Épée est en fait la Nébuleuse d'Orion (M42).",
+      "accepted": [
+        "Orion",
+        "Le Chasseur"
+      ]
+    },
+    "con_cas": {
+      "name": "Cassiopée",
+      "hop": "Regardez à l'opposé de la Grande Ourse par rapport à Polaris : un « W » (ou « M ») net baigne dans la Voie lactée. Le V le plus profond pointe vers Andromède (M31).",
+      "fact": "Un « W » bien net opposé à la Grande Ourse — idéal pour trouver le Nord quand la Casserole est basse. Son V droit vise directement la galaxie d'Andromède.",
+      "accepted": [
+        "Cassiopée",
+        "Cassiopeia",
+        "Cassiope"
+      ]
+    },
+    "con_cyg": {
+      "name": "Cygne",
+      "hop": "Repérez le Triangle d'été au zénith : Deneb forme son coin nord-est et la queue de la Croix du Nord planant le long de la Voie lactée.",
+      "fact": "Deneb brille ~200 000 fois plus que le Soleil. Au bec du Cygne resplendit Albiréo, la plus belle étoile double colorée pour petits télescopes (or et bleu saphir).",
+      "accepted": [
+        "Cygne",
+        "Le Cygne",
+        "Croix du Nord"
+      ]
+    },
+    "con_lyr": {
+      "name": "Lyre",
+      "hop": "Levez les yeux au zénith l'été vers l'éblouissante Véga bleu-blanc (5e étoile la plus brillante) accompagnée d'un petit parallélogramme de 4 étoiles.",
+      "fact": "Dominée par Véga (à 25 années-lumière, référence historique de magnitude 0). Par précession, Véga deviendra notre brillante étoile Polaire vers l'an 13 727.",
+      "accepted": [
+        "Lyre",
+        "La Lyre"
+      ]
+    },
+    "con_aql": {
+      "name": "Aigle",
+      "hop": "Altaïr forme la pointe sud du Triangle d'été, aisément reconnaissable à ses deux voisines symétriques (Tarazed et Alshain) pointant droit vers Véga.",
+      "fact": "Altaïr n'est qu'à 16,7 années-lumière et tourne si vite (~9 heures) que son équateur est 20 % plus large que ses pôles.",
+      "accepted": [
+        "Aigle",
+        "L'Aigle"
+      ]
+    },
+    "con_tau": {
+      "name": "Taureau",
+      "hop": "Prolongez le Baudrier d'Orion vers le haut à droite jusqu'à l'orange Aldébaran (dans le V des Hyades), puis un peu plus loin jusqu'aux Pléiades !",
+      "fact": "Renferme les Pléiades, les Hyades et la nébuleuse du Crabe (M1, supernova de 1054 visible en plein jour 23 jours). Aldébaran n'appartient pas aux Hyades : elle est deux fois plus proche.",
+      "accepted": [
+        "Taureau",
+        "Le Taureau"
+      ]
+    },
+    "con_gem": {
+      "name": "Gémeaux",
+      "hop": "Tracez une diagonale dans Orion de Rigel par Bételgeuse vers le haut à gauche pour tomber sur les têtes jumelles Castor et Pollux.",
+      "fact": "Castor est en réalité un spectaculaire système sextuple (6 étoiles !), et les Gémeaux donnent en décembre les Géminides, plus forte pluie d'étoiles filantes de l'année.",
+      "accepted": [
+        "Gémeaux",
+        "Gemeaux",
+        "Les Gémeaux"
+      ]
+    },
+    "con_leo": {
+      "name": "Lion",
+      "hop": "Prolongez le bol de la Grande Ourse vers le BAS (« faites couler l'eau sur le dos du Lion ») pour trouver la Faucille (point d'interrogation inversé) et Régulus.",
+      "fact": "Une des rares constellations évoquant vraiment son nom : un lion couché dont la « Faucille » dessine la tête et la crinière.",
+      "accepted": [
+        "Lion",
+        "Le Lion"
+      ]
+    },
+    "con_sco": {
+      "name": "Scorpion",
+      "hop": "Cherchez bas au sud les nuits d'été un grand hameçon en « J » ancré par la supergéante rouge Antarès (« Rivale de Mars ») et ses 3 griffes à droite.",
+      "fact": "Forme saisissante autour de la rouge Antarès (~700× le diamètre solaire). Comme Scorpion et Orion occupent des côtés opposés du ciel, ils ne se croisent jamais.",
+      "accepted": [
+        "Scorpion",
+        "Le Scorpion"
+      ]
+    },
+    "con_sgr": {
+      "name": "Sagittaire",
+      "hop": "Juste à gauche (est) du dard du Scorpion se dessine la « Théière » : la bande lumineuse de la Voie lactée s'élève comme de la vapeur hors de son bec !",
+      "fact": "Regarder par le bec de la « Théière » revient à viser droit le centre de la Voie lactée (~26 000 al) et son trou noir Sagittarius A*.",
+      "accepted": [
+        "Sagittaire",
+        "La Théière"
+      ]
+    },
+    "con_cma": {
+      "name": "Grand Chien",
+      "hop": "Suivez les 3 étoiles du Baudrier d'Orion vers le bas à gauche — impossible de manquer Sirius, l'étoile la plus brillante du ciel nocturne.",
+      "fact": "Abrite Sirius (8,6 al), deux fois plus brillante que Canopus. Son lever héliaque annonçait la crue du Nil en Égypte antique et a donné le mot « canicule ».",
+      "accepted": [
+        "Grand Chien",
+        "Le Grand Chien"
+      ]
+    },
+    "con_cmi": {
+      "name": "Petit Chien",
+      "hop": "Complétez le Triangle d'hiver presque équilatéral à gauche de Bételgeuse et au-dessus de Sirius : Procyon brille au sommet est avec Gomeisa.",
+      "fact": "Se résume à une simple ligne de deux étoiles ; « Procyon » signifie « avant le chien » en grec car elle se lève juste avant Sirius.",
+      "accepted": [
+        "Petit Chien",
+        "Le Petit Chien"
+      ]
+    },
+    "con_boo": {
+      "name": "Bouvier",
+      "hop": "Prolongez la courbe naturelle du manche de la Grande Ourse vers le bas jusqu'à l'étoile dorée-orange Arcturus, à la base du cerf-volant du Bouvier.",
+      "fact": "Arcturus est l'étoile la plus brillante de l'hémisphère céleste nord (37 al) et une ancienne visiteuse traversant le disque galactique.",
+      "accepted": [
+        "Bouvier",
+        "Le Bouvier"
+      ]
+    },
+    "con_aur": {
+      "name": "Cocher",
+      "hop": "Regardez droit au-dessus d'Orion et du Taureau en hiver : un grand pentagone est couronné par la brillante Capella dorée (6e étoile du ciel).",
+      "fact": "Capella est un système quadruple (deux géantes dorées et deux naines rouges) ; l'étoile du bas (Elnath) est partagée avec la corne du Taureau.",
+      "accepted": [
+        "Cocher",
+        "Le Cocher"
+      ]
+    },
+    "con_per": {
+      "name": "Persée",
+      "hop": "Suivez la Voie lactée depuis l'extrémité gauche du « W » de Cassiopée vers les Pléiades : Mirfak et la clignotante Algol brillent au milieu.",
+      "fact": "Abrite Algol (« l'Étoile du Démon »), dont l'éclat faiblit sensiblement tous les 2,87 jours lors d'éclipses — ainsi que le radiant des Perséides d'août.",
+      "accepted": [
+        "Persée",
+        "Persee"
+      ]
+    },
+    "con_and": {
+      "name": "Andromède",
+      "hop": "Partez d'Alpheratz (angle nord-est du Carré de Pégase), avancez de deux étoiles vers Mirach puis montez de deux faibles étoiles vers la lueur de la galaxie d'Andromède.",
+      "fact": "Abrite M31 (galaxie d'Andromède, 2,54 millions d'al), l'objet le plus lointain aisément visible à l'œil nu en vision décalée par nuit sans Lune.",
+      "accepted": [
+        "Andromède",
+        "Andromede"
+      ]
+    },
+    "con_peg": {
+      "name": "Pégase",
+      "hop": "Descendez droit au sud depuis le côté droit du « W » de Cassiopée en automne pour repérer l'immense Grand Carré de Pégase.",
+      "fact": "Abrite 51 Pegasi — la toute première étoile de type solaire autour de laquelle une exoplanète a été découverte (1995, prix Nobel 2019).",
+      "accepted": [
+        "Pégase",
+        "Pegase",
+        "Carré de Pégase"
+      ]
+    },
+    "con_dra": {
+      "name": "Dragon",
+      "hop": "La queue du Dragon serpente juste entre la Grande et la Petite Ourse, puis dessine un S jusqu'au losange de sa tête juste au-dessus de Véga.",
+      "fact": "Son étoile Thuban fut l'étoile Polaire il y a ~4 700 ans, lorsque la Grande Pyramide de Gizeh fut alignée sur elle.",
+      "accepted": [
+        "Dragon",
+        "Le Dragon"
+      ]
+    },
+    "con_cru": {
+      "name": "Croix du Sud",
+      "hop": "Les deux brillantes « Pointeurs » (Alpha et Beta Centauri) visent droit la Croix du Sud ; prolongez son grand axe 4,5× vers le sud pour trouver le pôle Sud céleste.",
+      "fact": "La plus petite des 88 constellations mais l'une des plus brillantes — présente sur les drapeaux d'Australie, Nouvelle-Zélande, Brésil, Samoa et Papouasie-Nouvelle-Guinée.",
+      "accepted": [
+        "Croix du Sud",
+        "La Croix du Sud"
+      ]
+    },
+    "con_cen": {
+      "name": "Centaure",
+      "hop": "Repérez la paire éblouissante Alpha et Beta Centauri juste à côté de la Croix du Sud : Alpha Centauri est la 3e étoile la plus brillante et notre plus proche voisine.",
+      "fact": "Abrite Proxima Centauri (4,24 al — l'étoile la plus proche du Soleil) et Oméga du Centaure, un amas visible à l'œil nu de 10 millions d'étoiles.",
+      "accepted": [
+        "Centaure",
+        "Le Centaure"
+      ]
+    },
+    "con_ari": {
+      "name": "Bélier",
+      "hop": "À mi-chemin entre les Pléiades (Taureau) et le Carré de Pégase se niche un petit arc serré de 3 étoiles mené par l'orange Hamal.",
+      "fact": "Il y a 2 000 ans, l'équinoxe de printemps (« point vernal ») s'y trouvait ; la précession l'a depuis déplacé dans les Poissons.",
+      "accepted": [
+        "Bélier",
+        "Belier",
+        "Le Bélier"
+      ]
+    },
+    "con_cnc": {
+      "name": "Cancer",
+      "hop": "Constellation la plus discrète du Zodiaque : balayez aux jumelles à mi-chemin entre Pollux (Gémeaux) et Régulus (Lion) pour admirer l'amas de la Crèche (M44) !",
+      "fact": "Donne son nom au tropique du Cancer (23,4° N), où le Soleil passait au zénith au solstice de juin dans l'Antiquité.",
+      "accepted": [
+        "Cancer",
+        "Le Cancer"
+      ]
+    },
+    "con_vir": {
+      "name": "Vierge",
+      "hop": "Prolongez l'arc du manche de la Grande Ourse via Arcturus encore plus au sud jusqu'à l'Épi (Spica), joyau bleu-blanc de la 2e plus grande constellation.",
+      "fact": "Deuxième plus vaste constellation ; héberge l'amas de galaxies de la Vierge dont M87, premier trou noir supermassif jamais photographié.",
+      "accepted": [
+        "Vierge",
+        "La Vierge"
+      ]
+    },
+    "con_lib": {
+      "name": "Balance",
+      "hop": "Entre la bleue Spica et le rouge Scorpion se trouve le losange net de la Balance — autrefois vu par les Grecs comme les Pinces du Scorpion !",
+      "fact": "SEULE constellation du Zodiaque représentant un objet inanimé ; son étoile Zubeneschamali est souvent décrite avec une subtile teinte verdâtre.",
+      "accepted": [
+        "Balance",
+        "La Balance"
+      ]
+    },
+    "con_cap": {
+      "name": "Capricorne",
+      "hop": "Descendez au sud-est d'Altaïr (Triangle d'été) pour repérer un large triangle en forme de « bateau souriant » pointant vers le sud.",
+      "fact": "Donne son nom au tropique du Capricorne (23,4° S) — et c'est justement dans le Capricorne que Neptune fut découverte en 1846 !",
+      "accepted": [
+        "Capricorne",
+        "Le Capricorne"
+      ]
+    },
+    "con_aqr": {
+      "name": "Verseau",
+      "hop": "Descendez droit au sud de Pégase vers le solitaire Fomalhaut : entre les deux se trouve le petit astérisme en « Y » de la Jarre d'eau du Verseau.",
+      "fact": "Abrite le système TRAPPIST-1 (7 exoplanètes de taille terrestre), la nébuleuse de l'Hélice et les Êta aquarides de mai issues de la comète de Halley.",
+      "accepted": [
+        "Verseau",
+        "Le Verseau"
+      ]
+    },
+    "con_psc": {
+      "name": "Poissons",
+      "hop": "Repérez d'abord le Carré de Pégase : le discret « Cercle » du Poisson occidental flotte juste dessous, relié par deux longs rubans au nœud Alrescha.",
+      "fact": "De nos jours, le Soleil franchit l'équinoxe de printemps dans les Poissons — véritable point de départ astronomique de l'année zodiacale.",
+      "accepted": [
+        "Poissons",
+        "Les Poissons"
+      ]
+    },
+    "con_oph": {
+      "name": "Ophiuchus (Serpentaire)",
+      "hop": "Regardez droit au nord (au-dessus) d'Antarès dans le Scorpion : Ophiuchus s'élève comme une grande maison coiffée de la brillante Rasalhague.",
+      "fact": "La « 13e constellation du Zodiaque » : le Soleil passe 18 jours dans Ophiuchus (30 nov.–17 déc.) — plus de 2,5× plus longtemps que dans le Scorpion (7 jours) !",
+      "accepted": [
+        "Ophiuchus",
+        "Serpentaire",
+        "Le Serpentaire"
+      ]
+    },
+    "con_her": {
+      "name": "Hercule",
+      "hop": "À un tiers du chemin entre Véga et Arcturus, cherchez le trapèze (« Clé de voûte ») d'Hercule — M13 brille au tiers supérieur de son bord ouest !",
+      "fact": "Tout notre Système solaire fonce à ~20 km/s vers un point d'Hercule (l'apex solaire), et M13 rassemble 300 000 étoiles anciennes.",
+      "accepted": [
+        "Hercule"
+      ]
+    },
+    "con_crb": {
+      "name": "Couronne boréale",
+      "hop": "Blottie entre le Bouvier et Hercule, cette fine tiare semi-circulaire de 7 étoiles ornée d'Alphecca (« La Perle ») est un repère charmant.",
+      "fact": "Abrite la nova récurrente T Coronae Borealis, qui explose environ tous les 80 ans en atteignant brièvement l'éclat de l'étoile Polaire.",
+      "accepted": [
+        "Couronne boréale",
+        "Couronne boreale"
+      ]
+    },
+    "con_cep": {
+      "name": "Céphée",
+      "hop": "À côté de Cassiopée vers Polaris, repérez un dessin d'enfant de maison (carré + toit pointu) dont le sommet (Errai) désigne l'étoile Polaire.",
+      "fact": "Delta Cephei a donné son nom aux céphéides — les « chandelles standard » cosmiques qui ont permis de mesurer la distance des autres galaxies.",
+      "accepted": [
+        "Céphée",
+        "Cephee"
+      ]
+    },
+    "con_del": {
+      "name": "Dauphin",
+      "hop": "À un poing en haut à gauche d'Altaïr les nuits d'été saute un minuscule dauphin inimitable (losange compact + queue).",
+      "fact": "En 1814, l'astronome Niccolò Cacciatore a glissé son nom latinisé (Nicolaus Venator) à l'envers dans les noms officiels Sualocin et Rotanev !",
+      "accepted": [
+        "Dauphin",
+        "Le Dauphin"
+      ]
+    },
+    "con_psa": {
+      "name": "Poisson austral",
+      "hop": "Prolongez le bord ouest du Carré de Pégase (Scheat → Markab) tout droit vers l'horizon sud pour tomber sur le solitaire et brillant Fomalhaut.",
+      "fact": "Fomalhaut est surnommée « l'Étoile solitaire de l'automne » car elle brille isolée dans une vaste zone calme du ciel austral, à 25 années-lumière.",
+      "accepted": [
+        "Poisson austral"
+      ]
+    },
+    "con_car": {
+      "name": "Carène",
+      "hop": "Au sud de ~35° N, regardez droit au sud de Sirius pour voir l'éblouissante Canopus — 2e étoile la plus brillante du ciel nocturne.",
+      "fact": "Issue de l'ancien navire Argo, la Carène abrite Canopus (balise de navigation des sondes spatiales) et la colossale nébuleuse de la Carène photographiée par le JWST.",
+      "accepted": [
+        "Carène",
+        "Carene",
+        "La Carène"
+      ]
+    },
+    "con_eri": {
+      "name": "Éridan",
+      "hop": "Partez de Cursa juste au-dessus à droite de Rigel (Orion) et suivez ce long fleuve céleste loin au sud jusqu'à la brillante bleue Achernar (« Fin du Fleuve »).",
+      "fact": "Achernar tourne si follement vite que son diamètre équatorial dépasse de 56 % son diamètre polaire — l'étoile brillante la plus aplatie connue !",
+      "accepted": [
+        "Éridan",
+        "Eridan"
+      ]
+    },
+    "con_hya": {
+      "name": "Hydre",
+      "hop": "Descendez au sud-ouest de Régulus (Lion) vers l'orange solitaire Alphard ; la petite tête repose sous le Cancer et la queue s'étire sur plus de 100° vers l'est.",
+      "fact": "La PLUS GRANDE des 88 constellations (1 303 degrés carrés), s'étendant sur plus d'un quart de toute la voûte céleste !",
+      "accepted": [
+        "Hydre",
+        "L'Hydre",
+        "Hydre femelle"
+      ]
+    },
+    "st_sirius": {
+      "name": "Sirius",
+      "fact": "Étoile la plus brillante du ciel nocturne (deux fois plus que Canopus) — binaire bleu-blanc à 8,6 al avec la naine blanche Sirius B.",
+      "accepted": [
+        "Sirius"
+      ]
+    },
+    "st_canopus": {
+      "name": "Canopus",
+      "fact": "Deuxième étoile la plus brillante du ciel : supergéante 10 000× plus lumineuse que le Soleil, utilisée comme balise optique par les sondes spatiales.",
+      "accepted": [
+        "Canopus"
+      ]
+    },
+    "st_alphacen": {
+      "name": "Alpha du Centaure (Rigil Kentaurus)",
+      "fact": "Système stellaire le plus proche du Soleil (avec Proxima à 4,24 al) — son étoile principale est une jumelle du Soleil pointant vers la Croix du Sud.",
+      "accepted": [
+        "Alpha du Centaure",
+        "Alpha Centauri",
+        "Toliman"
+      ]
+    },
+    "st_arcturus": {
+      "name": "Arcturus",
+      "fact": "Étoile la plus brillante de l'hémisphère céleste nord — géante orange trouvée sans effort en suivant l'arc du manche de la Grande Ourse.",
+      "accepted": [
+        "Arcturus"
+      ]
+    },
+    "st_vega": {
+      "name": "Véga",
+      "fact": "Sommet bleu-blanc du Triangle d'été (25 al) ; zéro historique des magnitudes et future étoile Polaire dans ~12 000 ans.",
+      "accepted": [
+        "Véga",
+        "Vega"
+      ]
+    },
+    "st_capella": {
+      "name": "Capella",
+      "fact": "Sixième étoile la plus brillante et la plus boréale de 1re magnitude — en fait un système quadruple de deux géantes dorées et deux naines rouges.",
+      "accepted": [
+        "Capella"
+      ]
+    },
+    "st_rigel": {
+      "name": "Rigel",
+      "fact": "Éblouissante supergéante bleue au pied d'Orion — ~120 000 fois plus lumineuse que le Soleil malgré ses 860 années-lumière.",
+      "accepted": [
+        "Rigel"
+      ]
+    },
+    "st_procyon": {
+      "name": "Procyon",
+      "fact": "Une de nos plus proches voisines brillantes (11,5 al) — forme le Triangle d'hiver avec Bételgeuse et Sirius.",
+      "accepted": [
+        "Procyon"
+      ]
+    },
+    "st_achernar": {
+      "name": "Achernar",
+      "fact": "Étoile brillante la plus chaude et la plus aplatie du ciel — sa rotation effrénée élargit son équateur de 56 % par rapport aux pôles.",
+      "accepted": [
+        "Achernar"
+      ]
+    },
+    "st_betelgeuse": {
+      "name": "Bételgeuse",
+      "fact": "Colossale supergéante rouge sur l'épaule d'Orion (~760× le diamètre solaire — engloberait l'orbite de Mars), vouée à exploser en supernova.",
+      "accepted": [
+        "Bételgeuse",
+        "Betelgeuse"
+      ]
+    },
+    "st_altair": {
+      "name": "Altaïr",
+      "fact": "Pointe sud du Triangle d'été et étoile très proche (16,7 al) — accomplit un tour sur elle-même en 9 heures seulement.",
+      "accepted": [
+        "Altaïr",
+        "Altair"
+      ]
+    },
+    "st_aldebaran": {
+      "name": "Aldébaran",
+      "fact": "De l'arabe « Le Suiveur » (elle suit les Pléiades) — géante orange formant l'œil du Taureau, deux fois plus proche que les Hyades derrière elle.",
+      "accepted": [
+        "Aldébaran",
+        "Aldebaran"
+      ]
+    },
+    "st_antares": {
+      "name": "Antarès",
+      "fact": "En grec « Rivale d'Arès (Mars) » — monstrueuse supergéante rouge au cœur du Scorpion dont l'éclat rouge rivalise avec Mars.",
+      "accepted": [
+        "Antarès",
+        "Antares"
+      ]
+    },
+    "st_spica": {
+      "name": "Épi (Spica)",
+      "fact": "Brillante binaire serrée bleu-blanc dans la Vierge : deux étoiles massives s'orbitant tous les 4 jours au point de se déformer en œuf.",
+      "accepted": [
+        "Épi",
+        "Epi",
+        "Spica"
+      ]
+    },
+    "st_deneb": {
+      "name": "Deneb",
+      "fact": "Queue du Cygne et étoile de 1re magnitude la plus lointaine (~2 600 al) — une supergéante bleu-blanc ~200 000× plus brillante que le Soleil.",
+      "accepted": [
+        "Deneb"
+      ]
+    },
+    "st_polaris": {
+      "name": "Étoile Polaire (Polaris)",
+      "fact": "Ancre du ciel nord (à 0,7° du vrai Nord) — triple système céphéide ; seulement 46e en éclat, mais reine de la navigation.",
+      "accepted": [
+        "Étoile Polaire",
+        "Etoile Polaire",
+        "Polaris",
+        "Polaire"
+      ]
+    },
+    "ds_m45": {
+      "name": "Pléiades (Les Sept Sœurs)",
+      "fact": "Souvent prises pour une mini Petite Ourse, ces jeunes étoiles bleues traversent un nuage de poussière qui les drape de voiles bleus. Appelées Subaru au Japon.",
+      "accepted": [
+        "Pléiades",
+        "Pleiades",
+        "Sept Sœurs",
+        "M45"
+      ]
+    },
+    "ds_m42": {
+      "name": "Nébuleuse d'Orion",
+      "fact": "Pouponnière d'étoiles massive la plus proche de la Terre : nuages d'hydrogène illuminés par le jeune Trapèze, splendide dès les petites jumelles.",
+      "accepted": [
+        "Nébuleuse d'Orion",
+        "Nebuleuse d'Orion",
+        "M42"
+      ]
+    },
+    "ds_m31": {
+      "name": "Galaxie d'Andromède",
+      "fact": "Notre immense voisine spirale couvre 6× le diamètre de la Pleine Lune dans le ciel et fonce vers la Voie lactée à ~110 km/s (fusion dans ~4,5 milliards d'années).",
+      "accepted": [
+        "Galaxie d'Andromède",
+        "Andromède",
+        "M31"
+      ]
+    },
+    "ds_lmc": {
+      "name": "Grand Nuage de Magellan",
+      "fact": "Galaxie satellite la plus brillante de la Voie lactée — théâtre de la supernova 1987A, la plus proche observée depuis l'invention du télescope.",
+      "accepted": [
+        "Grand Nuage de Magellan",
+        "GNM"
+      ]
+    },
+    "ds_hyades": {
+      "name": "Amas des Hyades",
+      "fact": "Amas ouvert le plus proche de la Terre (153 al) — dessine le grand « V » de la tête du Taureau (Aldébaran ne se trouve devant que par hasard).",
+      "accepted": [
+        "Hyades",
+        "Amas des Hyades"
+      ]
+    },
+    "ds_m44": {
+      "name": "Amas de la Crèche (Praesepe)",
+      "fact": "Ancien présage météo grec (« si la Crèche s'efface, la tempête arrive ») — se résout en dizaines d'étoiles scintillantes aux jumelles.",
+      "accepted": [
+        "Crèche",
+        "Creche",
+        "Amas de la Crèche",
+        "Praesepe",
+        "M44"
+      ]
+    },
+    "ds_dbl": {
+      "name": "Double Amas de Persée",
+      "fact": "Deux jeunes amas de supergéantes côte à côte entre Cassiopée et Persée — l'un des plus beaux spectacles du ciel boréal aux jumelles.",
+      "accepted": [
+        "Double Amas de Persée",
+        "Double Amas"
+      ]
+    },
+    "ds_m13": {
+      "name": "Grand Amas d'Hercule (M13)",
+      "fact": "300 000 étoiles anciennes serrées dans une sphère de 145 al — cible du célèbre message radio d'Arecibo envoyé en 1974.",
+      "accepted": [
+        "Amas d'Hercule",
+        "Grand Amas d'Hercule",
+        "M13"
+      ]
+    },
+    "pr_planet_vs_star": {
+      "question": "Comment distinguer une planète d'une étoile à l'œil nu ?",
+      "answer": "Les planètes brillent d'une lumière fixe ; les étoiles scintillent",
+      "explain": "Les étoiles sont si lointaines qu'elles se comportent comme des points minuscules déviés par la turbulence de l'air. Les planètes forment un petit disque qui lisse cet effet — et elles suivent toujours l'écliptique.",
+      "accepted": [
+        "les planètes ne scintillent pas",
+        "lumière fixe",
+        "étoiles scintillent"
+      ]
+    },
+    "pr_moon_waxing": {
+      "question": "Comment savoir aussitôt si la Lune est croissante ou décroissante dans l'hémisphère nord ?",
+      "answer": "Côté droit éclairé (p = Premier quartier) = Croissante · Côté gauche éclairé (d = Dernier) = Décroissante",
+      "explain": "Astuce française classique : « la Lune est menteuse » ! Si le croissant forme un « C », elle Décroît ; si en ajoutant une barre verticale il forme un « p » (Premier quartier), elle Croît, et un « d » (Dernier quartier), elle Décroît.",
+      "accepted": [
+        "Lune menteuse",
+        "p croissante d décroissante",
+        "droite croissante"
+      ]
+    },
+    "pr_solar_eclipse": {
+      "question": "Quel est l'alignement exact et la phase lunaire lors d'une éclipse solaire ?",
+      "answer": "Soleil → Lune → Terre (Nouvelle Lune)",
+      "explain": "Par une coïncidence cosmique, le Soleil est ~400× plus grand que la Lune ET ~400× plus loin : leurs disques apparents font exactement 0,5°, permettant des éclipses totales.",
+      "accepted": [
+        "Nouvelle Lune",
+        "Soleil Lune Terre"
+      ]
+    },
+    "pr_lunar_eclipse": {
+      "question": "Quel est l'alignement d'une éclipse lunaire — et pourquoi la Lune devient-elle « rouge sang » ?",
+      "answer": "Soleil → Terre → Lune (Pleine Lune) ; l'atmosphère terrestre dévie la lumière rouge des couchers de Soleil sur la Lune",
+      "explain": "Pendant la totalité, notre atmosphère diffuse le bleu et réfracte le rouge dans l'ombre terrestre — projetant simultanément tous les levers et couchers de Soleil de la Terre sur la Lune.",
+      "accepted": [
+        "Pleine Lune",
+        "Lune de sang"
+      ]
+    },
+    "pr_why_not_monthly": {
+      "question": "Pourquoi n'y a-t-il pas une éclipse solaire et lunaire chaque mois ?",
+      "answer": "L'orbite de la Lune est inclinée d'environ 5° par rapport à l'orbite terrestre (écliptique)",
+      "explain": "La plupart des mois, la Lune passe légèrement au-dessus ou en dessous de l'ombre terrestre. Les éclipses n'arrivent que lors de deux saisons par an, près des nœuds orbitaux.",
+      "accepted": [
+        "inclinaison de 5 degrés",
+        "orbite inclinée",
+        "5 degrés"
+      ]
+    },
+    "pr_perseids": {
+      "question": "Quand culmine l'essaim des Perséides — et pourquoi est-ce le meilleur pour débuter ?",
+      "answer": "11–13 août (jusqu'à ~100 météores/heure par douces nuits d'été)",
+      "explain": "Poussières de la comète Swift-Tuttle entrant à 59 km/s ! Mieux visibles après minuit loin des villes, sans télescope, après 20 min d'adaptation à l'obscurité.",
+      "accepted": [
+        "12 août",
+        "11-13 août",
+        "août"
+      ]
+    },
+    "pr_geminids": {
+      "question": "Quel essaim de décembre est en fait le plus intense et le plus fiable de toute l'année ?",
+      "answer": "Les Géminides (pic les 13–14 décembre, jusqu'à ~120 météores lents et brillants/h)",
+      "explain": "Contrairement aux essaims cométaires, les Géminides viennent de l'astéroïde rocheux 3200 Phaéton — donnant des météores denses et colorés visibles dès le soir.",
+      "accepted": [
+        "Géminides",
+        "Geminides"
+      ]
+    },
+    "pr_quadrantids": {
+      "question": "Quel essaim hivernal intense ouvre chaque janvier avec un pic très bref d'environ 6 heures ?",
+      "answer": "Les Quadrantides (pic les 3–4 janvier, jusqu'à ~100–120/h)",
+      "explain": "Nommées d'après l'ancienne constellation du Quadrant mural (aujourd'hui dans le Bouvier, près du manche de la Grande Ourse).",
+      "accepted": [
+        "Quadrantides"
+      ]
+    },
+    "pr_find_north": {
+      "question": "Comment trouver le vrai Nord ET sa latitude la nuit sans boussole ni téléphone ?",
+      "answer": "Bord de la Grande Casserole (Merak → Dubhe ×5) → Polaris ; sa hauteur sur l'horizon = votre latitude",
+      "explain": "Votre poing fermé à bout de bras couvre ~10° de ciel : comptez le nombre de poings de l'horizon à Polaris (4,5 poings ≈ 45° N).",
+      "accepted": [
+        "Polaris",
+        "Étoile Polaire"
+      ]
+    },
+    "pr_find_south": {
+      "question": "Il n'y a PAS d'étoile polaire sud brillante — comment trouver le vrai Sud dans l'hémisphère sud ?",
+      "answer": "Prolonger 4,5× le grand axe de la Croix du Sud vers le sud, puis descendre à la verticale vers l'horizon",
+      "explain": "Pour vérifier, tracez la médiatrice entre Alpha et Beta Centauri : son intersection avec l'axe de la Croix marque exactement le pôle Sud céleste.",
+      "accepted": [
+        "Croix du Sud"
+      ]
+    },
+    "pr_ecliptic": {
+      "question": "Qu'est-ce que l'écliptique — et pourquoi le Soleil, la Lune et les 8 planètes s'y tiennent-ils toujours ?",
+      "answer": "La trajectoire annuelle apparente du Soleil — le plan de l'orbite terrestre projeté sur le ciel",
+      "explain": "Inclinée de 23,4° sur l'équateur céleste. Toutes les planètes s'étant formées dans un même disque plat, elles circulent toujours dans l'étroite bande du Zodiaque (±8°).",
+      "accepted": [
+        "Écliptique",
+        "Ecliptique"
+      ]
+    },
+    "pr_13_zodiac": {
+      "question": "Pourquoi le Soleil traverse-t-il astronomiquement 13 constellations et non 12 ?",
+      "answer": "Ophiuchus (30 nov.–17 déc.) est la 13e constellation écliptique ; les Babyloniens ont découpé l'année en 12 signes de 30°",
+      "explain": "Le Soleil passe 18 jours dans Ophiuchus — plus de 2,5× plus que ses 7 jours dans le Scorpion ! De plus, la précession a décalé les constellations d'environ un mois par rapport aux horoscopes.",
+      "accepted": [
+        "Ophiuchus",
+        "Serpentaire"
+      ]
+    },
+    "pr_seasons": {
+      "question": "Pourquoi avons-nous des saisons sur Terre ? (Le plus grand mythe astronomique !)",
+      "answer": "À cause de l'inclinaison de 23,4° de l'axe terrestre (et NON de la distance au Soleil !)",
+      "explain": "Preuve imparable : la Terre est AU PLUS PRÈS du Soleil (périhélie) début janvier — en plein hiver boréal ! L'inclinaison régit la hauteur du Soleil et la durée du jour.",
+      "accepted": [
+        "inclinaison de l'axe",
+        "inclinaison axiale",
+        "23,4"
+      ]
+    },
+    "pr_solstice_equinox": {
+      "question": "Que se passe-t-il aux équinoxes (20 mars, 22 sept.) contre les solstices (21 juin, 21 déc.) ?",
+      "answer": "Équinoxe = ~12 h jour/nuit partout (Soleil à l'équateur) · Solstice = jour le plus long/court (Soleil aux tropiques ±23,4°)",
+      "explain": "Aux équinoxes, le Soleil se lève presque exactement à l'Est et se couche à l'Ouest partout sur Terre.",
+      "accepted": [
+        "Équinoxe Solstice",
+        "Equinoxe Solstice"
+      ]
+    },
+    "pr_star_colors": {
+      "question": "Quelles étoiles sont les plus chaudes : les bleu-blanc (Rigel) ou les rouges (Bételgeuse) ?",
+      "answer": "Les étoiles bleu-blanc sont les plus chaudes (10 000–40 000 °C) ; les rouges, les plus froides (~3 000 °C)",
+      "explain": "L'inverse des robinets — comme une flamme de gaz dont le bleu brûle plus chaud que l'orange ! Classes O–B–A–F–G–K–M (« Oh Be A Fine Girl/Guy, Kiss Me ») ; le Soleil est G2 (~5 500 °C).",
+      "accepted": [
+        "bleues plus chaudes",
+        "bleues",
+        "bleu"
+      ]
+    },
+    "pr_magnitude": {
+      "question": "Dans les catalogues stellaires, laquelle est la plus brillante : magnitude −1,5 (Sirius) ou +6,0 ?",
+      "answer": "Les nombres plus bas (et négatifs !) sont PLUS BRILLANTS : mag −1,5 (Sirius) est ~1 000× plus brillante que +6,0",
+      "explain": "Hérité des étoiles de « 1re classe » d'Hipparque : chaque pas de 1 magnitude = ×2,512 en éclat, et 5 magnitudes = exactement ×100. Sous un ciel noir, l'œil atteint ~+6,0.",
+      "accepted": [
+        "plus bas plus brillant",
+        "négatif plus brillant",
+        "Sirius"
+      ]
+    },
+    "b_haumea": {
+      "name": "Hauméa",
+      "hook": "Ceinture de Kuiper · Planète naine ovoïde tournant à toute allure (jour de 3,9 h) avec anneau et tache rouge",
+      "fact": "Sa rotation fulgurante en 3,9 heures l'étire en ballon de rugby (2 100 × 1 680 × 1 074 km). En 2017, un fin anneau de glace a été découvert autour d'elle — le premier connu dans la ceinture de Kuiper.",
+      "accepted": [
+        "Hauméa",
+        "Haumea"
+      ]
+    },
+    "st_hadar": {
+      "name": "Hadar (Beta Centauri)",
+      "fact": "Système triple de géantes bleu-blanc formant avec Alpha du Centaure les « Pointeurs du Sud » dirigés vers la Croix du Sud.",
+      "accepted": [
+        "Hadar",
+        "Beta Centauri",
+        "Agena"
+      ]
+    },
+    "st_acrux": {
+      "name": "Acrux",
+      "fact": "Étoile de première magnitude la plus australe, au pied de la Croix du Sud — présente sur les drapeaux d'Australie, Nouvelle-Zélande et Brésil.",
+      "accepted": [
+        "Acrux",
+        "Alpha Crucis"
+      ]
+    },
+    "st_pollux": {
+      "name": "Pollux",
+      "fact": "Étoile géante la plus proche du Soleil (33,8 al) — géante orange plus brillante que son jumeau Castor, dotée d'une exoplanète géante confirmée.",
+      "accepted": [
+        "Pollux"
+      ]
+    },
+    "st_fomalhaut": {
+      "name": "Fomalhaut",
+      "fact": "Surnommée « l'Étoile solitaire de l'automne » — entourée d'un spectaculaire anneau glacé de débris imagé directement par Hubble.",
+      "accepted": [
+        "Fomalhaut"
+      ]
+    },
+    "st_mimosa": {
+      "name": "Mimosa (Becrux)",
+      "fact": "Géante bleu-blanc brûlante à 27 000 K sur le bras est de la Croix du Sud — l'une des étoiles de 1re magnitude les plus chaudes.",
+      "accepted": [
+        "Mimosa",
+        "Becrux",
+        "Beta Crucis"
+      ]
+    },
+    "st_regulus": {
+      "name": "Régulus",
+      "fact": "« Cœur du Lion » (« Petit Roi ») presque sur l'écliptique — tourne si vite (15,9 h) qu'elle est fortement aplatie aux pôles.",
+      "accepted": [
+        "Régulus",
+        "Regulus"
+      ]
+    },
+    "st_adhara": {
+      "name": "Adhara",
+      "fact": "Plus brillante source ultraviolette extrême du ciel : il y a 4,7 millions d'années, elle est passée à 34 al du Soleil en surpassant Sirius (mag −4) !",
+      "accepted": [
+        "Adhara"
+      ]
+    },
+    "st_castor": {
+      "name": "Castor",
+      "fact": "Ressemble à une seule étoile blanche à l'œil nu, mais c'est en fait un étonnant système sextuple de trois paires binaires !",
+      "accepted": [
+        "Castor"
+      ]
+    },
+    "st_shaula": {
+      "name": "Shaula",
+      "fact": "De l'arabe « La Queue levée » — forme avec Lesath les célèbres « Yeux de chat » tout au bout du dard du Scorpion.",
+      "accepted": [
+        "Shaula"
+      ]
+    },
+    "st_bellatrix": {
+      "name": "Bellatrix",
+      "fact": "En latin « La Guerrière » — l'épaule ouest bleu-blanc d'Orion, en contraste frappant face à la supergéante rouge Bételgeuse.",
+      "accepted": [
+        "Bellatrix"
+      ]
+    },
+    "ds_smc": {
+      "name": "Petit Nuage de Magellan",
+      "fact": "Galaxie naine irrégulière de ~3 milliards d'étoiles orbitant la Voie lactée aux côtés du Grand Nuage, reliée à lui par un pont d'hydrogène.",
+      "accepted": [
+        "Petit Nuage de Magellan",
+        "PNM"
+      ]
+    },
+    "ds_omega": {
+      "name": "Oméga du Centaure",
+      "fact": "Plus grand et brillant amas globulaire de notre galaxie (~10 millions d'étoiles !) — probablement le cœur dépouillé d'une galaxie naine engloutie.",
+      "accepted": [
+        "Oméga du Centaure",
+        "Omega du Centaure",
+        "Omega Centauri"
+      ]
+    }
+  }
+}

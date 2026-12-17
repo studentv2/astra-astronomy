@@ -1,0 +1,585 @@
+{
+  "js_bundle": "_astra-bundle-10.js",
+  "files": [
+    {
+      "index": "0",
+      "filename": "_astra-bundle-10.js",
+      "size": 417023
+    },
+    {
+      "index": "1",
+      "filename": "_astra4-ui-IBMPlexSans-Variable.ttf",
+      "size": 532740
+    },
+    {
+      "index": "2",
+      "filename": "_astra4-ring-saturn.png",
+      "size": 12119
+    },
+    {
+      "index": "3",
+      "filename": "_astra4-ring-uranus.png",
+      "size": 334
+    },
+    {
+      "index": "4",
+      "filename": "_astra4-tex-b_callisto-45.jpg",
+      "size": 400081
+    },
+    {
+      "index": "5",
+      "filename": "_astra4-tex-b_ceres.jpg",
+      "size": 513092
+    },
+    {
+      "index": "6",
+      "filename": "_astra4-tex-b_charon-45.jpg",
+      "size": 310003
+    },
+    {
+      "index": "7",
+      "filename": "_astra4-tex-b_earth.jpg",
+      "size": 168500
+    },
+    {
+      "index": "8",
+      "filename": "_astra4-tex-b_enceladus-45.jpg",
+      "size": 341933
+    },
+    {
+      "index": "9",
+      "filename": "_astra4-tex-b_eris.jpg",
+      "size": 445891
+    },
+    {
+      "index": "10",
+      "filename": "_astra4-tex-b_europa-45.jpg",
+      "size": 393026
+    },
+    {
+      "index": "11",
+      "filename": "_astra4-tex-b_ganymede-45.jpg",
+      "size": 377143
+    },
+    {
+      "index": "12",
+      "filename": "_astra4-tex-b_io-45.jpg",
+      "size": 320184
+    },
+    {
+      "index": "13",
+      "filename": "_astra4-tex-b_jupiter.jpg",
+      "size": 171088
+    },
+    {
+      "index": "14",
+      "filename": "_astra4-tex-b_makemake.jpg",
+      "size": 444466
+    },
+    {
+      "index": "15",
+      "filename": "_astra4-tex-b_mars.jpg",
+      "size": 235456
+    },
+    {
+      "index": "16",
+      "filename": "_astra4-tex-b_mercury.jpg",
+      "size": 357244
+    },
+    {
+      "index": "17",
+      "filename": "_astra4-tex-b_moon.jpg",
+      "size": 454284
+    },
+    {
+      "index": "18",
+      "filename": "_astra4-tex-b_neptune.jpg",
+      "size": 30286
+    },
+    {
+      "index": "19",
+      "filename": "_astra4-tex-b_phobos-44.jpg",
+      "size": 299999
+    },
+    {
+      "index": "20",
+      "filename": "_astra4-tex-b_pluto.jpg",
+      "size": 199912
+    },
+    {
+      "index": "21",
+      "filename": "_astra4-tex-b_saturn.jpg",
+      "size": 65035
+    },
+    {
+      "index": "22",
+      "filename": "_astra4-tex-b_sun.jpg",
+      "size": 262715
+    },
+    {
+      "index": "23",
+      "filename": "_astra4-tex-b_titan.jpg",
+      "size": 226451
+    },
+    {
+      "index": "24",
+      "filename": "_astra4-tex-b_triton-45.jpg",
+      "size": 356458
+    },
+    {
+      "index": "25",
+      "filename": "_astra4-tex-b_uranus.jpg",
+      "size": 18197
+    },
+    {
+      "index": "26",
+      "filename": "_astra4-tex-b_venus.jpg",
+      "size": 69879
+    },
+    {
+      "index": "27",
+      "filename": "_astra4-photo-phobos-44.jpg",
+      "size": 60196
+    },
+    {
+      "index": "28",
+      "filename": "_astra4-tex-b_haumea-46.jpg",
+      "size": 59771
+    },
+    {
+      "index": "29",
+      "filename": "_astra4-ring-haumea.png",
+      "size": 218
+    },
+    {
+      "index": "30",
+      "filename": "_astra4-photo-eris-46.jpg",
+      "size": 46457
+    },
+    {
+      "index": "31",
+      "filename": "_astra4-photo-sun.jpg",
+      "size": 113101
+    },
+    {
+      "index": "32",
+      "filename": "_astra4-photo-mercury.jpg",
+      "size": 70406
+    },
+    {
+      "index": "33",
+      "filename": "_astra4-photo-venus.jpg",
+      "size": 7977
+    },
+    {
+      "index": "34",
+      "filename": "_astra4-photo-earth.jpg",
+      "size": 133536
+    },
+    {
+      "index": "35",
+      "filename": "_astra4-photo-mars.jpg",
+      "size": 45345
+    },
+    {
+      "index": "36",
+      "filename": "_astra4-photo-jupiter.jpg",
+      "size": 50547
+    },
+    {
+      "index": "37",
+      "filename": "_astra4-photo-saturn.jpg",
+      "size": 13622
+    },
+    {
+      "index": "38",
+      "filename": "_astra4-photo-uranus.jpg",
+      "size": 19556
+    },
+    {
+      "index": "39",
+      "filename": "_astra4-photo-neptune.jpg",
+      "size": 37989
+    },
+    {
+      "index": "40",
+      "filename": "_astra4-photo-pluto.jpg",
+      "size": 95334
+    },
+    {
+      "index": "41",
+      "filename": "_astra4-photo-ceres.jpg",
+      "size": 56356
+    },
+    {
+      "index": "42",
+      "filename": "_astra4-photo-makemake.jpg",
+      "size": 18098
+    },
+    {
+      "index": "43",
+      "filename": "_astra4-photo-moon.jpg",
+      "size": 102999
+    },
+    {
+      "index": "44",
+      "filename": "_astra4-photo-io.jpg",
+      "size": 74782
+    },
+    {
+      "index": "45",
+      "filename": "_astra4-photo-europa.jpg",
+      "size": 99193
+    },
+    {
+      "index": "46",
+      "filename": "_astra4-photo-ganymede.jpg",
+      "size": 68872
+    },
+    {
+      "index": "47",
+      "filename": "_astra4-photo-titan.jpg",
+      "size": 11730
+    },
+    {
+      "index": "48",
+      "filename": "_astra4-photo-enceladus.jpg",
+      "size": 64458
+    },
+    {
+      "index": "49",
+      "filename": "_astra4-photo-triton.jpg",
+      "size": 90811
+    },
+    {
+      "index": "50",
+      "filename": "_astra4-photo-charon.jpg",
+      "size": 61142
+    },
+    {
+      "index": "51",
+      "filename": "_astra4-photo-sf_tranquility.jpg",
+      "size": 149518
+    },
+    {
+      "index": "52",
+      "filename": "_astra4-photo-sf_copernicus.jpg",
+      "size": 154087
+    },
+    {
+      "index": "53",
+      "filename": "_astra4-photo-sf_imbrium.jpg",
+      "size": 154087
+    },
+    {
+      "index": "54",
+      "filename": "_astra4-photo-sf_procellarum.jpg",
+      "size": 102999
+    },
+    {
+      "index": "55",
+      "filename": "_astra4-photo-sf_crisium.jpg",
+      "size": 38021
+    },
+    {
+      "index": "56",
+      "filename": "_astra4-photo-sf_spa.jpg",
+      "size": 182805
+    },
+    {
+      "index": "57",
+      "filename": "_astra4-photo-sf_olympus.jpg",
+      "size": 120703
+    },
+    {
+      "index": "58",
+      "filename": "_astra4-photo-sf_marineris.jpg",
+      "size": 76498
+    },
+    {
+      "index": "59",
+      "filename": "_astra4-photo-sf_hellas.jpg",
+      "size": 16815
+    },
+    {
+      "index": "60",
+      "filename": "_astra4-photo-sf_jezero.jpg",
+      "size": 12060
+    },
+    {
+      "index": "61",
+      "filename": "_astra4-photo-ph_sgr.jpg",
+      "size": 95184
+    },
+    {
+      "index": "62",
+      "filename": "_astra4-photo-ph_m31.jpg",
+      "size": 130637
+    },
+    {
+      "index": "63",
+      "filename": "_astra4-photo-ph_car.jpg",
+      "size": 110842
+    },
+    {
+      "index": "64",
+      "filename": "_astra4-photo-ph_betelgeuse.jpg",
+      "size": 14179
+    },
+    {
+      "index": "65",
+      "filename": "_astra4-photo-ph_m45.jpg",
+      "size": 65016
+    },
+    {
+      "index": "66",
+      "filename": "_astra4-photo-ph_m42.jpg",
+      "size": 62656
+    },
+    {
+      "index": "67",
+      "filename": "_astra4-photo-ph_lmc.jpg",
+      "size": 79234
+    },
+    {
+      "index": "68",
+      "filename": "_astra4-photo-ph_m44.jpg",
+      "size": 95086
+    },
+    {
+      "index": "69",
+      "filename": "_astra4-photo-ph_m13.jpg",
+      "size": 307743
+    },
+    {
+      "index": "70",
+      "filename": "_astra4-photo-ph_sol_ecl.jpg",
+      "size": 32610
+    },
+    {
+      "index": "71",
+      "filename": "_astra4-photo-ph_ecliptic.jpg",
+      "size": 95184
+    },
+    {
+      "index": "72",
+      "filename": "_astra4-photo-ph_smc.jpg",
+      "size": 160558
+    },
+    {
+      "index": "73",
+      "filename": "_astra4-photo-ph_omega.jpg",
+      "size": 242272
+    },
+    {
+      "index": "74",
+      "filename": "_astra4-photo-ph_fomalhaut.jpg",
+      "size": 12902
+    },
+    {
+      "index": "75",
+      "filename": "_astra4-photo-ph_moon_wax.jpg",
+      "size": 57987
+    },
+    {
+      "index": "76",
+      "filename": "_astra4-photo-ph_star_colors.jpg",
+      "size": 20176
+    },
+    {
+      "index": "77",
+      "filename": "_astra4-photo-ph_conjunction.jpg",
+      "size": 95184
+    },
+    {
+      "index": "78",
+      "filename": "_astra4-photo-nl_ursa_major.jpg",
+      "size": 163638
+    },
+    {
+      "index": "79",
+      "filename": "_astra4-photo-nl_ursa_minor.jpg",
+      "size": 195792
+    },
+    {
+      "index": "80",
+      "filename": "_astra4-photo-nl_orion.jpg",
+      "size": 239173
+    },
+    {
+      "index": "81",
+      "filename": "_astra4-photo-nl_cassiopeia.jpg",
+      "size": 248902
+    },
+    {
+      "index": "82",
+      "filename": "_astra4-photo-nl_cygnus.jpg",
+      "size": 251009
+    },
+    {
+      "index": "83",
+      "filename": "_astra4-photo-nl_lyra.jpg",
+      "size": 256945
+    },
+    {
+      "index": "84",
+      "filename": "_astra4-photo-nl_aquila.jpg",
+      "size": 233623
+    },
+    {
+      "index": "85",
+      "filename": "_astra4-photo-nl_taurus.jpg",
+      "size": 214981
+    },
+    {
+      "index": "86",
+      "filename": "_astra4-photo-nl_gemini.jpg",
+      "size": 237510
+    },
+    {
+      "index": "87",
+      "filename": "_astra4-photo-nl_leo.jpg",
+      "size": 64611
+    },
+    {
+      "index": "88",
+      "filename": "_astra4-photo-nl_scorpius.jpg",
+      "size": 215292
+    },
+    {
+      "index": "89",
+      "filename": "_astra4-photo-nl_sagittarius.jpg",
+      "size": 212228
+    },
+    {
+      "index": "90",
+      "filename": "_astra4-photo-nl_canis_major.jpg",
+      "size": 250147
+    },
+    {
+      "index": "91",
+      "filename": "_astra4-photo-nl_canis_minor.jpg",
+      "size": 252814
+    },
+    {
+      "index": "92",
+      "filename": "_astra4-photo-nl_bootes.jpg",
+      "size": 166192
+    },
+    {
+      "index": "93",
+      "filename": "_astra4-photo-nl_auriga.jpg",
+      "size": 227813
+    },
+    {
+      "index": "94",
+      "filename": "_astra4-photo-nl_perseus.jpg",
+      "size": 234808
+    },
+    {
+      "index": "95",
+      "filename": "_astra4-photo-nl_andromeda.jpg",
+      "size": 220131
+    },
+    {
+      "index": "96",
+      "filename": "_astra4-photo-nl_pegasus.jpg",
+      "size": 204522
+    },
+    {
+      "index": "97",
+      "filename": "_astra4-photo-nl_draco.jpg",
+      "size": 187252
+    },
+    {
+      "index": "98",
+      "filename": "_astra4-photo-nl_crux.jpg",
+      "size": 257571
+    },
+    {
+      "index": "99",
+      "filename": "_astra4-photo-nl_centaurus.jpg",
+      "size": 208964
+    },
+    {
+      "index": "100",
+      "filename": "_astra4-photo-nl_aries.jpg",
+      "size": 187310
+    },
+    {
+      "index": "101",
+      "filename": "_astra4-photo-nl_cancer.jpg",
+      "size": 200476
+    },
+    {
+      "index": "102",
+      "filename": "_astra4-photo-nl_virgo.jpg",
+      "size": 168213
+    },
+    {
+      "index": "103",
+      "filename": "_astra4-photo-nl_libra.jpg",
+      "size": 197583
+    },
+    {
+      "index": "104",
+      "filename": "_astra4-photo-nl_capricornus.jpg",
+      "size": 207690
+    },
+    {
+      "index": "105",
+      "filename": "_astra4-photo-nl_aquarius.jpg",
+      "size": 183127
+    },
+    {
+      "index": "106",
+      "filename": "_astra4-photo-nl_pisces.jpg",
+      "size": 175577
+    },
+    {
+      "index": "107",
+      "filename": "_astra4-photo-nl_ophiuchus.jpg",
+      "size": 205504
+    },
+    {
+      "index": "108",
+      "filename": "_astra4-photo-nl_hercules.jpg",
+      "size": 206262
+    },
+    {
+      "index": "109",
+      "filename": "_astra4-photo-nl_corona_borealis.jpg",
+      "size": 172776
+    },
+    {
+      "index": "110",
+      "filename": "_astra4-photo-nl_cepheus.jpg",
+      "size": 233516
+    },
+    {
+      "index": "111",
+      "filename": "_astra4-photo-nl_delphinus.jpg",
+      "size": 242112
+    },
+    {
+      "index": "112",
+      "filename": "_astra4-photo-nl_piscis_austrinus.jpg",
+      "size": 191419
+    },
+    {
+      "index": "113",
+      "filename": "_astra4-photo-nl_carina.jpg",
+      "size": 234189
+    },
+    {
+      "index": "114",
+      "filename": "_astra4-photo-nl_eridanus.jpg",
+      "size": 173570
+    },
+    {
+      "index": "115",
+      "filename": "_astra4-photo-nl_hydra.jpg",
+      "size": 148525
+    }
+  ]
+}

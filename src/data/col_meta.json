@@ -1,0 +1,68 @@
+{
+  "crt": 1797351969,
+  "scm": 1797351969000,
+  "ver": 11,
+  "conf": {
+    "activeDecks": [
+      1984729200000
+    ],
+    "curDeck": 1984729200000,
+    "curModel": "1984729100001",
+    "nextPos": 1,
+    "estTimes": true,
+    "sortType": "noteFld",
+    "sortBackwards": false,
+    "addToCur": true,
+    "newBury": true,
+    "newSpread": 0,
+    "dueCounts": true,
+    "collapseTime": 1200,
+    "timeLim": 0
+  },
+  "dconf": {
+    "1": {
+      "id": 1,
+      "name": "Default",
+      "mod": 1797351969,
+      "usn": 0,
+      "maxTaken": 60,
+      "autoplay": true,
+      "timer": 0,
+      "replayq": true,
+      "new": {
+        "bury": true,
+        "delays": [
+          1,
+          10
+        ],
+        "initialFactor": 2500,
+        "ints": [
+          1,
+          4,
+          7
+        ],
+        "order": 1,
+        "perDay": 20,
+        "separate": true
+      },
+      "rev": {
+        "bury": true,
+        "ease4": 1.3,
+        "fuzz": 0.05,
+        "ivlFct": 1,
+        "maxIvl": 36500,
+        "minSpace": 1,
+        "perDay": 200
+      },
+      "lapse": {
+        "delays": [
+          10
+        ],
+        "leechAction": 0,
+        "leechFails": 8,
+        "minInt": 1,
+        "mult": 0
+      }
+    }
+  }
+}

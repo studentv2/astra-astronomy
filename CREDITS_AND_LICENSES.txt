@@ -1,0 +1,33 @@
+Astra — Interactive 3D Astronomy (v1.0 Public Release)
+Credits, Data Sources & Third-Party Licenses
+======================================================
+
+1. Deck Code, Shaders, UI & Custom Icon Art
+   - Interactive WebGL engine, Night-Sky renderer, Astra Studio UI, 112 custom
+     Atlas badges, 18 Achievement emblems, and curated bilingual EN/RU deck text:
+     License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0)
+
+2. Planetary & Moon Maps (Built-In & HD Upgrader)
+   - NASA / JPL / USGS Astrogeology / LRO / MRO / Cassini / Galileo / New Horizons /
+     Voyager / Dawn / MESSENGER / SDO: Public Domain (NASA Image Guidelines).
+   - Solar System Scope 2K Planetary Textures (downloaded by optional upgrader):
+     https://www.solarsystemscope.com/textures/ — CC BY 4.0.
+
+3. Astrophotography (Built-In & HD Upgrader)
+   - Constellation sky photographs (38 plates, North-up, un-annotated):
+     Eckhard Slawik / NOIRLab / NSF / AURA — CC BY 4.0 (https://noirlab.edu).
+   - Fallback constellation plates: Till Credner / AlltheSky — CC BY-SA 3.0.
+   - Deep-Sky, Star & Phenomenon imagery: NASA / ESA / Hubble / JWST / ESO /
+     Digitized Sky Survey 2 / Wikimedia Commons contributors (Public Domain, CC BY 4.0,
+     or CC BY-SA 3.0/4.0 as credited on each card).
+   - Eris & Dysnomia (embedded): NASA / ESA / M. Brown (Caltech) — Hubble ACS/HRC.
+   - Phobos (embedded): NASA / JPL-Caltech / University of Arizona (MRO HiRISE).
+
+4. Astronomical Catalog Data
+   - Star coordinates (J2000), magnitudes, spectral classes, constellation boundaries
+     & stick figures derived from public domain Hipparcos / Yale Bright Star Catalog /
+     IAU / Sky & Telescope canonical references.
+
+5. Typography
+   - IBM Plex Sans Variable (_astra4-ui-IBMPlexSans-Variable.ttf):
+     Copyright © 2017 IBM Corp. — SIL Open Font License 1.1 (OFL-1.1).

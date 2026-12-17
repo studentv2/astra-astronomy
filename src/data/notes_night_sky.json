@@ -1,0 +1,3404 @@
+[
+  {
+    "id": 1799255000038,
+    "guid": "astra10__a4_a3_con_con_uma",
+    "mid": 1984729550003,
+    "key": "con_uma",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Circumpolar",
+      "Astra::Season::Spring",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_uma",
+      "Name": "Ursa Major",
+      "NameRU": "Большая Медведица",
+      "Accepted": "Ursa Major|Big Dipper|Большая Медведица|Ковш",
+      "Code": "UMa",
+      "SubType": "Constellation",
+      "Constellation": "Ursa Major",
+      "SeasonEN": "Spring (circumpolar in N)",
+      "BestMonth": "April",
+      "BrightestOrMag": "Alioth (mag +1.77) & Dubhe (mag +1.79)",
+      "DistOrDS": "Mizar & Alcor (naked-eye double) · M81 & M82 Galaxies",
+      "HopFrom": "Polaris & Arcturus",
+      "HopEN": "Start here! The 7-star Big Dipper is the sky's master signpost: draw a line from Merak through Dubhe ×5 to hit Polaris, or 'arc to Arcturus' along its curved handle.",
+      "HopRU": "Главный ориентир северного неба: две крайние звезды ковша (Мерак → Дубхе ×5) указывают прямо на Полярную звезду, а дуга ручки ведёт к Арктуру.",
+      "FactEN": "Third-largest constellation in the sky — the Big Dipper is only its bright 7-star core. Look closely at the bend of the handle: Mizar and faint Alcor form a classic eyesight test (and telescopes split Mizar itself into a quadruple system!).",
+      "FactRU": "Третье по площади созвездие неба: знаменитый Большой Ковш — лишь его яркая часть. В изгибе ручки пара Мицар и Алькор с древности служила тестом на остроту зрения, а в телескоп Мицар сам распадается на двойную (всего в системе 6 звёзд).",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000075,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000076,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 13
+      },
+      {
+        "id": 1799355000077,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 25
+      }
+    ]
+  },
+  {
+    "id": 1799255000039,
+    "guid": "astra10__a4_a3_con_con_umi",
+    "mid": 1984729550003,
+    "key": "con_umi",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Circumpolar",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_umi",
+      "Name": "Ursa Minor",
+      "NameRU": "Малая Медведица",
+      "Accepted": "Ursa Minor|Little Dipper|Малая Медведица|Малый Ковш",
+      "Code": "UMi",
+      "SubType": "Constellation",
+      "Constellation": "Ursa Minor",
+      "SeasonEN": "Year-round (Northern Sky)",
+      "BestMonth": "June",
+      "BrightestOrMag": "Polaris (mag +1.98)",
+      "DistOrDS": "North Celestial Pole (~0.7° from Polaris)",
+      "HopFrom": "Big Dipper (Merak → Dubhe ×5)",
+      "HopEN": "Extend the front edge of the Big Dipper's bowl (Merak → Dubhe) 5 times straight up to land directly on Polaris at the tip of the Little Dipper's handle.",
+      "HopRU": "Продлите переднюю стенку ковша Большой Медведицы (Мерак → Дубхе) вверх в 5 раз — попадёте точно в Полярную звезду на кончике ручки Малого Ковша.",
+      "FactEN": "Polaris is only the 46th-brightest star, NOT #1 — its fame comes from hovering within 0.7° of Earth's rotation axis, so the entire northern sky wheels around it. Measure its height above the northern horizon in degrees and you get your exact latitude.",
+      "FactRU": "Полярная звезда лишь 46-я по яркости, но лежит всего в 0,7° от оси вращения Земли, поэтому всё северное небо вращается вокруг неё. Её высота над горизонтом в градусах точно равна вашей северной широте.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000078,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 2
+      },
+      {
+        "id": 1799355000079,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 14
+      },
+      {
+        "id": 1799355000080,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000040,
+    "guid": "astra10__a4_a3_con_con_ori",
+    "mid": 1984729550003,
+    "key": "con_ori",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_ori",
+      "Name": "Orion",
+      "NameRU": "Орион",
+      "Accepted": "Orion|The Hunter|Орион",
+      "Code": "Ori",
+      "SubType": "Constellation",
+      "Constellation": "Orion",
+      "SeasonEN": "Winter",
+      "BestMonth": "January",
+      "BrightestOrMag": "Rigel (mag +0.13) & Betelgeuse (mag +0.50)",
+      "DistOrDS": "M42 Orion Nebula (naked-eye star nursery) · Horsehead Nebula",
+      "HopFrom": "Orion's Belt (Master Winter Guide)",
+      "HopEN": "Impossible to miss in winter: spot the 3 evenly spaced Belt stars framed by fiery red Betelgeuse above and blazing blue Rigel below. The Belt points down-left to Sirius and up-right to Aldebaran & the Pleiades.",
+      "HopRU": "Невозможно не узнать зимой: 3 звезды Пояса Ориона в ровной линии между красной Бетельгейзе сверху и голубым Ригелем снизу. Пояс указывает вниз-влево на Сириус и вверх-вправо на Альдебаран и Плеяды.",
+      "FactEN": "The celestial equator slices straight through Orion's Belt, making the Hunter visible from almost every inhabited spot on Earth. Even in suburban skies, the middle 'star' of Orion's Sword looks softly fuzzy — that's the M42 star-forming nebula 1,344 ly away.",
+      "FactRU": "Небесный экватор проходит прямо по Поясу Ориона, поэтому созвездие видно почти из любой точки Земли. Даже при городской засветке средняя «звезда» в Мече под Поясом выглядит слегка размытой — это туманность Ориона M42 в 1 344 св. годах.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000081,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000082,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 15
+      },
+      {
+        "id": 1799355000083,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 27
+      }
+    ]
+  },
+  {
+    "id": 1799255000041,
+    "guid": "astra10__a4_a3_con_con_cas",
+    "mid": 1984729550003,
+    "key": "con_cas",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Season::Circumpolar",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_cas",
+      "Name": "Cassiopeia",
+      "NameRU": "Кассиопея",
+      "Accepted": "Cassiopeia|Кассиопея",
+      "Code": "Cas",
+      "SubType": "Constellation",
+      "Constellation": "Cassiopeia",
+      "SeasonEN": "Autumn (circumpolar in N)",
+      "BestMonth": "November",
+      "BrightestOrMag": "Schedar (mag +2.23)",
+      "DistOrDS": "Milky Way star clouds · M52 · Double Cluster nearby",
+      "HopFrom": "Big Dipper → Polaris → Opposite Side",
+      "HopEN": "Look directly across Polaris from the Big Dipper to spot a crisp \"W\" (or \"M\") swimming inside the Milky Way. The deeper V of the W points straight toward the Andromeda Galaxy (M31).",
+      "HopRU": "Посмотрите через Полярную звезду строго напротив Большой Медведицы — увидите чёткую букву «W» (или «М») в полосе Млечного Пути. Остриё правой галочки указывает на Галактику Андромеды.",
+      "FactEN": "A crisp 'W' (or 'M' when high overhead) circling opposite the Big Dipper across Polaris — ideal north-finder when the Dipper sits low behind trees. The deeper right-hand 'V' acts as a pointer straight toward the Andromeda Galaxy (M31).",
+      "FactRU": "Чёткая буква «W» (или «М» в зените) напротив Большой Медведицы через Полярную — отличный ориентир Севера, когда Ковш скрыт за горизонтом. Остриё более глубокой правой «галочки» указывает прямо на Галактику Андромеды (M31).",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000084,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 4
+      },
+      {
+        "id": 1799355000085,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 16
+      },
+      {
+        "id": 1799355000086,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000042,
+    "guid": "astra10__a4_a3_con_con_cyg",
+    "mid": 1984729550003,
+    "key": "con_cyg",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_cyg",
+      "Name": "Cygnus",
+      "NameRU": "Лебедь",
+      "Accepted": "Cygnus|Northern Cross|Лебедь|Северный Крест",
+      "Code": "Cyg",
+      "SubType": "Constellation",
+      "Constellation": "Cygnus",
+      "SeasonEN": "Summer–Autumn",
+      "BestMonth": "September",
+      "BrightestOrMag": "Deneb (mag +1.25)",
+      "DistOrDS": "Albireo (gold & blue double) · Cygnus X-1 black hole · North America Nebula",
+      "HopFrom": "Summer Triangle (Deneb–Vega–Altair)",
+      "HopEN": "Find the giant Summer Triangle overhead in summer — Deneb forms its northeastern corner and the tail of the Northern Cross soaring directly down the Milky Way.",
+      "HopRU": "Найдите высоко в летнем небе Летний треугольник (Вега — Денеб — Альтаир): Денеб — хвост Лебедя, чей «Северный крест» летит прямо вдоль Млечного Пути.",
+      "FactEN": "Deneb shines ~200,000× brighter than our Sun — staying 1st-magnitude even across ~2,600 light-years. At the Swan's beak sits Albireo, the finest color-contrast double star for small telescopes (vivid sapphire blue beside warm gold).",
+      "FactRU": "Денеб светит в ~200 000 раз ярче Солнца и остаётся звездой 1-й величины даже с ~2 600 световых лет. В «клюве» Лебедя сияет Альбирео — самая эффектная цветная двойная звезда неба (золотистая рядом с сапфирово-голубой).",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000087,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000088,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 17
+      },
+      {
+        "id": 1799355000089,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 29
+      }
+    ]
+  },
+  {
+    "id": 1799255000043,
+    "guid": "astra10__a4_a3_con_con_lyr",
+    "mid": 1984729550003,
+    "key": "con_lyr",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_lyr",
+      "Name": "Lyra",
+      "NameRU": "Лира",
+      "Accepted": "Lyra|Лира",
+      "Code": "Lyr",
+      "SubType": "Constellation",
+      "Constellation": "Lyra",
+      "SeasonEN": "Summer",
+      "BestMonth": "August",
+      "BrightestOrMag": "Vega (mag +0.03)",
+      "DistOrDS": "M57 Ring Nebula · Epsilon Lyrae ('Double-Double')",
+      "HopFrom": "Summer Triangle (Brightest Corner: Vega)",
+      "HopEN": "Look straight up on summer evenings for blinding blue-white Vega (5th brightest star in the entire sky) with a tiny neat parallelogram of 4 stars hanging beside it.",
+      "HopRU": "Ищите в зените летними вечерами ослепительно бело-голубую Вегу (5-я по яркости звезда всего неба) и аккуратный маленький параллелограмм рядом с ней.",
+      "FactEN": "Anchored by dazzling blue-white Vega (the historical zero point of star magnitudes, just 25 ly away). Due to Earth's 26,000-year axial precession, Vega will take over as Earth's blazing North Star around 13,727 AD.",
+      "FactRU": "Украшена ослепительно бело-голубой Вегой (25 св. лет — исторический эталон нулевой звёздной величины). Из-за прецессии земной оси около 13 727 года именно Вега станет новой сверхъяркой Полярной звездой.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000090,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 6
+      },
+      {
+        "id": 1799355000091,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 18
+      },
+      {
+        "id": 1799355000092,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000044,
+    "guid": "astra10__a4_a3_con_con_aql",
+    "mid": 1984729550003,
+    "key": "con_aql",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Autumn",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_aql",
+      "Name": "Aquila",
+      "NameRU": "Орёл",
+      "Accepted": "Aquila|The Eagle|Орёл|Орел",
+      "Code": "Aql",
+      "SubType": "Constellation",
+      "Constellation": "Aquila",
+      "SeasonEN": "Summer–Autumn",
+      "BestMonth": "August",
+      "BrightestOrMag": "Altair (mag +0.76)",
+      "DistOrDS": "Milky Way Great Rift",
+      "HopFrom": "Summer Triangle (Southern Tip: Altair)",
+      "HopEN": "Altair forms the sharp southern point of the Summer Triangle — instantly recognized by its two symmetric flanking stars (Tarazed & Alshain) in a tight trio pointing straight at Vega.",
+      "HopRU": "Альтаир образует южную вершину Летнего треугольника — безошибочно узнаётся по двум симметричным звёздам-спутникам по бокам, вытянутым линией к Веге.",
+      "FactEN": "Altair is only 16.7 light-years away and spins so furiously (in ~9 hours!) that it bulges ~20% wider at its equator.",
+      "FactRU": "Альтаир лежит всего в 16,7 светового года от нас и вращается так стремительно (~9 часов оборот), что сплюснут у полюсов на 20%.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000093,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000094,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 19
+      },
+      {
+        "id": 1799355000095,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 31
+      }
+    ]
+  },
+  {
+    "id": 1799255000045,
+    "guid": "astra10__a4_a3_con_con_tau",
+    "mid": 1984729550003,
+    "key": "con_tau",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level1",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_tau",
+      "Name": "Taurus",
+      "NameRU": "Телец",
+      "Accepted": "Taurus|The Bull|Телец",
+      "Code": "Tau",
+      "SubType": "Zodiac",
+      "Constellation": "Taurus",
+      "SeasonEN": "Winter",
+      "BestMonth": "January",
+      "BrightestOrMag": "Aldebaran (mag +0.86)",
+      "DistOrDS": "M45 Pleiades · Hyades V-cluster · M1 Crab Nebula",
+      "HopFrom": "Orion's Belt Up-Right → Aldebaran → Pleiades",
+      "HopEN": "Follow Orion's Belt upward and to the right straight into orange Aldebaran (the Bull's eye in the V-shaped Hyades) — keep going a little farther to hit the sparkling Pleiades (Seven Sisters)!",
+      "HopRU": "Продлите Пояс Ориона вверх и вправо — сразу упрётесь в оранжевый Альдебаран (глаз Тельца в «галочке» Гиад), а чуть дальше блестит скопление Плеяды.",
+      "FactEN": "Holds the two premier naked-eye star clusters (Pleiades & Hyades) plus the Crab Nebula (M1), expanding debris of a 1054 AD supernova visible in broad daylight for 23 days. Fun 3D illusion: orange Aldebaran isn't part of the Hyades — it sits half as far (65 ly vs 153 ly)!",
+      "FactRU": "В Тельце лежат два лучших звёздных скопления для глаза (Плеяды и Гиады) и Крабовидная туманность M1 — остаток сверхновой 1054 года, сиявшей даже днём 23 дня. Красивая иллюзия: оранжевый Альдебаран не входит в Гиады, а просто вдвое ближе к нам (65 св. лет против 153).",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000096,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 8
+      },
+      {
+        "id": 1799355000097,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 20
+      },
+      {
+        "id": 1799355000098,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000046,
+    "guid": "astra10__a4_a3_con_con_gem",
+    "mid": 1984729550003,
+    "key": "con_gem",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_gem",
+      "Name": "Gemini",
+      "NameRU": "Близнецы",
+      "Accepted": "Gemini|The Twins|Близнецы",
+      "Code": "Gem",
+      "SubType": "Zodiac",
+      "Constellation": "Gemini",
+      "SeasonEN": "Winter",
+      "BestMonth": "February",
+      "BrightestOrMag": "Pollux (mag +1.14) & Castor (mag +1.58)",
+      "DistOrDS": "M35 Open Cluster · Geminid Meteor Radiant (Dec)",
+      "HopFrom": "Rigel → Betelgeuse → Castor & Pollux",
+      "HopEN": "Draw a diagonal from blue Rigel through red Betelgeuse in Orion and keep going straight up-left to land right on the bright twin heads Castor and Pollux.",
+      "HopRU": "Проведите диагональ через Орион от Ригеля через Бетельгейзе вверх-влево — выйдете прямо на пару ярких звёзд Кастор и Поллукс.",
+      "FactEN": "Castor is actually a spectacular sextuple star system (6 stars orbiting together!), and Gemini produces December's strongest annual meteor shower (Geminids).",
+      "FactRU": "Кастор на самом деле система из 6 звёзд, а из Близнецов в декабре вылетает мощнейший метеорный поток года — Геминиды.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000099,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000100,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 27
+      }
+    ]
+  },
+  {
+    "id": 1799255000047,
+    "guid": "astra10__a4_a3_con_con_leo",
+    "mid": 1984729550003,
+    "key": "con_leo",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Spring",
+      "Astra::Sky::Level1",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_leo",
+      "Name": "Leo",
+      "NameRU": "Лев",
+      "Accepted": "Leo|The Lion|Лев",
+      "Code": "Leo",
+      "SubType": "Zodiac",
+      "Constellation": "Leo",
+      "SeasonEN": "Spring",
+      "BestMonth": "April",
+      "BrightestOrMag": "Regulus (mag +1.35)",
+      "DistOrDS": "Leo Triplet Galaxies · Leonid Meteors (Nov)",
+      "HopFrom": "Big Dipper Bowl Downward (Megrez → Phecda)",
+      "HopEN": "Use the Big Dipper's bowl pointing DOWN instead of up (\"drip water out of the Dipper onto the Lion's back\") to spot Leo's backwards question-mark Sickle and Regulus.",
+      "HopRU": "Опустите линию от задней стенки ковша Большой Медведицы вниз — попадёте прямо на спину Льва и его знаменитый «перевёрнутый знак вопроса» с Регулом.",
+      "FactEN": "One of the few constellations that truly looks like its namesake: a crouching lion with a backwards question mark (\"The Sickle\") for its head and mane.",
+      "FactRU": "Одно из немногих созвездий, реально похожих на своё название: «Серп» образует гриву и голову, а треугольник с Денеболой — хвост льва.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000101,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000102,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 21
+      },
+      {
+        "id": 1799355000103,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 33
+      }
+    ]
+  },
+  {
+    "id": 1799255000048,
+    "guid": "astra10__a4_a3_con_con_sco",
+    "mid": 1984729550003,
+    "key": "con_sco",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level1",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_sco",
+      "Name": "Scorpius",
+      "NameRU": "Скорпион",
+      "Accepted": "Scorpius|Scorpio|Скорпион",
+      "Code": "Sco",
+      "SubType": "Zodiac",
+      "Constellation": "Scorpius",
+      "SeasonEN": "Summer",
+      "BestMonth": "July",
+      "BrightestOrMag": "Antares (mag +0.96)",
+      "DistOrDS": "M6 Butterfly & M7 Ptolemy Clusters · Milky Way core",
+      "HopFrom": "Low Southern Summer Horizon (Red Antares)",
+      "HopEN": "Look low in the south on summer nights for a dramatic J-shaped fishhook anchored by glowing red supergiant Antares (\"Rival of Mars\") with 3 fanned claw stars to its right.",
+      "HopRU": "Ищите низко над южным горизонтом летом огромный «рыболовный крючок» с ярко-красным Антаресом («Соперник Марса») в сердце и тройкой клешней справа.",
+      "FactEN": "One of the rare constellations that looks vividly like its name, with red supergiant Antares (~700× wider than the Sun) pulsing as its heart. Because Scorpius and Orion sit on opposite hemispheres of the sky, myth says they can never share the night.",
+      "FactRU": "Одно из немногих созвездий, по-настоящему похожих на свой образ, с красным сверхгигантом Антаресом (~700 диаметров Солнца) в сердце. По мифу Орион и Скорпион разведены на противоположные края неба — когда один восходит, другой уже скрылся.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000104,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 10
+      },
+      {
+        "id": 1799355000105,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 22
+      },
+      {
+        "id": 1799355000106,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000049,
+    "guid": "astra10__a4_a3_con_con_sgr",
+    "mid": 1984729550003,
+    "key": "con_sgr",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_sgr",
+      "Name": "Sagittarius",
+      "NameRU": "Стрелец",
+      "Accepted": "Sagittarius|The Teapot|Стрелец|Чайник",
+      "Code": "Sgr",
+      "SubType": "Zodiac",
+      "Constellation": "Sagittarius",
+      "SeasonEN": "Summer",
+      "BestMonth": "August",
+      "BrightestOrMag": "Kaus Australis (mag +1.85)",
+      "DistOrDS": "Galactic Center (Sagittarius A*) · M8 Lagoon Nebula · M22",
+      "HopFrom": "Just East (Left) of Scorpius's Stinger",
+      "HopEN": "Look immediately left (east) of Scorpius's stinger to spot the iconic \"Teapot\" asterism — the glowing band of the Milky Way literally rises like steam right out of its spout!",
+      "HopRU": "Посмотрите сразу левее хвоста Скорпиона — увидите знаменитый «Чайник», из носика которого вверх поднимается самое яркое «облако пара» Млечного Пути.",
+      "FactEN": "Look straight through the spout of Sagittarius's 'Teapot' and you're gazing directly at the core of our Milky Way (~26,000 ly away) and its 4-million-solar-mass black hole, Sagittarius A*. Sweeping binoculars here reveals more star clusters than anywhere else.",
+      "FactRU": "Взгляд поверх носика «Чайника» Стрельца направлен прямо в центр нашей Галактики (~26 000 св. лет) к чёрной дыре Стрелец A* (4 млн масс Солнца). В бинокль здесь буквально кипит россыпь туманностей и скоплений.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000107,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 2
+      },
+      {
+        "id": 1799355000108,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000050,
+    "guid": "astra10__a4_a3_con_con_cma",
+    "mid": 1984729550003,
+    "key": "con_cma",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_cma",
+      "Name": "Canis Major",
+      "NameRU": "Большой Пёс",
+      "Accepted": "Canis Major|Greater Dog|Большой Пёс|Большой Пес",
+      "Code": "CMa",
+      "SubType": "Constellation",
+      "Constellation": "Canis Major",
+      "SeasonEN": "Winter",
+      "BestMonth": "February",
+      "BrightestOrMag": "Sirius (mag −1.46 — Sky #1)",
+      "DistOrDS": "M41 Open Cluster (4° straight below Sirius)",
+      "HopFrom": "Orion's Belt Down-Left → Sirius",
+      "HopEN": "Follow the 3 stars of Orion's Belt down and to the left — you can't miss Sirius, the single brightest star in the entire night sky, flashing rainbow colors low on the horizon.",
+      "HopRU": "Продлите Пояс Ориона вниз и влево — вы мгновенно упрётесь в Сириус, самую яркую звезду всего ночного неба, переливающуюся всеми цветами радуги.",
+      "FactEN": "Home to Sirius, just 8.6 ly away — twice as bright as #2 Canopus and so intense it flashes prism colors near the horizon. Its pre-dawn summer rising heralded the annual Nile flood in Ancient Egypt and gave us the 'Dog Days of Summer' (Canicula).",
+      "FactRU": "Дом Сириуса (всего 8,6 св. года) — самой яркой звезды ночного неба, переливающейся радугой низко над горизонтом. Его летний рассветный восход предвещал разлив Нила в Древнем Египте и подарил слово «каникулы» (от лат. Canicula — «собачка»).",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000109,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000110,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 23
+      },
+      {
+        "id": 1799355000111,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 35
+      }
+    ]
+  },
+  {
+    "id": 1799255000051,
+    "guid": "astra10__a4_a3_con_con_cmi",
+    "mid": 1984729550003,
+    "key": "con_cmi",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_cmi",
+      "Name": "Canis Minor",
+      "NameRU": "Малый Пёс",
+      "Accepted": "Canis Minor|Lesser Dog|Малый Пёс|Малый Пес",
+      "Code": "CMi",
+      "SubType": "Constellation",
+      "Constellation": "Canis Minor",
+      "SeasonEN": "Winter",
+      "BestMonth": "March",
+      "BrightestOrMag": "Procyon (mag +0.34)",
+      "DistOrDS": "Forms the Winter Triangle with Betelgeuse & Sirius",
+      "HopFrom": "Winter Triangle (Betelgeuse–Sirius–Procyon)",
+      "HopEN": "Complete an almost equilateral Winter Triangle to the left of red Betelgeuse and above blazing Sirius — Procyon sits right at its eastern corner with one companion star (Gomeisa).",
+      "HopRU": "Достройте почти равносторонний Зимний треугольник от Бетельгейзе и Сириуса влево — в его восточной вершине сияет Процион со звездой Гомейса.",
+      "FactEN": "Only two bright stars form a simple line — Procyon means \"before the dog\" in Greek because it rises shortly before Sirius.",
+      "FactRU": "Состоит фактически из одной линии двух звёзд; «Процион» по-гречески значит «перед псом», потому что восходит чуть раньше Сириуса.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000112,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000113,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 29
+      }
+    ]
+  },
+  {
+    "id": 1799255000052,
+    "guid": "astra10__a4_a3_con_con_boo",
+    "mid": 1984729550003,
+    "key": "con_boo",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Spring",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level1"
+    ],
+    "fields": {
+      "TargetId": "con_boo",
+      "Name": "Boötes",
+      "NameRU": "Волопас",
+      "Accepted": "Bootes|Boötes|The Herdsman|Волопас",
+      "Code": "Boo",
+      "SubType": "Constellation",
+      "Constellation": "Boötes",
+      "SeasonEN": "Spring–Summer",
+      "BestMonth": "June",
+      "BrightestOrMag": "Arcturus (mag −0.05 — Northern Sky #1!)",
+      "DistOrDS": "Izar (colorful double star)",
+      "HopFrom": "Big Dipper Handle (\"Arc to Arcturus!\")",
+      "HopEN": "Follow the natural curve of the Big Dipper's handle downward ('Arc to Arcturus!') straight into golden-orange Arcturus at the bottom tip of Boötes's Kite shape.",
+      "HopRU": "Продлите плавную дугу ручки Большого Ковша вниз — вы попадёте прямо в оранжево-золотой Арктур в основании «воздушного змея» Волопаса.",
+      "FactEN": "Arcturus is the brightest star of the entire Northern Celestial Hemisphere and an ancient visitor plunging steeply through our galaxy's disk.",
+      "FactRU": "Арктур — ярчайшая звезда всего Северного полушария неба (37 св. лет от Земли) и древний «гость» из галактического гало.",
+      "IsCon": "1",
+      "IsTier1": "1",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000114,
+        "did": 1984729550300,
+        "ord": 0,
+        "due": 12
+      },
+      {
+        "id": 1799355000115,
+        "did": 1984729550300,
+        "ord": 1,
+        "due": 24
+      },
+      {
+        "id": 1799355000116,
+        "did": 1984729550300,
+        "ord": 2,
+        "due": 36
+      }
+    ]
+  },
+  {
+    "id": 1799255000053,
+    "guid": "astra10__a4_a3_con_con_aur",
+    "mid": 1984729550003,
+    "key": "con_aur",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_aur",
+      "Name": "Auriga",
+      "NameRU": "Возничий",
+      "Accepted": "Auriga|The Charioteer|Возничий",
+      "Code": "Aur",
+      "SubType": "Constellation",
+      "Constellation": "Auriga",
+      "SeasonEN": "Winter",
+      "BestMonth": "February",
+      "BrightestOrMag": "Capella (mag +0.08)",
+      "DistOrDS": "M36, M37, M38 (three crisp binocular clusters!)",
+      "HopFrom": "Big Dipper Bowl Top (Megrez → Dubhe → Capella)",
+      "HopEN": "Look straight above Orion and Taurus in winter for a bold five-sided pentagon anchored at the top by brilliant golden Capella (6th brightest star in the sky).",
+      "HopRU": "Поднимите взгляд прямо над Орионом и Тельцом зимой — увидите чёткий пятиугольник с ярко-жёлтой Капеллой (6-я по яркости звезда неба) в вершине.",
+      "FactEN": "Capella is actually a quadruple system of two golden giant stars orbited by two red dwarfs; Auriga's bottom star (Elnath) is shared with Taurus's horn.",
+      "FactRU": "Капелла — система из четырёх звёзд (два жёлтых гиганта и два красных карлика), а нижняя вершина пятиугольника (Эльнат) служит рогом Тельца.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000117,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 4
+      },
+      {
+        "id": 1799355000118,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000054,
+    "guid": "astra10__a4_a3_con_con_per",
+    "mid": 1984729550003,
+    "key": "con_per",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_per",
+      "Name": "Perseus",
+      "NameRU": "Персей",
+      "Accepted": "Perseus|Персей",
+      "Code": "Per",
+      "SubType": "Constellation",
+      "Constellation": "Perseus",
+      "SeasonEN": "Autumn–Winter",
+      "BestMonth": "December",
+      "BrightestOrMag": "Mirfak (mag +1.79)",
+      "DistOrDS": "Double Cluster (NGC 869/884) · Algol (eclipsing star) · Perseids (Aug)",
+      "HopFrom": "Between Cassiopeia's W and the Pleiades",
+      "HopEN": "Trace a curve along the Milky Way from the left end of Cassiopeia's \"W\" straight down toward the Pleiades — bright Mirfak and blinking Algol sit right in the middle.",
+      "HopRU": "Спуститесь вдоль Млечного Пути от левого края буквы «W» Кассиопеи в сторону Плеяд — посередине раскинулся Персей с ярким Мирфаком и Алголем.",
+      "FactEN": "Home to Algol (\"The Demon Star\"), which noticeably dims and brightens every 2.87 days as a dark companion eclipses it — plus August's famous Perseid meteors!",
+      "FactRU": "Здесь сияет «Звезда Дьявола» Алголь, каждые 2,87 дня заметно тускнеющая при затмении спутником, и радиант августовских Персеид.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000119,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000120,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 31
+      }
+    ]
+  },
+  {
+    "id": 1799255000055,
+    "guid": "astra10__a4_a3_con_con_and",
+    "mid": 1984729550003,
+    "key": "con_and",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_and",
+      "Name": "Andromeda",
+      "NameRU": "Андромеда",
+      "Accepted": "Andromeda|Андромеда",
+      "Code": "And",
+      "SubType": "Constellation",
+      "Constellation": "Andromeda",
+      "SeasonEN": "Autumn",
+      "BestMonth": "November",
+      "BrightestOrMag": "Alpheratz (mag +2.06)",
+      "DistOrDS": "M31 Andromeda Galaxy (2.54M ly — farthest naked-eye object)",
+      "HopFrom": "Pegasus Square NE Corner → Mirach → M31",
+      "HopEN": "Start at Alpheratz (northeast corner of the Great Square of Pegasus) and step two stars northeast to Mirach, then jump two faint stars upward to spot the fuzzy glow of the Andromeda Galaxy!",
+      "HopRU": "От северо-восточного угла Квадрата Пегаса (Альферац) шагните на две звезды к Мираху, а затем поднимитесь на две слабые звёздочки вверх — увидите туманное пятно Галактики Андромеды.",
+      "FactEN": "Hosts M31 (Andromeda Galaxy), a trillion-star spiral 2.54 million light-years away — the farthest object easily seen with naked eyes. Look slightly to the side of it ('averted vision') on a moonless night and its misty oval jumps right out.",
+      "FactRU": "Здесь лежит Галактика Андромеды (M31, 2,54 млн св. лет) — самый далёкий объект Вселенной, видимый без оптики. В безлунную ночь попробуйте смотреть чуть вбок от неё (боковым зрением) — туманный овал проступит гораздо ярче.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000121,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 6
+      },
+      {
+        "id": 1799355000122,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000056,
+    "guid": "astra10__a4_a3_con_con_peg",
+    "mid": 1984729550003,
+    "key": "con_peg",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_peg",
+      "Name": "Pegasus",
+      "NameRU": "Пегас",
+      "Accepted": "Pegasus|Great Square of Pegasus|Пегас|Квадрат Пегаса",
+      "Code": "Peg",
+      "SubType": "Constellation",
+      "Constellation": "Pegasus",
+      "SeasonEN": "Autumn",
+      "BestMonth": "October",
+      "BrightestOrMag": "Enif (mag +2.39)",
+      "DistOrDS": "M15 Globular Cluster · First exoplanet 51 Pegasi b",
+      "HopFrom": "South of Cassiopeia (Great Autumn Square)",
+      "HopEN": "Drop straight south from the right side of Cassiopeia's \"W\" in autumn to find the huge, unmistakably empty-looking Great Square of Pegasus.",
+      "HopRU": "Опуститесь строго на юг от правого края Кассиопеи осенью — сразу увидите огромный, почти пустой внутри Большой Квадрат Пегаса.",
+      "FactEN": "Home to 51 Pegasi — the first Sun-like star ever discovered with an orbiting exoplanet (1995, Nobel Prize in Physics 2019).",
+      "FactRU": "Именно в Пегасе у звезды 51 Пегаса в 1995 году открыли первую экзопланету у солнцеподобной звезды (Нобелевская премия 2019).",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000123,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000124,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 33
+      }
+    ]
+  },
+  {
+    "id": 1799255000057,
+    "guid": "astra10__a4_a3_con_con_dra",
+    "mid": 1984729550003,
+    "key": "con_dra",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Circumpolar",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_dra",
+      "Name": "Draco",
+      "NameRU": "Дракон",
+      "Accepted": "Draco|The Dragon|Дракон",
+      "Code": "Dra",
+      "SubType": "Constellation",
+      "Constellation": "Draco",
+      "SeasonEN": "Summer (circumpolar in N)",
+      "BestMonth": "July",
+      "BrightestOrMag": "Eltanin (mag +2.23)",
+      "DistOrDS": "Cat's Eye Nebula (NGC 6543) · Thuban (ancient Pyramid Pole Star)",
+      "HopFrom": "Winds Directly Between Big & Little Dippers",
+      "HopEN": "Look right between the bowls of the Big and Little Dippers to catch Draco's tail, then wind along its S-curve up to the distinct 4-star diamond Head just above Vega.",
+      "HopRU": "Хвост Дракона пролегает точно между Большой и Малой Медведицами, а дальше созвездие извивается буквой S к чёткому ромбу «Головы Дракона» чуть севернее Веги.",
+      "FactEN": "Draco's star Thuban was Earth's North Star ~4,700 years ago when the Great Pyramid of Giza was aligned to it.",
+      "FactRU": "Звезда Тубан в хвосте Дракона была Полярной звездой ~4 700 лет назад — именно на неё ориентировали коридоры египетских пирамид.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000125,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 8
+      },
+      {
+        "id": 1799355000126,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000058,
+    "guid": "astra10__a4_a3_con_con_cru",
+    "mid": 1984729550003,
+    "key": "con_cru",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Autumn",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_cru",
+      "Name": "Crux",
+      "NameRU": "Южный Крест",
+      "Accepted": "Crux|Southern Cross|Южный Крест",
+      "Code": "Cru",
+      "SubType": "Constellation",
+      "Constellation": "Crux",
+      "SeasonEN": "Autumn–Winter (S. Hemisphere)",
+      "BestMonth": "May",
+      "BrightestOrMag": "Acrux (mag +0.76)",
+      "DistOrDS": "Coalsack Dark Nebula · Jewel Box Cluster (NGC 4755)",
+      "HopFrom": "Alpha & Beta Centauri (\"The Pointers\") → Crux → South Pole",
+      "HopEN": "Use the two blazing Pointers (Alpha & Beta Centauri) pointing straight at Crux! Then extend the Cross's long axis (Gacrux → Acrux) 4.5× southward to locate the South Celestial Pole.",
+      "HopRU": "Две яркие звезды Центавра указывают прямо на Южный Крест — а если продлить длинную ось Креста в 4,5 раза вниз, найдёте Южный полюс мира без компаса.",
+      "FactEN": "Smallest of all 88 constellations yet one of the brightest — featured on the national flags of Australia, New Zealand, Brazil, Samoa, and Papua New Guinea!",
+      "FactRU": "Самое маленькое из всех 88 созвездий, но одно из самых ярких — изображено на флагах Австралии, Новой Зеландии, Бразилии, Самоа и Папуа — Новой Гвинеи.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000127,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000128,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 35
+      }
+    ]
+  },
+  {
+    "id": 1799255000059,
+    "guid": "astra10__a4_a3_con_con_cen",
+    "mid": 1984729550003,
+    "key": "con_cen",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Spring",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_cen",
+      "Name": "Centaurus",
+      "NameRU": "Центавр",
+      "Accepted": "Centaurus|The Centaur|Центавр|Кентавр",
+      "Code": "Cen",
+      "SubType": "Constellation",
+      "Constellation": "Centaurus",
+      "SeasonEN": "Spring (S. Hemisphere)",
+      "BestMonth": "May",
+      "BrightestOrMag": "Rigil Kentaurus / Alpha Centauri (mag −0.27)",
+      "DistOrDS": "Omega Centauri (brightest globular cluster!) · Proxima Centauri (closest star!)",
+      "HopFrom": "Wraps Directly Around Crux (Southern Cross)",
+      "HopEN": "Spot the dazzling pair Alpha & Beta Centauri right next to the Southern Cross — Alpha Centauri is the 3rd brightest star in the sky and our Sun's closest stellar neighbor.",
+      "HopRU": "Ослепительная пара Альфа и Бета Центавра сияет прямо рядом с Южным Крестом — Альфа Центавра третья по яркости звезда неба и ближайший сосед Солнца.",
+      "FactEN": "Home to Proxima Centauri (just 4.24 light-years away — closest star to our Sun) and Omega Centauri, a naked-eye city of 10 million stars.",
+      "FactRU": "Здесь живёт Проксима Центавра — ближайшая к Солнцу звезда (4,24 св. года) — и гигантское шаровое скопление Омега Центавра из 10 млн звёзд.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000129,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 10
+      },
+      {
+        "id": 1799355000130,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 36
+      }
+    ]
+  },
+  {
+    "id": 1799255000060,
+    "guid": "astra10__a4_a3_con_con_ari",
+    "mid": 1984729550003,
+    "key": "con_ari",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_ari",
+      "Name": "Aries",
+      "NameRU": "Овен",
+      "Accepted": "Aries|The Ram|Овен",
+      "Code": "Ari",
+      "SubType": "Zodiac",
+      "Constellation": "Aries",
+      "SeasonEN": "Autumn–Winter",
+      "BestMonth": "December",
+      "BrightestOrMag": "Hamal (mag +2.00)",
+      "DistOrDS": "Gamma Arietis (Mesarthim — easy telescope double)",
+      "HopFrom": "Halfway Between the Pleiades and Pegasus Square",
+      "HopEN": "Look halfway between the sparkling Pleiades in Taurus and the Great Square of Pegasus for a tight bent trio of stars led by orange Hamal.",
+      "HopRU": "Ищите ровно посередине между Плеядами в Тельце и Квадратом Пегаса — увидите компактную изогнутую цепочку из 3 звёзд во главе с Гамалем.",
+      "FactEN": "Two thousand years ago the vernal equinox (\"First Point of Aries\") lay here — precession has since shifted it into neighboring Pisces.",
+      "FactRU": "Две тысячи лет назад точка весеннего равноденствия находилась именно в Овне (с тех пор из-за прецессии она сместилась в Рыбы).",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000131,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000132,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 37
+      }
+    ]
+  },
+  {
+    "id": 1799255000061,
+    "guid": "astra10__a4_a3_con_con_cnc",
+    "mid": 1984729550003,
+    "key": "con_cnc",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Spring",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_cnc",
+      "Name": "Cancer",
+      "NameRU": "Рак",
+      "Accepted": "Cancer|The Crab|Рак",
+      "Code": "Cnc",
+      "SubType": "Zodiac",
+      "Constellation": "Cancer",
+      "SeasonEN": "Winter–Spring",
+      "BestMonth": "March",
+      "BrightestOrMag": "Altarf (mag +3.52)",
+      "DistOrDS": "M44 Beehive Cluster (Praesepe — naked-eye fuzz!) · M67",
+      "HopFrom": "Directly Between Gemini (Pollux) and Leo (Regulus)",
+      "HopEN": "Cancer is the faintest Zodiac constellation — scan the dark patch halfway between Pollux (Gemini) and Regulus (Leo) with binoculars to see the sparkling Beehive Cluster (M44) at its heart!",
+      "HopRU": "Самое тусклое зодиакальное созвездие: наведите бинокль ровно посередине между Поллуксом (Близнецы) и Регулом (Лев) — увидите яркое скопление Ясли (M44).",
+      "FactEN": "Gives its name to Earth's Tropic of Cancer (23.5°N), where the Sun stood overhead at the June solstice in antiquity.",
+      "FactRU": "Дало название Северному тропику (Тропику Рака, 23,5° с.ш.), где в античности Солнце стояло в зените в день летнего солнцестояния.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000133,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 12
+      },
+      {
+        "id": 1799355000134,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 38
+      }
+    ]
+  },
+  {
+    "id": 1799255000062,
+    "guid": "astra10__a4_a3_con_con_vir",
+    "mid": 1984729550003,
+    "key": "con_vir",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Spring",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_vir",
+      "Name": "Virgo",
+      "NameRU": "Дева",
+      "Accepted": "Virgo|The Maiden|Дева",
+      "Code": "Vir",
+      "SubType": "Zodiac",
+      "Constellation": "Virgo",
+      "SeasonEN": "Spring",
+      "BestMonth": "May",
+      "BrightestOrMag": "Spica (mag +0.97)",
+      "DistOrDS": "Virgo Galaxy Cluster (M87 first imaged black hole!)",
+      "HopFrom": "Big Dipper → Arcturus → \"Speed on to Spica!\"",
+      "HopEN": "Continue the famous Big Dipper rhyme: \"Arc to Arcturus, then SPEED on to Spica!\" — a crisp blue-white jewel marking the second-largest constellation in the entire sky.",
+      "HopRU": "Продолжите дугу от ручки Большого Ковша через Арктур дальше вниз на юг — выйдете прямо на ослепительно бело-голубую Спику, главную звезду Девы.",
+      "FactEN": "Second-largest constellation overall; holds the massive Virgo Galaxy Cluster including M87, whose supermassive black hole was the first ever photographed.",
+      "FactRU": "Второе по площади созвездие всего неба; здесь расположено гигантское скопление галактик Девы с галактикой M87 и первой в истории сфотографированной чёрной дырой.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000135,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000136,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 39
+      }
+    ]
+  },
+  {
+    "id": 1799255000063,
+    "guid": "astra10__a4_a3_con_con_lib",
+    "mid": 1984729550003,
+    "key": "con_lib",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Spring",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_lib",
+      "Name": "Libra",
+      "NameRU": "Весы",
+      "Accepted": "Libra|The Scales|Весы",
+      "Code": "Lib",
+      "SubType": "Zodiac",
+      "Constellation": "Libra",
+      "SeasonEN": "Spring–Summer",
+      "BestMonth": "June",
+      "BrightestOrMag": "Zubeneschamali (mag +2.61)",
+      "DistOrDS": "Only inanimate object in the Zodiac",
+      "HopFrom": "Between Spica (Virgo) and Antares (Scorpius)",
+      "HopEN": "Look directly between blue Spica and red Scorpius to spot Libra's neat diamond-kite balance beam — its stars were originally seen by Greeks as the Scorpion's Claws!",
+      "HopRU": "Ищите аккуратный ромб Весов строго между Спикой (Дева) и клешнями Скорпиона — в древности эти звёзды считались клешнями самого Скорпиона.",
+      "FactEN": "The ONLY Zodiac constellation depicting an inanimate object; its top star Zubeneschamali is famously described by observers as having a subtle greenish tint.",
+      "FactRU": "Единственное неодушевлённое созвездие Зодиака; его ярчайшую звезду Зубен эль Шемали многие наблюдатели видят со слабым зеленоватым оттенком.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000137,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 14
+      },
+      {
+        "id": 1799355000138,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 40
+      }
+    ]
+  },
+  {
+    "id": 1799255000064,
+    "guid": "astra10__a4_a3_con_con_cap",
+    "mid": 1984729550003,
+    "key": "con_cap",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Autumn",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_cap",
+      "Name": "Capricornus",
+      "NameRU": "Козерог",
+      "Accepted": "Capricornus|Capricorn|Sea-Goat|Sea Goat|Козерог",
+      "Code": "Cap",
+      "SubType": "Zodiac",
+      "Constellation": "Capricornus",
+      "SeasonEN": "Late Summer–Autumn",
+      "BestMonth": "September",
+      "BrightestOrMag": "Deneb Algedi (mag +2.81)",
+      "DistOrDS": "M30 Globular Cluster · Alpha Cap (naked-eye double)",
+      "HopFrom": "South-East Below Altair (Aquila)",
+      "HopEN": "Drop down-left (southeast) from Altair in the Summer Triangle to spot a wide, distinctive smiling boat / arrowhead triangle pointing south.",
+      "HopRU": "Опуститесь вниз-влево (на юго-восток) от Альтаира — увидите характерный широкий «треугольник-лодочку» Козерога.",
+      "FactEN": "Gives its name to Earth's Tropic of Capricorn (23.5°S) — and Neptune was discovered right inside Capricornus in 1846!",
+      "FactRU": "Дало название Южному тропику (23,5° ю.ш.), а в 1846 году именно в созвездии Козерога впервые открыли планету Нептун.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000139,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000140,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 41
+      }
+    ]
+  },
+  {
+    "id": 1799255000065,
+    "guid": "astra10__a4_a3_con_con_aqr",
+    "mid": 1984729550003,
+    "key": "con_aqr",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Autumn",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_aqr",
+      "Name": "Aquarius",
+      "NameRU": "Водолей",
+      "Accepted": "Aquarius|Water Bearer|Водолей",
+      "Code": "Aqr",
+      "SubType": "Zodiac",
+      "Constellation": "Aquarius",
+      "SeasonEN": "Autumn",
+      "BestMonth": "October",
+      "BrightestOrMag": "Sadalsuud (mag +2.90)",
+      "DistOrDS": "Helix Nebula (closest bright planetary nebula) · M2 · Eta Aquariids",
+      "HopFrom": "South of Pegasus Square Toward Bright Fomalhaut",
+      "HopEN": "Drop straight south from Pegasus's Enif and Markab toward lonely bright Fomalhaut — right in between sits the neat 4-star \"Water Jar\" Y-asterism of Aquarius.",
+      "HopRU": "Опуститесь к югу от Пегаса в сторону одинокого яркого Фомальгаута — между ними лежит компактная «вилка» Кувшина Водолея.",
+      "FactEN": "Home to the TRAPPIST-1 system (7 Earth-sized exoplanets!) and the eye-like Helix Nebula, plus May's Eta Aquariid meteors from Halley's Comet.",
+      "FactRU": "Здесь находится система TRAPPIST-1 (7 экзопланет размером с Землю), туманность Улитка и радиант майских Эта-Акварид из шлейфа кометы Галлея.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000141,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 16
+      },
+      {
+        "id": 1799355000142,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 42
+      }
+    ]
+  },
+  {
+    "id": 1799255000066,
+    "guid": "astra10__a4_a3_con_con_psc",
+    "mid": 1984729550003,
+    "key": "con_psc",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Autumn",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_psc",
+      "Name": "Pisces",
+      "NameRU": "Рыбы",
+      "Accepted": "Pisces|The Fishes|Рыбы",
+      "Code": "Psc",
+      "SubType": "Zodiac",
+      "Constellation": "Pisces",
+      "SeasonEN": "Autumn",
+      "BestMonth": "November",
+      "BrightestOrMag": "Eta Piscium / Alpherg (mag +3.62)",
+      "DistOrDS": "Circlet of Pisces · M74 Phantom Galaxy · Current Vernal Equinox",
+      "HopFrom": "Cradles the South & East Sides of Pegasus Square",
+      "HopEN": "Find the Great Square of Pegasus first — Pisces's faint \"Circlet\" (Western Fish) sits directly beneath its bottom edge, with two long ribbons meeting at Alrescha (\"The Knot\").",
+      "HopRU": "Сначала найдите Квадрат Пегаса: прямо под его нижней гранью лежит колечко «Западной Рыбы», от которого тянется V-образная лента к узлу Альриша.",
+      "FactEN": "Today the Sun crosses into the Northern Hemisphere (Vernal Equinox) inside Pisces — making it the true astronomical start of the zodiac year.",
+      "FactRU": "В нашу эпоху именно в Рыбах находится точка весеннего равноденствия, открывающая астрономический год.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000143,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000144,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 43
+      }
+    ]
+  },
+  {
+    "id": 1799255000067,
+    "guid": "astra10__a4_a3_con_con_oph",
+    "mid": 1984729550003,
+    "key": "con_oph",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2",
+      "Astra::Zodiac"
+    ],
+    "fields": {
+      "TargetId": "con_oph",
+      "Name": "Ophiuchus",
+      "NameRU": "Змееносец",
+      "Accepted": "Ophiuchus|Serpent Bearer|Змееносец",
+      "Code": "Oph",
+      "SubType": "Zodiac (13th Ecliptic)",
+      "Constellation": "Ophiuchus",
+      "SeasonEN": "Summer",
+      "BestMonth": "July",
+      "BrightestOrMag": "Rasalhague (mag +2.08)",
+      "DistOrDS": "Barnard's Star (2nd closest system!) · M10 & M12 clusters",
+      "HopFrom": "Giant \"House\" Sitting Directly Above Scorpius",
+      "HopEN": "Look directly north (above) red Antares in Scorpius — Ophiuchus rises like a huge barn/coffin outline topped by bright Rasalhague.",
+      "HopRU": "Поднимите взгляд прямо вверх от красного Антареса в Скорпионе — над ним возвышается огромный «домик» Змееносца с яркой звездой Рас Альхаге в вершине.",
+      "FactEN": "The \"13th Zodiac constellation\": the Sun actually spends 18 days inside Ophiuchus (Nov 30–Dec 17) — more than 2.5× longer than in Scorpius (7 days)!",
+      "FactRU": "«13-е созвездие Зодиака»: Солнце проходит по Змееносцу 18 дней (30 нояб. — 17 дек.) — более чем в 2,5 раза дольше, чем по Скорпиону (7 дней)!",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000145,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 18
+      },
+      {
+        "id": 1799355000146,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 44
+      }
+    ]
+  },
+  {
+    "id": 1799255000068,
+    "guid": "astra10__a4_a3_con_con_her",
+    "mid": 1984729550003,
+    "key": "con_her",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_her",
+      "Name": "Hercules",
+      "NameRU": "Геркулес",
+      "Accepted": "Hercules|Keystone|Геркулес",
+      "Code": "Her",
+      "SubType": "Constellation",
+      "Constellation": "Hercules",
+      "SeasonEN": "Summer",
+      "BestMonth": "July",
+      "BrightestOrMag": "Kornephoros (mag +2.77)",
+      "DistOrDS": "M13 Great Globular Cluster (300,000 stars — top binocular target!)",
+      "HopFrom": "Between Vega (Lyra) and Arcturus (Boötes)",
+      "HopEN": "Scan one-third of the way from bright Vega toward Arcturus to spot Hercules's lopsided 4-star \"Keystone\" — M13 sits one-third down its western edge!",
+      "HopRU": "Посмотрите на треть пути от Веги к Арктуру — увидите трапецию («Замковый камень») Геркулеса; на её правой грани в бинокль сияет скопление M13.",
+      "FactEN": "Our entire Solar System is racing through the Milky Way at ~20 km/s directly toward a point in Hercules (the Solar Apex) — and M13 holds 300,000 ancient stars.",
+      "FactRU": "Вся Солнечная система летит сквозь Галактику прямо в сторону Геркулеса (апекс Солнца), а в M13 сжато ~300 000 древних звёзд.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000147,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000148,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 45
+      }
+    ]
+  },
+  {
+    "id": 1799255000069,
+    "guid": "astra10__a4_a3_con_con_crb",
+    "mid": 1984729550003,
+    "key": "con_crb",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Spring",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_crb",
+      "Name": "Corona Borealis",
+      "NameRU": "Северная Корона",
+      "Accepted": "Corona Borealis|Northern Crown|Северная Корона",
+      "Code": "CrB",
+      "SubType": "Constellation",
+      "Constellation": "Corona Borealis",
+      "SeasonEN": "Spring–Summer",
+      "BestMonth": "July",
+      "BrightestOrMag": "Alphecca / Gemma (mag +2.22)",
+      "DistOrDS": "T Coronae Borealis (Blaze Star recurrent nova!)",
+      "HopFrom": "Immediately East (Left) of Boötes's Kite",
+      "HopEN": "Tucked neatly between Boötes and Hercules, this tiny semicircular tiara of 7 stars with bright Alphecca (\"The Gem\") at the center is one of the easiest small shapes to spot.",
+      "HopRU": "Зажата точно между Волопасом и Геркулесом — изящная полукруглая диадема из 7 звёзд с яркой «Жемчужиной» Геммой в центре.",
+      "FactEN": "Home to the \"Blaze Star\" (T CrB) — a rare recurrent nova that explodes roughly every 80 years, briefly becoming as bright as Polaris!",
+      "FactRU": "Здесь живёт «Полыхающая звезда» (T Северной Короны) — редчайшая повторная новая, вспыхивающая примерно раз в 80 лет.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000149,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 20
+      },
+      {
+        "id": 1799355000150,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 46
+      }
+    ]
+  },
+  {
+    "id": 1799255000070,
+    "guid": "astra10__a4_a3_con_con_cep",
+    "mid": 1984729550003,
+    "key": "con_cep",
+    "tags": [
+      "Astra::Hemisphere::North",
+      "Astra::Season::Autumn",
+      "Astra::Season::Circumpolar",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_cep",
+      "Name": "Cepheus",
+      "NameRU": "Цефей",
+      "Accepted": "Cepheus|Цефей",
+      "Code": "Cep",
+      "SubType": "Constellation",
+      "Constellation": "Cepheus",
+      "SeasonEN": "Autumn (circumpolar in N)",
+      "BestMonth": "November",
+      "BrightestOrMag": "Alderamin (mag +2.45)",
+      "DistOrDS": "Delta Cephei (cosmic yardstick!) · Garnet Star (deep red!)",
+      "HopFrom": "Between Cassiopeia's W and Polaris",
+      "HopEN": "Look right next to Cassiopeia toward Polaris for a child's drawing of a house (square + pointed roof) whose rooftop star Errai points straight at Polaris.",
+      "HopRU": "Посмотрите между Кассиопеей и Полярной звездой — увидите «детский домик» с острой крышей, вершина которой (Эррай) указывает прямо на Полярную.",
+      "FactEN": "Delta Cephei gave its name to Cepheid variable stars — the cosmic \"standard candles\" that allowed astronomers to measure distances to other galaxies!",
+      "FactRU": "Дельта Цефея дала имя цефеидам — пульсирующим «маякам Вселенной», по которым астрономы научились измерять расстояния до других галактик.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000151,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000152,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 47
+      }
+    ]
+  },
+  {
+    "id": 1799255000071,
+    "guid": "astra10__a4_a3_con_con_del",
+    "mid": 1984729550003,
+    "key": "con_del",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Autumn",
+      "Astra::Season::Summer",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_del",
+      "Name": "Delphinus",
+      "NameRU": "Дельфин",
+      "Accepted": "Delphinus|The Dolphin|Дельфин",
+      "Code": "Del",
+      "SubType": "Constellation",
+      "Constellation": "Delphinus",
+      "SeasonEN": "Summer–Autumn",
+      "BestMonth": "September",
+      "BrightestOrMag": "Rotanev (mag +3.63)",
+      "DistOrDS": "Job's Coffin diamond asterism",
+      "HopFrom": "Just Northeast (Up-Left) of Altair in Aquila",
+      "HopEN": "Look a fist-width up and left of Altair on summer nights to spot a tiny, unmistakable jumping dolphin (compact diamond + tail) — a delight in dark skies.",
+      "HopRU": "Отступите на ширину кулака вверх-влево от Альтаира летней ночью — увидите крошечный, но безошибочный ромбик с хвостиком, похожий на прыгающего дельфина.",
+      "FactEN": "A cheeky 1814 astronomer hid his own name (Nicolaus Venator) spelled BACKWARDS as the official star names Sualocin and Rotanev!",
+      "FactRU": "В 1814 году астроном Никколо Каччаторе зашифровал своё латинизированное имя (Nicolaus Venator) наоборот — в названиях звёзд Суалокин и Ротанев!",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000153,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 22
+      },
+      {
+        "id": 1799355000154,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 48
+      }
+    ]
+  },
+  {
+    "id": 1799255000072,
+    "guid": "astra10__a4_a3_con_con_psa",
+    "mid": 1984729550003,
+    "key": "con_psa",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Autumn",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_psa",
+      "Name": "Piscis Austrinus",
+      "NameRU": "Южная Рыба",
+      "Accepted": "Piscis Austrinus|Southern Fish|Южная Рыба",
+      "Code": "PsA",
+      "SubType": "Constellation",
+      "Constellation": "Piscis Austrinus",
+      "SeasonEN": "Autumn",
+      "BestMonth": "October",
+      "BrightestOrMag": "Fomalhaut (mag +1.16)",
+      "DistOrDS": "Fomalhaut dusty debris ring (JWST target)",
+      "HopFrom": "Drop Straight South from Pegasus Square's West Edge (Scheat → Markab)",
+      "HopEN": "Follow the western edge of the Great Square of Pegasus (Scheat → Markab) straight down to the low southern horizon — you'll hit blazing lonely Fomalhaut (\"The Lonely One\").",
+      "HopRU": "Проведите линию вдоль правой (западной) грани Квадрата Пегаса строго вниз к южному горизонту — упрётесь в одиноко сияющий Фомальгаут.",
+      "FactEN": "Fomalhaut is nicknamed \"The Lonely Star of Autumn\" because it shines alone in a vast quiet patch of southern autumn sky, just 25 light-years away.",
+      "FactRU": "Фомальгаут прозвали «Одинокой осенней звездой» — он ярко сияет в почти пустом участке южного осеннего неба всего в 25 световых годах от нас.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000155,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000156,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 49
+      }
+    ]
+  },
+  {
+    "id": 1799255000073,
+    "guid": "astra10__a4_a3_con_con_car",
+    "mid": 1984729550003,
+    "key": "con_car",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Spring",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_car",
+      "Name": "Carina",
+      "NameRU": "Киль",
+      "Accepted": "Carina|The Keel|Киль",
+      "Code": "Car",
+      "SubType": "Constellation",
+      "Constellation": "Carina",
+      "SeasonEN": "Winter–Spring (S. Hemisphere)",
+      "BestMonth": "March",
+      "BrightestOrMag": "Canopus (mag −0.74 — Sky #2)",
+      "DistOrDS": "Carina Nebula (JWST Cosmic Cliffs) · Eta Carinae",
+      "HopFrom": "Straight South Below Sirius (Canis Major)",
+      "HopEN": "From latitudes below ~35°N, look straight south of Sirius for blinding Canopus — the second-brightest star in the entire night sky, used by interplanetary spacecraft to navigate!",
+      "HopRU": "Южнее ~35° с.ш. смотрите строго на юг от Сириуса — там сияет Канопус, вторая по яркости звезда всего неба, по которой ориентируются космические аппараты.",
+      "FactEN": "Carved from the giant ancient ship Argo Navis, Carina hosts #2 star Canopus (used by spacecraft as a navigation beacon) and the colossal Carina Nebula — home to unstable monster star Eta Carinae and JWST's iconic Cosmic Cliffs.",
+      "FactRU": "Бывший киль древнего созвездия Корабль Арго: здесь сияет Канопус (звезда №2 всего неба и маяк межпланетных зондов) и гигантская туманность Киля с нестабильной звездой Эта Киля, прославленная снимками телескопа «Джеймс Уэбб».",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000157,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 24
+      },
+      {
+        "id": 1799355000158,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 50
+      }
+    ]
+  },
+  {
+    "id": 1799255000074,
+    "guid": "astra10__a4_a3_con_con_eri",
+    "mid": 1984729550003,
+    "key": "con_eri",
+    "tags": [
+      "Astra::Hemisphere::South",
+      "Astra::Season::Autumn",
+      "Astra::Season::Winter",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_eri",
+      "Name": "Eridanus",
+      "NameRU": "Эридан",
+      "Accepted": "Eridanus|The River|Эридан",
+      "Code": "Eri",
+      "SubType": "Constellation",
+      "Constellation": "Eridanus",
+      "SeasonEN": "Autumn–Winter",
+      "BestMonth": "December",
+      "BrightestOrMag": "Achernar (mag +0.46 — Sky #9!)",
+      "DistOrDS": "Witch Head Nebula (near Rigel) · Epsilon Eridani (nearby sun-like star)",
+      "HopFrom": "Begins Right Beside Blue Rigel in Orion",
+      "HopEN": "Start at Cursa just above-right of Orion's foot Rigel and follow this winding celestial river far south all the way to blazing blue Achernar (\"End of the River\").",
+      "HopRU": "Река Эридан берёт начало прямо у Ригеля в Орионе (звезда Курса) и петляет далеко на юг до ярчайшего голубого Ахернара («Конец Реки»).",
+      "FactEN": "Achernar spins so wildly fast that its equatorial diameter is 56% wider than its polar diameter — the flattest bright star ever measured!",
+      "FactRU": "Ахернар вращается с такой бешеной скоростью, что его экваториальный диаметр на 56% больше полярного — самая сплюснутая яркая звезда из известных!",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000159,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 25
+      },
+      {
+        "id": 1799355000160,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 51
+      }
+    ]
+  },
+  {
+    "id": 1799255000075,
+    "guid": "astra10__a4_a3_con_con_hya",
+    "mid": 1984729550003,
+    "key": "con_hya",
+    "tags": [
+      "Astra::Hemisphere::Both",
+      "Astra::Season::Spring",
+      "Astra::Sky::Level2"
+    ],
+    "fields": {
+      "TargetId": "con_hya",
+      "Name": "Hydra",
+      "NameRU": "Гидра",
+      "Accepted": "Hydra|Water Snake|Гидра",
+      "Code": "Hya",
+      "SubType": "Constellation",
+      "Constellation": "Hydra",
+      "SeasonEN": "Spring",
+      "BestMonth": "April",
+      "BrightestOrMag": "Alphard (mag +1.98)",
+      "DistOrDS": "M83 Southern Pinwheel Galaxy · M48 · Ghost of Jupiter Nebula",
+      "HopFrom": "Head Just Below Cancer · Orange Alphard Below Regulus (Leo)",
+      "HopEN": "Drop southwest below Regulus in Leo to find lonely orange Alphard (\"The Solitary One\") — Hydra's tiny loop Head sits below Cancer while its tail stretches over 100° east all the way past Virgo!",
+      "HopRU": "Опуститесь к юго-западу от Регула (Лев), чтобы увидеть одинокий оранжевый Альфард — голова Гидры лежит под Раком, а хвост тянется на 100° вплоть до Весов.",
+      "FactEN": "The LARGEST of all 88 constellations (1,303 sq deg), stretching across more than a quarter of the entire sky from Cancer to Scorpius!",
+      "FactRU": "Самое большое из всех 88 созвездий неба (1 303 кв. градуса) — тянется более чем на четверть всего небосвода.",
+      "IsCon": "1",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000161,
+        "did": 1984729550400,
+        "ord": 0,
+        "due": 26
+      },
+      {
+        "id": 1799355000162,
+        "did": 1984729550400,
+        "ord": 2,
+        "due": 52
+      }
+    ]
+  },
+  {
+    "id": 1799255000076,
+    "guid": "astra10_a4_a3_st_st_sirius",
+    "mid": 1984729550003,
+    "key": "st_sirius",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_sirius",
+      "Name": "Sirius",
+      "NameRU": "Сириус",
+      "Accepted": "Sirius|Alpha Canis Majoris|Сириус",
+      "Code": "#1",
+      "SubType": "White-Blue (A)",
+      "Constellation": "Canis Major",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag −1.46",
+      "DistOrDS": "8.6 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Brightest star in Earth's night sky (twice as bright as #2 Canopus) — a blue-white binary with white dwarf companion Sirius B.",
+      "FactRU": "Самая яркая звезда ночного неба (вдвое ярче Канопуса), расположенная всего в 8,6 св. года от Солнца.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000163,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 1
+      }
+    ]
+  },
+  {
+    "id": 1799255000077,
+    "guid": "astra10_4_a3_st_st_canopus",
+    "mid": 1984729550003,
+    "key": "st_canopus",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_canopus",
+      "Name": "Canopus",
+      "NameRU": "Канопус",
+      "Accepted": "Canopus|Alpha Carinae|Канопус",
+      "Code": "#2",
+      "SubType": "White-Blue (A)",
+      "Constellation": "Carina",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag −0.74",
+      "DistOrDS": "310 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Second-brightest star in the sky — a 10,000×-Sun supergiant used as the primary optical navigation beacon by NASA & ESA deep-space probes.",
+      "FactRU": "Вторая по яркости звезда всего неба — сверхгигант в 10 000 раз ярче Солнца, главный маяк навигации межпланетных зондов.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000164,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000078,
+    "guid": "astra10__a3_st_st_alphacen",
+    "mid": 1984729550003,
+    "key": "st_alphacen",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_alphacen",
+      "Name": "Alpha Centauri (Rigil Kentaurus)",
+      "NameRU": "Альфа Центавра",
+      "Accepted": "Alpha Centauri|Rigil Kentaurus|Альфа Центавра|Толиман",
+      "Code": "#3",
+      "SubType": "Yellow (G)",
+      "Constellation": "Centaurus",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag −0.27",
+      "DistOrDS": "4.37 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Closest star system to our Sun (with Proxima Centauri at 4.24 ly) — its main star is a twin of our Sun and points right toward the Southern Cross.",
+      "FactRU": "Ближайшая к Солнцу звёздная система (4,37 св. года; Проксима — 4,24 св. года), указывающая на Южный Крест.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000165,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 3
+      }
+    ]
+  },
+  {
+    "id": 1799255000079,
+    "guid": "astra10__a3_st_st_arcturus",
+    "mid": 1984729550003,
+    "key": "st_arcturus",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_arcturus",
+      "Name": "Arcturus",
+      "NameRU": "Арктур",
+      "Accepted": "Arcturus|Alpha Boötis|Арктур",
+      "Code": "#4",
+      "SubType": "Orange (K)",
+      "Constellation": "Boötes",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag −0.05",
+      "DistOrDS": "36.7 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Brightest star of the Northern Celestial Hemisphere — an orange giant found effortlessly by 'arcing' along the Big Dipper's handle.",
+      "FactRU": "Ярчайшая звезда Северного полушария неба — оранжевый гигант, который легко найти по дуге ручки Большой Медведицы.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000166,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000080,
+    "guid": "astra10_2_a4_a3_st_st_vega",
+    "mid": 1984729550003,
+    "key": "st_vega",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_vega",
+      "Name": "Vega",
+      "NameRU": "Вега",
+      "Accepted": "Vega|Alpha Lyrae|Вега",
+      "Code": "#5",
+      "SubType": "White-Blue (A)",
+      "Constellation": "Lyra",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.03",
+      "DistOrDS": "25.0 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Dazzling blue-white anchor of the Summer Triangle; defines the historical zero point of the magnitude scale and will be Earth's Pole Star in ~12,000 years.",
+      "FactRU": "Бело-голубая вершина Летнего треугольника (25 св. лет) — эталон нулевой звёздной величины и будущая Полярная звезда.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000167,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 5
+      }
+    ]
+  },
+  {
+    "id": 1799255000081,
+    "guid": "astra10_4_a3_st_st_capella",
+    "mid": 1984729550003,
+    "key": "st_capella",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_capella",
+      "Name": "Capella",
+      "NameRU": "Капелла",
+      "Accepted": "Capella|Alpha Aurigae|Капелла",
+      "Code": "#6",
+      "SubType": "Yellow (G)",
+      "Constellation": "Auriga",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.08",
+      "DistOrDS": "42.9 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Sixth-brightest star and the northernmost of the first-magnitude stars — actually two golden giants + two red dwarfs orbiting together.",
+      "FactRU": "Самая северная звезда 1-й величины — на самом деле четверная система из двух жёлтых гигантов и двух красных карликов.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000168,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000082,
+    "guid": "astra10__a4_a3_st_st_rigel",
+    "mid": 1984729550003,
+    "key": "st_rigel",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_rigel",
+      "Name": "Rigel",
+      "NameRU": "Ригель",
+      "Accepted": "Rigel|Beta Orionis|Ригель",
+      "Code": "#7",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Orion",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.13",
+      "DistOrDS": "860 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Blazing blue supergiant forming Orion's foot — ~120,000 times more luminous than the Sun despite being 100× farther than Sirius.",
+      "FactRU": "Ослепительный голубой сверхгигант в «ноге» Ориона — светит в ~120 000 раз ярче Солнца с расстояния 860 св. лет.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000169,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 7
+      }
+    ]
+  },
+  {
+    "id": 1799255000083,
+    "guid": "astra10_4_a3_st_st_procyon",
+    "mid": 1984729550003,
+    "key": "st_procyon",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_procyon",
+      "Name": "Procyon",
+      "NameRU": "Процион",
+      "Accepted": "Procyon|Alpha Canis Minoris|Процион",
+      "Code": "#8",
+      "SubType": "White (F)",
+      "Constellation": "Canis Minor",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.34",
+      "DistOrDS": "11.5 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "One of our closest bright neighbors (11.5 ly) — forms the Winter Triangle together with Betelgeuse and Sirius.",
+      "FactRU": "Одна из ближайших ярких звёзд (11,5 св. года), образующая Зимний треугольник вместе с Бетельгейзе и Сириусом.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000170,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000084,
+    "guid": "astra10__a3_st_st_achernar",
+    "mid": 1984729550003,
+    "key": "st_achernar",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_achernar",
+      "Name": "Achernar",
+      "NameRU": "Ахернар",
+      "Accepted": "Achernar|Alpha Eridani|Ахернар",
+      "Code": "#9",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Eridanus",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.46",
+      "DistOrDS": "139 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Hottest and flattest bright star in the sky — spins so fast that its equator bulges 56% wider than its poles.",
+      "FactRU": "Самая сплюснутая из ярких звёзд неба — бешеное вращение растянуло её экватор на 56% шире полюсов.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000171,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 9
+      }
+    ]
+  },
+  {
+    "id": 1799255000085,
+    "guid": "astra10_3_st_st_betelgeuse",
+    "mid": 1984729550003,
+    "key": "st_betelgeuse",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_betelgeuse",
+      "Name": "Betelgeuse",
+      "NameRU": "Бетельгейзе",
+      "Accepted": "Betelgeuse|Alpha Orionis|Бетельгейзе",
+      "Code": "#10",
+      "SubType": "Red-Orange (M)",
+      "Constellation": "Orion",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.50",
+      "DistOrDS": "~550 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Colossal red supergiant on Orion's shoulder (~760× Sun's diameter — would engulf Mars's orbit!) destined to explode as a daytime-visible supernova.",
+      "FactRU": "Гигантский красный сверхгигант на плече Ориона (~760 диаметров Солнца), которому суждено взорваться сверхновой.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000172,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000086,
+    "guid": "astra10_a4_a3_st_st_altair",
+    "mid": 1984729550003,
+    "key": "st_altair",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_altair",
+      "Name": "Altair",
+      "NameRU": "Альтаир",
+      "Accepted": "Altair|Alpha Aquilae|Альтаир",
+      "Code": "#12",
+      "SubType": "White-Blue (A)",
+      "Constellation": "Aquila",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.76",
+      "DistOrDS": "16.7 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Southern point of the Summer Triangle and one of our closest stars — rotates once every 9 hours (vs 25 days for our Sun).",
+      "FactRU": "Южная вершина Летнего треугольника (16,7 св. года) — совершает оборот вокруг оси всего за 9 часов.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000173,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 11
+      }
+    ]
+  },
+  {
+    "id": 1799255000087,
+    "guid": "astra10_a3_st_st_aldebaran",
+    "mid": 1984729550003,
+    "key": "st_aldebaran",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_aldebaran",
+      "Name": "Aldebaran",
+      "NameRU": "Альдебаран",
+      "Accepted": "Aldebaran|Alpha Tauri|Альдебаран",
+      "Code": "#14",
+      "SubType": "Orange (K)",
+      "Constellation": "Taurus",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.86",
+      "DistOrDS": "65 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Arabic for 'The Follower' (it follows the Pleiades across the sky) — an orange giant glowing as the Bull's eye, actually half as far as the Hyades behind it.",
+      "FactRU": "В переводе с арабского «Последователь» (идёт следом за Плеядами) — оранжевый гигант, горящий как глаз Тельца.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000174,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000088,
+    "guid": "astra10_4_a3_st_st_antares",
+    "mid": 1984729550003,
+    "key": "st_antares",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_antares",
+      "Name": "Antares",
+      "NameRU": "Антарес",
+      "Accepted": "Antares|Alpha Scorpii|Антарес",
+      "Code": "#15",
+      "SubType": "Red-Orange (M)",
+      "Constellation": "Scorpius",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.96",
+      "DistOrDS": "550 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Greek for \"Rival of Ares (Mars)\" — a monstrous red supergiant at the heart of Scorpius whose color rivals Mars when the planet passes nearby.",
+      "FactRU": "По-гречески «Соперник Марса» — исполинский красный сверхгигант в сердце Скорпиона.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000175,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 13
+      }
+    ]
+  },
+  {
+    "id": 1799255000089,
+    "guid": "astra10__a4_a3_st_st_spica",
+    "mid": 1984729550003,
+    "key": "st_spica",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_spica",
+      "Name": "Spica",
+      "NameRU": "Спика",
+      "Accepted": "Spica|Alpha Virginis|Спика",
+      "Code": "#16",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Virgo",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.97",
+      "DistOrDS": "250 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Blazing blue-white close binary star in Virgo — two massive stars whipping around each other every 4 days, distorting into egg shapes.",
+      "FactRU": "Ярчайшая звезда Девы — тесная пара двух массивных голубых звёзд, облетающих друг друга за 4 дня.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000176,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000090,
+    "guid": "astra10__a4_a3_st_st_deneb",
+    "mid": 1984729550003,
+    "key": "st_deneb",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_deneb",
+      "Name": "Deneb",
+      "NameRU": "Денеб",
+      "Accepted": "Deneb|Alpha Cygni|Денеб",
+      "Code": "#19",
+      "SubType": "White-Blue (A)",
+      "Constellation": "Cygnus",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.25",
+      "DistOrDS": "~2,600 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Tail of the Swan and farthest first-magnitude star — an ultra-luminous blue-white supergiant ~200,000× brighter than our Sun!",
+      "FactRU": "Хвост Лебедя и самая далёкая звезда 1-й величины (~2 600 св. лет) — светит в 200 000 раз ярче Солнца.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000177,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 15
+      }
+    ]
+  },
+  {
+    "id": 1799255000091,
+    "guid": "astra10_4_a3_st_st_polaris",
+    "mid": 1984729550003,
+    "key": "st_polaris",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_polaris",
+      "Name": "Polaris (North Star)",
+      "NameRU": "Полярная звезда",
+      "Accepted": "Polaris|North Star|Alpha Ursae Minoris|Полярная|Полярная звезда",
+      "Code": "North Star",
+      "SubType": "White (F)",
+      "Constellation": "Ursa Minor",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.98",
+      "DistOrDS": "433 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Anchor of the Northern Sky (within 0.7° of true North!) — a yellow Cepheid supergiant triple system, NOT the brightest star (#46), yet the most famous.",
+      "FactRU": "Якорь Северного неба (в 0,7° от Северного полюса мира) — тройная система и цефеида; лишь 46-я по яркости, но главная звезда навигации.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000178,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000092,
+    "guid": "astra10_42_a4_a3_ds_ds_m45",
+    "mid": 1984729550003,
+    "key": "ds_m45",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "ds_m45",
+      "Name": "Pleiades (Seven Sisters)",
+      "NameRU": "Плеяды (Семь Сестёр)",
+      "Accepted": "Pleiades|M45|Seven Sisters|Subaru|Плеяды|Семь Сестёр|М45|Субару",
+      "Code": "M45",
+      "SubType": "Open Star Cluster",
+      "Constellation": "Taurus",
+      "SeasonEN": "Naked eye (mini dipper of 6–7 blue stars!)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.6 · Naked eye (6–7 blue stars)",
+      "DistOrDS": "444 ly · Open cluster (~100 Myr old)",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Often mistaken for a miniature Little Dipper, this sparkling cluster of hot blue young stars is drifting through an interstellar dust cloud that wraps them in blue veils. Known in Japan as Subaru — immortalized on the car emblem.",
+      "FactRU": "Крошечный голубой «ковшик» в Тельце, который часто путают с Малой Медведицей: молодые горячие звёзды пролетают сквозь пылевое облако, светящееся голубыми вуалями. В Японии их зовут Субару — отсюда эмблема автобренда.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000179,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 27
+      }
+    ]
+  },
+  {
+    "id": 1799255000093,
+    "guid": "astra10_42_a4_a3_ds_ds_m42",
+    "mid": 1984729550003,
+    "key": "ds_m42",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "ds_m42",
+      "Name": "Orion Nebula",
+      "NameRU": "Туманность Ориона",
+      "Accepted": "Orion Nebula|M42|Туманность Ориона|М42",
+      "Code": "M42",
+      "SubType": "Diffuse Emission Nebula",
+      "Constellation": "Orion",
+      "SeasonEN": "Naked eye (fuzzy middle 'star' of Orion's Sword!)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +4.0 · Naked eye (Orion's Sword)",
+      "DistOrDS": "1,344 ly · Active star-forming nursery",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Closest massive stellar nursery to Earth — glowing hydrogen clouds sculpted by four newborn super-hot stars (the Trapezium) at its heart. Even small binoculars turn the middle 'star' of Orion's Sword into a glowing fan of cosmic mist.",
+      "FactRU": "Ближайшие к Земле гигантские «звёздные ясли»: облака водорода подсвечены изнутри четвёркой новорождённых горячих звёзд Трапеции. Даже в небольшой бинокль средняя «звезда» Меча Ориона раскрывается светящимся веером газа.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000180,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000094,
+    "guid": "astra10_42_a4_a3_ds_ds_m31",
+    "mid": 1984729550003,
+    "key": "ds_m31",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "ds_m31",
+      "Name": "Andromeda Galaxy",
+      "NameRU": "Галактика Андромеды",
+      "Accepted": "Andromeda Galaxy|M31|Andromeda|Галактика Андромеды|Андромеда|М31",
+      "Code": "M31",
+      "SubType": "Spiral Galaxy",
+      "Constellation": "Andromeda",
+      "SeasonEN": "Naked eye (elongated misty smudge in dark skies)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +3.4 · Naked eye (averted vision)",
+      "DistOrDS": "2.54 million ly · ~1 trillion stars",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Our giant neighbor spiral spans 6× the width of the Full Moon across the sky (only its bright core is visible to naked eyes). Heading toward the Milky Way at ~110 km/s for a grand merger in ~4.5 billion years.",
+      "FactRU": "Гигантская спиральная соседка раскинулась на небе в 6 раз шире полной Луны (глаз различает лишь яркое ядро). Сближается с Млечным Путём со скоростью ~110 км/с и сольётся с ним примерно через 4,5 млрд лет.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000181,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 29
+      }
+    ]
+  },
+  {
+    "id": 1799255000095,
+    "guid": "astra10_42_a4_a3_ds_ds_lmc",
+    "mid": 1984729550003,
+    "key": "ds_lmc",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "ds_lmc",
+      "Name": "Large Magellanic Cloud",
+      "NameRU": "Большое Магелланово Облако",
+      "Accepted": "Large Magellanic Cloud|LMC|Большое Магелланово Облако|БМО",
+      "Code": "LMC",
+      "SubType": "Dwarf Satellite Galaxy",
+      "Constellation": "Dorado / Mensa",
+      "SeasonEN": "Naked eye (looks like a detached piece of Milky Way!)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.9",
+      "DistOrDS": "163,000 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Brightest satellite galaxy orbiting our Milky Way — site of Supernova 1987A, the closest observed supernova since the invention of the telescope.",
+      "FactRU": "Ярчайшая галактика-спутник Млечного Пути в южном небе; именно здесь в 1987 г. вспыхнула ближайшая сверхновая современности.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000182,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000096,
+    "guid": "astra10_a4_a3_ds_ds_hyades",
+    "mid": 1984729550003,
+    "key": "ds_hyades",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "ds_hyades",
+      "Name": "Hyades Cluster",
+      "NameRU": "Скопление Гиады",
+      "Accepted": "Hyades|Hyades Cluster|Гиады|Скопление Гиады",
+      "Code": "C41",
+      "SubType": "Open Star Cluster",
+      "Constellation": "Taurus",
+      "SeasonEN": "Naked eye (V-shaped face of Taurus!)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.5",
+      "DistOrDS": "153 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Closest open star cluster to Earth (153 ly) — forms the bold V-shape of Taurus's head (bright orange Aldebaran sits in front of it by coincidence!).",
+      "FactRU": "Ближайшее к Земле рассеянное скопление (153 св. года), рисующее V-образную голову Тельца (Альдебаран просто проецируется ближе).",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000183,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 31
+      }
+    ]
+  },
+  {
+    "id": 1799255000097,
+    "guid": "astra10_42_a4_a3_ds_ds_m44",
+    "mid": 1984729550003,
+    "key": "ds_m44",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "ds_m44",
+      "Name": "Beehive Cluster (Praesepe)",
+      "NameRU": "Скопление Ясли (M44)",
+      "Accepted": "Beehive Cluster|Praesepe|M44|Ясли|Скопление Ясли|Пресепе|М44",
+      "Code": "M44",
+      "SubType": "Open Star Cluster",
+      "Constellation": "Cancer",
+      "SeasonEN": "Naked eye fuzz · dazzling swarm in binoculars!",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +3.7",
+      "DistOrDS": "577 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Ancient Greek weather omen (\"if the Manger disappears, a storm is coming\") — resolves into dozens of sparkling stars in any pair of binoculars.",
+      "FactRU": "Древний «барометр» греков (если туманное пятно в Раке исчезало — ждали шторм); в любой бинокль распадается на рой ярких звёзд.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000184,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000098,
+    "guid": "astra10_42_a4_a3_ds_ds_dbl",
+    "mid": 1984729550003,
+    "key": "ds_dbl",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "ds_dbl",
+      "Name": "Double Cluster in Perseus",
+      "NameRU": "Двойное скопление Персея",
+      "Accepted": "Double Cluster|NGC 869|h and chi Persei|Двойное скопление Персея|h и χ Персея",
+      "Code": "NGC 869/884",
+      "SubType": "Twin Open Clusters",
+      "Constellation": "Perseus",
+      "SeasonEN": "Naked eye patch · jaw-dropping twin jewels in binoculars!",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +3.7",
+      "DistOrDS": "7,500 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Two young supergiant star clusters sitting side-by-side right between Cassiopeia and Perseus — widely considered the finest binocular sight in the Northern Sky.",
+      "FactRU": "Два молодых скопления сверхгигантов бок о бок между Кассиопеей и Персеем — одно из самых красивых зрелищ северного неба в бинокль.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000185,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 33
+      }
+    ]
+  },
+  {
+    "id": 1799255000099,
+    "guid": "astra10_42_a4_a3_ds_ds_m13",
+    "mid": 1984729550003,
+    "key": "ds_m13",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "ds_m13",
+      "Name": "Great Hercules Cluster",
+      "NameRU": "Большое скопление Геркулеса (M13)",
+      "Accepted": "M13|Hercules Cluster|Great Globular Cluster|Скопление Геркулеса|Большое скопление Геркулеса|М13",
+      "Code": "M13",
+      "SubType": "Globular Star Cluster",
+      "Constellation": "Hercules",
+      "SeasonEN": "Binoculars (bright cotton ball on Hercules's Keystone)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +5.8",
+      "DistOrDS": "22,200 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "300,000 ancient stars packed into a sphere 145 light-years wide — target of the famous 1974 Arecibo radio message to extraterrestrials!",
+      "FactRU": "300 000 древних звёзд в одном шаре — именно сюда в 1974 году отправили знаменитое радиопослание Аресибо внеземным цивилизациям.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000186,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000117,
+    "guid": "astra10_add_st_hadar",
+    "mid": 1984729550003,
+    "key": "st_hadar",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_hadar",
+      "Name": "Hadar (Beta Centauri)",
+      "NameRU": "Хадар (Бета Центавра)",
+      "Accepted": "Hadar|Agena|Beta Centauri|Хадар|Бета Центавра",
+      "Code": "#11",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Centaurus",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.61",
+      "DistOrDS": "390 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Triple blue-white giant system forming the famous 'Southern Pointers' with Alpha Centauri, aimed straight at Crux.",
+      "FactRU": "Тройная бело-голубая система гигантов, образующая с Альфой Центавра знаменитые «Указатели» на Южный Крест.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000205,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 17
+      }
+    ]
+  },
+  {
+    "id": 1799255000118,
+    "guid": "astra10_add_st_acrux",
+    "mid": 1984729550003,
+    "key": "st_acrux",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_acrux",
+      "Name": "Acrux",
+      "NameRU": "Акрукс",
+      "Accepted": "Acrux|Alpha Crucis|Акрукс|Альфа Южного Креста",
+      "Code": "#13",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Crux",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +0.76",
+      "DistOrDS": "320 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Southernmost first-magnitude star in the night sky, anchoring the foot of the Southern Cross — appears on the flags of Australia, New Zealand, and Brazil.",
+      "FactRU": "Самая южная звезда первой величины на небе, образующая основание Южного Креста.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000206,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000119,
+    "guid": "astra10_add_st_pollux",
+    "mid": 1984729550003,
+    "key": "st_pollux",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_pollux",
+      "Name": "Pollux",
+      "NameRU": "Поллукс",
+      "Accepted": "Pollux|Beta Geminorum|Поллукс|Бета Близнецов",
+      "Code": "#17",
+      "SubType": "Orange Giant (K)",
+      "Constellation": "Gemini",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.14",
+      "DistOrDS": "33.8 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Closest giant star to the Sun — an orange giant brighter than its twin Castor and confirmed to host a gas-giant exoplanet (Thestias).",
+      "FactRU": "Ближайший к Солнцу оранжевый гигант (ярче своего брата Кастора), вокруг которого открыта экзопланета-гигант.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000207,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 19
+      }
+    ]
+  },
+  {
+    "id": 1799255000120,
+    "guid": "astra10_add_st_fomalhaut",
+    "mid": 1984729550003,
+    "key": "st_fomalhaut",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_fomalhaut",
+      "Name": "Fomalhaut",
+      "NameRU": "Фомальгаут",
+      "Accepted": "Fomalhaut|Alpha Piscis Austrini|Фомальгаут|Альфа Южной Рыбы",
+      "Code": "#18",
+      "SubType": "White-Blue (A)",
+      "Constellation": "Piscis Austrinus",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.16",
+      "DistOrDS": "25.1 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Known as the 'Lonely Autumn Star' shining far from other bright stars — surrounded by a dramatic icy debris ring imaged directly by Hubble.",
+      "FactRU": "«Одинокая осенняя звезда» южного неба, окружённая впечатляющим ледяным пылевым кольцом на снимках Хаббла.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000208,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000121,
+    "guid": "astra10_add_st_mimosa",
+    "mid": 1984729550003,
+    "key": "st_mimosa",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_mimosa",
+      "Name": "Mimosa (Becrux)",
+      "NameRU": "Мимоза (Бета Южного Креста)",
+      "Accepted": "Mimosa|Becrux|Beta Crucis|Мимоза|Бекрукс|Бета Южного Креста",
+      "Code": "#20",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Crux",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.25",
+      "DistOrDS": "280 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Scorching 27,000 K blue-white giant on the eastern arm of Crux — one of the hottest first-magnitude stars visible to the naked eye.",
+      "FactRU": "Раскалённый до 27 000 К бело-голубой гигант на восточной перекладине Южного Креста.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000209,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 21
+      }
+    ]
+  },
+  {
+    "id": 1799255000122,
+    "guid": "astra10_add_st_regulus",
+    "mid": 1984729550003,
+    "key": "st_regulus",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_regulus",
+      "Name": "Regulus",
+      "NameRU": "Регул",
+      "Accepted": "Regulus|Alpha Leonis|Регул|Альфа Льва",
+      "Code": "#21",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Leo",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.35",
+      "DistOrDS": "79 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Heart of the Lion ('Little King') sitting almost right on the Ecliptic — spins so furiously (15.9 hours) that it is flattened like a pumpkin!",
+      "FactRU": "«Сердце Льва» почти точно на линии эклиптики — вращается так бешено (за 15,9 ч), что сплюснут у полюсов.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000210,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000123,
+    "guid": "astra10_add_st_adhara",
+    "mid": 1984729550003,
+    "key": "st_adhara",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_adhara",
+      "Name": "Adhara",
+      "NameRU": "Адара",
+      "Accepted": "Adhara|Epsilon Canis Majoris|Адара|Эпсилон Большого Пса",
+      "Code": "#22",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Canis Major",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.50",
+      "DistOrDS": "430 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Brightest extreme-ultraviolet source in Earth's sky — 4.7 million years ago, Adhara passed just 34 ly from the Sun and outshone Sirius at magnitude −4!",
+      "FactRU": "4,7 млн лет назад Адара пролетала в 34 св. годах от Солнца и сияла ярче Сириуса (блеск −4)!",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000211,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 23
+      }
+    ]
+  },
+  {
+    "id": 1799255000124,
+    "guid": "astra10_add_st_castor",
+    "mid": 1984729550003,
+    "key": "st_castor",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::North"
+    ],
+    "fields": {
+      "TargetId": "st_castor",
+      "Name": "Castor",
+      "NameRU": "Кастор",
+      "Accepted": "Castor|Alpha Geminorum|Кастор|Альфа Близнецов",
+      "Code": "#23",
+      "SubType": "White (A)",
+      "Constellation": "Gemini",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.58",
+      "DistOrDS": "51 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Looks like one crisp white star to the eye, but is actually an astonishing sextuple star system — three binary pairs orbiting together!",
+      "FactRU": "Выглядит как одна белая звезда, но на деле это удивительная шестикратная система из трёх пар звёзд!",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000212,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000125,
+    "guid": "astra10_add_st_shaula",
+    "mid": 1984729550003,
+    "key": "st_shaula",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "st_shaula",
+      "Name": "Shaula",
+      "NameRU": "Шаула",
+      "Accepted": "Shaula|Lambda Scorpii|Шаула|Лямбда Скорпиона",
+      "Code": "#24",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Scorpius",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.63",
+      "DistOrDS": "570 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "From Arabic for 'The Raised Tail' — forms the famous 'Cat's Eyes' stinger pair with Lesath at the very tip of Scorpius's curved tail.",
+      "FactRU": "От арабского «Поднятый хвост» — вместе с Лесатом образует знаменитые «Кошачьи глаза» на жале Скорпиона.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000213,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 25
+      }
+    ]
+  },
+  {
+    "id": 1799255000126,
+    "guid": "astra10_add_st_bellatrix",
+    "mid": 1984729550003,
+    "key": "st_bellatrix",
+    "tags": [
+      "Astra::BrightStars",
+      "Astra::Hemisphere::Both"
+    ],
+    "fields": {
+      "TargetId": "st_bellatrix",
+      "Name": "Bellatrix",
+      "NameRU": "Беллатрикс",
+      "Accepted": "Bellatrix|Gamma Orionis|Беллатрикс|Гамма Ориона",
+      "Code": "#25",
+      "SubType": "Blue-White (B)",
+      "Constellation": "Orion",
+      "SeasonEN": "",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +1.64",
+      "DistOrDS": "250 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Latin for 'Female Warrior' — the crisp blue-white western shoulder of Orion, contrasting strikingly against red supergiant Betelgeuse across from it.",
+      "FactRU": "«Воительница» — яркое бело-голубое правое плечо Ориона, резко контрастирующее с красной Бетельгейзе напротив.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "1",
+      "IsDS": "",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000214,
+        "did": 1984729550500,
+        "ord": 3,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000127,
+    "guid": "astra10_add_ds_smc",
+    "mid": 1984729550003,
+    "key": "ds_smc",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "ds_smc",
+      "Name": "Small Magellanic Cloud",
+      "NameRU": "Малое Магелланово Облако",
+      "Accepted": "Small Magellanic Cloud|SMC|Малое Магелланово Облако|ММО",
+      "Code": "SMC",
+      "SubType": "Dwarf Satellite Galaxy",
+      "Constellation": "Tucana",
+      "SeasonEN": "Naked eye (Southern Hemisphere)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +2.7",
+      "DistOrDS": "200,000 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Irregular dwarf galaxy of ~3 billion stars orbiting the Milky Way alongside the LMC — connected to it by a bridge of stripped hydrogen gas.",
+      "FactRU": "Карликовая галактика-спутник Млечного Пути (~3 млрд звёзд), связанная с Большим Магеллановым Облаком газовым мостом.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000215,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 35
+      }
+    ]
+  },
+  {
+    "id": 1799255000128,
+    "guid": "astra10_add_ds_omega",
+    "mid": 1984729550003,
+    "key": "ds_omega",
+    "tags": [
+      "Astra::DeepSky",
+      "Astra::Hemisphere::South"
+    ],
+    "fields": {
+      "TargetId": "ds_omega",
+      "Name": "Omega Centauri",
+      "NameRU": "Омега Центавра",
+      "Accepted": "Omega Centauri|NGC 5139|Омега Центавра",
+      "Code": "NGC 5139",
+      "SubType": "Globular Star Cluster",
+      "Constellation": "Centaurus",
+      "SeasonEN": "Naked eye (\"fuzzy star\" in Southern Sky)",
+      "BestMonth": "",
+      "BrightestOrMag": "mag +3.9",
+      "DistOrDS": "17,000 ly",
+      "HopFrom": "",
+      "HopEN": "",
+      "HopRU": "",
+      "FactEN": "Largest and brightest globular cluster in our galaxy (~10 million stars!) — likely the stripped core of a dwarf galaxy swallowed by the Milky Way.",
+      "FactRU": "Крупнейшее и ярчайшее шаровое скопление нашей Галактики (~10 млн звёзд!) — вероятно, ядро поглощённой карликовой галактики.",
+      "IsCon": "",
+      "IsTier1": "",
+      "IsStar": "",
+      "IsDS": "1",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000216,
+        "did": 1984729550500,
+        "ord": 4,
+        "due": 36
+      }
+    ]
+  }
+]

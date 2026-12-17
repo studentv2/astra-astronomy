@@ -1,0 +1,1153 @@
+{
+  "_meta": {
+    "code": "xx",
+    "bcp47": "xx-XX",
+    "name": "Language Name in English (e.g. Polish)",
+    "native_name": "Native Name (e.g. Polski)",
+    "search_placeholder": "Search...",
+    "auto_detect_regex": "^xx",
+    "direction": "ltr",
+    "translators": [
+      "your-github-handle"
+    ]
+  },
+  "ui": {
+    "whole_solar_system": "",
+    "ranks": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "achievements": {
+      "first_light": [
+        "",
+        ""
+      ],
+      "streak_5": [
+        "",
+        ""
+      ],
+      "streak_15": [
+        "",
+        ""
+      ],
+      "bullseye": [
+        "",
+        ""
+      ],
+      "sniper_5": [
+        "",
+        ""
+      ],
+      "star_weaver": [
+        "",
+        ""
+      ],
+      "architect": [
+        "",
+        ""
+      ],
+      "orrery_5": [
+        "",
+        ""
+      ],
+      "inner_4": [
+        "",
+        ""
+      ],
+      "giants_4": [
+        "",
+        ""
+      ],
+      "solar_9": [
+        "",
+        ""
+      ],
+      "dwarfs_5": [
+        "",
+        ""
+      ],
+      "moons_10": [
+        "",
+        ""
+      ],
+      "surface_10": [
+        "",
+        ""
+      ],
+      "zodiac_12": [
+        "",
+        ""
+      ],
+      "stars_15": [
+        "",
+        ""
+      ],
+      "deepsky_10": [
+        "",
+        ""
+      ],
+      "master_80": [
+        "",
+        ""
+      ]
+    }
+  },
+  "notes": {
+    "b_sun": {
+      "name": "",
+      "_name_en": "Sun",
+      "hook": "",
+      "_hook_en": "Blazing golden plasma sphere with bright granulation cells & glowing corona",
+      "fact": "",
+      "_fact_en": "Holds 99.86% of the Solar System's mass and fuses ~600 million tons of hydrogen into helium every second. Photons born in the core take ~100,000 years to escape to the surface, then just 8 min 20 sec to reach Earth.",
+      "accepted": []
+    },
+    "b_mercury": {
+      "name": "",
+      "_name_en": "Mercury",
+      "hook": "",
+      "_hook_en": "1st planet · Airless, heavily cratered grey world scarred by towering tectonic cliffs",
+      "fact": "",
+      "_fact_en": "Fastest orbit (88 days), yet NOT the hottest planet — with no atmosphere to trap heat, temperatures swing 610 °C between scorching noon (+430 °C) and freezing night (−180 °C). Its iron core makes up ~85% of its radius.",
+      "accepted": []
+    },
+    "b_venus": {
+      "name": "",
+      "_name_en": "Venus",
+      "hook": "",
+      "_hook_en": "2nd planet · Featureless creamy-golden cloud shroud — brightest 'star' in Earth's sky",
+      "fact": "",
+      "_fact_en": "Runaway CO₂ greenhouse traps 92 bar of pressure (like 900 m underwater) and bakes the surface at +465 °C — hot enough to melt lead. Spins backwards so slowly that one solar day (117 Earth days) is half its year.",
+      "accepted": []
+    },
+    "b_earth": {
+      "name": "",
+      "_name_en": "Earth",
+      "hook": "",
+      "_hook_en": "3rd planet · Deep blue oceans, green-brown continents, white polar caps & swirling clouds",
+      "fact": "",
+      "_fact_en": "Densest planet in the Solar System (5.51 g/cm³). A strong magnetic field shields its oxygen-nitrogen atmosphere from solar wind, while plate tectonics and liquid water recycle carbon to keep climate stable.",
+      "accepted": []
+    },
+    "b_mars": {
+      "name": "",
+      "_name_en": "Mars",
+      "hook": "",
+      "_hook_en": "4th planet · Rusty orange-red desert with dark basalt plains & bright white polar caps",
+      "fact": "",
+      "_fact_en": "Iron-oxide dust paints the sky butterscotch and feeds planet-wide dust storms. Despite half Earth's diameter, its dry land area matches all Earth's continents — home to Olympus Mons (21.9 km) and 4,000 km Valles Marineris.",
+      "accepted": []
+    },
+    "b_jupiter": {
+      "name": "",
+      "_name_en": "Jupiter",
+      "hook": "",
+      "_hook_en": "5th planet · Striped cream-and-rust gas giant stamped with the Great Red Spot",
+      "fact": "",
+      "_fact_en": "More than twice as massive as all other planets combined, yet finishes a rotation in under 10 hours — flattening its poles noticeably. Its Great Red Spot is a centuries-old anticyclone wider than Earth; any binoculars reveal its 4 Galilean moons.",
+      "accepted": []
+    },
+    "b_saturn": {
+      "name": "",
+      "_name_en": "Saturn",
+      "hook": "",
+      "_hook_en": "6th planet · Butterscotch bands encircled by brilliant icy rings & the dark Cassini Division",
+      "fact": "",
+      "_fact_en": "Lowest density of any planet (0.69 g/cm³ — lighter than water!). Its dazzling ring system spans 280,000 km across yet averages only 10–30 meters thick, while a permanent 30,000 km hexagonal jet stream crowns the north pole.",
+      "accepted": []
+    },
+    "b_uranus": {
+      "name": "",
+      "_name_en": "Uranus",
+      "hook": "",
+      "_hook_en": "7th planet · Pale cyan-turquoise ice giant tipped 98° on its side with faint vertical rings",
+      "fact": "",
+      "_fact_en": "Probably knocked sideways by a giant protoplanetary impact — each pole endures 42 years of continuous sunlight followed by 42 years of dark winter. Coldest planetary atmosphere (−224 °C); its moons are named after Shakespeare & Pope characters.",
+      "accepted": []
+    },
+    "b_neptune": {
+      "name": "",
+      "_name_en": "Neptune",
+      "hook": "",
+      "_hook_en": "8th planet · Deep cobalt-blue ice giant streaked with bright high-altitude methane clouds",
+      "fact": "",
+      "_fact_en": "First planet found by mathematics (1846) from gravitational tugs on Uranus before anyone saw it. Radiates 2.6× more internal heat than it receives from the distant Sun, driving supersonic winds up to 2,100 km/h.",
+      "accepted": []
+    },
+    "b_pluto": {
+      "name": "",
+      "_name_en": "Pluto",
+      "hook": "",
+      "_hook_en": "Kuiper Belt · Ochre-tan dwarf world stamped with a bright cream Heart (Tombaugh Regio)",
+      "fact": "",
+      "_fact_en": "Smaller than Earth's Moon, yet geologically alive: New Horizons (2015) revealed convecting nitrogen-ice glaciers in Sputnik Planitia, towering water-ice mountains, and a blue hazy atmosphere that freezes onto the ground as Pluto recedes.",
+      "accepted": []
+    },
+    "b_ceres": {
+      "name": "",
+      "_name_en": "Ceres",
+      "hook": "",
+      "_hook_en": "Main Asteroid Belt · Cratered grey dwarf planet dotted with bright white salt deposits",
+      "fact": "",
+      "_fact_en": "Holds roughly a third of the Asteroid Belt's mass and is the only dwarf planet in the inner Solar System. NASA's Dawn orbiter traced the dazzling white spots in Occator Crater to salty brines oozing up from a subsurface ocean remnant.",
+      "accepted": []
+    },
+    "b_eris": {
+      "name": "",
+      "_name_en": "Eris",
+      "hook": "",
+      "_hook_en": "Scattered Disc · Dazzling frost-white dwarf world (artist's impression — unvisited by spacecraft)",
+      "fact": "",
+      "_fact_en": "27% more massive than Pluto; its 2005 discovery forced the IAU to define 'dwarf planet'. Its snow-bright albedo (~96%) comes from its thin methane atmosphere freezing into fresh frost far from the Sun (up to 97 AU).",
+      "accepted": []
+    },
+    "b_makemake": {
+      "name": "",
+      "_name_en": "Makemake",
+      "hook": "",
+      "_hook_en": "Kuiper Belt · Reddish-tan methane-frosted dwarf world (artist's impression — unvisited)",
+      "fact": "",
+      "_fact_en": "Second-brightest Kuiper Belt object after Pluto, tinted reddish-brown by cosmic-ray-baked organics (tholins) over frozen methane. Discovered near Easter 2005 and named for the Rapa Nui creator deity; orbits with tiny dark moon MK 2.",
+      "accepted": []
+    },
+    "b_moon": {
+      "name": "",
+      "_name_en": "Moon",
+      "hook": "",
+      "_hook_en": "Earth's Moon · Bright cratered highlands contrasted by dark basaltic lava 'seas' (maria)",
+      "fact": "",
+      "_fact_en": "Tidally locked so one face always points at Earth, slowly drifting away at 3.8 cm/year. Drives ocean tides, stabilizes Earth's 23.4° axial tilt, and remains the only world beyond Earth walked on by humans (12 Apollo astronauts).",
+      "accepted": []
+    },
+    "b_io": {
+      "name": "",
+      "_name_en": "Io",
+      "hook": "",
+      "_hook_en": "Jupiter's 1st Galilean moon · Vivid yellow-orange sulfur 'pizza' pocked with dark calderas",
+      "fact": "",
+      "_fact_en": "Most volcanically active body in the Solar System (400+ active volcanoes) — squeezed relentlessly by Jupiter's tidal gravity and orbital resonance with Europa & Ganymede. Plumes shoot sulfur snow up to 500 km into space.",
+      "accepted": []
+    },
+    "b_europa": {
+      "name": "",
+      "_name_en": "Europa",
+      "hook": "",
+      "_hook_en": "Jupiter's 2nd Galilean moon · Smooth white water-ice shell laced with rusty-red fractures",
+      "fact": "",
+      "_fact_en": "Smoothest solid world in the Solar System — almost no craters because tectonic ice resurfacing wipes them away. Beneath its 15–25 km ice crust sloshes a global salty ocean holding twice as much liquid water as all of Earth's oceans.",
+      "accepted": []
+    },
+    "b_ganymede": {
+      "name": "",
+      "_name_en": "Ganymede",
+      "hook": "",
+      "_hook_en": "Jupiter's 3rd Galilean moon · Patchwork of dark ancient crust & pale grooved icy bands",
+      "fact": "",
+      "_fact_en": "Largest moon in the entire Solar System — 8% wider than planet Mercury! It is also the ONLY moon known to generate its own intrinsic magnetic field, complete with miniature auroras around its poles.",
+      "accepted": []
+    },
+    "b_callisto": {
+      "name": "",
+      "_name_en": "Callisto",
+      "hook": "",
+      "_hook_en": "Jupiter's 4th Galilean moon · Dark charcoal-brown sphere speckled with bright icy impacts",
+      "fact": "",
+      "_fact_en": "Oldest, most heavily cratered surface in the Solar System — virtually unchanged for 4 billion years. Because it orbits well outside Jupiter's lethal radiation belts, mission planners view it as the safest future base in the Jovian system.",
+      "accepted": []
+    },
+    "b_titan": {
+      "name": "",
+      "_name_en": "Titan",
+      "hook": "",
+      "_hook_en": "Saturn's largest moon · Solid opaque amber-orange nitrogen haze hiding the surface",
+      "fact": "",
+      "_fact_en": "Only moon with a dense atmosphere (1.5 bar — thicker than Earth's!) and the ONLY other world with liquid rain, rivers, and seas on its surface — filled with liquid methane & ethane at −179 °C. Target of NASA's Dragonfly rotorcraft.",
+      "accepted": []
+    },
+    "b_enceladus": {
+      "name": "",
+      "_name_en": "Enceladus",
+      "hook": "",
+      "_hook_en": "Saturn's inner icy moon · Dazzling snow-white orb scored by blue 'tiger stripes' at the south pole",
+      "fact": "",
+      "_fact_en": "Most reflective body in the Solar System (~99% albedo), freshly coated by ice grains erupting from warm south-polar saltwater geysers. Those plumes feed Saturn's diffuse E ring and contain hydrogen & complex organics.",
+      "accepted": []
+    },
+    "b_triton": {
+      "name": "",
+      "_name_en": "Triton",
+      "hook": "",
+      "_hook_en": "Neptune's largest moon · Pinkish-cream nitrogen frost with 'cantaloupe terrain' & dark geyser streaks",
+      "fact": "",
+      "_fact_en": "Only large moon orbiting backwards (retrograde) — smoking-gun proof it is a captured Kuiper Belt twin of Pluto. At −235 °C, sunlight still powers dark nitrogen-ice geysers; tidal drag will eventually pull it apart into a ring.",
+      "accepted": []
+    },
+    "b_phobos": {
+      "name": "",
+      "_name_en": "Phobos",
+      "hook": "",
+      "_hook_en": "Mars's inner moon · Dark dusty potato-shaped rock dominated by giant Stickney Crater",
+      "fact": "",
+      "_fact_en": "Skims just 6,000 km above Mars — orbiting faster than Mars rotates, so it rises in the WEST and sets in the EAST twice a day! Slowly spiraling inward (~1.8 m/century) toward breakup into a future Martian ring in ~50 million years.",
+      "accepted": []
+    },
+    "b_charon": {
+      "name": "",
+      "_name_en": "Charon",
+      "hook": "",
+      "_hook_en": "Pluto's giant partner · Pale grey icy sphere crowned with a rusty-red north pole (Mordor Macula)",
+      "fact": "",
+      "_fact_en": "Half Pluto's width and 12% its mass — so hefty that both worlds orbit a shared center of gravity in empty space (a true binary system) and stay mutually tidally locked. Its red polar cap is methane escaped from Pluto's atmosphere.",
+      "accepted": []
+    },
+    "sf_tranquility": {
+      "name": "",
+      "_name_en": "Sea of Tranquility (Apollo 11)",
+      "fact": "",
+      "_fact_en": "Dark basaltic lava plain where Neil Armstrong and Buzz Aldrin first walked on the Moon on July 20, 1969.",
+      "accepted": []
+    },
+    "sf_tycho": {
+      "name": "",
+      "_name_en": "Tycho Crater",
+      "fact": "",
+      "_fact_en": "Bright 85 km young crater in the southern highlands whose dazzling ejecta rays stretch over 1,500 km — easily spotted with binoculars.",
+      "accepted": []
+    },
+    "sf_copernicus": {
+      "name": "",
+      "_name_en": "Copernicus Crater",
+      "fact": "",
+      "_fact_en": "Nicknamed the \"Monarch of the Moon\" — a dramatic 93 km terraced crater with central peaks and bright rays.",
+      "accepted": []
+    },
+    "sf_imbrium": {
+      "name": "",
+      "_name_en": "Mare Imbrium (Sea of Rains)",
+      "fact": "",
+      "_fact_en": "One of the largest impact basins in the Solar System (1,145 km wide) — formed the \"right eye\" of the Man in the Moon; explored by Lunokhod 1 and Apollo 15.",
+      "accepted": []
+    },
+    "sf_procellarum": {
+      "name": "",
+      "_name_en": "Ocean of Storms (Oceanus Procellarum)",
+      "fact": "",
+      "_fact_en": "The ONLY lunar \"ocean\" — a vast 2,500 km lava expanse covering the western edge of the Moon's near side (Apollo 12 & Luna 9 first soft landing).",
+      "accepted": []
+    },
+    "sf_crisium": {
+      "name": "",
+      "_name_en": "Mare Crisium (Sea of Crises)",
+      "fact": "",
+      "_fact_en": "Distinct dark oval sea isolated near the Moon's northeastern limb — one of the easiest naked-eye landmarks on the lunar face.",
+      "accepted": []
+    },
+    "sf_clavius": {
+      "name": "",
+      "_name_en": "Clavius Crater",
+      "fact": "",
+      "_fact_en": "Enormous 231 km ancient crater near the south pole containing a famous curving arc of smaller craters inside — NASA confirmed water molecules here in 2020.",
+      "accepted": []
+    },
+    "sf_spa": {
+      "name": "",
+      "_name_en": "South Pole–Aitken Basin (Far Side)",
+      "fact": "",
+      "_fact_en": "Colossal 2,500 km wide, 8 km deep impact basin on the lunar far side — target of China's Chang'e 4 and Chang'e 6 far-side sample return.",
+      "accepted": []
+    },
+    "sf_olympus": {
+      "name": "",
+      "_name_en": "Olympus Mons",
+      "fact": "",
+      "_fact_en": "Tallest volcano and planetary mountain in the Solar System — rises 21.9 km (2.5× Mount Everest!) across a 600 km base (size of France).",
+      "accepted": []
+    },
+    "sf_marineris": {
+      "name": "",
+      "_name_en": "Valles Marineris",
+      "fact": "",
+      "_fact_en": "Solar System's grandest canyon — 4,000 km long and up to 7 km deep (would stretch from New York to Los Angeles across the entire USA!).",
+      "accepted": []
+    },
+    "sf_hellas": {
+      "name": "",
+      "_name_en": "Hellas Planitia",
+      "fact": "",
+      "_fact_en": "Giant 2,300 km impact basin in Mars's southern hemisphere — plunges 7.2 km below datum, creating Mars's highest atmospheric pressure.",
+      "accepted": []
+    },
+    "sf_jezero": {
+      "name": "",
+      "_name_en": "Jezero Crater (Perseverance)",
+      "fact": "",
+      "_fact_en": "45 km ancient lakebed with a preserved river delta where NASA's Perseverance rover and Ingenuity helicopter explored for signs of ancient microbial life.",
+      "accepted": []
+    },
+    "sf_gale": {
+      "name": "",
+      "_name_en": "Gale Crater & Mount Sharp (Curiosity)",
+      "fact": "",
+      "_fact_en": "154 km crater crowned by 5.5 km layered Mount Sharp — home of NASA's nuclear-powered Curiosity rover since 2012.",
+      "accepted": []
+    },
+    "sf_polar_n": {
+      "name": "",
+      "_name_en": "Planum Boreum (North Polar Ice Cap)",
+      "fact": "",
+      "_fact_en": "Swirling spiral cap of water ice (~1,000 km wide, 2 km thick) dusted each Martian winter with a seasonal layer of frozen carbon dioxide (dry ice).",
+      "accepted": []
+    },
+    "con_uma": {
+      "name": "",
+      "_name_en": "Ursa Major",
+      "hop": "",
+      "_hop_en": "Start here! The 7-star Big Dipper is the sky's master signpost: draw a line from Merak through Dubhe ×5 to hit Polaris, or 'arc to Arcturus' along its curved handle.",
+      "fact": "",
+      "_fact_en": "Third-largest constellation in the sky — the Big Dipper is only its bright 7-star core. Look closely at the bend of the handle: Mizar and faint Alcor form a classic eyesight test (and telescopes split Mizar itself into a quadruple system!).",
+      "accepted": []
+    },
+    "con_umi": {
+      "name": "",
+      "_name_en": "Ursa Minor",
+      "hop": "",
+      "_hop_en": "Extend the front edge of the Big Dipper's bowl (Merak → Dubhe) 5 times straight up to land directly on Polaris at the tip of the Little Dipper's handle.",
+      "fact": "",
+      "_fact_en": "Polaris is only the 46th-brightest star, NOT #1 — its fame comes from hovering within 0.7° of Earth's rotation axis, so the entire northern sky wheels around it. Measure its height above the northern horizon in degrees and you get your exact latitude.",
+      "accepted": []
+    },
+    "con_ori": {
+      "name": "",
+      "_name_en": "Orion",
+      "hop": "",
+      "_hop_en": "Impossible to miss in winter: spot the 3 evenly spaced Belt stars framed by fiery red Betelgeuse above and blazing blue Rigel below. The Belt points down-left to Sirius and up-right to Aldebaran & the Pleiades.",
+      "fact": "",
+      "_fact_en": "The celestial equator slices straight through Orion's Belt, making the Hunter visible from almost every inhabited spot on Earth. Even in suburban skies, the middle 'star' of Orion's Sword looks softly fuzzy — that's the M42 star-forming nebula 1,344 ly away.",
+      "accepted": []
+    },
+    "con_cas": {
+      "name": "",
+      "_name_en": "Cassiopeia",
+      "hop": "",
+      "_hop_en": "Look directly across Polaris from the Big Dipper to spot a crisp \"W\" (or \"M\") swimming inside the Milky Way. The deeper V of the W points straight toward the Andromeda Galaxy (M31).",
+      "fact": "",
+      "_fact_en": "A crisp 'W' (or 'M' when high overhead) circling opposite the Big Dipper across Polaris — ideal north-finder when the Dipper sits low behind trees. The deeper right-hand 'V' acts as a pointer straight toward the Andromeda Galaxy (M31).",
+      "accepted": []
+    },
+    "con_cyg": {
+      "name": "",
+      "_name_en": "Cygnus",
+      "hop": "",
+      "_hop_en": "Find the giant Summer Triangle overhead in summer — Deneb forms its northeastern corner and the tail of the Northern Cross soaring directly down the Milky Way.",
+      "fact": "",
+      "_fact_en": "Deneb shines ~200,000× brighter than our Sun — staying 1st-magnitude even across ~2,600 light-years. At the Swan's beak sits Albireo, the finest color-contrast double star for small telescopes (vivid sapphire blue beside warm gold).",
+      "accepted": []
+    },
+    "con_lyr": {
+      "name": "",
+      "_name_en": "Lyra",
+      "hop": "",
+      "_hop_en": "Look straight up on summer evenings for blinding blue-white Vega (5th brightest star in the entire sky) with a tiny neat parallelogram of 4 stars hanging beside it.",
+      "fact": "",
+      "_fact_en": "Anchored by dazzling blue-white Vega (the historical zero point of star magnitudes, just 25 ly away). Due to Earth's 26,000-year axial precession, Vega will take over as Earth's blazing North Star around 13,727 AD.",
+      "accepted": []
+    },
+    "con_aql": {
+      "name": "",
+      "_name_en": "Aquila",
+      "hop": "",
+      "_hop_en": "Altair forms the sharp southern point of the Summer Triangle — instantly recognized by its two symmetric flanking stars (Tarazed & Alshain) in a tight trio pointing straight at Vega.",
+      "fact": "",
+      "_fact_en": "Altair is only 16.7 light-years away and spins so furiously (in ~9 hours!) that it bulges ~20% wider at its equator.",
+      "accepted": []
+    },
+    "con_tau": {
+      "name": "",
+      "_name_en": "Taurus",
+      "hop": "",
+      "_hop_en": "Follow Orion's Belt upward and to the right straight into orange Aldebaran (the Bull's eye in the V-shaped Hyades) — keep going a little farther to hit the sparkling Pleiades (Seven Sisters)!",
+      "fact": "",
+      "_fact_en": "Holds the two premier naked-eye star clusters (Pleiades & Hyades) plus the Crab Nebula (M1), expanding debris of a 1054 AD supernova visible in broad daylight for 23 days. Fun 3D illusion: orange Aldebaran isn't part of the Hyades — it sits half as far (65 ly vs 153 ly)!",
+      "accepted": []
+    },
+    "con_gem": {
+      "name": "",
+      "_name_en": "Gemini",
+      "hop": "",
+      "_hop_en": "Draw a diagonal from blue Rigel through red Betelgeuse in Orion and keep going straight up-left to land right on the bright twin heads Castor and Pollux.",
+      "fact": "",
+      "_fact_en": "Castor is actually a spectacular sextuple star system (6 stars orbiting together!), and Gemini produces December's strongest annual meteor shower (Geminids).",
+      "accepted": []
+    },
+    "con_leo": {
+      "name": "",
+      "_name_en": "Leo",
+      "hop": "",
+      "_hop_en": "Use the Big Dipper's bowl pointing DOWN instead of up (\"drip water out of the Dipper onto the Lion's back\") to spot Leo's backwards question-mark Sickle and Regulus.",
+      "fact": "",
+      "_fact_en": "One of the few constellations that truly looks like its namesake: a crouching lion with a backwards question mark (\"The Sickle\") for its head and mane.",
+      "accepted": []
+    },
+    "con_sco": {
+      "name": "",
+      "_name_en": "Scorpius",
+      "hop": "",
+      "_hop_en": "Look low in the south on summer nights for a dramatic J-shaped fishhook anchored by glowing red supergiant Antares (\"Rival of Mars\") with 3 fanned claw stars to its right.",
+      "fact": "",
+      "_fact_en": "One of the rare constellations that looks vividly like its name, with red supergiant Antares (~700× wider than the Sun) pulsing as its heart. Because Scorpius and Orion sit on opposite hemispheres of the sky, myth says they can never share the night.",
+      "accepted": []
+    },
+    "con_sgr": {
+      "name": "",
+      "_name_en": "Sagittarius",
+      "hop": "",
+      "_hop_en": "Look immediately left (east) of Scorpius's stinger to spot the iconic \"Teapot\" asterism — the glowing band of the Milky Way literally rises like steam right out of its spout!",
+      "fact": "",
+      "_fact_en": "Look straight through the spout of Sagittarius's 'Teapot' and you're gazing directly at the core of our Milky Way (~26,000 ly away) and its 4-million-solar-mass black hole, Sagittarius A*. Sweeping binoculars here reveals more star clusters than anywhere else.",
+      "accepted": []
+    },
+    "con_cma": {
+      "name": "",
+      "_name_en": "Canis Major",
+      "hop": "",
+      "_hop_en": "Follow the 3 stars of Orion's Belt down and to the left — you can't miss Sirius, the single brightest star in the entire night sky, flashing rainbow colors low on the horizon.",
+      "fact": "",
+      "_fact_en": "Home to Sirius, just 8.6 ly away — twice as bright as #2 Canopus and so intense it flashes prism colors near the horizon. Its pre-dawn summer rising heralded the annual Nile flood in Ancient Egypt and gave us the 'Dog Days of Summer' (Canicula).",
+      "accepted": []
+    },
+    "con_cmi": {
+      "name": "",
+      "_name_en": "Canis Minor",
+      "hop": "",
+      "_hop_en": "Complete an almost equilateral Winter Triangle to the left of red Betelgeuse and above blazing Sirius — Procyon sits right at its eastern corner with one companion star (Gomeisa).",
+      "fact": "",
+      "_fact_en": "Only two bright stars form a simple line — Procyon means \"before the dog\" in Greek because it rises shortly before Sirius.",
+      "accepted": []
+    },
+    "con_boo": {
+      "name": "",
+      "_name_en": "Boötes",
+      "hop": "",
+      "_hop_en": "Follow the natural curve of the Big Dipper's handle downward ('Arc to Arcturus!') straight into golden-orange Arcturus at the bottom tip of Boötes's Kite shape.",
+      "fact": "",
+      "_fact_en": "Arcturus is the brightest star of the entire Northern Celestial Hemisphere and an ancient visitor plunging steeply through our galaxy's disk.",
+      "accepted": []
+    },
+    "con_aur": {
+      "name": "",
+      "_name_en": "Auriga",
+      "hop": "",
+      "_hop_en": "Look straight above Orion and Taurus in winter for a bold five-sided pentagon anchored at the top by brilliant golden Capella (6th brightest star in the sky).",
+      "fact": "",
+      "_fact_en": "Capella is actually a quadruple system of two golden giant stars orbited by two red dwarfs; Auriga's bottom star (Elnath) is shared with Taurus's horn.",
+      "accepted": []
+    },
+    "con_per": {
+      "name": "",
+      "_name_en": "Perseus",
+      "hop": "",
+      "_hop_en": "Trace a curve along the Milky Way from the left end of Cassiopeia's \"W\" straight down toward the Pleiades — bright Mirfak and blinking Algol sit right in the middle.",
+      "fact": "",
+      "_fact_en": "Home to Algol (\"The Demon Star\"), which noticeably dims and brightens every 2.87 days as a dark companion eclipses it — plus August's famous Perseid meteors!",
+      "accepted": []
+    },
+    "con_and": {
+      "name": "",
+      "_name_en": "Andromeda",
+      "hop": "",
+      "_hop_en": "Start at Alpheratz (northeast corner of the Great Square of Pegasus) and step two stars northeast to Mirach, then jump two faint stars upward to spot the fuzzy glow of the Andromeda Galaxy!",
+      "fact": "",
+      "_fact_en": "Hosts M31 (Andromeda Galaxy), a trillion-star spiral 2.54 million light-years away — the farthest object easily seen with naked eyes. Look slightly to the side of it ('averted vision') on a moonless night and its misty oval jumps right out.",
+      "accepted": []
+    },
+    "con_peg": {
+      "name": "",
+      "_name_en": "Pegasus",
+      "hop": "",
+      "_hop_en": "Drop straight south from the right side of Cassiopeia's \"W\" in autumn to find the huge, unmistakably empty-looking Great Square of Pegasus.",
+      "fact": "",
+      "_fact_en": "Home to 51 Pegasi — the first Sun-like star ever discovered with an orbiting exoplanet (1995, Nobel Prize in Physics 2019).",
+      "accepted": []
+    },
+    "con_dra": {
+      "name": "",
+      "_name_en": "Draco",
+      "hop": "",
+      "_hop_en": "Look right between the bowls of the Big and Little Dippers to catch Draco's tail, then wind along its S-curve up to the distinct 4-star diamond Head just above Vega.",
+      "fact": "",
+      "_fact_en": "Draco's star Thuban was Earth's North Star ~4,700 years ago when the Great Pyramid of Giza was aligned to it.",
+      "accepted": []
+    },
+    "con_cru": {
+      "name": "",
+      "_name_en": "Crux",
+      "hop": "",
+      "_hop_en": "Use the two blazing Pointers (Alpha & Beta Centauri) pointing straight at Crux! Then extend the Cross's long axis (Gacrux → Acrux) 4.5× southward to locate the South Celestial Pole.",
+      "fact": "",
+      "_fact_en": "Smallest of all 88 constellations yet one of the brightest — featured on the national flags of Australia, New Zealand, Brazil, Samoa, and Papua New Guinea!",
+      "accepted": []
+    },
+    "con_cen": {
+      "name": "",
+      "_name_en": "Centaurus",
+      "hop": "",
+      "_hop_en": "Spot the dazzling pair Alpha & Beta Centauri right next to the Southern Cross — Alpha Centauri is the 3rd brightest star in the sky and our Sun's closest stellar neighbor.",
+      "fact": "",
+      "_fact_en": "Home to Proxima Centauri (just 4.24 light-years away — closest star to our Sun) and Omega Centauri, a naked-eye city of 10 million stars.",
+      "accepted": []
+    },
+    "con_ari": {
+      "name": "",
+      "_name_en": "Aries",
+      "hop": "",
+      "_hop_en": "Look halfway between the sparkling Pleiades in Taurus and the Great Square of Pegasus for a tight bent trio of stars led by orange Hamal.",
+      "fact": "",
+      "_fact_en": "Two thousand years ago the vernal equinox (\"First Point of Aries\") lay here — precession has since shifted it into neighboring Pisces.",
+      "accepted": []
+    },
+    "con_cnc": {
+      "name": "",
+      "_name_en": "Cancer",
+      "hop": "",
+      "_hop_en": "Cancer is the faintest Zodiac constellation — scan the dark patch halfway between Pollux (Gemini) and Regulus (Leo) with binoculars to see the sparkling Beehive Cluster (M44) at its heart!",
+      "fact": "",
+      "_fact_en": "Gives its name to Earth's Tropic of Cancer (23.5°N), where the Sun stood overhead at the June solstice in antiquity.",
+      "accepted": []
+    },
+    "con_vir": {
+      "name": "",
+      "_name_en": "Virgo",
+      "hop": "",
+      "_hop_en": "Continue the famous Big Dipper rhyme: \"Arc to Arcturus, then SPEED on to Spica!\" — a crisp blue-white jewel marking the second-largest constellation in the entire sky.",
+      "fact": "",
+      "_fact_en": "Second-largest constellation overall; holds the massive Virgo Galaxy Cluster including M87, whose supermassive black hole was the first ever photographed.",
+      "accepted": []
+    },
+    "con_lib": {
+      "name": "",
+      "_name_en": "Libra",
+      "hop": "",
+      "_hop_en": "Look directly between blue Spica and red Scorpius to spot Libra's neat diamond-kite balance beam — its stars were originally seen by Greeks as the Scorpion's Claws!",
+      "fact": "",
+      "_fact_en": "The ONLY Zodiac constellation depicting an inanimate object; its top star Zubeneschamali is famously described by observers as having a subtle greenish tint.",
+      "accepted": []
+    },
+    "con_cap": {
+      "name": "",
+      "_name_en": "Capricornus",
+      "hop": "",
+      "_hop_en": "Drop down-left (southeast) from Altair in the Summer Triangle to spot a wide, distinctive smiling boat / arrowhead triangle pointing south.",
+      "fact": "",
+      "_fact_en": "Gives its name to Earth's Tropic of Capricorn (23.5°S) — and Neptune was discovered right inside Capricornus in 1846!",
+      "accepted": []
+    },
+    "con_aqr": {
+      "name": "",
+      "_name_en": "Aquarius",
+      "hop": "",
+      "_hop_en": "Drop straight south from Pegasus's Enif and Markab toward lonely bright Fomalhaut — right in between sits the neat 4-star \"Water Jar\" Y-asterism of Aquarius.",
+      "fact": "",
+      "_fact_en": "Home to the TRAPPIST-1 system (7 Earth-sized exoplanets!) and the eye-like Helix Nebula, plus May's Eta Aquariid meteors from Halley's Comet.",
+      "accepted": []
+    },
+    "con_psc": {
+      "name": "",
+      "_name_en": "Pisces",
+      "hop": "",
+      "_hop_en": "Find the Great Square of Pegasus first — Pisces's faint \"Circlet\" (Western Fish) sits directly beneath its bottom edge, with two long ribbons meeting at Alrescha (\"The Knot\").",
+      "fact": "",
+      "_fact_en": "Today the Sun crosses into the Northern Hemisphere (Vernal Equinox) inside Pisces — making it the true astronomical start of the zodiac year.",
+      "accepted": []
+    },
+    "con_oph": {
+      "name": "",
+      "_name_en": "Ophiuchus",
+      "hop": "",
+      "_hop_en": "Look directly north (above) red Antares in Scorpius — Ophiuchus rises like a huge barn/coffin outline topped by bright Rasalhague.",
+      "fact": "",
+      "_fact_en": "The \"13th Zodiac constellation\": the Sun actually spends 18 days inside Ophiuchus (Nov 30–Dec 17) — more than 2.5× longer than in Scorpius (7 days)!",
+      "accepted": []
+    },
+    "con_her": {
+      "name": "",
+      "_name_en": "Hercules",
+      "hop": "",
+      "_hop_en": "Scan one-third of the way from bright Vega toward Arcturus to spot Hercules's lopsided 4-star \"Keystone\" — M13 sits one-third down its western edge!",
+      "fact": "",
+      "_fact_en": "Our entire Solar System is racing through the Milky Way at ~20 km/s directly toward a point in Hercules (the Solar Apex) — and M13 holds 300,000 ancient stars.",
+      "accepted": []
+    },
+    "con_crb": {
+      "name": "",
+      "_name_en": "Corona Borealis",
+      "hop": "",
+      "_hop_en": "Tucked neatly between Boötes and Hercules, this tiny semicircular tiara of 7 stars with bright Alphecca (\"The Gem\") at the center is one of the easiest small shapes to spot.",
+      "fact": "",
+      "_fact_en": "Home to the \"Blaze Star\" (T CrB) — a rare recurrent nova that explodes roughly every 80 years, briefly becoming as bright as Polaris!",
+      "accepted": []
+    },
+    "con_cep": {
+      "name": "",
+      "_name_en": "Cepheus",
+      "hop": "",
+      "_hop_en": "Look right next to Cassiopeia toward Polaris for a child's drawing of a house (square + pointed roof) whose rooftop star Errai points straight at Polaris.",
+      "fact": "",
+      "_fact_en": "Delta Cephei gave its name to Cepheid variable stars — the cosmic \"standard candles\" that allowed astronomers to measure distances to other galaxies!",
+      "accepted": []
+    },
+    "con_del": {
+      "name": "",
+      "_name_en": "Delphinus",
+      "hop": "",
+      "_hop_en": "Look a fist-width up and left of Altair on summer nights to spot a tiny, unmistakable jumping dolphin (compact diamond + tail) — a delight in dark skies.",
+      "fact": "",
+      "_fact_en": "A cheeky 1814 astronomer hid his own name (Nicolaus Venator) spelled BACKWARDS as the official star names Sualocin and Rotanev!",
+      "accepted": []
+    },
+    "con_psa": {
+      "name": "",
+      "_name_en": "Piscis Austrinus",
+      "hop": "",
+      "_hop_en": "Follow the western edge of the Great Square of Pegasus (Scheat → Markab) straight down to the low southern horizon — you'll hit blazing lonely Fomalhaut (\"The Lonely One\").",
+      "fact": "",
+      "_fact_en": "Fomalhaut is nicknamed \"The Lonely Star of Autumn\" because it shines alone in a vast quiet patch of southern autumn sky, just 25 light-years away.",
+      "accepted": []
+    },
+    "con_car": {
+      "name": "",
+      "_name_en": "Carina",
+      "hop": "",
+      "_hop_en": "From latitudes below ~35°N, look straight south of Sirius for blinding Canopus — the second-brightest star in the entire night sky, used by interplanetary spacecraft to navigate!",
+      "fact": "",
+      "_fact_en": "Carved from the giant ancient ship Argo Navis, Carina hosts #2 star Canopus (used by spacecraft as a navigation beacon) and the colossal Carina Nebula — home to unstable monster star Eta Carinae and JWST's iconic Cosmic Cliffs.",
+      "accepted": []
+    },
+    "con_eri": {
+      "name": "",
+      "_name_en": "Eridanus",
+      "hop": "",
+      "_hop_en": "Start at Cursa just above-right of Orion's foot Rigel and follow this winding celestial river far south all the way to blazing blue Achernar (\"End of the River\").",
+      "fact": "",
+      "_fact_en": "Achernar spins so wildly fast that its equatorial diameter is 56% wider than its polar diameter — the flattest bright star ever measured!",
+      "accepted": []
+    },
+    "con_hya": {
+      "name": "",
+      "_name_en": "Hydra",
+      "hop": "",
+      "_hop_en": "Drop southwest below Regulus in Leo to find lonely orange Alphard (\"The Solitary One\") — Hydra's tiny loop Head sits below Cancer while its tail stretches over 100° east all the way past Virgo!",
+      "fact": "",
+      "_fact_en": "The LARGEST of all 88 constellations (1,303 sq deg), stretching across more than a quarter of the entire sky from Cancer to Scorpius!",
+      "accepted": []
+    },
+    "st_sirius": {
+      "name": "",
+      "_name_en": "Sirius",
+      "fact": "",
+      "_fact_en": "Brightest star in Earth's night sky (twice as bright as #2 Canopus) — a blue-white binary with white dwarf companion Sirius B.",
+      "accepted": []
+    },
+    "st_canopus": {
+      "name": "",
+      "_name_en": "Canopus",
+      "fact": "",
+      "_fact_en": "Second-brightest star in the sky — a 10,000×-Sun supergiant used as the primary optical navigation beacon by NASA & ESA deep-space probes.",
+      "accepted": []
+    },
+    "st_alphacen": {
+      "name": "",
+      "_name_en": "Alpha Centauri (Rigil Kentaurus)",
+      "fact": "",
+      "_fact_en": "Closest star system to our Sun (with Proxima Centauri at 4.24 ly) — its main star is a twin of our Sun and points right toward the Southern Cross.",
+      "accepted": []
+    },
+    "st_arcturus": {
+      "name": "",
+      "_name_en": "Arcturus",
+      "fact": "",
+      "_fact_en": "Brightest star of the Northern Celestial Hemisphere — an orange giant found effortlessly by 'arcing' along the Big Dipper's handle.",
+      "accepted": []
+    },
+    "st_vega": {
+      "name": "",
+      "_name_en": "Vega",
+      "fact": "",
+      "_fact_en": "Dazzling blue-white anchor of the Summer Triangle; defines the historical zero point of the magnitude scale and will be Earth's Pole Star in ~12,000 years.",
+      "accepted": []
+    },
+    "st_capella": {
+      "name": "",
+      "_name_en": "Capella",
+      "fact": "",
+      "_fact_en": "Sixth-brightest star and the northernmost of the first-magnitude stars — actually two golden giants + two red dwarfs orbiting together.",
+      "accepted": []
+    },
+    "st_rigel": {
+      "name": "",
+      "_name_en": "Rigel",
+      "fact": "",
+      "_fact_en": "Blazing blue supergiant forming Orion's foot — ~120,000 times more luminous than the Sun despite being 100× farther than Sirius.",
+      "accepted": []
+    },
+    "st_procyon": {
+      "name": "",
+      "_name_en": "Procyon",
+      "fact": "",
+      "_fact_en": "One of our closest bright neighbors (11.5 ly) — forms the Winter Triangle together with Betelgeuse and Sirius.",
+      "accepted": []
+    },
+    "st_achernar": {
+      "name": "",
+      "_name_en": "Achernar",
+      "fact": "",
+      "_fact_en": "Hottest and flattest bright star in the sky — spins so fast that its equator bulges 56% wider than its poles.",
+      "accepted": []
+    },
+    "st_betelgeuse": {
+      "name": "",
+      "_name_en": "Betelgeuse",
+      "fact": "",
+      "_fact_en": "Colossal red supergiant on Orion's shoulder (~760× Sun's diameter — would engulf Mars's orbit!) destined to explode as a daytime-visible supernova.",
+      "accepted": []
+    },
+    "st_altair": {
+      "name": "",
+      "_name_en": "Altair",
+      "fact": "",
+      "_fact_en": "Southern point of the Summer Triangle and one of our closest stars — rotates once every 9 hours (vs 25 days for our Sun).",
+      "accepted": []
+    },
+    "st_aldebaran": {
+      "name": "",
+      "_name_en": "Aldebaran",
+      "fact": "",
+      "_fact_en": "Arabic for 'The Follower' (it follows the Pleiades across the sky) — an orange giant glowing as the Bull's eye, actually half as far as the Hyades behind it.",
+      "accepted": []
+    },
+    "st_antares": {
+      "name": "",
+      "_name_en": "Antares",
+      "fact": "",
+      "_fact_en": "Greek for \"Rival of Ares (Mars)\" — a monstrous red supergiant at the heart of Scorpius whose color rivals Mars when the planet passes nearby.",
+      "accepted": []
+    },
+    "st_spica": {
+      "name": "",
+      "_name_en": "Spica",
+      "fact": "",
+      "_fact_en": "Blazing blue-white close binary star in Virgo — two massive stars whipping around each other every 4 days, distorting into egg shapes.",
+      "accepted": []
+    },
+    "st_deneb": {
+      "name": "",
+      "_name_en": "Deneb",
+      "fact": "",
+      "_fact_en": "Tail of the Swan and farthest first-magnitude star — an ultra-luminous blue-white supergiant ~200,000× brighter than our Sun!",
+      "accepted": []
+    },
+    "st_polaris": {
+      "name": "",
+      "_name_en": "Polaris (North Star)",
+      "fact": "",
+      "_fact_en": "Anchor of the Northern Sky (within 0.7° of true North!) — a yellow Cepheid supergiant triple system, NOT the brightest star (#46), yet the most famous.",
+      "accepted": []
+    },
+    "ds_m45": {
+      "name": "",
+      "_name_en": "Pleiades (Seven Sisters)",
+      "fact": "",
+      "_fact_en": "Often mistaken for a miniature Little Dipper, this sparkling cluster of hot blue young stars is drifting through an interstellar dust cloud that wraps them in blue veils. Known in Japan as Subaru — immortalized on the car emblem.",
+      "accepted": []
+    },
+    "ds_m42": {
+      "name": "",
+      "_name_en": "Orion Nebula",
+      "fact": "",
+      "_fact_en": "Closest massive stellar nursery to Earth — glowing hydrogen clouds sculpted by four newborn super-hot stars (the Trapezium) at its heart. Even small binoculars turn the middle 'star' of Orion's Sword into a glowing fan of cosmic mist.",
+      "accepted": []
+    },
+    "ds_m31": {
+      "name": "",
+      "_name_en": "Andromeda Galaxy",
+      "fact": "",
+      "_fact_en": "Our giant neighbor spiral spans 6× the width of the Full Moon across the sky (only its bright core is visible to naked eyes). Heading toward the Milky Way at ~110 km/s for a grand merger in ~4.5 billion years.",
+      "accepted": []
+    },
+    "ds_lmc": {
+      "name": "",
+      "_name_en": "Large Magellanic Cloud",
+      "fact": "",
+      "_fact_en": "Brightest satellite galaxy orbiting our Milky Way — site of Supernova 1987A, the closest observed supernova since the invention of the telescope.",
+      "accepted": []
+    },
+    "ds_hyades": {
+      "name": "",
+      "_name_en": "Hyades Cluster",
+      "fact": "",
+      "_fact_en": "Closest open star cluster to Earth (153 ly) — forms the bold V-shape of Taurus's head (bright orange Aldebaran sits in front of it by coincidence!).",
+      "accepted": []
+    },
+    "ds_m44": {
+      "name": "",
+      "_name_en": "Beehive Cluster (Praesepe)",
+      "fact": "",
+      "_fact_en": "Ancient Greek weather omen (\"if the Manger disappears, a storm is coming\") — resolves into dozens of sparkling stars in any pair of binoculars.",
+      "accepted": []
+    },
+    "ds_dbl": {
+      "name": "",
+      "_name_en": "Double Cluster in Perseus",
+      "fact": "",
+      "_fact_en": "Two young supergiant star clusters sitting side-by-side right between Cassiopeia and Perseus — widely considered the finest binocular sight in the Northern Sky.",
+      "accepted": []
+    },
+    "ds_m13": {
+      "name": "",
+      "_name_en": "Great Hercules Cluster",
+      "fact": "",
+      "_fact_en": "300,000 ancient stars packed into a sphere 145 light-years wide — target of the famous 1974 Arecibo radio message to extraterrestrials!",
+      "accepted": []
+    },
+    "pr_planet_vs_star": {
+      "question": "",
+      "_question_en": "How do you tell a planet from a star with the naked eye?",
+      "answer": "",
+      "_answer_en": "Planets shine with a steady glow; stars twinkle (scintillate)",
+      "explain": "",
+      "_explain_en": "Stars are so distant they behave like pinpoint lasers easily jittered by turbulent air pockets. Bright planets subtend a tiny measurable disc whose rays average out — and you will only ever find planets along the Ecliptic / Zodiac arc.",
+      "accepted": []
+    },
+    "pr_moon_waxing": {
+      "question": "",
+      "_question_en": "How can you tell if the Moon is waxing (growing) or waning (shrinking) in the Northern Hemisphere?",
+      "answer": "",
+      "_answer_en": "Right side lit (D) = Waxing · Left side lit (C) = Waning",
+      "explain": "",
+      "_explain_en": "Remember \"DOC\" in the Northern Hemisphere: D-shaped = waxing (growing), O = full, C-shaped = waning (shrinking). (In the Southern Hemisphere it is reversed: C = waxing, D = waning!)",
+      "accepted": []
+    },
+    "pr_solar_eclipse": {
+      "question": "",
+      "_question_en": "What is the exact alignment and Moon phase during a Solar Eclipse?",
+      "answer": "",
+      "_answer_en": "Sun → Moon → Earth (New Moon phase)",
+      "explain": "",
+      "_explain_en": "By a cosmic coincidence, the Sun is ~400× larger than the Moon AND ~400× farther away — so they appear the exact same size (0.5°) in Earth's sky, allowing total solar eclipses!",
+      "accepted": []
+    },
+    "pr_lunar_eclipse": {
+      "question": "",
+      "_question_en": "What is the alignment during a Lunar Eclipse — and why does the Moon turn \"Blood Red\"?",
+      "answer": "",
+      "_answer_en": "Sun → Earth → Moon (Full Moon); Earth's atmosphere bends red sunset light onto the Moon",
+      "explain": "",
+      "_explain_en": "During totality, Earth blocks direct sunlight, but our atmosphere scatters blue light away and refracts red wavelengths into Earth's shadow — projecting every sunrise and sunset on Earth onto the Moon at once!",
+      "accepted": []
+    },
+    "pr_why_not_monthly": {
+      "question": "",
+      "_question_en": "Why don't we get a solar and lunar eclipse every single month?",
+      "answer": "",
+      "_answer_en": "The Moon's orbit is tilted ~5° relative to Earth's orbit around the Sun",
+      "explain": "",
+      "_explain_en": "Most months, the New or Full Moon passes slightly above or below Earth's shadow. Eclipses happen only during two 'eclipse seasons' per year when the Moon crosses the ecliptic nodes.",
+      "accepted": []
+    },
+    "pr_perseids": {
+      "question": "",
+      "_question_en": "When do the Perseids peak — and why are they the best beginner meteor shower?",
+      "answer": "",
+      "_answer_en": "August 11–13 (up to ~100 meteors/hr in warm summer nights)",
+      "explain": "",
+      "_explain_en": "Debris from Comet Swift–Tuttle hits Earth's atmosphere at 59 km/s! Best viewing is after midnight away from city lights — no telescope needed, just a blanket and 20 minutes for dark adaptation.",
+      "accepted": []
+    },
+    "pr_geminids": {
+      "question": "",
+      "_question_en": "Which December meteor shower is actually the strongest and most reliable of the entire year?",
+      "answer": "",
+      "_answer_en": "The Geminids (peaks Dec 13–14, up to ~120 bright slow meteors/hr)",
+      "explain": "",
+      "_explain_en": "Unlike most showers (from comets), the Geminids come from rocky asteroid 3200 Phaethon — producing dense, slow, colorful meteors visible even before midnight.",
+      "accepted": []
+    },
+    "pr_quadrantids": {
+      "question": "",
+      "_question_en": "Which intense winter meteor shower kicks off every January with a razor-sharp 6-hour peak?",
+      "answer": "",
+      "_answer_en": "The Quadrantids (peaks January 3–4, up to ~100–120/hr)",
+      "explain": "",
+      "_explain_en": "Named after the obsolete constellation Quadrans Muralis (now part of Boötes, near the Big Dipper's handle).",
+      "accepted": []
+    },
+    "pr_find_north": {
+      "question": "",
+      "_question_en": "How do you find true North AND your latitude at night without a compass or phone?",
+      "answer": "",
+      "_answer_en": "Big Dipper pointers (Merak → Dubhe ×5) → Polaris; its angle above the horizon = your latitude!",
+      "explain": "",
+      "_explain_en": "Your clenched fist at arm's length spans ~10° of sky! Count fists from the horizon up to Polaris: 4.5 fists ≈ 45°N latitude.",
+      "accepted": []
+    },
+    "pr_find_south": {
+      "question": "",
+      "_question_en": "There is NO bright South Pole Star — how do navigators find true South in the Southern Hemisphere?",
+      "answer": "",
+      "_answer_en": "Extend the long axis of Crux (Southern Cross) 4.5× southward, then drop straight down to the horizon",
+      "explain": "",
+      "_explain_en": "Cross-check by drawing a perpendicular bisector from the midpoint between Alpha & Beta Centauri — where it meets the Crux line marks the exact South Celestial Pole.",
+      "accepted": []
+    },
+    "pr_ecliptic": {
+      "question": "",
+      "_question_en": "What is the Ecliptic — and why are the Sun, Moon, and all 8 planets always found near it?",
+      "answer": "",
+      "_answer_en": "The Sun's apparent yearly path across the sky — Earth's orbital plane projected onto the celestial sphere",
+      "explain": "",
+      "_explain_en": "Inclined 23.4° to the celestial equator because of Earth's axial tilt. Because all 8 planets condensed from one flat protoplanetary disc, the Moon and every planet always travel within the narrow ±8° Zodiac band hugging the Ecliptic.",
+      "accepted": []
+    },
+    "pr_13_zodiac": {
+      "question": "",
+      "_question_en": "Why does the Sun astronomically pass through 13 constellations, not 12?",
+      "answer": "",
+      "_answer_en": "Ophiuchus (Nov 30 – Dec 17) is the 13th ecliptic constellation; ancient Babylonians split the year into 12 neat 30° signs",
+      "explain": "",
+      "_explain_en": "The Sun actually spends 18 days inside Ophiuchus — more than 2.5× longer than its 7-day stay in Scorpius! Moreover, Earth's 26,000-year axial precession has shifted the real constellations roughly one full month away from horoscopes.",
+      "accepted": []
+    },
+    "pr_seasons": {
+      "question": "",
+      "_question_en": "Why do we have Summer and Winter on Earth? (Biggest astronomy myth!)",
+      "answer": "",
+      "_answer_en": "Earth's 23.4° axial tilt (NOT distance to the Sun!)",
+      "explain": "",
+      "_explain_en": "Fun proof: Earth is actually CLOSEST to the Sun (perihelion, 147M km) in early January — the dead of Northern Hemisphere winter! Tilt controls sunlight angle and day length.",
+      "accepted": []
+    },
+    "pr_solstice_equinox": {
+      "question": "",
+      "_question_en": "What happens on the Equinoxes (Mar 20, Sep 22) vs Solstices (Jun 21, Dec 21)?",
+      "answer": "",
+      "_answer_en": "Equinox = ~12h day/night globally (Sun over Equator) · Solstice = longest/shortest day (Sun over Tropics ±23.4°)",
+      "explain": "",
+      "_explain_en": "On the equinoxes, the Sun rises due East and sets due West almost everywhere on Earth — a great way to calibrate directions from your window!",
+      "accepted": []
+    },
+    "pr_star_colors": {
+      "question": "",
+      "_question_en": "Which stars are hotter: blue-white stars (like Rigel) or red stars (like Betelgeuse)?",
+      "answer": "",
+      "_answer_en": "Blue-white stars are hottest (10,000–40,000 °C); red stars are coolest (~3,000 °C)",
+      "explain": "",
+      "_explain_en": "Exact opposite of tap handles — just like a gas flame where blue burns hotter than orange! Spectral classes O–B–A–F–G–K–M ('Oh Be A Fine Girl/Guy, Kiss Me') run hottest to coolest; our Sun is yellow G2 (~5,500 °C).",
+      "accepted": []
+    },
+    "pr_magnitude": {
+      "question": "",
+      "_question_en": "In star catalogs, which is brighter: magnitude −1.5 (Sirius) or magnitude +6.0?",
+      "answer": "",
+      "_answer_en": "Lower (and negative!) numbers are BRIGHTER: mag −1.5 (Sirius) is ~1,000× brighter than mag +6.0",
+      "explain": "",
+      "_explain_en": "Inherited from Hipparchus's '1st-class' brightest stars: each step of 1 magnitude = 2.512× brightness, and 5 magnitudes = exactly 100×. Under pristine dark skies human eyes reach ~mag +6.0 (or ~+4.0 from suburbs).",
+      "accepted": []
+    },
+    "b_haumea": {
+      "name": "",
+      "_name_en": "Haumea",
+      "hook": "",
+      "_hook_en": "Kuiper Belt · Egg-shaped fast-spinning icy dwarf planet (3.9h day!) with a faint ring & dark red spot",
+      "fact": "",
+      "_fact_en": "One of the fastest-spinning large bodies in the Solar System: a 3.9-hour day stretches Haumea into an elongated rugby ball (2,100 × 1,680 × 1,074 km). In 2017 astronomers discovered a thin icy ring around it, making it the first known ringed Kuiper Belt object, alongside a dazzling water-ice crust marked by a mysterious dark red spot.",
+      "accepted": []
+    },
+    "st_hadar": {
+      "name": "",
+      "_name_en": "Hadar (Beta Centauri)",
+      "fact": "",
+      "_fact_en": "Triple blue-white giant system forming the famous 'Southern Pointers' with Alpha Centauri, aimed straight at Crux.",
+      "accepted": []
+    },
+    "st_acrux": {
+      "name": "",
+      "_name_en": "Acrux",
+      "fact": "",
+      "_fact_en": "Southernmost first-magnitude star in the night sky, anchoring the foot of the Southern Cross — appears on the flags of Australia, New Zealand, and Brazil.",
+      "accepted": []
+    },
+    "st_pollux": {
+      "name": "",
+      "_name_en": "Pollux",
+      "fact": "",
+      "_fact_en": "Closest giant star to the Sun — an orange giant brighter than its twin Castor and confirmed to host a gas-giant exoplanet (Thestias).",
+      "accepted": []
+    },
+    "st_fomalhaut": {
+      "name": "",
+      "_name_en": "Fomalhaut",
+      "fact": "",
+      "_fact_en": "Known as the 'Lonely Autumn Star' shining far from other bright stars — surrounded by a dramatic icy debris ring imaged directly by Hubble.",
+      "accepted": []
+    },
+    "st_mimosa": {
+      "name": "",
+      "_name_en": "Mimosa (Becrux)",
+      "fact": "",
+      "_fact_en": "Scorching 27,000 K blue-white giant on the eastern arm of Crux — one of the hottest first-magnitude stars visible to the naked eye.",
+      "accepted": []
+    },
+    "st_regulus": {
+      "name": "",
+      "_name_en": "Regulus",
+      "fact": "",
+      "_fact_en": "Heart of the Lion ('Little King') sitting almost right on the Ecliptic — spins so furiously (15.9 hours) that it is flattened like a pumpkin!",
+      "accepted": []
+    },
+    "st_adhara": {
+      "name": "",
+      "_name_en": "Adhara",
+      "fact": "",
+      "_fact_en": "Brightest extreme-ultraviolet source in Earth's sky — 4.7 million years ago, Adhara passed just 34 ly from the Sun and outshone Sirius at magnitude −4!",
+      "accepted": []
+    },
+    "st_castor": {
+      "name": "",
+      "_name_en": "Castor",
+      "fact": "",
+      "_fact_en": "Looks like one crisp white star to the eye, but is actually an astonishing sextuple star system — three binary pairs orbiting together!",
+      "accepted": []
+    },
+    "st_shaula": {
+      "name": "",
+      "_name_en": "Shaula",
+      "fact": "",
+      "_fact_en": "From Arabic for 'The Raised Tail' — forms the famous 'Cat's Eyes' stinger pair with Lesath at the very tip of Scorpius's curved tail.",
+      "accepted": []
+    },
+    "st_bellatrix": {
+      "name": "",
+      "_name_en": "Bellatrix",
+      "fact": "",
+      "_fact_en": "Latin for 'Female Warrior' — the crisp blue-white western shoulder of Orion, contrasting strikingly against red supergiant Betelgeuse across from it.",
+      "accepted": []
+    },
+    "ds_smc": {
+      "name": "",
+      "_name_en": "Small Magellanic Cloud",
+      "fact": "",
+      "_fact_en": "Irregular dwarf galaxy of ~3 billion stars orbiting the Milky Way alongside the LMC — connected to it by a bridge of stripped hydrogen gas.",
+      "accepted": []
+    },
+    "ds_omega": {
+      "name": "",
+      "_name_en": "Omega Centauri",
+      "fact": "",
+      "_fact_en": "Largest and brightest globular cluster in our galaxy (~10 million stars!) — likely the stripped core of a dwarf galaxy swallowed by the Milky Way.",
+      "accepted": []
+    }
+  }
+}

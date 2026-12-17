@@ -1,0 +1,1194 @@
+{
+  "_meta": {
+    "code": "cs",
+    "bcp47": "cs-CZ",
+    "name": "Czech",
+    "native_name": "Čeština",
+    "search_placeholder": "Hledat...",
+    "auto_detect_regex": "^(cs|sk)",
+    "direction": "ltr",
+    "translators": [
+      "studentv2"
+    ]
+  },
+  "ui": {
+    "whole_solar_system": "Celá soustava",
+    "ranks": [
+      "Hvězdář",
+      "Průzkumník oblohy",
+      "Hvězdný navigátor",
+      "Orbitální pilot",
+      "Astrofyzik",
+      "Mistr vesmíru"
+    ],
+    "achievements": {
+      "first_light": [
+        "První světlo",
+        "Dokonči první astronomickou kartu"
+      ],
+      "streak_5": [
+        "Sluneční erupce",
+        "Dosáhni série 5 správných odpovědí"
+      ],
+      "streak_15": [
+        "Supernova",
+        "Dosáhni série 15 správných odpovědí"
+      ],
+      "bullseye": [
+        "Přesně na cíl",
+        "Získej 950+ bodů v 3D Pinpoint"
+      ],
+      "sniper_5": [
+        "Orbitální kartograf",
+        "Získej 850+ bodů v 5 výzvách Pinpoint"
+      ],
+      "star_weaver": [
+        "Tkadlec souhvězdí",
+        "Slož první souhvězdí spojením hvězd"
+      ],
+      "architect": [
+        "Nebeský architekt",
+        "Slož 10 souhvězdí spojením hvězd"
+      ],
+      "orrery_5": [
+        "Pilot orrery",
+        "Najdi 5 těles v 3D Sluneční soustavě"
+      ],
+      "inner_4": [
+        "Kamenné světy",
+        "Objev Merkur, Venuši, Zemi a Mars"
+      ],
+      "giants_4": [
+        "Vládci obrů",
+        "Objev Jupiter, Saturn, Uran a Neptun"
+      ],
+      "solar_9": [
+        "Průzkumník soustavy",
+        "Objev Slunce a všech 8 planet"
+      ],
+      "dwarfs_5": [
+        "Lovec Kuiperova pásu",
+        "Objev všech 5 trpasličích planet vč. Haumea"
+      ],
+      "moons_10": [
+        "Poutník po měsících",
+        "Objev všech 10 měsíců Sluneční soustavy"
+      ],
+      "surface_10": [
+        "Planetární geolog",
+        "Objev 10+ útvarů na Měsíci a Marsu"
+      ],
+      "zodiac_12": [
+        "Strážce zvěrokruhu",
+        "Objev všech 12 souhvězdí zvěrokruhu"
+      ],
+      "stars_15": [
+        "Diamantové nebe",
+        "Objev 15+ nejjasnějších hvězd"
+      ],
+      "deepsky_10": [
+        "Poutník hlubokým vesmírem",
+        "Objev všech 10 objektů hlubokého vesmíru"
+      ],
+      "master_80": [
+        "Vládce vesmíru",
+        "Objev 80+ vesmírných objektů v Astra Studio"
+      ]
+    }
+  },
+  "notes": {
+    "b_sun": {
+      "name": "Slunce",
+      "hook": "Žhnoucí koule zlatého plazmatu s jasnou granulací a zářící korónou",
+      "fact": "Obsahuje 99,86 % hmotnosti celé Sluneční soustavy a každou sekundu přemění ~600 mil. tun vodíku na helium. Fotonům trvá ~100 000 let dostat se z jádra na povrch, ale k Zemi doletí za pouhých 8 min 20 s.",
+      "accepted": [
+        "Slunce"
+      ]
+    },
+    "b_mercury": {
+      "name": "Merkur",
+      "hook": "1. planeta · Šedý svět bez atmosféry, posetý krátery a vysokými tektonickými zlomy",
+      "fact": "Má nejrychlejší oběh (88 dní), ale NENÍ nejteplejší planetou: bez atmosféry kolísá teplota o 610 °C (od +430 °C ve dne po −180 °C v noci). Železné jádro tvoří ~85 % jeho poloměru.",
+      "accepted": [
+        "Merkur"
+      ]
+    },
+    "b_venus": {
+      "name": "Venuše",
+      "hook": "2. planeta · Souvislý krémově zlatý závoj mraků — nejjasnější «hvězda» nad obzorem",
+      "fact": "Extrémní skleníkový efekt CO₂ vytváří tlak 92 barů (jako v hloubce 900 m v oceánu) a žár +465 °C, který taví olovo. Otáčí se pozpátku tak pomalu, že jeden sluneční den trvá 117 pozemských dnů.",
+      "accepted": [
+        "Venuše",
+        "Venuse"
+      ]
+    },
+    "b_earth": {
+      "name": "Země",
+      "hook": "3. planeta · Hluboké modré oceány, kontinenty, bílé polární čepičky a vířící oblaka",
+      "fact": "Nejhustší planeta Sluneční soustavy (5,51 g/cm³). Silné magnetické pole chrání atmosféru před slunečním větrem, zatímco desková tektonika a kapalná voda stabilizují klima.",
+      "accepted": [
+        "Země",
+        "Zeme"
+      ]
+    },
+    "b_mars": {
+      "name": "Mars",
+      "hook": "4. planeta · Rezavě červená poušť s tmavými čedičovými pláněmi a bílými póly",
+      "fact": "Prach oxidu železitého barví oblohu do okrova a živí globální prachové bouře. Ač má poloviční průměr oproti Zemi, plocha jeho souše odpovídá všem pozemským kontinentům — stojí tu Olympus Mons (21,9 km) i Valles Marineris.",
+      "accepted": [
+        "Mars"
+      ]
+    },
+    "b_jupiter": {
+      "name": "Jupiter",
+      "hook": "5. planeta · Pruhovaný plynný obr v krémových a rezavých pásech s Velkou rudou skvrnou",
+      "fact": "Více než dvakrát hmotnější než všechny ostatní planety dohromady, přesto se otočí za necelých 10 hodin. Velká rudá skvrna je staletá bouře širší než Země; každý triedr odhalí 4 Galileovy měsíce.",
+      "accepted": [
+        "Jupiter"
+      ]
+    },
+    "b_saturn": {
+      "name": "Saturn",
+      "hook": "6. planeta · Zlatavé pásy mraků obklopené zářivými ledovými prstenci s Cassiniho dělením",
+      "fact": "Nejnižší hustota ze všech planet (0,69 g/cm³ — lehčí než voda!). Jeho prstence měří 280 000 km v průměru při tloušťce jen 10–30 m a nad severním pólem víří stálý 30 000km šestiúhelník.",
+      "accepted": [
+        "Saturn"
+      ]
+    },
+    "b_uranus": {
+      "name": "Uran",
+      "hook": "7. planeta · Bledě tyrkysový ledový obr položený na bok (sklon 98°) s jemnými svislými prstenci",
+      "fact": "Pravděpodobně převrácen obří prastarou srážkou: každý pól zažívá 42 let nepřetržitého slunce a 42 let polární noci. Nejchladnější planetární atmosféra (−224 °C); měsíce nesou jména postav ze Shakespeara.",
+      "accepted": [
+        "Uran"
+      ]
+    },
+    "b_neptune": {
+      "name": "Neptun",
+      "hook": "8. planeta · Hluboce kobaltově modrý ledový obr s bílými pásy vysoko položených metanových oblaků",
+      "fact": "První planeta objevená matematicky (1846) podle gravitačního působení na Uran. Vyzařuje 2,6× více vnitřního tepla, než přijímá od Slunce, a pohání nadzvukové větry až 2 100 km/h.",
+      "accepted": [
+        "Neptun"
+      ]
+    },
+    "b_pluto": {
+      "name": "Pluto",
+      "hook": "Kuiperův pás · Okrově béžová trpasličí planeta se slavným světlým «srdcem» (Tombaugh Regio)",
+      "fact": "Menší než pozemský Měsíc, ale geologicky živý: sonda New Horizons (2015) tu odhalila ledovce dusíkového ledu na pláni Sputnik Planitia, hory z vodního ledu a modravý opar.",
+      "accepted": [
+        "Pluto"
+      ]
+    },
+    "b_ceres": {
+      "name": "Ceres",
+      "hook": "Hlavní pás planetek · Šedá kráterovaná trpasličí planeta s jasnými bílými solnými skvrnami",
+      "fact": "Tvoří zhruba třetinu hmotnosti celého pásu planetek a je jedinou trpasličí planetou ve vnitřní Sluneční soustavě. Sonda Dawn prokázala, že bílé skvrny v kráteru Occator jsou soli z podpovrchové solanky.",
+      "accepted": [
+        "Ceres"
+      ]
+    },
+    "b_eris": {
+      "name": "Eris",
+      "hook": "Rozptýlený disk · Oslnivě bílý ledový svět (umělecká rekonstrukce — nenavštívena sondou)",
+      "fact": "O 27 % hmotnější než Pluto; její objev v roce 2005 přiměl IAU zavést kategorii trpasličí planety. Sněhově bílý lesk (albedo ~96 %) vytváří vymrzlá metanová atmosféra.",
+      "accepted": [
+        "Eris"
+      ]
+    },
+    "b_makemake": {
+      "name": "Makemake",
+      "hook": "Kuiperův pás · Načervenale hnědá trpasličí planeta s metanovou jinovatkou (rekonstrukce)",
+      "fact": "Druhý nejjasnější objekt Kuiperova pásu po Plutu, zbarvený organickými tholiny na zmrzlém metanu. Objevena před Velikonocemi 2005 a pojmenována po bohu stvořiteli Velikonočního ostrova.",
+      "accepted": [
+        "Makemake"
+      ]
+    },
+    "b_moon": {
+      "name": "Měsíc",
+      "hook": "Měsíc Země · Světlé kráterované vysočiny v kontrastu s tmavými čedičovými «moři» (maria)",
+      "fact": "K Zemi je stále přivrácen stejnou stranou a vzdaluje se o 3,8 cm ročně. Řídí příliv a odliv, stabilizuje sklon zemské osy (23,4°) a zůstává jediným cizím tělesem, po kterém kráčeli lidé.",
+      "accepted": [
+        "Měsíc",
+        "Mesic"
+      ]
+    },
+    "b_io": {
+      "name": "Io",
+      "hook": "1. Galileův měsíc · Sýrově žlutooranžová sirná «pizza» posetá tmavými sopečnými kalderami",
+      "fact": "Vulkanicky nejaktivnější těleso Sluneční soustavy (>400 činných sopek), neúnavně hnětené slapovými silami Jupiteru. Sirné gejzíry tu stříkají až 500 km do vesmíru.",
+      "accepted": [
+        "Io"
+      ]
+    },
+    "b_europa": {
+      "name": "Europa",
+      "hook": "2. Galileův měsíc · Hladký bílý krunýř z vodního ledu protkaný rezavými trhlinami",
+      "fact": "Nejhladší pevný povrch ve Sluneční soustavě. Pod 15–25 km silnou ledovou kůrou se rozprostírá globální slaný oceán s dvojnásobkem kapalné vody oproti všem pozemským oceánům.",
+      "accepted": [
+        "Europa"
+      ]
+    },
+    "b_ganymede": {
+      "name": "Ganymedes",
+      "hook": "3. Galileův měsíc · Mozaika tmavé prastaré kůry a světlých rýhovaných ledových pásů",
+      "fact": "Největší měsíc celé Sluneční soustavy — o 8 % širší než planeta Merkur! Navíc je JEDINÝM známým měsícem s vlastním magnetickým polem a polárními zářemi.",
+      "accepted": [
+        "Ganymedes",
+        "Ganymed"
+      ]
+    },
+    "b_callisto": {
+      "name": "Callisto",
+      "hook": "4. Galileův měsíc · Tmavohnědá koule posetá jasnými body ledových kráterů",
+      "fact": "Nejstarší a nejhustěji kráterovaný povrch soustavy, prakticky nezměněný ~4 miliardy let. Obíhá mimo smrtící radiační pásy Jupiteru — nejbezpečnější místo pro budoucí základnu.",
+      "accepted": [
+        "Callisto",
+        "Kallisto"
+      ]
+    },
+    "b_titan": {
+      "name": "Titan",
+      "hook": "Největší měsíc Saturnu · Hustý jantarově oranžový dusíkový opar skrývající povrch",
+      "fact": "Jediný měsíc s hustou atmosférou (1,5 baru) a kromě Země JEDINÝ svět s deštěm, řekami a moři na povrchu — z kapalného metanu a etanu při −179 °C. Cíl dronu NASA Dragonfly.",
+      "accepted": [
+        "Titan"
+      ]
+    },
+    "b_enceladus": {
+      "name": "Enceladus",
+      "hook": "Ledový měsíc Saturnu · Sněhobílá koule s modrými «tygřími pruhy» na jižním pólu",
+      "fact": "Nejodrazivější těleso soustavy (albedo ~99 %), čerstvě posypané ledem ze slaných gejzírů jižního pólu, které napájejí Saturnův prstenec E a obsahují organické látky.",
+      "accepted": [
+        "Enceladus"
+      ]
+    },
+    "b_triton": {
+      "name": "Triton",
+      "hook": "Největší měsíc Neptunu · Narůžovělý dusíkový mráz, «melounový» terén a tmavé pruhy gejzírů",
+      "fact": "Jediný velký měsíc s opačným (retrográdním) oběhem — důkaz, že jde o zachycené dvojče Pluta z Kuiperova pásu. I při −235 °C tu tryskají dusíkové gejzíry.",
+      "accepted": [
+        "Triton"
+      ]
+    },
+    "b_phobos": {
+      "name": "Phobos",
+      "hook": "Vnitřní měsíc Marsu · Tmavý bramborovitý balvan s obřím kráterem Stickney",
+      "fact": "Krouží jen 6 000 km nad Marsem — rychleji, než se planeta otáčí, takže vychází na ZÁPADĚ a zapadá na VÝCHODĚ dvakrát denně! Za ~50 mil. let se rozpadne v prstenec.",
+      "accepted": [
+        "Phobos",
+        "Fobos"
+      ]
+    },
+    "b_charon": {
+      "name": "Charon",
+      "hook": "Obří partner Pluta · Světle šedý ledový svět s rezavou severní polární čepičkou (Mordor)",
+      "fact": "Poloviční oproti Plutu: obě tělesa obíhají společné těžiště v prázdném prostoru a vždy k sobě míří stejnou stranou. Rudá čepička «Mordor» je metan uniklý z Pluta.",
+      "accepted": [
+        "Charon"
+      ]
+    },
+    "sf_tranquility": {
+      "name": "Moře klidu (Apollo 11)",
+      "fact": "Tmavá čedičová lávová pláň, kde 20. července 1969 Neil Armstrong a Buzz Aldrin jako první lidé vstoupili na Měsíc.",
+      "accepted": [
+        "Moře klidu",
+        "More klidu",
+        "Mare Tranquillitatis",
+        "Apollo 11"
+      ]
+    },
+    "sf_tycho": {
+      "name": "Kráter Tycho",
+      "fact": "Mladý jasný 85km kráter na jihu Měsíce, jehož světlé paprsky vyvrženin dosahují přes 1 500 km — snadno patrný i triedrem.",
+      "accepted": [
+        "Kráter Tycho",
+        "Tycho"
+      ]
+    },
+    "sf_copernicus": {
+      "name": "Kráter Koperník",
+      "fact": "Přezdívaný «Monarcha Měsíce» — výrazný 93km kráter se stupňovitými valy, centrálními vrcholky a jasnými paprsky.",
+      "accepted": [
+        "Kráter Koperník",
+        "Koperník",
+        "Kopernik"
+      ]
+    },
+    "sf_imbrium": {
+      "name": "Moře dešťů (Mare Imbrium)",
+      "fact": "Jedna z největších impaktních pánví soustavy (průměr 1 145 km), kterou zkoumaly Lunochod 1 a Apollo 15.",
+      "accepted": [
+        "Moře dešťů",
+        "More destu",
+        "Mare Imbrium"
+      ]
+    },
+    "sf_procellarum": {
+      "name": "Oceán bouří",
+      "fact": "JEDINÝ měsíční «oceán» — rozlehlá 2 500km lávová pláň na západním okraji přivrácené strany (Apollo 12 a první měkké přistání Luna 9).",
+      "accepted": [
+        "Oceán bouří",
+        "Ocean bouri",
+        "Oceanus Procellarum"
+      ]
+    },
+    "sf_crisium": {
+      "name": "Moře nepokojů (Mare Crisium)",
+      "fact": "Výrazné izolované tmavé oválné moře u severovýchodního okraje kotouče — jeden z nejsnazších orientačních bodů pouhým okem.",
+      "accepted": [
+        "Moře nepokojů",
+        "More nepokoju",
+        "Mare Crisium"
+      ]
+    },
+    "sf_clavius": {
+      "name": "Kráter Clavius",
+      "fact": "Obrovský prastarý 231km kráter poblíž jižního pólu se známým obloukem menších kráterů uvnitř — NASA zde roku 2020 potvrdila molekuly vody.",
+      "accepted": [
+        "Kráter Clavius",
+        "Clavius"
+      ]
+    },
+    "sf_spa": {
+      "name": "Pánev South Pole–Aitken (Odvráčená strana)",
+      "fact": "Kolosální 2 500 km široká a 8 km hluboká impaktní pánev na odvrácené straně Měsíce — cíl čínských sond Čchang-e 4 a Čchang-e 6.",
+      "accepted": [
+        "South Pole Aitken",
+        "Aitken",
+        "Pánev Aitken"
+      ]
+    },
+    "sf_olympus": {
+      "name": "Olympus Mons",
+      "fact": "Nejvyšší sopka a planetární hora Sluneční soustavy — tyčí se do výšky 21,9 km (2,5× Mount Everest!) nad základnou o šířce 600 km.",
+      "accepted": [
+        "Olympus Mons",
+        "Olymp"
+      ]
+    },
+    "sf_marineris": {
+      "name": "Údolí Marineris (Valles Marineris)",
+      "fact": "Největší kaňon Sluneční soustavy: 4 000 km dlouhý a až 7 km hluboký — táhl by se přes celou Evropu od Lisabonu po Ural!",
+      "accepted": [
+        "Údolí Marineris",
+        "Udoli Marineris",
+        "Valles Marineris"
+      ]
+    },
+    "sf_hellas": {
+      "name": "Pánev Hellas (Hellas Planitia)",
+      "fact": "Obří 2 300km impaktní pánev na jižní polokouli Marsu hluboká 7,2 km — právě zde je na Marsu nejvyšší atmosférický tlak.",
+      "accepted": [
+        "Pánev Hellas",
+        "Hellas Planitia",
+        "Hellas"
+      ]
+    },
+    "sf_jezero": {
+      "name": "Kráter Jezero (Perseverance)",
+      "fact": "45 km široké pravěké vyschlé jezero s říční deltou, kde vozítko Perseverance a vrtulník Ingenuity pátraly po stopách dávného života.",
+      "accepted": [
+        "Kráter Jezero",
+        "Jezero"
+      ]
+    },
+    "sf_gale": {
+      "name": "Kráter Gale a Mount Sharp (Curiosity)",
+      "fact": "154km kráter s 5,5 km vysokou vrstvenou horou Mount Sharp uprostřed — od roku 2012 jej zkoumá jaderný rover NASA Curiosity.",
+      "accepted": [
+        "Kráter Gale",
+        "Gale",
+        "Mount Sharp"
+      ]
+    },
+    "sf_polar_n": {
+      "name": "Planum Boreum (Severní polární čepička)",
+      "fact": "Spirálovitá čepička z vodního ledu (šířka ~1 000 km, tloušťka 2 km), kterou každou marsovskou zimu popráší vrstva suchého ledu (CO₂).",
+      "accepted": [
+        "Severní polární čepička",
+        "Planum Boreum"
+      ]
+    },
+    "con_uma": {
+      "name": "Velká medvědice (Velký vůz)",
+      "hop": "Začněte tady! Prodloužíte-li zadní stěnu Velkého vozu (Merak → Dubhe) 5× nahoru, narazíte na Polárku — nebo sledujte oblouk oje k Arkturu.",
+      "fact": "Třetí největší souhvězdí oblohy; Velký vůz je jen jeho nejjasnější jádro. V ohybu oje slouží dvojice Mizar a Alkor od starověku jako zkouška zraku.",
+      "accepted": [
+        "Velká medvědice",
+        "Velka medvedice",
+        "Velký vůz",
+        "Velky vuz"
+      ]
+    },
+    "con_umi": {
+      "name": "Malý medvěd (Malý vůz)",
+      "hop": "Prodloužte přední hranu Velkého vozu (Merak → Dubhe) 5× rovně vzhůru a dopadnete přímo na Polárku na špičce oje Malého vozu.",
+      "fact": "Polárka je až 46. nejjasnější hvězdou, ale leží jen 0,7° od zemské osy rotace. Její výška nad severním obzorem ve stupních udává přesně vaši zeměpisnou šířku.",
+      "accepted": [
+        "Malý medvěd",
+        "Maly medved",
+        "Malý vůz",
+        "Maly vuz"
+      ]
+    },
+    "con_ori": {
+      "name": "Orion",
+      "hop": "V zimě nepřehlédnutelný: 3 hvězdy Pásu v jedné linii mezi rudou Betelgeuze nahoře a modrým Rigelem dole. Pás ukazuje vlevo dolů k Siriu a vpravo nahoru k Aldebaranu a Plejádám.",
+      "fact": "Nebeský rovník protíná přímo Orionův pás, takže je viditelný téměř z celé Země. Prostřední «hvězda» v Meči pod Pásem je ve skutečnosti Velká mlhovina v Orionu (M42).",
+      "accepted": [
+        "Orion",
+        "Lovec"
+      ]
+    },
+    "con_cas": {
+      "name": "Kasiopeja",
+      "hop": "Podívejte se přes Polárku přesně naproti Velkému vozu: v Mléčné dráze svítí výrazné «W» (nebo «M»). Hlubší V ukazuje přímo na Galaxii v Andromedě.",
+      "fact": "Výrazné písmeno «W» naproti Velké medvědici přes Polárku — skvělý pomocník pro hledání severu, když je Vůz nízko. Pravé «V» směřuje k M31.",
+      "accepted": [
+        "Kasiopeja",
+        "Cassiopeia"
+      ]
+    },
+    "con_cyg": {
+      "name": "Labuť",
+      "hop": "Najděte v létě vysoko na obloze Letní trojúhelník: Deneb tvoří jeho severovýchodní roh a ocas «Severního kříže» letícího podél Mléčné dráhy.",
+      "fact": "Deneb září ~200 000× silněji než Slunce. V zobáku Labutě svítí Albireo — nejkrásnější barevná dvojhvězda pro malé dalekohledy (zlatá vedle safírově modré).",
+      "accepted": [
+        "Labuť",
+        "Labut",
+        "Severní kříž"
+      ]
+    },
+    "con_lyr": {
+      "name": "Lyra",
+      "hop": "V letních večerech hledejte vysoko v nadhlavníku oslnivě modrobílou Vegu (5. nejjasnější hvězda oblohy) s malým rovnoběžníkem 4 hvězd hned vedle.",
+      "fact": "Vévodí jí Vega (jen 25 světelných let — historický nulový bod hvězdných velikostí). Díky precesi zemské osy se kolem roku 13 727 stane novou jasnou Polárkou.",
+      "accepted": [
+        "Lyra"
+      ]
+    },
+    "con_aql": {
+      "name": "Orel",
+      "hop": "Altair tvoří ostrou jižní špičku Letního trojúhelníku — snadno jej poznáte podle dvou symetrických průvodců (Tarazed a Alshain) mířících přímo k Veze.",
+      "fact": "Altair leží pouhých 16,7 světelného roku daleko a rotuje tak zběsile (~9 hodin), že je na rovníku o 20 % širší než na pólech.",
+      "accepted": [
+        "Orel"
+      ]
+    },
+    "con_tau": {
+      "name": "Býk",
+      "hop": "Prodloužte Orionův pás nahoru doprava přímo k oranžovému Aldebaranu (oko Býka ve «V» Hyád) a kousek dál ke třpytivým Plejádám!",
+      "fact": "Hostí dvě nejhezčí hvězdokupy pro pouhé oko (Plejády a Hyády) i Krabí mlhovinu (M1, pozůstatek supernovy z roku 1054). Aldebaran k Hyádám nepatří — leží jen v polovině cesty.",
+      "accepted": [
+        "Býk",
+        "Byk"
+      ]
+    },
+    "con_gem": {
+      "name": "Blíženci",
+      "hop": "Veďte úhlopříčku v Orionu od Rigelu přes Betelgeuze nahoru doleva a dopadnete přímo na jasnou dvojici Castor a Pollux.",
+      "fact": "Castor je ve skutečnosti šesteronásobný hvězdný systém a z Blíženců v prosinci vylétá nejsilnější pravidelný meteorický roj roku — Geminidy.",
+      "accepted": [
+        "Blíženci",
+        "Blizenci"
+      ]
+    },
+    "con_leo": {
+      "name": "Lev",
+      "hop": "Prodloužte zadní stěnu Velkého vozu DOLŮ («vylejte vodu na hřbet Lva») a spatříte obrácený otazník («Srp») s jasným Regulem.",
+      "fact": "Jedno z mála souhvězdí, které opravdu připomíná svůj název: ležící lev s obráceným otazníkem tvořícím hlavu a hřívu.",
+      "accepted": [
+        "Lev"
+      ]
+    },
+    "con_sco": {
+      "name": "Štír",
+      "hop": "Za letních nocí hledejte nízko nad jižním obzorem výrazný rybářský háček s rudým veleobrem Antarem («Soupeř Marsu») v srdci a trojicí klepet vpravo.",
+      "fact": "Výrazný obrazec kolem rudého veleobra Antara (~700× průměr Slunce). Protože Štír a Orion leží na opačných stranách oblohy, nikdy nesvítí společně.",
+      "accepted": [
+        "Štír",
+        "Stir"
+      ]
+    },
+    "con_sgr": {
+      "name": "Střelec",
+      "hop": "Hned nalevo (východně) od žihadla Štíra leží slavná «Čajová konvice» — jasný pás Mléčné dráhy stoupá jako pára přímo z její hubičky!",
+      "fact": "Pohled nad hubičkou «Konvice» Střelce míří přímo do středu naší Galaxie (~26 000 sv. let) k obří černé díře Sagittarius A*.",
+      "accepted": [
+        "Střelec",
+        "Strelec",
+        "Čajová konvice"
+      ]
+    },
+    "con_cma": {
+      "name": "Velký pes",
+      "hop": "Prodloužte 3 hvězdy Orionova pásu dolů a doleva — nemůžete minout Sirius, vůbec nejjasnější hvězdu noční oblohy.",
+      "fact": "Domov Siria (jen 8,6 sv. roku), dvakrát jasnějšího než Canopus. Jeho letní ranní východ ohlašoval záplavy Nilu ve starém Egyptě a dal vzniknout «psím dnům».",
+      "accepted": [
+        "Velký pes",
+        "Velky pes"
+      ]
+    },
+    "con_cmi": {
+      "name": "Malý pes",
+      "hop": "Doplňte vlevo od Betelgeuze a nad Siriem téměř rovnostranný Zimní trojúhelník — v jeho východním rohu září Prokyon se slabší Gomeisou.",
+      "fact": "Tvoří jej fakticky jen linie dvou hvězd; «Prokyon» znamená řecky «před psem», protože vychází krátce před Siriem.",
+      "accepted": [
+        "Malý pes",
+        "Maly pes"
+      ]
+    },
+    "con_boo": {
+      "name": "Pastýř",
+      "hop": "Sledujte přirozený oblouk oje Velkého vozu směrem dolů přímo ke zlatooranžovému Arkturu ve spodní špičce «papírového draka» Pastýře.",
+      "fact": "Arkturus je nejjasnější hvězdou severní nebeské polokoule (37 sv. let) a prastarým návštěvníkem z galaktického hala.",
+      "accepted": [
+        "Pastýř",
+        "Pastyr"
+      ]
+    },
+    "con_aur": {
+      "name": "Vozka",
+      "hop": "Přímo nad Orionem a Býkem v zimě září výrazný pětiúhelník zakončený nahoře jasnou žlutou Capellou (6. nejjasnější hvězda oblohy).",
+      "fact": "Capella je čtyřhvězda (dva žlutí obři a dva červení trpaslíci); spodní hvězda pětiúhelníku (Elnath) zároveň tvoří špičku rohu Býka.",
+      "accepted": [
+        "Vozka"
+      ]
+    },
+    "con_per": {
+      "name": "Perseus",
+      "hop": "Postupujte podél Mléčné dráhy z levého okraje «W» Kasiopeji dolů k Plejádám — uprostřed září Mirfak a proměnný Algol.",
+      "fact": "Domov «Ďáblovy hvězdy» Algolu, jejíž jasnost znatelně klesá každých 2,87 dne při zákrytu temnějším průvodcem — i radiant srpnových Perseid.",
+      "accepted": [
+        "Perseus"
+      ]
+    },
+    "con_and": {
+      "name": "Andromeda",
+      "hop": "Začněte u Alpheratz (severovýchodní roh Čtverce Pegase), postupte o dvě hvězdy k Mirachu a pak dvě slabší hvězdičky nahoru k mlhavé Galaxii v Andromedě!",
+      "fact": "Hostí Galaxii v Andromedě (M31, 2,54 mil. sv. let) — nejvzdálenější objekt snadno viditelný pouhým okem za bezměsíčné noci bočním pohledem.",
+      "accepted": [
+        "Andromeda"
+      ]
+    },
+    "con_peg": {
+      "name": "Pegas",
+      "hop": "Na podzim sjeďte z pravé strany «W» Kasiopeji rovně na jih a okamžitě spatříte obrovský, uvnitř téměř prázdný Velký čtverec Pegase.",
+      "fact": "U hvězdy 51 Pegasi byla roku 1995 objevena vůbec první exoplaneta u hvězdy podobné Slunci (Nobelova cena za fyziku 2019).",
+      "accepted": [
+        "Pegas",
+        "Čtverec Pegase"
+      ]
+    },
+    "con_dra": {
+      "name": "Drak",
+      "hop": "Ocas Draka se vine přímo mezi Velkým a Malým vozem a pak v křivce «S» stoupá k výraznému kosočtverci Dračí hlavy nad Vegou.",
+      "fact": "Dračí hvězda Thuban byla před ~4 700 lety zemskou Polárkou — právě k ní byly zaměřeny chodby Velké pyramidy v Gíze.",
+      "accepted": [
+        "Drak"
+      ]
+    },
+    "con_cru": {
+      "name": "Jižní kříž",
+      "hop": "Dvě jasné «Ukazatelky» (Alfa a Beta Centauri) míří přímo na Jižní kříž; prodloužte jeho delší osu 4,5× k jihu a najdete jižní nebeský pól.",
+      "fact": "Nejmenší ze všech 88 souhvězdí, ale jedno z nejjasnějších — zdobí vlajky Austrálie, Nového Zélandu, Brazílie, Samoy i Papuy Nové Guineje.",
+      "accepted": [
+        "Jižní kříž",
+        "Jizni kriz"
+      ]
+    },
+    "con_cen": {
+      "name": "Kentaur",
+      "hop": "Hned vedle Jižního kříže září oslnivá dvojice Alfa a Beta Centauri — Alfa Centauri je 3. nejjasnější hvězda oblohy a nejbližší soused Slunce.",
+      "fact": "Domov Proximy Centauri (jen 4,24 sv. roku — nejbližší hvězdy ke Slunci) a kulové hvězdokupy Omega Centauri s 10 miliony hvězd.",
+      "accepted": [
+        "Kentaur"
+      ]
+    },
+    "con_ari": {
+      "name": "Beran",
+      "hop": "Přesně na půli cesty mezi Plejádami (Býk) a Čtvercem Pegase leží kompaktní oblouček tří hvězd v čele s oranžovým Hamalem.",
+      "fact": "Před 2 000 lety zde ležel jarní bod («První bod Berana»); precese zemské osy jej od té doby posunula do sousedních Ryb.",
+      "accepted": [
+        "Beran"
+      ]
+    },
+    "con_cnc": {
+      "name": "Rak",
+      "hop": "Nejslabší souhvězdí zvěrokruhu: namiřte triedr přesně mezi Polluxe (Blíženci) a Regula (Lev) a spatříte třpytivou hvězdokupu Jesličky (M44)!",
+      "fact": "Dal jméno obratníku Raka (23,4° s. š.), nad nímž stálo Slunce v zenitu při červnovém slunovratu ve starověku.",
+      "accepted": [
+        "Rak"
+      ]
+    },
+    "con_vir": {
+      "name": "Panna",
+      "hop": "Pokračujte v oblouku oje Velkého vozu přes Arktura dál k jihu až k modrobílé Spice — hlavnímu klenotu druhého největšího souhvězdí oblohy.",
+      "fact": "Druhé nejrozsáhlejší souhvězdí; skrývá obří kupu galaxií v Panně včetně M87, jejíž supermasivní černá díra byla vyfotografována jako první v historii.",
+      "accepted": [
+        "Panna"
+      ]
+    },
+    "con_lib": {
+      "name": "Váhy",
+      "hop": "Přímo mezi modrou Spicou a klepety Štíra leží úhledný kosočtverec Vah — starověcí Řekové tyto hvězdy považovali za klepeta Štíra!",
+      "fact": "JEDINÉ souhvězdí zvěrokruhu zobrazující neživý předmět; u jeho nejjasnější hvězdy Zubeneschamali mnozí pozorovatelé vnímají jemný nazelenalý odstín.",
+      "accepted": [
+        "Váhy",
+        "Vahy"
+      ]
+    },
+    "con_cap": {
+      "name": "Kozoroh",
+      "hop": "Sjeďte na jihovýchod od Altairu (Letní trojúhelník) a spatříte široký trojúhelník připomínající «usměvavou loďku» směřující k jihu.",
+      "fact": "Dal jméno obratníku Kozoroha (23,4° j. š.) — a právě v souhvězdí Kozoroha byla roku 1846 objevena planeta Neptun!",
+      "accepted": [
+        "Kozoroh"
+      ]
+    },
+    "con_aqr": {
+      "name": "Vodnář",
+      "hop": "Sjeďte od Pegase k jihu směrem k osamělému Fomalhautu: přesně mezi nimi leží úhledné čtyřhvězdné «Y» Vodnářova džbánu.",
+      "fact": "Domov systému TRAPPIST-1 (7 exoplanet velikosti Země), mlhoviny Helix a květnových Eta Aquarid pocházejících z Halleyovy komety.",
+      "accepted": [
+        "Vodnář",
+        "Vodnar"
+      ]
+    },
+    "con_psc": {
+      "name": "Ryby",
+      "hop": "Nejprve najděte Čtverec Pegase: přímo pod jeho spodní hranou visí slabý kroužek «Západní ryby», spojený dvěma stuhami v uzlu Alrescha.",
+      "fact": "V dnešní době leží jarní bod právě v Rybách — tvoří tedy skutečný astronomický začátek zvířetníkového roku.",
+      "accepted": [
+        "Ryby"
+      ]
+    },
+    "con_oph": {
+      "name": "Hadonoš",
+      "hop": "Podívejte se přímo nad (severně od) rudého Antara ve Štíru: Hadonoš se tyčí jako velký pětiúhelníkový «domek» s jasnou Rasalhague na vrcholu.",
+      "fact": "«13. souhvězdí zvěrokruhu»: Slunce prochází Hadonošem 18 dní (30. 11.–17. 12.) — více než 2,5× déle než Štírem (7 dní)!",
+      "accepted": [
+        "Hadonoš",
+        "Hadonos"
+      ]
+    },
+    "con_her": {
+      "name": "Herkules",
+      "hop": "Třetinu cesty od Vegy k Arkturu hledejte typický čtyřhvězdný lichoběžník («Klenák») Herkula — na jeho západní hraně září M13!",
+      "fact": "Celá naše Sluneční soustava letí Mléčnou dráhou rychlostí ~20 km/s přímo směrem k Herkulovi (sluneční apex) a M13 ukrývá 300 000 starých hvězd.",
+      "accepted": [
+        "Herkules"
+      ]
+    },
+    "con_crb": {
+      "name": "Severní koruna",
+      "hop": "Vklíněna přesně mezi Pastýře a Herkula leží půvabná půlkruhová čelenka ze 7 hvězd s jasným «drahokamem» Alpheccou (Gemmou) uprostřed.",
+      "fact": "Domov vzácné rekurentní novy T Coronae Borealis, která vybuchuje přibližně každých 80 let a nakrátko zjasní až k jasnosti Polárky.",
+      "accepted": [
+        "Severní koruna",
+        "Severni koruna"
+      ]
+    },
+    "con_cep": {
+      "name": "Cefeus",
+      "hop": "Hned vedle Kasiopeji směrem k Polárce uvidíte dětskou kresbu domečku (čtverec + špičatá střecha), jejíž vrchol (Errai) ukazuje přímo na Polárku.",
+      "fact": "Delta Cephei dala jméno cefeidám — pulzujícím «standardním svíčkám», díky nimž astronomové změřili vzdálenosti k jiným galaxiím.",
+      "accepted": [
+        "Cefeus",
+        "Cepheus"
+      ]
+    },
+    "con_del": {
+      "name": "Delfín",
+      "hop": "Na šířku pěsti vlevo nad Altairem za letních nocí vyskakuje drobný, ale nezaměnitelný delfínek (malý kosočtverec s ocáskem).",
+      "fact": "Roku 1814 skryl astronom Niccolò Cacciatore své polatinštěné jméno (Nicolaus Venator) pozpátku do oficiálních názvů hvězd Sualocin a Rotanev!",
+      "accepted": [
+        "Delfín",
+        "Delfin"
+      ]
+    },
+    "con_psa": {
+      "name": "Jižní ryba",
+      "hop": "Prodloužte západní stranu Čtverce Pegase (Scheat → Markab) rovně dolů k jižnímu obzoru a narazíte na osamělý jasný Fomalhaut.",
+      "fact": "Fomalhaut se přezdívá «Osamělá podzimní hvězda», protože jasně září v rozlehlé klidné oblasti jižní podzimní oblohy pouhých 25 sv. let daleko.",
+      "accepted": [
+        "Jižní ryba",
+        "Jizni ryba"
+      ]
+    },
+    "con_car": {
+      "name": "Lodní kýl (Carina)",
+      "hop": "Jižně od ~35° s. š. hledejte přímo na jih od Siria oslnivý Canopus — druhou nejjasnější hvězdu celé noční oblohy.",
+      "fact": "Součást někdejší obří lodi Argo: hostí Canopus (navigační maják kosmických sond) a obrovskou mlhovinu v Kýlu proslavenou snímky dalekohledu JWST.",
+      "accepted": [
+        "Lodní kýl",
+        "Lodni kyl",
+        "Kýl",
+        "Carina"
+      ]
+    },
+    "con_eri": {
+      "name": "Eridanus",
+      "hop": "Začíná u Cursy hned vpravo nad Rigelem (Orion) a vine se jako dlouhá nebeská řeka hluboko na jih až k modrému Achernaru («Konec řeky»).",
+      "fact": "Achernar rotuje tak šíleně rychle, že jeho rovníkový průměr je o 56 % větší než polární — nejplošší jasná hvězda, jakou známe!",
+      "accepted": [
+        "Eridanus"
+      ]
+    },
+    "con_hya": {
+      "name": "Hydra",
+      "hop": "Sjeďte jihozápadně pod Regula (Lev) k osamělému oranžovému Alphardu; drobná hlava leží pod Rakem a ocas se táhne přes 100° až k Vahám.",
+      "fact": "NEJVĚTŠÍ ze všech 88 souhvězdí (1 303 čtverečních stupňů) — rozprostírá se přes více než čtvrtinu celé oblohy!",
+      "accepted": [
+        "Hydra"
+      ]
+    },
+    "st_sirius": {
+      "name": "Sirius",
+      "fact": "Nejjasnější hvězda noční oblohy (dvakrát jasnější než Canopus) — modrobílá dvojhvězda jen 8,6 sv. roku od Slunce s bílým trpaslíkem Sirius B.",
+      "accepted": [
+        "Sirius"
+      ]
+    },
+    "st_canopus": {
+      "name": "Canopus",
+      "fact": "Druhá nejjasnější hvězda oblohy — veleobr 10 000× zářivější než Slunce, využívaný kosmickými sondami jako hlavní optický navigační bod.",
+      "accepted": [
+        "Canopus"
+      ]
+    },
+    "st_alphacen": {
+      "name": "Alfa Centauri (Rigil Kentaurus)",
+      "fact": "Nejbližší hvězdný systém ke Slunci (s Proximou Centauri ve vzdálenosti 4,24 sv. roku) — hlavní hvězda je dvojčetem Slunce a míří na Jižní kříž.",
+      "accepted": [
+        "Alfa Centauri",
+        "Toliman"
+      ]
+    },
+    "st_arcturus": {
+      "name": "Arkturus",
+      "fact": "Nejjasnější hvězda severní nebeské polokoule — oranžový obr, který snadno najdete prodloužením oblouku oje Velkého vozu.",
+      "accepted": [
+        "Arkturus",
+        "Arktur"
+      ]
+    },
+    "st_vega": {
+      "name": "Vega",
+      "fact": "Modrobílý klenot Letního trojúhelníku (25 sv. let); historický nulový bod hvězdných velikostí a budoucí Polárka za ~12 000 let.",
+      "accepted": [
+        "Vega"
+      ]
+    },
+    "st_capella": {
+      "name": "Capella",
+      "fact": "Šestá nejjasnější a nejsevernější hvězda 1. velikosti — ve skutečnosti čtyřhvězda složená ze dvou žlutých obrů a dvou červených trpaslíků.",
+      "accepted": [
+        "Capella",
+        "Kapela"
+      ]
+    },
+    "st_rigel": {
+      "name": "Rigel",
+      "fact": "Zářivý modrý veleobr v noze Oriona — ~120 000× svítivější než Slunce, přestože leží 860 světelných let daleko.",
+      "accepted": [
+        "Rigel"
+      ]
+    },
+    "st_procyon": {
+      "name": "Prokyon",
+      "fact": "Jeden z našich nejbližších jasných sousedů (11,5 sv. roku) — spolu s Betelgeuze a Siriem tvoří Zimní trojúhelník.",
+      "accepted": [
+        "Prokyon",
+        "Procyon"
+      ]
+    },
+    "st_achernar": {
+      "name": "Achernar",
+      "fact": "Nejžhavější a nejzploštělejší jasná hvězda oblohy — rychlá rotace jí roztáhla rovník o 56 % šířeji než póly.",
+      "accepted": [
+        "Achernar"
+      ]
+    },
+    "st_betelgeuse": {
+      "name": "Betelgeuze",
+      "fact": "Kolosální rudý veleobr na rameni Oriona (~760× průměr Slunce — pohltil by dráhu Marsu), jemuž je souzeno vybuchnout jako supernova.",
+      "accepted": [
+        "Betelgeuze"
+      ]
+    },
+    "st_altair": {
+      "name": "Altair",
+      "fact": "Jižní vrchol Letního trojúhelníku a jedna z nejbližších hvězd (16,7 sv. roku) — kolem osy se otočí za pouhých 9 hodin.",
+      "accepted": [
+        "Altair"
+      ]
+    },
+    "st_aldebaran": {
+      "name": "Aldebaran",
+      "fact": "Arabsky «Následovník» (následuje Plejády) — oranžový obr zářící jako oko Býka, ve skutečnosti dvakrát blíže než Hyády za ním.",
+      "accepted": [
+        "Aldebaran"
+      ]
+    },
+    "st_antares": {
+      "name": "Antares",
+      "fact": "Řecky «Soupeř Area (Marsu)» — monstrózní rudý veleobr v srdci Štíra, jehož barva soupeří s Marsem, když planeta prochází kolem.",
+      "accepted": [
+        "Antares"
+      ]
+    },
+    "st_spica": {
+      "name": "Spica",
+      "fact": "Zářivá těsná modrobílá dvojhvězda v Panně — dvě hmotné hvězdy se oběhnou každé 4 dny a vzájemně se deformují do tvaru vejce.",
+      "accepted": [
+        "Spica",
+        "Spika"
+      ]
+    },
+    "st_deneb": {
+      "name": "Deneb",
+      "fact": "Ocas Labutě a nejvzdálenější hvězda 1. velikosti (~2 600 sv. let) — extrémně svítivý modrobílý veleobr (~200 000× Slunce).",
+      "accepted": [
+        "Deneb"
+      ]
+    },
+    "st_polaris": {
+      "name": "Polárka (Severka)",
+      "fact": "Kotva severní oblohy (0,7° od pravého severu) — žlutý trojhvězdný veleobr a cefeida; až 46. v jasnosti, ale královna navigace.",
+      "accepted": [
+        "Polárka",
+        "Polarka",
+        "Severka",
+        "Polaris"
+      ]
+    },
+    "ds_m45": {
+      "name": "Plejády (Kuřátka)",
+      "fact": "Často pletené s miniaturním Malým vozem: mladé horké modré hvězdy prolétají mračnem prachu zářícím v modrých závojích. V Japonsku se nazývají Subaru.",
+      "accepted": [
+        "Plejády",
+        "Plejady",
+        "Kuřátka",
+        "Kuratka",
+        "M45"
+      ]
+    },
+    "ds_m42": {
+      "name": "Velká mlhovina v Orionu",
+      "fact": "Nejbližší obří hvězdná porodnice k Zemi: mračna vodíku ozařovaná čtveřicí mladých hvězd Trapézu, nádherná už v malém triedru.",
+      "accepted": [
+        "Mlhovina v Orionu",
+        "Velká mlhovina v Orionu",
+        "M42"
+      ]
+    },
+    "ds_m31": {
+      "name": "Galaxie v Andromedě",
+      "fact": "Naše obří spirální sousedka zabírá na obloze 6× šířku úplňku a přibližuje se k Mléčné dráze rychlostí ~110 km/s (srážka za ~4,5 mld. let).",
+      "accepted": [
+        "Galaxie v Andromedě",
+        "Galaxie v Andromede",
+        "Andromeda",
+        "M31"
+      ]
+    },
+    "ds_lmc": {
+      "name": "Velké Magellanovo mračno",
+      "fact": "Nejjasnější satelitní galaxie naší Mléčné dráhy — dějiště supernovy 1987A, nejbližší pozorované supernovy od vynálezu dalekohledu.",
+      "accepted": [
+        "Velké Magellanovo mračno",
+        "Velke Magellanovo mracno",
+        "VMM"
+      ]
+    },
+    "ds_hyades": {
+      "name": "Hyády",
+      "fact": "Nejbližší otevřená hvězdokupa k Zemi (153 sv. let) — kreslí výrazné «V» hlavy Býka (oranžový Aldebaran se před ni promítá náhodou).",
+      "accepted": [
+        "Hyády",
+        "Hyady"
+      ]
+    },
+    "ds_m44": {
+      "name": "Jesličky (Praesepe)",
+      "fact": "Starověká řecká předpověď počasí («zmizí-li Jesličky na jasné obloze, blíží se bouře») — každý triedr je rozloží na desítky jiskřících hvězd.",
+      "accepted": [
+        "Jesličky",
+        "Jeslicky",
+        "Praesepe",
+        "M44"
+      ]
+    },
+    "ds_dbl": {
+      "name": "Dvojitá hvězdokupa v Perseovi",
+      "fact": "Dvě mladé hvězdokupy veleobrů těsně vedle sebe mezi Kasiopejou a Perseem — jeden z nejkrásnějších cílů severní oblohy pro triedr.",
+      "accepted": [
+        "Dvojitá hvězdokupa v Perseovi",
+        "Dvojita hvezdokupa",
+        "h a chi Persei"
+      ]
+    },
+    "ds_m13": {
+      "name": "Velká hvězdokupa v Herkulovi (M13)",
+      "fact": "300 000 starých hvězd nahuštěných v kouli o průměru 145 sv. let — cíl slavné rádiové zprávy z Areciba vyslané roku 1974.",
+      "accepted": [
+        "Hvězdokupa v Herkulovi",
+        "Velká hvězdokupa v Herkulovi",
+        "M13"
+      ]
+    },
+    "pr_planet_vs_star": {
+      "question": "Jak pouhým okem odlišíte planetu od hvězdy?",
+      "answer": "Planety svítí klidným světlem; hvězdy blikají (scintilují)",
+      "explain": "Hvězdy jsou tak daleko, že působí jako bodové zdroje snadno rozkmitané turbulencí vzduchu. Planety mají malý kotouček, jehož paprsky se zprůměrují — navíc se vždy drží u ekliptiky.",
+      "accepted": [
+        "planety neblikají",
+        "klidné světlo",
+        "hvězdy blikají"
+      ]
+    },
+    "pr_moon_waxing": {
+      "question": "Jak na severní polokouli ihned poznáte, zda Měsíc dorůstá, nebo couvá (ubývá)?",
+      "answer": "Pravá strana osvětlená (D) = Dorůstá · Levá strana osvětlená (C) = Couvá",
+      "explain": "Slavná česká pomůcka «D / C»: srpek tvaru písmene D = Dorůstá, tvaru písmene C = Couvá (ubývá)! (Na jižní polokouli je to přesně naopak.)",
+      "accepted": [
+        "D dorůstá C couvá",
+        "D dorusta C couva",
+        "vpravo dorůstá"
+      ]
+    },
+    "pr_solar_eclipse": {
+      "question": "Jaké je přesné uspořádání těles a fáze Měsíce při zatmění Slunce?",
+      "answer": "Slunce → Měsíc → Země (fáze novu)",
+      "explain": "Úžasnou kosmickou náhodou je Slunce ~400× větší než Měsíc A ZÁROVEŇ ~400× dál — na obloze mají shodný průměr (0,5°), což umožňuje úplná zatmění.",
+      "accepted": [
+        "Nov",
+        "Slunce Měsíc Země"
+      ]
+    },
+    "pr_lunar_eclipse": {
+      "question": "Jaké je uspořádání při zatmění Měsíce — a proč Měsíc zčervená («krvavý Měsíc»)?",
+      "answer": "Slunce → Země → Měsíc (úplněk); zemská atmosféra láme na Měsíc rudé světlo západů a východů Slunce",
+      "explain": "Zemská atmosféra rozptýlí modré světlo a láme červené vlnové délky do zemského stínu — na Měsíc tak současně dopadá záře všech východů a západů Slunce na Zemi.",
+      "accepted": [
+        "Úplněk",
+        "Uplnek",
+        "Krvavý Měsíc"
+      ]
+    },
+    "pr_why_not_monthly": {
+      "question": "Proč nenastává zatmění Slunce a Měsíce každý měsíc?",
+      "answer": "Dráha Měsíce je skloněna přibližně o 5° vůči dráze Země kolem Slunce (ekliptice)",
+      "explain": "Většinu měsíců projde nov či úplněk mírně nad nebo pod zemským stínem. Zatmění nastávají jen dvakrát ročně, když je Měsíc blízko uzlů své dráhy.",
+      "accepted": [
+        "sklon dráhy 5 stupňů",
+        "skloněná dráha",
+        "5 stupňů"
+      ]
+    },
+    "pr_perseids": {
+      "question": "Kdy vrcholí Perseidy — a proč jsou nejlepším meteorickým rojem pro začátečníky?",
+      "answer": "11.–13. srpna (až ~100 meteorů za hodinu za teplých letních nocí)",
+      "explain": "Prach z komety Swift–Tuttle hoří v atmosféře rychlostí 59 km/s. Nejlépe se pozorují po půlnoci mimo město, bez dalekohledu a po 20 minutách přivyknutí očí tmě.",
+      "accepted": [
+        "12. srpna",
+        "11.-13. srpna",
+        "srpen"
+      ]
+    },
+    "pr_geminids": {
+      "question": "Který prosincový meteorický roj je ve skutečnosti nejsilnější a nejspolehlivější v celém roce?",
+      "answer": "Geminidy (maximum 13.–14. prosince, až ~120 jasných pomalých meteorů/h)",
+      "explain": "Na rozdíl od kometárních rojů pocházejí Geminidy z kamenné planetky 3200 Phaethon — hustší částice dávají jasné, barevné meteory už před půlnocí.",
+      "accepted": [
+        "Geminidy"
+      ]
+    },
+    "pr_quadrantids": {
+      "question": "Který silný zimní meteorický roj otevírá každý leden s velmi ostrým ~6hodinovým maximem?",
+      "answer": "Kvadrantidy (maximum 3.–4. ledna, až ~100–120/h)",
+      "explain": "Pojmenovány po zaniklém souhvězdí Zedního kvadrantu (Quadrans Muralis, dnes součást Pastýře poblíž oje Velkého vozu).",
+      "accepted": [
+        "Kvadrantidy",
+        "Quadrantidy"
+      ]
+    },
+    "pr_find_north": {
+      "question": "Jak v noci bez kompasu a mobilu určíte přesný sever A svou zeměpisnou šířku?",
+      "answer": "Zadní hrana Velkého vozu (Merak → Dubhe ×5) → Polárka; její výška nad obzorem = vaše šířka",
+      "explain": "Zatnutá pěst na natažené ruce zakryje zhruba 10° oblohy: změřte pěstmi výšku Polárky od obzoru (5 pěstí ≈ 50° s. š., šířka Česka!).",
+      "accepted": [
+        "Polárka",
+        "Polarka",
+        "Severka"
+      ]
+    },
+    "pr_find_south": {
+      "question": "Na jižní obloze NENÍ jasná «Jižní polárka» — jak najít přesný jih na jižní polokouli?",
+      "answer": "Prodloužit delší osu Jižního kříže 4,5× k jihu a pak spustit kolmici k obzoru",
+      "explain": "Pro kontrolu se spouští kolmice ze středu spojnice Alfy a Bety Centauri: průsečík s osou Kříže leží přesně na jižním nebeském pólu.",
+      "accepted": [
+        "Jižní kříž",
+        "Jizni kriz"
+      ]
+    },
+    "pr_ecliptic": {
+      "question": "Co je ekliptika — a proč se Slunce, Měsíc a všech 8 planet vždy drží v její blízkosti?",
+      "answer": "Zdánlivá roční dráha Slunce po obloze — průmět roviny zemské oběžné dráhy na nebeskou sféru",
+      "explain": "Skloněná o 23,4° k nebeskému rovníku. Protože všechny planety vznikly z jednoho plochého protoplanetárního disku, pohybují se vždy v úzkém pásu zvěrokruhu (±8°).",
+      "accepted": [
+        "Ekliptika",
+        "rovina dráhy Země"
+      ]
+    },
+    "pr_13_zodiac": {
+      "question": "Proč Slunce astronomicky prochází 13 souhvězdími, a nikoli 12?",
+      "answer": "Hadonoš (30. 11.–17. 12.) je 13. ekliptikální souhvězdí; Babyloňané rozdělili rok na 12 rovných znamení po 30°",
+      "explain": "Slunce stráví v Hadonoši 18 dní — více než 2,5× déle než ve Štíru (7 dní)! Precese navíc za 2 000 let posunula reálná souhvězdí zhruba o měsíc oproti horoskopům.",
+      "accepted": [
+        "Hadonoš",
+        "Hadonos"
+      ]
+    },
+    "pr_seasons": {
+      "question": "Proč se na Zemi střídají roční období? (Největší astronomický mýtus!)",
+      "answer": "Kvůli sklonu zemské osy o 23,4° (NIKOLI kvůli vzdálenosti od Slunce!)",
+      "explain": "Nejlepší důkaz: Země je Slunci NEJBLÍŽE (přísluní) začátkem ledna — uprostřed naší zimy! Rozhoduje úhel dopadu paprsků a délka dne.",
+      "accepted": [
+        "sklon zemské osy",
+        "sklon osy",
+        "23,4"
+      ]
+    },
+    "pr_solstice_equinox": {
+      "question": "Jaký je rozdíl mezi rovnodenností (20. 3., 22. 9.) a slunovratem (21. 6., 21. 12.)?",
+      "answer": "Rovnodennost = ~12 h dne i noci po celé Zemi (Slunce nad rovníkem) · Slunovrat = nejdelší/nejkratší den (Slunce nad obratníky ±23,4°)",
+      "explain": "O rovnodennosti vychází Slunce téměř přesně na východě a zapadá přesně na západě na celé planetě.",
+      "accepted": [
+        "Rovnodennost Slunovrat",
+        "den stejně dlouhý jako noc"
+      ]
+    },
+    "pr_star_colors": {
+      "question": "Které hvězdy jsou žhavější: modrobílé (jako Rigel), nebo červené (jako Betelgeuze)?",
+      "answer": "Modrobílé hvězdy jsou nejžhavější (10 000–40 000 °C); červené jsou nejchladnější (~3 000 °C)",
+      "explain": "Přesný opak kohoutků u vody — stejně jako plynový plamen, kde modrá hoří nejvíce! Spektrální třídy O–B–A–F–G–K–M («Oh Be A Fine Girl/Guy, Kiss Me»); Slunce je žlutá G2 (~5 500 °C).",
+      "accepted": [
+        "modrobílé jsou žhavější",
+        "modré",
+        "modra"
+      ]
+    },
+    "pr_magnitude": {
+      "question": "Která hvězda v katalogu je jasnější: s magnitudou −1,5 (Sirius), nebo +6,0?",
+      "answer": "Nižší (a záporná!) čísla jsou JASNĚJŠÍ: mag −1,5 (Sirius) je zhruba 1 000× jasnější než +6,0",
+      "explain": "Dědictví Hipparchovy «1. třídy jasnosti»: rozdíl 1 magnitudy je 2,512× v jasnosti a 5 magnitud přesně 100×. Pod tmavou oblohou lidské oko dosáhne zhruba +6,0 mag.",
+      "accepted": [
+        "nižší je jasnější",
+        "záporná jasnější",
+        "Sirius"
+      ]
+    },
+    "b_haumea": {
+      "name": "Haumea",
+      "hook": "Kuiperův pás · Vejčitá, bleskově rotující trpasličí planeta (den 3,9 h!) s prstencem a rudou skvrnou",
+      "fact": "Extrémně rychlá rotace za 3,9 hodiny ji protáhla do tvaru ragbyového míče (2 100 × 1 680 × 1 074 km). V roce 2017 u ní byl objeven tenký ledový prstenec — první známý u tělesa Kuiperova pásu.",
+      "accepted": [
+        "Haumea"
+      ]
+    },
+    "st_hadar": {
+      "name": "Hadar (Beta Centauri)",
+      "fact": "Trojhvězdný systém modrobílých obrů tvořící spolu s Alfou Centauri slavné «Jižní ukazatelky» mířící na Jižní kříž.",
+      "accepted": [
+        "Hadar",
+        "Beta Centauri",
+        "Agena"
+      ]
+    },
+    "st_acrux": {
+      "name": "Acrux",
+      "fact": "Nejjižnější hvězda první velikosti na obloze v patě Jižního kříže — nechybí na vlajkách Austrálie, Nového Zélandu a Brazílie.",
+      "accepted": [
+        "Acrux",
+        "Alfa Crucis"
+      ]
+    },
+    "st_pollux": {
+      "name": "Pollux",
+      "fact": "Nejbližší obří hvězda ke Slunci (33,8 sv. roku) — oranžový obr jasnější než jeho bratr Castor, kolem nějž obíhá potvrzená plynná exoplaneta.",
+      "accepted": [
+        "Pollux"
+      ]
+    },
+    "st_fomalhaut": {
+      "name": "Fomalhaut",
+      "fact": "Známý jako «Osamělá podzimní hvězda» — obklopený působivým ledovým prstencem trosek zachyceným přímo Hubbleovým dalekohledem.",
+      "accepted": [
+        "Fomalhaut"
+      ]
+    },
+    "st_mimosa": {
+      "name": "Mimosa (Becrux)",
+      "fact": "Žhnoucí (27 000 K) modrobílý obr na východním rameni Jižního kříže — jedna z nejžhavějších hvězd první velikosti.",
+      "accepted": [
+        "Mimosa",
+        "Becrux",
+        "Beta Crucis"
+      ]
+    },
+    "st_regulus": {
+      "name": "Regulus",
+      "fact": "«Srdce Lva» («Králíček») téměř přesně na ekliptice — otáčí se tak zběsile (za 15,9 h), že je výrazně zploštělý na pólech.",
+      "accepted": [
+        "Regulus"
+      ]
+    },
+    "st_adhara": {
+      "name": "Adhara",
+      "fact": "Nejjasnější zdroj extrémního UV záření na obloze — před 4,7 mil. lety proletěla jen 34 sv. let od Slunce a zářila silněji než Sirius (mag −4)!",
+      "accepted": [
+        "Adhara"
+      ]
+    },
+    "st_castor": {
+      "name": "Castor",
+      "fact": "Pouhým okem vypadá jako jedna bílá hvězda, ale ve skutečnosti jde o ohromující šesteronásobnou soustavu tří binárních párů!",
+      "accepted": [
+        "Castor",
+        "Kastor"
+      ]
+    },
+    "st_shaula": {
+      "name": "Shaula",
+      "fact": "Z arabštiny «Zvednutý ocas» — spolu s Lesathem tvoří slavné «Kočičí oči» přímo na špičce žihadla Štíra.",
+      "accepted": [
+        "Shaula"
+      ]
+    },
+    "st_bellatrix": {
+      "name": "Bellatrix",
+      "fact": "Latinsky «Bojovnice» — jasné modrobílé západní rameno Oriona v ostrém barevném kontrastu vůči rudé Betelgeuze naproti.",
+      "accepted": [
+        "Bellatrix"
+      ]
+    },
+    "ds_smc": {
+      "name": "Malé Magellanovo mračno",
+      "fact": "Nepravidelná trpasličí galaxie s ~3 miliardami hvězd obíhající Mléčnou dráhu vedle Velkého mračna, propojená s ním plynovým mostem.",
+      "accepted": [
+        "Malé Magellanovo mračno",
+        "Male Magellanovo mracno",
+        "MMM"
+      ]
+    },
+    "ds_omega": {
+      "name": "Omega Centauri",
+      "fact": "Největší a nejjasnější kulová hvězdokupa naší Galaxie (~10 milionů hvězd!) — pravděpodobně obnažené jádro pohlcené trpasličí galaxie.",
+      "accepted": [
+        "Omega Centauri"
+      ]
+    }
+  }
+}

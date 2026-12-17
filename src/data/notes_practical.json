@@ -1,0 +1,466 @@
+[
+  {
+    "id": 1799255000100,
+    "guid": "astra10__pr_planet_vs_star",
+    "mid": 1984729550004,
+    "key": "pr_planet_vs_star",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_planet_vs_star",
+      "Category": "Observing",
+      "QuestionEN": "How do you tell a planet from a star with the naked eye?",
+      "QuestionRU": "Как отличить планету от звезды невооружённым глазом?",
+      "AnswerEN": "Planets shine with a steady glow; stars twinkle (scintillate)",
+      "AnswerRU": "Планеты светят ровным светом, а звёзды мерцают",
+      "Accepted": "Planets do not twinkle|steady light|steady glow|stars twinkle|планеты не мерцают|ровный свет|звёзды мерцают",
+      "ExplainEN": "Stars are so distant they behave like pinpoint lasers easily jittered by turbulent air pockets. Bright planets subtend a tiny measurable disc whose rays average out — and you will only ever find planets along the Ecliptic / Zodiac arc.",
+      "ExplainRU": "Звёзды настолько далеки, что их свет приходит как «игольная точка», легко дрожащая в потоках воздуха. У планет есть крошечный видимый диск, сглаживающий мерцание — плюс планеты всегда идут строго вдоль эклиптики.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000187,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 1
+      }
+    ]
+  },
+  {
+    "id": 1799255000101,
+    "guid": "astra10__pr_pr_moon_waxing",
+    "mid": 1984729550004,
+    "key": "pr_moon_waxing",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_moon_waxing",
+      "Category": "Moon Phases",
+      "QuestionEN": "How can you tell if the Moon is waxing (growing) or waning (shrinking) in the Northern Hemisphere?",
+      "QuestionRU": "Как в Северном полушарии мгновенно понять: Луна растущая или убывающая?",
+      "AnswerEN": "Right side lit (D) = Waxing · Left side lit (C) = Waning",
+      "AnswerRU": "Справа (буква «Р» с палочкой) = Растущая · Слева (буква «С») = Стареющая",
+      "Accepted": "Waxing right waning left|DOC|right waxing left waning|Р растущая С стареющая",
+      "ExplainEN": "Remember \"DOC\" in the Northern Hemisphere: D-shaped = waxing (growing), O = full, C-shaped = waning (shrinking). (In the Southern Hemisphere it is reversed: C = waxing, D = waning!)",
+      "ExplainRU": "Правило «С / Р»: если серп похож на букву «С» — Луна Стареющая (убывает); если мысленно приставить палочку слева и получится «Р» — Растущая. (В Южном полушарии наоборот.)",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000188,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000102,
+    "guid": "astra10_r_pr_solar_eclipse",
+    "mid": 1984729550004,
+    "key": "pr_solar_eclipse",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_solar_eclipse",
+      "Category": "Eclipses",
+      "QuestionEN": "What is the exact alignment and Moon phase during a Solar Eclipse?",
+      "QuestionRU": "Как выстроены тела и какая фаза Луны во время солнечного затмения?",
+      "AnswerEN": "Sun → Moon → Earth (New Moon phase)",
+      "AnswerRU": "Солнце → Луна → Земля (Новолуние)",
+      "Accepted": "New Moon|Sun Moon Earth|Новолуние",
+      "ExplainEN": "By a cosmic coincidence, the Sun is ~400× larger than the Moon AND ~400× farther away — so they appear the exact same size (0.5°) in Earth's sky, allowing total solar eclipses!",
+      "ExplainRU": "Удивительное совпадение: Солнце в ~400 раз больше Луны и ровно в ~400 раз дальше, поэтому их видимые диски совпадают (0,5°), позволяя полные солнечные затмения.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000189,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 3
+      }
+    ]
+  },
+  {
+    "id": 1799255000103,
+    "guid": "astra10_r_pr_lunar_eclipse",
+    "mid": 1984729550004,
+    "key": "pr_lunar_eclipse",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_lunar_eclipse",
+      "Category": "Eclipses",
+      "QuestionEN": "What is the alignment during a Lunar Eclipse — and why does the Moon turn \"Blood Red\"?",
+      "QuestionRU": "Как выстроены тела при лунном затмении и почему Луна становится «кроваво-красной»?",
+      "AnswerEN": "Sun → Earth → Moon (Full Moon); Earth's atmosphere bends red sunset light onto the Moon",
+      "AnswerRU": "Солнце → Земля → Луна (Полнолуние); земная атмосфера преломляет на Луну красный свет всех закатов и рассветов",
+      "Accepted": "Full Moon|Blood Moon|Полнолуние",
+      "ExplainEN": "During totality, Earth blocks direct sunlight, but our atmosphere scatters blue light away and refracts red wavelengths into Earth's shadow — projecting every sunrise and sunset on Earth onto the Moon at once!",
+      "ExplainRU": "Атмосфера Земли рассеивает синие лучи и преломляет красные в земную тень — на Луну одновременно падает свет всех рассветов и закатов планеты.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000190,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000104,
+    "guid": "astra10_pr_why_not_monthly",
+    "mid": 1984729550004,
+    "key": "pr_why_not_monthly",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_why_not_monthly",
+      "Category": "Eclipses",
+      "QuestionEN": "Why don't we get a solar and lunar eclipse every single month?",
+      "QuestionRU": "Почему солнечные и лунные затмения не происходят каждый месяц?",
+      "AnswerEN": "The Moon's orbit is tilted ~5° relative to Earth's orbit around the Sun",
+      "AnswerRU": "Орбита Луны наклонена примерно на 5° к плоскости орбиты Земли (эклиптике)",
+      "Accepted": "5 degrees tilt|tilted orbit|5 degrees|orbit tilt|наклон орбиты 5 градусов|наклон орбиты|5 градусов",
+      "ExplainEN": "Most months, the New or Full Moon passes slightly above or below Earth's shadow. Eclipses happen only during two 'eclipse seasons' per year when the Moon crosses the ecliptic nodes.",
+      "ExplainRU": "Обычно в новолуние и полнолуние Луна проходит чуть выше или ниже линии Земля–Солнце. Затмения случаются лишь 2 раза в год, когда Луна оказывается в узлах орбиты.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000191,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 5
+      }
+    ]
+  },
+  {
+    "id": 1799255000105,
+    "guid": "astra10__a3_pr_pr_perseids",
+    "mid": 1984729550004,
+    "key": "pr_perseids",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_perseids",
+      "Category": "Meteor Showers",
+      "QuestionEN": "When do the Perseids peak — and why are they the best beginner meteor shower?",
+      "QuestionRU": "Когда пик Персеид и почему это лучший звездопад года для новичков?",
+      "AnswerEN": "August 11–13 (up to ~100 meteors/hr in warm summer nights)",
+      "AnswerRU": "11–13 августа (до ~100 метеоров/час тёплыми летними ночами)",
+      "Accepted": "August 12|August 11-13|12 августа|август",
+      "ExplainEN": "Debris from Comet Swift–Tuttle hits Earth's atmosphere at 59 km/s! Best viewing is after midnight away from city lights — no telescope needed, just a blanket and 20 minutes for dark adaptation.",
+      "ExplainRU": "Пыль кометы Свифта — Туттля сгорает на скорости 59 км/с. Смотреть лучше после полуночи лёжа без бинокля, дав глазам 20 минут привыкнуть к темноте.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000192,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000106,
+    "guid": "astra10__a3_pr_pr_geminids",
+    "mid": 1984729550004,
+    "key": "pr_geminids",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_geminids",
+      "Category": "Meteor Showers",
+      "QuestionEN": "Which December meteor shower is actually the strongest and most reliable of the entire year?",
+      "QuestionRU": "Какой декабрьский метеорный поток — самый мощный и стабильный за весь год?",
+      "AnswerEN": "The Geminids (peaks Dec 13–14, up to ~120 bright slow meteors/hr)",
+      "AnswerRU": "Геминиды (пик 13–14 декабря, до ~120 ярких метеоров/час)",
+      "Accepted": "Geminids|Геминиды",
+      "ExplainEN": "Unlike most showers (from comets), the Geminids come from rocky asteroid 3200 Phaethon — producing dense, slow, colorful meteors visible even before midnight.",
+      "ExplainRU": "В отличие от кометных потоков, Геминиды порождены астероидом Фаэтон — их частицы плотнее, поэтому метеоры яркие, медленные и видны уже с вечера.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000193,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 7
+      }
+    ]
+  },
+  {
+    "id": 1799255000107,
+    "guid": "astra10__pr_pr_quadrantids",
+    "mid": 1984729550004,
+    "key": "pr_quadrantids",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_quadrantids",
+      "Category": "Meteor Showers",
+      "QuestionEN": "Which intense winter meteor shower kicks off every January with a razor-sharp 6-hour peak?",
+      "QuestionRU": "Какой мощный зимний звездопад открывает каждый год в начале января (пик всего ~6 часов)?",
+      "AnswerEN": "The Quadrantids (peaks January 3–4, up to ~100–120/hr)",
+      "AnswerRU": "Квадрантиды (пик 3–4 января, до ~100–120/час)",
+      "Accepted": "Quadrantids|Квадрантиды",
+      "ExplainEN": "Named after the obsolete constellation Quadrans Muralis (now part of Boötes, near the Big Dipper's handle).",
+      "ExplainRU": "Названы в честь упразднённого созвездия Стенной Квадрант (ныне часть Волопаса рядом с ручкой Большого Ковша).",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000194,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000108,
+    "guid": "astra10_3_pr_pr_find_north",
+    "mid": 1984729550004,
+    "key": "pr_find_north",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_find_north",
+      "Category": "Navigation",
+      "QuestionEN": "How do you find true North AND your latitude at night without a compass or phone?",
+      "QuestionRU": "Как ночью без компаса и телефона найти точный Север и свою широту?",
+      "AnswerEN": "Big Dipper pointers (Merak → Dubhe ×5) → Polaris; its angle above the horizon = your latitude!",
+      "AnswerRU": "Крайние звёзды Большого Ковша ×5 → Полярная звезда (точный Север); её высота в градусах = ваша северная широта",
+      "Accepted": "Polaris|Merak Dubhe|Полярная звезда",
+      "ExplainEN": "Your clenched fist at arm's length spans ~10° of sky! Count fists from the horizon up to Polaris: 4.5 fists ≈ 45°N latitude.",
+      "ExplainRU": "Сжатый кулак на вытянутой руке закрывает ровно ~10° неба. Отмерьте кулаками высоту Полярной от горизонта: 4,5 кулака ≈ 45° с.ш.!",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000195,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 9
+      }
+    ]
+  },
+  {
+    "id": 1799255000109,
+    "guid": "astra10_3_pr_pr_find_south",
+    "mid": 1984729550004,
+    "key": "pr_find_south",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_find_south",
+      "Category": "Navigation",
+      "QuestionEN": "There is NO bright South Pole Star — how do navigators find true South in the Southern Hemisphere?",
+      "QuestionRU": "На южном небе нет яркой «Южной Полярной звезды» — как найти точный Юг?",
+      "AnswerEN": "Extend the long axis of Crux (Southern Cross) 4.5× southward, then drop straight down to the horizon",
+      "AnswerRU": "Продлить длинную ось Южного Креста в 4,5 раза вниз, а затем опустить перпендикуляр к горизонту",
+      "Accepted": "Crux|Southern Cross|Южный Крест",
+      "ExplainEN": "Cross-check by drawing a perpendicular bisector from the midpoint between Alpha & Beta Centauri — where it meets the Crux line marks the exact South Celestial Pole.",
+      "ExplainRU": "Для точности проводят перпендикуляр из середины отрезка Альфа–Бета Центавра: точка пересечения с осью Креста — точный Южный полюс мира.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000196,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000110,
+    "guid": "astra10__a3_pr_pr_ecliptic",
+    "mid": 1984729550004,
+    "key": "pr_ecliptic",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_ecliptic",
+      "Category": "Sky Mechanics",
+      "QuestionEN": "What is the Ecliptic — and why are the Sun, Moon, and all 8 planets always found near it?",
+      "QuestionRU": "Что такое эклиптика и почему Солнце, Луна и все планеты всегда идут вдоль неё?",
+      "AnswerEN": "The Sun's apparent yearly path across the sky — Earth's orbital plane projected onto the celestial sphere",
+      "AnswerRU": "Видимый годовой путь Солнца по небу — проекция плоскости орбиты Земли на небесную сферу",
+      "Accepted": "Ecliptic|Earth orbit plane|Эклиптика",
+      "ExplainEN": "Inclined 23.4° to the celestial equator because of Earth's axial tilt. Because all 8 planets condensed from one flat protoplanetary disc, the Moon and every planet always travel within the narrow ±8° Zodiac band hugging the Ecliptic.",
+      "ExplainRU": "Наклонена к небесному экватору на 23,4° из-за наклона земной оси. Так как Солнечная система родилась из плоского газопылевого диска, Луна и все планеты всегда держатся внутри узкой полосы Зодиака (±8° вдоль эклиптики).",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000197,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 11
+      }
+    ]
+  },
+  {
+    "id": 1799255000111,
+    "guid": "astra10_a3_pr_pr_13_zodiac",
+    "mid": 1984729550004,
+    "key": "pr_13_zodiac",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_13_zodiac",
+      "Category": "Sky Mechanics",
+      "QuestionEN": "Why does the Sun astronomically pass through 13 constellations, not 12?",
+      "QuestionRU": "Почему с точки зрения астрономии Солнце проходит через 13 созвездий, а не 12?",
+      "AnswerEN": "Ophiuchus (Nov 30 – Dec 17) is the 13th ecliptic constellation; ancient Babylonians split the year into 12 neat 30° signs",
+      "AnswerRU": "13-е созвездие — Змееносец (30 нояб. — 17 дек.); вавилоняне для календаря разделили круг на 12 равных знаков по 30°",
+      "Accepted": "Ophiuchus|Змееносец",
+      "ExplainEN": "The Sun actually spends 18 days inside Ophiuchus — more than 2.5× longer than its 7-day stay in Scorpius! Moreover, Earth's 26,000-year axial precession has shifted the real constellations roughly one full month away from horoscopes.",
+      "ExplainRU": "Солнце задерживается в Змееносце на 18 дней — более чем в 2,5 раза дольше, чем в Скорпионе (7 дней). А из-за прецессии земной оси реальное положение Солнца в созвездиях за 2 000 лет сместилось почти на месяц от гороскопов.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000198,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000112,
+    "guid": "astra10_4_a3_pr_pr_seasons",
+    "mid": 1984729550004,
+    "key": "pr_seasons",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_seasons",
+      "Category": "Sky Mechanics",
+      "QuestionEN": "Why do we have Summer and Winter on Earth? (Biggest astronomy myth!)",
+      "QuestionRU": "Почему на Земле меняются времена года? (Самый частый астрономический миф)",
+      "AnswerEN": "Earth's 23.4° axial tilt (NOT distance to the Sun!)",
+      "AnswerRU": "Из-за наклона земной оси на 23,4° (а НЕ из-за расстояния до Солнца!)",
+      "Accepted": "Axial tilt|tilt|23.4|23.5|Наклон оси|наклон земной оси|23,4|23,5",
+      "ExplainEN": "Fun proof: Earth is actually CLOSEST to the Sun (perihelion, 147M km) in early January — the dead of Northern Hemisphere winter! Tilt controls sunlight angle and day length.",
+      "ExplainRU": "Главное доказательство: Земля ближе всего к Солнцу (перигелий) в начале января — в разгар нашей зимы! Всё решает угол падения лучей и длина дня.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000199,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 13
+      }
+    ]
+  },
+  {
+    "id": 1799255000113,
+    "guid": "astra10_r_solstice_equinox",
+    "mid": 1984729550004,
+    "key": "pr_solstice_equinox",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_solstice_equinox",
+      "Category": "Sky Mechanics",
+      "QuestionEN": "What happens on the Equinoxes (Mar 20, Sep 22) vs Solstices (Jun 21, Dec 21)?",
+      "QuestionRU": "Чем равноденствия (20 марта, 22 сент.) отличаются от солнцестояний (21 июня, 21 дек.)?",
+      "AnswerEN": "Equinox = ~12h day/night globally (Sun over Equator) · Solstice = longest/shortest day (Sun over Tropics ±23.4°)",
+      "AnswerRU": "Равноденствие = день равен ночи (Солнце над экватором) · Солнцестояние = самый длинный/короткий день (Солнце над тропиками ±23,4°)",
+      "Accepted": "Equinox Solstice|equal day night|longest shortest day|Равноденствие Солнцестояние|день равен ночи",
+      "ExplainEN": "On the equinoxes, the Sun rises due East and sets due West almost everywhere on Earth — a great way to calibrate directions from your window!",
+      "ExplainRU": "В дни равноденствий Солнце восходит точно на Востоке и заходит точно на Западе почти в любой точке планеты.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000200,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000114,
+    "guid": "astra10__pr_pr_star_colors",
+    "mid": 1984729550004,
+    "key": "pr_star_colors",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_star_colors",
+      "Category": "Astrophysics",
+      "QuestionEN": "Which stars are hotter: blue-white stars (like Rigel) or red stars (like Betelgeuse)?",
+      "QuestionRU": "Какие звёзды горячее: голубые (как Ригель) или красные (как Бетельгейзе)?",
+      "AnswerEN": "Blue-white stars are hottest (10,000–40,000 °C); red stars are coolest (~3,000 °C)",
+      "AnswerRU": "Голубые звёзды — самые горячие (10 000–40 000 °C), красные — самые холодные (~3 000 °C)",
+      "Accepted": "Blue hottest red coolest|blue|blue-white|Голубые горячее|голубые|синие",
+      "ExplainEN": "Exact opposite of tap handles — just like a gas flame where blue burns hotter than orange! Spectral classes O–B–A–F–G–K–M ('Oh Be A Fine Girl/Guy, Kiss Me') run hottest to coolest; our Sun is yellow G2 (~5,500 °C).",
+      "ExplainRU": "Наоборот от кранов с водой — как в пламени горелки, где синее пламя горячее оранжевого. Порядок классов O–B–A–F–G–K–M («Один Бритый Англичанин Финики Жевал Как Морковь»); Солнце — жёлтый класс G2 (~5 500 °C).",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000201,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 15
+      }
+    ]
+  },
+  {
+    "id": 1799255000115,
+    "guid": "astra10_a3_pr_pr_magnitude",
+    "mid": 1984729550004,
+    "key": "pr_magnitude",
+    "tags": [
+      "Astra::Practical"
+    ],
+    "fields": {
+      "ItemId": "pr_magnitude",
+      "Category": "Observing",
+      "QuestionEN": "In star catalogs, which is brighter: magnitude −1.5 (Sirius) or magnitude +6.0?",
+      "QuestionRU": "В звёздных каталогах какая звезда ярче: со звёздной величиной −1,5 (Сириус) или +6,0?",
+      "AnswerEN": "Lower (and negative!) numbers are BRIGHTER: mag −1.5 (Sirius) is ~1,000× brighter than mag +6.0",
+      "AnswerRU": "Чем меньше (и отрицательнее) число, тем ЯРЧЕ: −1,5m (Сириус) примерно в 1 000 раз ярче +6,0m",
+      "Accepted": "Lower is brighter|negative brighter|Sirius|-1.5|Меньше значит ярче|Сириус|-1,5",
+      "ExplainEN": "Inherited from Hipparchus's '1st-class' brightest stars: each step of 1 magnitude = 2.512× brightness, and 5 magnitudes = exactly 100×. Under pristine dark skies human eyes reach ~mag +6.0 (or ~+4.0 from suburbs).",
+      "ExplainRU": "Шкала унаследована от античного «1-го класса яркости»: шаг в 1 величину меняет блеск в 2,512 раза, а в 5 величин — ровно в 100 раз. Предел глаза в полной темноте — около +6,0m, в городе — +3…+4m.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000202,
+        "did": 1984729550600,
+        "ord": 0,
+        "due": 16
+      }
+    ]
+  }
+]

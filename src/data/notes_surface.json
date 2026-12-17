@@ -1,0 +1,506 @@
+[
+  {
+    "id": 1799255000024,
+    "guid": "astra10__sf_sf_tranquility",
+    "mid": 1984729550002,
+    "key": "sf_tranquility",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_tranquility",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Sea of Tranquility (Apollo 11)",
+      "NameRU": "Море Спокойствия (Аполлон-11)",
+      "Accepted": "Sea of Tranquility|Mare Tranquillitatis|Apollo 11|Море Спокойствия|Аполлон 11|Аполлон-11",
+      "Kind": "Mare / Landing",
+      "Coords": "0.7°N, 23.5°E",
+      "FactEN": "Dark basaltic lava plain where Neil Armstrong and Buzz Aldrin first walked on the Moon on July 20, 1969.",
+      "FactRU": "Тёмная базальтовая равнина, где 20 июля 1969 года Нил Армстронг и Базз Олдрин впервые ступили на Луну.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000047,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000048,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 35
+      }
+    ]
+  },
+  {
+    "id": 1799255000025,
+    "guid": "astra10__a4_a3_sf_sf_tycho",
+    "mid": 1984729550002,
+    "key": "sf_tycho",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_tycho",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Tycho Crater",
+      "NameRU": "Кратер Тихо",
+      "Accepted": "Tycho|Tycho Crater|Кратер Тихо|Тихо",
+      "Kind": "Impact Crater",
+      "Coords": "43.3°S, 11.2°W",
+      "FactEN": "Bright 85 km young crater in the southern highlands whose dazzling ejecta rays stretch over 1,500 km — easily spotted with binoculars.",
+      "FactRU": "Яркий 85-километровый кратер на юге Луны с лучами выбросов длиной более 1 500 км — отлично виден даже в бинокль.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000049,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 12
+      },
+      {
+        "id": 1799355000050,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 36
+      }
+    ]
+  },
+  {
+    "id": 1799255000026,
+    "guid": "astra10_3_sf_sf_copernicus",
+    "mid": 1984729550002,
+    "key": "sf_copernicus",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_copernicus",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Copernicus Crater",
+      "NameRU": "Кратер Коперник",
+      "Accepted": "Copernicus|Copernicus Crater|Кратер Коперник|Коперник",
+      "Kind": "Impact Crater",
+      "Coords": "9.6°N, 20.1°W",
+      "FactEN": "Nicknamed the \"Monarch of the Moon\" — a dramatic 93 km terraced crater with central peaks and bright rays.",
+      "FactRU": "Прозван «Монархом Луны» — выразительный 93-километровый кратер с террасами, центральными пиками и яркими лучами.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000051,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000052,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 37
+      }
+    ]
+  },
+  {
+    "id": 1799255000027,
+    "guid": "astra10_4_a3_sf_sf_imbrium",
+    "mid": 1984729550002,
+    "key": "sf_imbrium",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_imbrium",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Mare Imbrium (Sea of Rains)",
+      "NameRU": "Море Дождей",
+      "Accepted": "Mare Imbrium|Sea of Rains|Море Дождей",
+      "Kind": "Giant Basin",
+      "Coords": "32.8°N, 15.6°W",
+      "FactEN": "One of the largest impact basins in the Solar System (1,145 km wide) — formed the \"right eye\" of the Man in the Moon; explored by Lunokhod 1 and Apollo 15.",
+      "FactRU": "Гигантский ударный бассейн диаметром 1 145 км — место работы первого в мире планетохода «Луноход-1» и миссии «Аполлон-15».",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000053,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 14
+      },
+      {
+        "id": 1799355000054,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 38
+      }
+    ]
+  },
+  {
+    "id": 1799255000028,
+    "guid": "astra10__sf_sf_procellarum",
+    "mid": 1984729550002,
+    "key": "sf_procellarum",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_procellarum",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Ocean of Storms (Oceanus Procellarum)",
+      "NameRU": "Океан Бурь",
+      "Accepted": "Ocean of Storms|Oceanus Procellarum|Океан Бурь",
+      "Kind": "Lunar Ocean",
+      "Coords": "18.4°N, 57.4°W",
+      "FactEN": "The ONLY lunar \"ocean\" — a vast 2,500 km lava expanse covering the western edge of the Moon's near side (Apollo 12 & Luna 9 first soft landing).",
+      "FactRU": "Единственный лунный «океан» шириной 2 500 км на западе видимой стороны — здесь в 1966 году «Луна-9» совершила первую мягкую посадку.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000055,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000056,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 39
+      }
+    ]
+  },
+  {
+    "id": 1799255000029,
+    "guid": "astra10_4_a3_sf_sf_crisium",
+    "mid": 1984729550002,
+    "key": "sf_crisium",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_crisium",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Mare Crisium (Sea of Crises)",
+      "NameRU": "Море Кризисов",
+      "Accepted": "Mare Crisium|Sea of Crises|Море Кризисов",
+      "Kind": "Isolated Mare",
+      "Coords": "17.0°N, 59.1°E",
+      "FactEN": "Distinct dark oval sea isolated near the Moon's northeastern limb — one of the easiest naked-eye landmarks on the lunar face.",
+      "FactRU": "Обособленное тёмное овальное море у восточного края диска — один из самых узнаваемых ориентиров Луны невооружённым глазом.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000057,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 16
+      },
+      {
+        "id": 1799355000058,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 40
+      }
+    ]
+  },
+  {
+    "id": 1799255000030,
+    "guid": "astra10_4_a3_sf_sf_clavius",
+    "mid": 1984729550002,
+    "key": "sf_clavius",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_clavius",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "Clavius Crater",
+      "NameRU": "Кратер Клавий",
+      "Accepted": "Clavius|Clavius Crater|Кратер Клавий|Клавий",
+      "Kind": "Walled Plain",
+      "Coords": "58.4°S, 14.7°W",
+      "FactEN": "Enormous 231 km ancient crater near the south pole containing a famous curving arc of smaller craters inside — NASA confirmed water molecules here in 2020.",
+      "FactRU": "Огромный 231-километровый древний кратер у южного полюса с дугой малых кратеров внутри — в 2020 г. NASA подтвердило здесь следы воды.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000059,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000060,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 41
+      }
+    ]
+  },
+  {
+    "id": 1799255000031,
+    "guid": "astra10_42_a4_a3_sf_sf_spa",
+    "mid": 1984729550002,
+    "key": "sf_spa",
+    "tags": [
+      "Astra::Surface::Moon"
+    ],
+    "fields": {
+      "FeatureId": "sf_spa",
+      "BodyId": "b_moon",
+      "BodyName": "Moon",
+      "Name": "South Pole–Aitken Basin (Far Side)",
+      "NameRU": "Бассейн Южный полюс — Эйткен",
+      "Accepted": "South Pole-Aitken Basin|South Pole Aitken|Aitken Basin|Бассейн Южный полюс Эйткен|Южный полюс Эйткен|Эйткен",
+      "Kind": "Far-Side Mega Basin",
+      "Coords": "53.0°S, 180.0°E",
+      "FactEN": "Colossal 2,500 km wide, 8 km deep impact basin on the lunar far side — target of China's Chang'e 4 and Chang'e 6 far-side sample return.",
+      "FactRU": "Колоссальный ударный кратер (2 500 км) на обратной стороне Луны — место первых в истории посадок «Чанъэ-4» и «Чанъэ-6».",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000061,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 18
+      },
+      {
+        "id": 1799355000062,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 42
+      }
+    ]
+  },
+  {
+    "id": 1799255000032,
+    "guid": "astra10_4_a3_sf_sf_olympus",
+    "mid": 1984729550002,
+    "key": "sf_olympus",
+    "tags": [
+      "Astra::Surface::Mars"
+    ],
+    "fields": {
+      "FeatureId": "sf_olympus",
+      "BodyId": "b_mars",
+      "BodyName": "Mars",
+      "Name": "Olympus Mons",
+      "NameRU": "Гора Олимп (Марс)",
+      "Accepted": "Olympus Mons|Олимп|Гора Олимп",
+      "Kind": "Shield Volcano",
+      "Coords": "18.6°N, 133.8°W",
+      "FactEN": "Tallest volcano and planetary mountain in the Solar System — rises 21.9 km (2.5× Mount Everest!) across a 600 km base (size of France).",
+      "FactRU": "Высочайший вулкан Солнечной системы (21,9 км — в 2,5 раза выше Эвереста!) с основанием 600 км размером с Францию.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000063,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000064,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 43
+      }
+    ]
+  },
+  {
+    "id": 1799255000033,
+    "guid": "astra10_a3_sf_sf_marineris",
+    "mid": 1984729550002,
+    "key": "sf_marineris",
+    "tags": [
+      "Astra::Surface::Mars"
+    ],
+    "fields": {
+      "FeatureId": "sf_marineris",
+      "BodyId": "b_mars",
+      "BodyName": "Mars",
+      "Name": "Valles Marineris",
+      "NameRU": "Долины Маринер",
+      "Accepted": "Valles Marineris|Долины Маринер",
+      "Kind": "Grand Canyon System",
+      "Coords": "13.9°S, 59.2°W",
+      "FactEN": "Solar System's grandest canyon — 4,000 km long and up to 7 km deep (would stretch from New York to Los Angeles across the entire USA!).",
+      "FactRU": "Грандиознейший каньон Солнечной системы длиной 4 000 км и глубиной до 7 км — протянулся бы через всю Европу от Лиссабона до Урала.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000065,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 20
+      },
+      {
+        "id": 1799355000066,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 44
+      }
+    ]
+  },
+  {
+    "id": 1799255000034,
+    "guid": "astra10_a4_a3_sf_sf_hellas",
+    "mid": 1984729550002,
+    "key": "sf_hellas",
+    "tags": [
+      "Astra::Surface::Mars"
+    ],
+    "fields": {
+      "FeatureId": "sf_hellas",
+      "BodyId": "b_mars",
+      "BodyName": "Mars",
+      "Name": "Hellas Planitia",
+      "NameRU": "Равнина Эллада",
+      "Accepted": "Hellas Planitia|Hellas Basin|Hellas|Равнина Эллада|Эллада",
+      "Kind": "Impact Basin",
+      "Coords": "42.4°S, 70.0°E",
+      "FactEN": "Giant 2,300 km impact basin in Mars's southern hemisphere — plunges 7.2 km below datum, creating Mars's highest atmospheric pressure.",
+      "FactRU": "Гигантская ударная впадина (2 300 км) на юге Марса глубиной 7,2 км — здесь самое высокое атмосферное давление на планете.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000067,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000068,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 45
+      }
+    ]
+  },
+  {
+    "id": 1799255000035,
+    "guid": "astra10_a4_a3_sf_sf_jezero",
+    "mid": 1984729550002,
+    "key": "sf_jezero",
+    "tags": [
+      "Astra::Surface::Mars"
+    ],
+    "fields": {
+      "FeatureId": "sf_jezero",
+      "BodyId": "b_mars",
+      "BodyName": "Mars",
+      "Name": "Jezero Crater (Perseverance)",
+      "NameRU": "Кратер Езеро (Perseverance)",
+      "Accepted": "Jezero|Jezero Crater|Кратер Езеро|Езеро",
+      "Kind": "Ancient River Delta",
+      "Coords": "18.4°N, 77.6°E",
+      "FactEN": "45 km ancient lakebed with a preserved river delta where NASA's Perseverance rover and Ingenuity helicopter explored for signs of ancient microbial life.",
+      "FactRU": "Древнее высохшее озеро с дельтой реки, где марсоход Perseverance и первый в истории марсианский вертолёт Ingenuity искали следы жизни.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000069,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 22
+      },
+      {
+        "id": 1799355000070,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 46
+      }
+    ]
+  },
+  {
+    "id": 1799255000036,
+    "guid": "astra10_2_a4_a3_sf_sf_gale",
+    "mid": 1984729550002,
+    "key": "sf_gale",
+    "tags": [
+      "Astra::Surface::Mars"
+    ],
+    "fields": {
+      "FeatureId": "sf_gale",
+      "BodyId": "b_mars",
+      "BodyName": "Mars",
+      "Name": "Gale Crater & Mount Sharp (Curiosity)",
+      "NameRU": "Кратер Гейла (Curiosity)",
+      "Accepted": "Gale Crater|Gale|Mount Sharp|Кратер Гейла|Гейл|Гейла|Гора Шарпа",
+      "Kind": "Rover Landing Site",
+      "Coords": "5.4°S, 137.8°E",
+      "FactEN": "154 km crater crowned by 5.5 km layered Mount Sharp — home of NASA's nuclear-powered Curiosity rover since 2012.",
+      "FactRU": "154-километровый кратер с пятикилометровой горой Шарпа в центре, который с 2012 года исследует марсоход Curiosity.",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000071,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000072,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 47
+      }
+    ]
+  },
+  {
+    "id": 1799255000037,
+    "guid": "astra10_4_a3_sf_sf_polar_n",
+    "mid": 1984729550002,
+    "key": "sf_polar_n",
+    "tags": [
+      "Astra::Surface::Mars"
+    ],
+    "fields": {
+      "FeatureId": "sf_polar_n",
+      "BodyId": "b_mars",
+      "BodyName": "Mars",
+      "Name": "Planum Boreum (North Polar Ice Cap)",
+      "NameRU": "Северная полярная шапка Марса",
+      "Accepted": "Planum Boreum|North Polar Cap|North Polar Ice Cap|Северная полярная шапка|Северная полярная шапка Марса|Северное плато",
+      "Kind": "Water & CO₂ Ice Cap",
+      "Coords": "86.0°N, 0.0°E",
+      "FactEN": "Swirling spiral cap of water ice (~1,000 km wide, 2 km thick) dusted each Martian winter with a seasonal layer of frozen carbon dioxide (dry ice).",
+      "FactRU": "Спиральная шапка из водяного льда шириной ~1 000 км и толщиной 2 км, каждую марсианскую зиму покрывающаяся сухим льдом (CO₂).",
+      "Photo": ""
+    },
+    "cards": [
+      {
+        "id": 1799355000073,
+        "did": 1984729550200,
+        "ord": 0,
+        "due": 24
+      },
+      {
+        "id": 1799355000074,
+        "did": 1984729550200,
+        "ord": 1,
+        "due": 48
+      }
+    ]
+  }
+]
