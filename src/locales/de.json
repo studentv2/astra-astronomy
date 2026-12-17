@@ -939,9 +939,9 @@
       ]
     },
     "pr_planet_vs_star": {
-      "question": "Wie unterscheidet man einen Planeten mit bloßem Auge von einem Stern?",
-      "answer": "Planeten leuchten ruhig; Sterne funkeln (szintillieren)",
-      "explain": "Sterne sind so weit weg, dass sie als winzige Lichtpunkte durch Luftturbulenzen flackern. Helle Planeten zeigen eine kleine Scheibe, deren Licht sich mittelt — und sie stehen stets nahe der Ekliptik.",
+      "question": "Woran unterscheidet man mit bloßem Auge einen Planeten von einem Stern?",
+      "answer": "Planeten leuchten ruhig; Sterne funkeln.",
+      "explain": "Ferne Sterne erscheinen punktförmig und werden durch Luftturbulenzen leicht gestört. Helle Planeten zeigen eine winzige Scheibe, die das Flackern ausgleicht; zudem stehen sie stets nahe der Ekliptik.",
       "accepted": [
         "Planeten funkeln nicht",
         "ruhiges Licht",
@@ -949,142 +949,139 @@
       ]
     },
     "pr_moon_waxing": {
-      "question": "Wie erkennt man auf der Nordhalbkugel sofort, ob der Mond zunimmt oder abnimmt?",
-      "answer": "Rechts beleuchtet (Klammer zu «)») = Zunehmend · Links beleuchtet (Klammer auf «(») = Abnehmend",
-      "explain": "Klassische Merkregel: «Klammer auf ( = abnehmend, Klammer zu ) = zunehmend» — oder die Schreibschrift-Regel (links gekrümmt wie kleines a = abnehmend, rechts wie z = zunehmend). Auf der Südhalbkugel umgekehrt!",
+      "question": "Woran erkennt man auf der Nordhalbkugel, ob eine Mondsichel zunimmt oder abnimmt?",
+      "answer": "Rechts beleuchtet — zunehmend; links beleuchtet — abnehmend.",
+      "explain": "Merkregel «Klammer auf / Klammer zu»: eine Sichel wie «(» bedeutet abnehmend, wie «)» zunehmend. Auf der Südhalbkugel ist die Beleuchtung spiegelverkehrt.",
       "accepted": [
-        "Klammer auf abnehmend Klammer zu zunehmend",
-        "rechts zunehmend links abnehmend"
+        "rechts zunehmend links abnehmend",
+        "Klammerregel"
       ]
     },
     "pr_solar_eclipse": {
-      "question": "Wie stehen die Himmelskörper und welche Mondphase herrscht bei einer Sonnenfinsternis?",
-      "answer": "Sonne → Mond → Erde (Neumond)",
-      "explain": "Ein kosmischer Zufall: Die Sonne ist ~400× größer als der Mond UND ~400× weiter entfernt — daher wirken beide am Himmel exakt gleich groß (0,5°).",
+      "question": "Bei welcher Mondphase kann eine Sonnenfinsternis stattfinden?",
+      "answer": "Bei Neumond (Sonne – Mond – Erde).",
+      "explain": "Der Mond zieht zwischen Erde und Sonne vorbei und wirft seinen Schatten auf die Erde. Da die Sonne rund 400-mal größer und 400-mal weiter entfernt ist, erscheinen beide am Himmel fast gleich groß (~0,5°).",
       "accepted": [
         "Neumond",
         "Sonne Mond Erde"
       ]
     },
     "pr_lunar_eclipse": {
-      "question": "Wie stehen die Körper bei einer Mondfinsternis — und warum wird der Mond «blutrot»?",
-      "answer": "Sonne → Erde → Mond (Vollmond); die Erdatmosphäre bricht rotes Sonnenuntergangslicht auf den Mond",
-      "explain": "Die Erdatmosphäre streut blaues Licht weg und lenkt rotes Licht in den Kernschatten — alle Sonnenauf- und -untergänge der Erde leuchten gleichzeitig auf dem Mond.",
+      "question": "Warum färbt sich der Mond bei einer totalen Mondfinsternis rot?",
+      "answer": "Die Erdatmosphäre bricht rotes Sonnenlicht in den Erdschatten.",
+      "explain": "Mondfinsternisse treten nur bei Vollmond auf (Sonne – Erde – Mond). Kurze blaue Wellenlängen werden gestreut, während langwelliges rotes Licht um die Erde herum auf den Mond gelenkt wird.",
       "accepted": [
-        "Vollmond",
-        "Blutmond"
+        "Lichtbrechung in der Atmosphäre",
+        "Vollmond"
       ]
     },
     "pr_why_not_monthly": {
-      "question": "Warum gibt es nicht jeden Monat eine Sonnen- und Mondfinsternis?",
-      "answer": "Die Mondbahn ist um ~5° gegen die Erdbahn (Ekliptik) geneigt",
-      "explain": "Meist zieht der Neu- oder Vollmond leicht ober- oder unterhalb des Schattens vorbei. Finsternisse geschehen nur in zwei «Finsternis-Saisons» pro Jahr nahe den Bahnknoten.",
+      "question": "Warum gibt es nicht bei jedem Neumond und Vollmond eine Finsternis?",
+      "answer": "Weil die Mondbahn um rund 5° gegen die Erdbahn geneigt ist.",
+      "explain": "In den meisten Monaten zieht der Mond etwas ober- oder unterhalb des Erdschattens vorbei. Finsternisse geschehen nur zweimal jährlich nahe den Mondknoten.",
       "accepted": [
         "5 Grad Neigung",
-        "geneigte Mondbahn",
-        "5 Grad"
+        "geneigte Mondbahn"
       ]
     },
     "pr_perseids": {
-      "question": "Wann erreichen die Perseiden ihr Maximum — und warum sind sie der beste Einsteiger-Meteorstrom?",
-      "answer": "11.–13. August (bis zu ~100 Meteore/Stunde in warmen Sommernächten)",
-      "explain": "Staub des Kometen Swift-Tuttle verglüht mit 59 km/s in der Atmosphäre. Am besten nach Mitternacht abseits von Stadtlichtern beobachten — ohne Teleskop, nach 20 Min. Dunkeladaption.",
+      "question": "Wann erreichen die Perseiden ihr jährliches Maximum?",
+      "answer": "Vom 11. bis 13. August.",
+      "explain": "Bei dunklem Himmel sind 60–100 Meteore pro Stunde sichtbar. Der Strom stammt vom Kometen Swift-Tuttle (59 km/s) und lässt sich am besten nach Mitternacht ohne Fernglas beobachten.",
       "accepted": [
-        "12. August",
         "11.-13. August",
+        "12. August",
         "August"
       ]
     },
     "pr_geminids": {
-      "question": "Welcher Dezember-Meteorstrom ist tatsächlich der stärkste und zuverlässigste des ganzen Jahres?",
-      "answer": "Die Geminiden (Maximum 13.–14. Dezember, bis ~120 helle, langsame Meteore/h)",
-      "explain": "Anders als Kometenströme stammen die Geminiden vom felsigen Asteroiden 3200 Phaethon — ihre dichteren Teilchen erzeugen helle, bunte Sternschnuppen schon vor Mitternacht.",
+      "question": "Welcher jährliche Meteorstrom ist der ergiebigste des Jahres?",
+      "answer": "Die Geminiden (13.–14. Dezember).",
+      "explain": "Im Maximum liefern sie bis zu ~120 helle, recht langsame Meteore pro Stunde. Ihr Ursprung ist kein Komet, sondern der felsige Asteroid (3200) Phaethon; der Radiant liegt in den Zwillingen.",
       "accepted": [
         "Geminiden"
       ]
     },
     "pr_quadrantids": {
-      "question": "Welcher intensive Winter-Meteorstrom startet jeden Januar mit einem messerscharfen 6-Stunden-Maximum?",
-      "answer": "Die Quadrantiden (Maximum 3.–4. Januar, bis ~100–120/h)",
-      "explain": "Benannt nach dem historischen Sternbild Mauerquadrant (Quadrans Muralis, heute Teil des Bärenhüters nahe der Großen-Wagen-Deichsel).",
+      "question": "Welcher starke Meteorstrom erreicht Anfang Januar sein Maximum?",
+      "answer": "Die Quadrantiden (3.–4. Januar).",
+      "explain": "Die Rate erreicht 100–120 Meteore pro Stunde, das schmale Maximum dauert jedoch nur etwa sechs Stunden. Der Name geht auf das frühere Sternbild Mauerquadrant im heutigen Bärenhüter zurück.",
       "accepted": [
         "Quadrantiden"
       ]
     },
     "pr_find_north": {
-      "question": "Wie findet man nachts ohne Kompass oder Handy exakt Norden UND die eigene Breite?",
-      "answer": "Großer-Wagen-Kasten (Merak → Dubhe ×5) → Polarstern; seine Höhe über dem Horizont = geografische Breite",
-      "explain": "Die geballte Faust am ausgestreckten Arm deckt ~10° Himmel ab: Zähle Fäuste vom Horizont bis Polaris (4,5 Fäuste ≈ 45° N).",
+      "question": "Wem entspricht die Höhe des Polarsterns über dem Nordhorizont in Grad?",
+      "answer": "Der geografischen Nordbreite des Beobachters.",
+      "explain": "Polaris steht weniger als 1° vom Himmelsnordpol entfernt und zeigt genau nach Norden. Man findet ihn, indem man die hintere Kastenwand des Großen Wagens (Merak → Dubhe) etwa fünfmal verlängert.",
       "accepted": [
-        "Polarstern",
-        "Polaris"
+        "Breitengrad",
+        "geografische Breite",
+        "Polarstern"
       ]
     },
     "pr_find_south": {
-      "question": "Es gibt KEINEN hellen Südpolarstern — wie findet man auf der Südhalbkugel exakt Süden?",
-      "answer": "Lange Achse des Kreuzes des Südens 4,5× nach Süden verlängern, dann senkrecht zum Horizont loten",
-      "explain": "Zur Kontrolle fällt man das Mittellot zwischen Alpha und Beta Centauri: Der Schnittpunkt mit der Kreuzachse markiert exakt den Himmelssüdpol.",
+      "question": "Wie bestimmt man auf der Südhalbkugel mithilfe des Kreuzes des Südens die Südrichtung?",
+      "answer": "Die lange Achse 4,5-mal nach Süden verlängern und senkrecht zum Horizont loten.",
+      "explain": "Nahe dem Himmelssüdpol gibt es keinen hellen Stern. Zur Kontrolle zieht man die Mittelsenkrechte zwischen Alpha und Beta Centauri bis zum Schnittpunkt mit der verlängerten Kreuzachse.",
       "accepted": [
-        "Kreuz des Südens",
-        "Kreuz des Sudens"
+        "Kreuz des Südens"
       ]
     },
     "pr_ecliptic": {
-      "question": "Was ist die Ekliptik — und warum stehen Sonne, Mond und alle 8 Planeten immer in ihrer Nähe?",
-      "answer": "Die scheinbare jährliche Sonnenbahn am Himmel — die projizierte Ebene der Erdbahn",
-      "explain": "Um 23,4° gegen den Himmelsäquator geneigt. Da alle Planeten aus einer flachen Urscheibe entstanden, bewegen sie sich stets im schmalen Tierkreisband (±8°).",
+      "question": "Was ist die Ekliptik?",
+      "answer": "Die scheinbare jährliche Bahn der Sonne an der Himmelskugel.",
+      "explain": "Sie ist die Projektion der Erdbahnebene an den Himmel und um 23,4° gegen den Himmelsäquator geneigt. Da Mond und Planeten fast in derselben Ebene kreisen, halten sie sich stets in ihrer Nähe auf.",
       "accepted": [
+        "jährliche Sonnenbahn",
         "Ekliptik",
         "Erdbahnebene"
       ]
     },
     "pr_13_zodiac": {
-      "question": "Warum wandert die Sonne astronomisch durch 13 Sternbilder statt 12?",
-      "answer": "Der Schlangenträger (30. Nov.–17. Dez.) ist das 13. Ekliptiksternbild; die Babylonier teilten das Jahr in 12 glatte 30°-Zeichen",
-      "explain": "Die Sonne bleibt 18 Tage im Schlangenträger — mehr als 2,5× länger als im Skorpion (7 Tage). Zudem hat die Präzession die echten Sternbilder fast einen Monat von den Horoskopen verschoben.",
+      "question": "Welches dreizehnte Sternbild durchläuft die Sonne neben den zwölf Tierkreissternbildern?",
+      "answer": "Den Schlangenträger (Ophiuchus).",
+      "explain": "Die Sonne steht vom 30. November bis 17. Dezember im Schlangenträger — länger als im Skorpion (etwa eine Woche). Die Einteilung in 12 gleiche 30°-Abschnitte war eine babylonische Kalenderkonvention.",
       "accepted": [
         "Schlangenträger",
-        "Schlangentrager",
         "Ophiuchus"
       ]
     },
     "pr_seasons": {
-      "question": "Warum gibt es Sommer und Winter auf der Erde? (Größter Astronomie-Mythos!)",
-      "answer": "Wegen der 23,4°-Neigung der Erdachse (NICHT wegen der Entfernung zur Sonne!)",
-      "explain": "Bester Beweis: Die Erde ist der Sonne Anfang Januar AM NÄCHSTEN (Perihel) — mitten im Nordwinter! Die Achsneigung bestimmt Einfallswinkel und Tageslänge.",
+      "question": "Was ist die Ursache für die Jahreszeiten auf der Erde?",
+      "answer": "Die Neigung der Erdachse um 23,4° zur Bahnebene.",
+      "explain": "Die Sonnenentfernung spielt kaum eine Rolle: Im Perihel (Sonnennähe) Anfang Januar herrscht auf der Nordhalbkugel Winter. Entscheidend sind Einfallswinkel des Sonnenlichts und Tageslänge.",
       "accepted": [
         "Neigung der Erdachse",
-        "Erdachsenneigung",
         "Achsneigung",
         "23,4"
       ]
     },
     "pr_solstice_equinox": {
-      "question": "Was passiert zu Tagundnachtgleichen (20. März, 22. Sept.) vs. Sonnenwenden (21. Juni, 21. Dez.)?",
-      "answer": "Äquinoktium = ~12 h Tag/Nacht weltweit (Sonne über Äquator) · Sonnenwende = längster/kürzester Tag (Sonne über Wendekreisen ±23,4°)",
-      "explain": "Zur Tagundnachtgleiche geht die Sonne fast überall auf der Erde exakt im Osten auf und exakt im Westen unter.",
+      "question": "Über welchem Breitenkreis steht die Sonne im Zenit zu Tagundnachtgleichen und Sonnenwenden?",
+      "answer": "Zur Tagundnachtgleiche über dem Äquator; zur Sonnenwende über einem Wendekreis (±23,4°).",
+      "explain": "Zur Tagundnachtgleiche (~20. März und 22. September) sind Tag und Nacht etwa gleich lang, die Sonne geht im Osten auf und im Westen unter. Die Sonnenwenden (~21. Juni und 21. Dezember) bringen den längsten und kürzesten Tag.",
       "accepted": [
-        "Tagundnachtgleiche Sonnenwende",
-        "Äquinoktium Solstitium"
+        "Äquator und Wendekreise",
+        "Tagundnachtgleiche Sonnenwende"
       ]
     },
     "pr_star_colors": {
-      "question": "Welche Sterne sind heißer: blauweiße Sterne (wie Rigel) oder rote Sterne (wie Beteigeuze)?",
-      "answer": "Blauweiße Sterne sind am heißesten (10 000–40 000 °C); rote Sterne sind am kühlsten (~3 000 °C)",
-      "explain": "Genau umgekehrt zum Wasserhahn — wie bei einer Gasflamme, deren blauer Kern heißer brennt als gelb-orange. Spektralklassen O–B–A–F–G–K–M («Oh Be A Fine Girl/Guy, Kiss Me»); unsere Sonne ist G2 (~5 500 °C).",
+      "question": "Welche Sterne haben eine höhere Oberflächentemperatur: blaue oder rote?",
+      "answer": "Blaue Sterne (10 000–40 000 °C gegenüber ~3 000 °C bei roten).",
+      "explain": "Je heißer ein Stern ist, desto kurzwelliger ist sein Strahlungsmaximum. Die Spektralklassen von heiß nach kühl lauten O–B–A–F–G–K–M; unsere Sonne ist ein gelber G2-Stern (~5 500 °C).",
       "accepted": [
-        "blauweiße sind heißer",
         "blaue",
-        "blau"
+        "blaue Sterne"
       ]
     },
     "pr_magnitude": {
-      "question": "Welcher Stern ist in Sternkatalogen heller: Magnitude −1,5 (Sirius) oder Magnitude +6,0?",
-      "answer": "Kleinere (und negative!) Zahlen sind HELLER: mag −1,5 (Sirius) ist ~1 000× heller als mag +6,0",
-      "explain": "Erbe von Hipparchs «1. Klasse»: 1 Magnitude entspricht Faktor 2,512, 5 Magnituden genau Faktor 100. Bei dunklem Himmel sieht das Auge Sterne bis ~+6,0.",
+      "question": "Welcher Stern ist heller: Magnitude −1,5 oder Magnitude +6,0?",
+      "answer": "Magnitude −1,5 (kleinere Werte bedeuten höhere Helligkeit).",
+      "explain": "Ein Unterschied von 1 Magnitude entspricht dem Faktor 2,512 in der Helligkeit, 5 Magnituden genau dem Faktor 100. Unter dunklem Landhimmel sieht das bloße Auge Sterne bis etwa +6,0 mag.",
       "accepted": [
+        "-1,5",
         "kleiner ist heller",
-        "negativ ist heller",
         "Sirius"
       ]
     },

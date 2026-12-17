@@ -2,6 +2,12 @@
 
 All notable changes to **Astra — 3D Astronomy** will be documented in this file.
 
+## [v1.2.3] — 2026-12-17
+### Improved
+- **Complete Rewrite of Chapter 06 (*Practical Stargazing*) in All 6 Languages (`EN`, `RU`, `ES`, `DE`, `FR`, `CS`):**
+  - Replaced bloated compound questions and hype phrasing with concise, atomic, handbook-style Q&A cards (one clear question → one direct answer → calm 1–2 sentence explanation).
+  - Removed the frustrating free-text typing box and sentence-length TTS button from conceptual Practical Stargazing cards for smooth, fast Anki review.
+
 ## [v1.2.2] — 2026-12-17
 ### Added & Improved
 - **100% Full Native Localization Across All 6 Languages (`EN`, `RU`, `ES`, `DE`, `FR`, `CS`):**

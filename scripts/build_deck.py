@@ -15,8 +15,8 @@ unique per-language IDs so languages never collide in Anki!):
 """
 import os, re, sys, json, time, shutil, zipfile, sqlite3, hashlib, tempfile, argparse
 
-VERSION = "1.2.2"
-JS_TAG = "v122"
+VERSION = "1.2.3"
+JS_TAG = "v123"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "src", "data")
 LOC_DIR = os.path.join(ROOT, "src", "locales")

@@ -939,9 +939,9 @@
       ]
     },
     "pr_planet_vs_star": {
-      "question": "Jak pouhým okem odlišíte planetu od hvězdy?",
-      "answer": "Planety svítí klidným světlem; hvězdy blikají (scintilují)",
-      "explain": "Hvězdy jsou tak daleko, že působí jako bodové zdroje snadno rozkmitané turbulencí vzduchu. Planety mají malý kotouček, jehož paprsky se zprůměrují — navíc se vždy drží u ekliptiky.",
+      "question": "Jak pouhým okem odlišit planetu od hvězdy?",
+      "answer": "Planety svítí klidně, zatímco hvězdy blikají.",
+      "explain": "Vzdálené hvězdy působí jako bodové zdroje, jejichž světlo snadno chvěje proudění vzduchu. Jasné planety mají drobný úhlový průměr, který blikání tlumí, a navíc se vždy pohybují poblíž ekliptiky.",
       "accepted": [
         "planety neblikají",
         "klidné světlo",
@@ -949,112 +949,110 @@
       ]
     },
     "pr_moon_waxing": {
-      "question": "Jak na severní polokouli ihned poznáte, zda Měsíc dorůstá, nebo couvá (ubývá)?",
-      "answer": "Pravá strana osvětlená (D) = Dorůstá · Levá strana osvětlená (C) = Couvá",
-      "explain": "Slavná česká pomůcka «D / C»: srpek tvaru písmene D = Dorůstá, tvaru písmene C = Couvá (ubývá)! (Na jižní polokouli je to přesně naopak.)",
+      "question": "Jak na severní polokouli poznat podle srpku, zda Měsíc dorůstá, nebo couvá?",
+      "answer": "Osvětlený vpravo — dorůstá; osvětlený vlevo — couvá.",
+      "explain": "Pomůcka «D / C»: srpek připomínající písmeno «D» znamená, že Měsíc dorůstá, tvar «C» znamená, že couvá (ubývá). Na jižní polokouli je osvětlení opačné.",
       "accepted": [
-        "D dorůstá C couvá",
-        "D dorusta C couva",
-        "vpravo dorůstá"
+        "vpravo dorůstá vlevo couvá",
+        "D dorůstá C couvá"
       ]
     },
     "pr_solar_eclipse": {
-      "question": "Jaké je přesné uspořádání těles a fáze Měsíce při zatmění Slunce?",
-      "answer": "Slunce → Měsíc → Země (fáze novu)",
-      "explain": "Úžasnou kosmickou náhodou je Slunce ~400× větší než Měsíc A ZÁROVEŇ ~400× dál — na obloze mají shodný průměr (0,5°), což umožňuje úplná zatmění.",
+      "question": "V jaké fázi Měsíce dochází k zatmění Slunce?",
+      "answer": "V novu (Slunce – Měsíc – Země).",
+      "explain": "Měsíc projde mezi Zemí a Sluncem a vrhne na Zemi svůj stín. Slunce je asi 400× větší než Měsíc a přibližně 400× dál, takže jejich zdánlivé průměry na obloze jsou téměř shodné (~0,5°).",
       "accepted": [
-        "Nov",
+        "nov",
+        "v novu",
         "Slunce Měsíc Země"
       ]
     },
     "pr_lunar_eclipse": {
-      "question": "Jaké je uspořádání při zatmění Měsíce — a proč Měsíc zčervená («krvavý Měsíc»)?",
-      "answer": "Slunce → Země → Měsíc (úplněk); zemská atmosféra láme na Měsíc rudé světlo západů a východů Slunce",
-      "explain": "Zemská atmosféra rozptýlí modré světlo a láme červené vlnové délky do zemského stínu — na Měsíc tak současně dopadá záře všech východů a západů Slunce na Zemi.",
+      "question": "Proč má Měsíc při úplném zatmění červenou barvu?",
+      "answer": "Zemská atmosféra láme do stínu červené složky slunečního světla.",
+      "explain": "Zatmění Měsíce nastává jen za úplňku (Slunce – Země – Měsíc). Krátké modré vlny se v atmosféře rozptýlí, zatímco dlouhé červené se ohnou kolem Země a slabě osvětlí měsíční kotouč.",
       "accepted": [
-        "Úplněk",
-        "Uplnek",
-        "Krvavý Měsíc"
+        "lom světla v atmosféře",
+        "úplněk"
       ]
     },
     "pr_why_not_monthly": {
-      "question": "Proč nenastává zatmění Slunce a Měsíce každý měsíc?",
-      "answer": "Dráha Měsíce je skloněna přibližně o 5° vůči dráze Země kolem Slunce (ekliptice)",
-      "explain": "Většinu měsíců projde nov či úplněk mírně nad nebo pod zemským stínem. Zatmění nastávají jen dvakrát ročně, když je Měsíc blízko uzlů své dráhy.",
+      "question": "Proč nenastávají zatmění při každém novu a úplňku?",
+      "answer": "Kvůli sklonu měsíční dráhy přibližně 5° vůči rovině zemské dráhy.",
+      "explain": "Většinu měsíců Měsíc projde mírně nad nebo pod zemským stínem. Zatmění nastávají jen dvakrát do roka, když se nov nebo úplněk kryje s uzly měsíční dráhy.",
       "accepted": [
         "sklon dráhy 5 stupňů",
-        "skloněná dráha",
-        "5 stupňů"
+        "skloněná dráha"
       ]
     },
     "pr_perseids": {
-      "question": "Kdy vrcholí Perseidy — a proč jsou nejlepším meteorickým rojem pro začátečníky?",
-      "answer": "11.–13. srpna (až ~100 meteorů za hodinu za teplých letních nocí)",
-      "explain": "Prach z komety Swift–Tuttle hoří v atmosféře rychlostí 59 km/s. Nejlépe se pozorují po půlnoci mimo město, bez dalekohledu a po 20 minutách přivyknutí očí tmě.",
+      "question": "Kdy vrcholí každoroční meteorický roj Perseidy?",
+      "answer": "11.–13. srpna.",
+      "explain": "Na tmavé obloze mimo město lze spatřit 60–100 meteorů za hodinu. Roj tvoří prach komety Swift–Tuttle (59 km/s); nejlépe se pozoruje po půlnoci pouhým okem.",
       "accepted": [
-        "12. srpna",
         "11.-13. srpna",
+        "12. srpna",
         "srpen"
       ]
     },
     "pr_geminids": {
-      "question": "Který prosincový meteorický roj je ve skutečnosti nejsilnější a nejspolehlivější v celém roce?",
-      "answer": "Geminidy (maximum 13.–14. prosince, až ~120 jasných pomalých meteorů/h)",
-      "explain": "Na rozdíl od kometárních rojů pocházejí Geminidy z kamenné planetky 3200 Phaethon — hustší částice dávají jasné, barevné meteory už před půlnocí.",
+      "question": "Který pravidelný meteorický roj je v roce nejbohatší?",
+      "answer": "Geminidy (13.–14. prosince).",
+      "explain": "V maximu dosahuje až ~120 jasných a poměrně pomalých meteorů za hodinu. Jeho mateřským tělesem není kometa, ale kamenná planetka (3200) Phaethon; radiant leží v Blížencích.",
       "accepted": [
         "Geminidy"
       ]
     },
     "pr_quadrantids": {
-      "question": "Který silný zimní meteorický roj otevírá každý leden s velmi ostrým ~6hodinovým maximem?",
-      "answer": "Kvadrantidy (maximum 3.–4. ledna, až ~100–120/h)",
-      "explain": "Pojmenovány po zaniklém souhvězdí Zedního kvadrantu (Quadrans Muralis, dnes součást Pastýře poblíž oje Velkého vozu).",
+      "question": "Který vydatný meteorický roj vrcholí začátkem ledna?",
+      "answer": "Kvadrantidy (3.–4. ledna).",
+      "explain": "Aktivita dosahuje 100–120 meteorů za hodinu, ale ostré maximum trvá jen kolem šesti hodin. Název pochází od zaniklého souhvězdí Zedního kvadrantu v dnešním Pastýři.",
       "accepted": [
         "Kvadrantidy",
         "Quadrantidy"
       ]
     },
     "pr_find_north": {
-      "question": "Jak v noci bez kompasu a mobilu určíte přesný sever A svou zeměpisnou šířku?",
-      "answer": "Zadní hrana Velkého vozu (Merak → Dubhe ×5) → Polárka; její výška nad obzorem = vaše šířka",
-      "explain": "Zatnutá pěst na natažené ruce zakryje zhruba 10° oblohy: změřte pěstmi výšku Polárky od obzoru (5 pěstí ≈ 50° s. š., šířka Česka!).",
+      "question": "Čemu odpovídá výška Polárky nad severním obzorem ve stupních?",
+      "answer": "Severní zeměpisné šířce pozorovatele.",
+      "explain": "Polárka leží méně než 1° od severního nebeského pólu a udává směr pravého severu. Najdete ji prodloužením zadní hrany Velkého vozu (Merak → Dubhe) zhruba pětkrát.",
       "accepted": [
-        "Polárka",
-        "Polarka",
-        "Severka"
+        "zeměpisné šířce",
+        "šířce",
+        "Polárka"
       ]
     },
     "pr_find_south": {
-      "question": "Na jižní obloze NENÍ jasná «Jižní polárka» — jak najít přesný jih na jižní polokouli?",
-      "answer": "Prodloužit delší osu Jižního kříže 4,5× k jihu a pak spustit kolmici k obzoru",
-      "explain": "Pro kontrolu se spouští kolmice ze středu spojnice Alfy a Bety Centauri: průsečík s osou Kříže leží přesně na jižním nebeském pólu.",
+      "question": "Jak na jižní polokouli určit směr jihu pomocí Jižního kříže?",
+      "answer": "Prodloužit delší osu kříže 4,5× k jihu a spustit pohled svisle k obzoru.",
+      "explain": "U jižního nebeského pólu neleží žádná jasná hvězda. Polohu pólu lze ověřit kolmicí ze středu spojnice Alfy a Bety Centauri, která protne prodlouženou osu Kříže.",
       "accepted": [
-        "Jižní kříž",
-        "Jizni kriz"
+        "Jižní kříž"
       ]
     },
     "pr_ecliptic": {
-      "question": "Co je ekliptika — a proč se Slunce, Měsíc a všech 8 planet vždy drží v její blízkosti?",
-      "answer": "Zdánlivá roční dráha Slunce po obloze — průmět roviny zemské oběžné dráhy na nebeskou sféru",
-      "explain": "Skloněná o 23,4° k nebeskému rovníku. Protože všechny planety vznikly z jednoho plochého protoplanetárního disku, pohybují se vždy v úzkém pásu zvěrokruhu (±8°).",
+      "question": "Co je ekliptika?",
+      "answer": "Zdánlivá roční dráha Slunce po nebeské sféře.",
+      "explain": "Je to průmět roviny zemské oběžné dráhy na oblohu, skloněný o 23,4° k nebeskému rovníku. Protože Měsíc a planety obíhají téměř ve stejné rovině, drží se vždy v její blízkosti.",
       "accepted": [
-        "Ekliptika",
+        "roční dráha Slunce",
+        "ekliptika",
         "rovina dráhy Země"
       ]
     },
     "pr_13_zodiac": {
-      "question": "Proč Slunce astronomicky prochází 13 souhvězdími, a nikoli 12?",
-      "answer": "Hadonoš (30. 11.–17. 12.) je 13. ekliptikální souhvězdí; Babyloňané rozdělili rok na 12 rovných znamení po 30°",
-      "explain": "Slunce stráví v Hadonoši 18 dní — více než 2,5× déle než ve Štíru (7 dní)! Precese navíc za 2 000 let posunula reálná souhvězdí zhruba o měsíc oproti horoskopům.",
+      "question": "Kterým třináctým souhvězdím prochází Slunce kromě dvanácti souhvězdí zvěrokruhu?",
+      "answer": "Hadonošem.",
+      "explain": "Slunce se v hranicích Hadonoše pohybuje od 30. listopadu do 17. prosince — déle než ve Štíru (asi týden). Rozdělení ekliptiky na 12 stejných 30° úseků vzniklo ve starověké Babylonii pro potřeby kalendáře.",
       "accepted": [
         "Hadonoš",
-        "Hadonos"
+        "Hadonošem"
       ]
     },
     "pr_seasons": {
-      "question": "Proč se na Zemi střídají roční období? (Největší astronomický mýtus!)",
-      "answer": "Kvůli sklonu zemské osy o 23,4° (NIKOLI kvůli vzdálenosti od Slunce!)",
-      "explain": "Nejlepší důkaz: Země je Slunci NEJBLÍŽE (přísluní) začátkem ledna — uprostřed naší zimy! Rozhoduje úhel dopadu paprsků a délka dne.",
+      "question": "Co je příčinou střídání ročních období na Zemi?",
+      "answer": "Sklon zemské osy vůči rovině oběžné dráhy (23,4°).",
+      "explain": "Vzdálenost od Slunce má jen malý vliv: nejblíže Slunci (v přísluní) je Země začátkem ledna, kdy je na severní polokouli zima. Rozhoduje úhel dopadu slunečních paprsků a délka dne.",
       "accepted": [
         "sklon zemské osy",
         "sklon osy",
@@ -1062,31 +1060,30 @@
       ]
     },
     "pr_solstice_equinox": {
-      "question": "Jaký je rozdíl mezi rovnodenností (20. 3., 22. 9.) a slunovratem (21. 6., 21. 12.)?",
-      "answer": "Rovnodennost = ~12 h dne i noci po celé Zemi (Slunce nad rovníkem) · Slunovrat = nejdelší/nejkratší den (Slunce nad obratníky ±23,4°)",
-      "explain": "O rovnodennosti vychází Slunce téměř přesně na východě a zapadá přesně na západě na celé planetě.",
+      "question": "Nad kterou rovnoběžkou stojí Slunce v zenitu o rovnodennosti a o slunovratu?",
+      "answer": "O rovnodennosti nad rovníkem; o slunovratu nad jedním z obratníků (±23,4°).",
+      "explain": "O rovnodennosti (~20. března a 22. září) jsou den a noc téměř stejně dlouhé a Slunce vychází na východě a zapadá na západě. Slunovraty (~21. června a 21. prosince) přinášejí nejdelší a nejkratší den v roce.",
       "accepted": [
-        "Rovnodennost Slunovrat",
-        "den stejně dlouhý jako noc"
+        "rovník a obratníky",
+        "rovnodennost slunovrat"
       ]
     },
     "pr_star_colors": {
-      "question": "Které hvězdy jsou žhavější: modrobílé (jako Rigel), nebo červené (jako Betelgeuze)?",
-      "answer": "Modrobílé hvězdy jsou nejžhavější (10 000–40 000 °C); červené jsou nejchladnější (~3 000 °C)",
-      "explain": "Přesný opak kohoutků u vody — stejně jako plynový plamen, kde modrá hoří nejvíce! Spektrální třídy O–B–A–F–G–K–M («Oh Be A Fine Girl/Guy, Kiss Me»); Slunce je žlutá G2 (~5 500 °C).",
+      "question": "Které hvězdy mají vyšší povrchovou teplotu: modré, nebo červené?",
+      "answer": "Modré hvězdy (10 000–40 000 °C oproti ~3 000 °C u červených).",
+      "explain": "Čím je hvězda žhavější, tím kratší vlnovou délku vyzařuje. Spektrální třídy od nejžhavějších k nejchladnějším jdou v pořadí O–B–A–F–G–K–M; Slunce je žlutá hvězda třídy G2 (~5 500 °C).",
       "accepted": [
-        "modrobílé jsou žhavější",
         "modré",
-        "modra"
+        "modré hvězdy"
       ]
     },
     "pr_magnitude": {
-      "question": "Která hvězda v katalogu je jasnější: s magnitudou −1,5 (Sirius), nebo +6,0?",
-      "answer": "Nižší (a záporná!) čísla jsou JASNĚJŠÍ: mag −1,5 (Sirius) je zhruba 1 000× jasnější než +6,0",
-      "explain": "Dědictví Hipparchovy «1. třídy jasnosti»: rozdíl 1 magnitudy je 2,512× v jasnosti a 5 magnitud přesně 100×. Pod tmavou oblohou lidské oko dosáhne zhruba +6,0 mag.",
+      "question": "Která hvězda je jasnější: s magnitudou −1,5, nebo +6,0?",
+      "answer": "S magnitudou −1,5 (nižší číslo znamená větší jasnost).",
+      "explain": "Rozdíl 1 magnitudy odpovídá 2,512násobku jasnosti a 5 magnitud přesně 100násobku. Na tmavé venkovské obloze lidské oko rozliší hvězdy zhruba do +6,0 mag.",
       "accepted": [
+        "-1,5",
         "nižší je jasnější",
-        "záporná jasnější",
         "Sirius"
       ]
     },

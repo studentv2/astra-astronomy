@@ -853,155 +853,151 @@
       ]
     },
     "pr_planet_vs_star": {
-      "question": "How do you tell a planet from a star with the naked eye?",
-      "answer": "Planets shine with a steady glow; stars twinkle (scintillate)",
-      "explain": "Stars are so distant they behave like pinpoint lasers easily jittered by turbulent air pockets. Bright planets subtend a tiny measurable disc whose rays average out — and you will only ever find planets along the Ecliptic / Zodiac arc.",
+      "question": "How can you distinguish a planet from a star with the naked eye?",
+      "answer": "Planets shine steadily; stars twinkle.",
+      "explain": "Distant stars act as point sources easily disturbed by atmospheric turbulence. Bright planets have a tiny measurable disc that averages out scintillation, and they always lie near the ecliptic.",
       "accepted": [
-        "Planets do not twinkle",
+        "planets do not twinkle",
         "steady light",
-        "steady glow",
         "stars twinkle"
       ]
     },
     "pr_moon_waxing": {
-      "question": "How can you tell if the Moon is waxing (growing) or waning (shrinking) in the Northern Hemisphere?",
-      "answer": "Right side lit (D) = Waxing · Left side lit (C) = Waning",
-      "explain": "Remember \"DOC\" in the Northern Hemisphere: D-shaped = waxing (growing), O = full, C-shaped = waning (shrinking). (In the Southern Hemisphere it is reversed: C = waxing, D = waning!)",
+      "question": "In the Northern Hemisphere, how can you tell if a crescent Moon is waxing or waning?",
+      "answer": "Lit on the right — waxing; lit on the left — waning.",
+      "explain": "Use the DOC rule: a D-shaped Moon is waxing, O is full, and a C-shaped Moon is waning. In the Southern Hemisphere the illumination is reversed.",
       "accepted": [
-        "Waxing right waning left",
-        "DOC",
-        "right waxing left waning"
+        "right waxing left waning",
+        "DOC"
       ]
     },
     "pr_solar_eclipse": {
-      "question": "What is the exact alignment and Moon phase during a Solar Eclipse?",
-      "answer": "Sun → Moon → Earth (New Moon phase)",
-      "explain": "By a cosmic coincidence, the Sun is ~400× larger than the Moon AND ~400× farther away — so they appear the exact same size (0.5°) in Earth's sky, allowing total solar eclipses!",
+      "question": "During which lunar phase does a solar eclipse occur?",
+      "answer": "New Moon (Sun – Moon – Earth).",
+      "explain": "The Moon passes between Earth and the Sun, casting its shadow on Earth. The Sun is roughly 400 times wider than the Moon and 400 times farther away, so both span about 0.5° in the sky.",
       "accepted": [
         "New Moon",
         "Sun Moon Earth"
       ]
     },
     "pr_lunar_eclipse": {
-      "question": "What is the alignment during a Lunar Eclipse — and why does the Moon turn \"Blood Red\"?",
-      "answer": "Sun → Earth → Moon (Full Moon); Earth's atmosphere bends red sunset light onto the Moon",
-      "explain": "During totality, Earth blocks direct sunlight, but our atmosphere scatters blue light away and refracts red wavelengths into Earth's shadow — projecting every sunrise and sunset on Earth onto the Moon at once!",
+      "question": "Why does the Moon turn red during a total lunar eclipse?",
+      "answer": "Earth's atmosphere refracts red sunlight into its shadow.",
+      "explain": "Lunar eclipses happen only at Full Moon (Sun – Earth – Moon). Shorter blue wavelengths scatter away in Earth's atmosphere while longer red wavelengths bend around the planet onto the lunar surface.",
       "accepted": [
-        "Full Moon",
-        "Blood Moon"
+        "atmospheric refraction",
+        "Full Moon"
       ]
     },
     "pr_why_not_monthly": {
-      "question": "Why don't we get a solar and lunar eclipse every single month?",
-      "answer": "The Moon's orbit is tilted ~5° relative to Earth's orbit around the Sun",
-      "explain": "Most months, the New or Full Moon passes slightly above or below Earth's shadow. Eclipses happen only during two 'eclipse seasons' per year when the Moon crosses the ecliptic nodes.",
+      "question": "Why do eclipses not occur at every New Moon and Full Moon?",
+      "answer": "The Moon's orbit is tilted about 5° to Earth's orbital plane.",
+      "explain": "Most months the Moon passes slightly north or south of Earth's shadow. Eclipses occur only twice a year when New or Full Moon aligns with the lunar orbital nodes.",
       "accepted": [
-        "5 degrees tilt",
+        "5 degree tilt",
         "tilted orbit",
-        "5 degrees",
-        "orbit tilt"
+        "Moon orbit tilt"
       ]
     },
     "pr_perseids": {
-      "question": "When do the Perseids peak — and why are they the best beginner meteor shower?",
-      "answer": "August 11–13 (up to ~100 meteors/hr in warm summer nights)",
-      "explain": "Debris from Comet Swift–Tuttle hits Earth's atmosphere at 59 km/s! Best viewing is after midnight away from city lights — no telescope needed, just a blanket and 20 minutes for dark adaptation.",
+      "question": "When do the Perseid meteors reach their annual peak?",
+      "answer": "August 11–13.",
+      "explain": "Under dark skies the shower produces 60–100 meteors per hour. It comes from debris left by Comet Swift–Tuttle entering the atmosphere at 59 km/s and is best watched after midnight with the naked eye.",
       "accepted": [
+        "August 11-13",
         "August 12",
-        "August 11-13"
+        "August"
       ]
     },
     "pr_geminids": {
-      "question": "Which December meteor shower is actually the strongest and most reliable of the entire year?",
-      "answer": "The Geminids (peaks Dec 13–14, up to ~120 bright slow meteors/hr)",
-      "explain": "Unlike most showers (from comets), the Geminids come from rocky asteroid 3200 Phaethon — producing dense, slow, colorful meteors visible even before midnight.",
+      "question": "Which annual meteor shower is the strongest of the year?",
+      "answer": "The Geminids (December 13–14).",
+      "explain": "At peak the shower can reach ~120 bright, relatively slow meteors per hour. Its parent body is not a comet but the rocky asteroid 3200 Phaethon, with the radiant in Gemini.",
       "accepted": [
         "Geminids"
       ]
     },
     "pr_quadrantids": {
-      "question": "Which intense winter meteor shower kicks off every January with a razor-sharp 6-hour peak?",
-      "answer": "The Quadrantids (peaks January 3–4, up to ~100–120/hr)",
-      "explain": "Named after the obsolete constellation Quadrans Muralis (now part of Boötes, near the Big Dipper's handle).",
+      "question": "Which major meteor shower peaks in early January?",
+      "answer": "The Quadrantids (January 3–4).",
+      "explain": "Rates can reach 100–120 meteors per hour, though the sharp peak lasts only about six hours. The name comes from the obsolete constellation Quadrans Muralis in what is now Boötes.",
       "accepted": [
         "Quadrantids"
       ]
     },
     "pr_find_north": {
-      "question": "How do you find true North AND your latitude at night without a compass or phone?",
-      "answer": "Big Dipper pointers (Merak → Dubhe ×5) → Polaris; its angle above the horizon = your latitude!",
-      "explain": "Your clenched fist at arm's length spans ~10° of sky! Count fists from the horizon up to Polaris: 4.5 fists ≈ 45°N latitude.",
+      "question": "What does the altitude of Polaris above the northern horizon equal?",
+      "answer": "The observer's northern latitude.",
+      "explain": "Polaris sits within 1° of the North Celestial Pole and marks true north. You can locate it by extending the line through the Big Dipper's two outer bowl stars (Merak to Dubhe) about five times.",
       "accepted": [
-        "Polaris",
-        "Merak Dubhe"
+        "latitude",
+        "observer latitude",
+        "Polaris"
       ]
     },
     "pr_find_south": {
-      "question": "There is NO bright South Pole Star — how do navigators find true South in the Southern Hemisphere?",
-      "answer": "Extend the long axis of Crux (Southern Cross) 4.5× southward, then drop straight down to the horizon",
-      "explain": "Cross-check by drawing a perpendicular bisector from the midpoint between Alpha & Beta Centauri — where it meets the Crux line marks the exact South Celestial Pole.",
+      "question": "How do you locate true south in the Southern Hemisphere using Crux?",
+      "answer": "Extend the long axis of Crux 4.5 times southward, then drop straight to the horizon.",
+      "explain": "There is no bright South Pole star. You can cross-check the pole by drawing a perpendicular line from the midpoint between Alpha and Beta Centauri until it intersects the Crux axis.",
       "accepted": [
         "Crux",
         "Southern Cross"
       ]
     },
     "pr_ecliptic": {
-      "question": "What is the Ecliptic — and why are the Sun, Moon, and all 8 planets always found near it?",
-      "answer": "The Sun's apparent yearly path across the sky — Earth's orbital plane projected onto the celestial sphere",
-      "explain": "Inclined 23.4° to the celestial equator because of Earth's axial tilt. Because all 8 planets condensed from one flat protoplanetary disc, the Moon and every planet always travel within the narrow ±8° Zodiac band hugging the Ecliptic.",
+      "question": "What is the ecliptic?",
+      "answer": "The Sun's apparent yearly path across the celestial sphere.",
+      "explain": "It is the projection of Earth's orbital plane onto the sky, inclined 23.4° to the celestial equator. Because the Moon and planets orbit in nearly the same plane, they always stay close to the ecliptic.",
       "accepted": [
-        "Ecliptic",
-        "Earth orbit plane"
+        "Sun yearly path",
+        "ecliptic",
+        "Earth orbital plane"
       ]
     },
     "pr_13_zodiac": {
-      "question": "Why does the Sun astronomically pass through 13 constellations, not 12?",
-      "answer": "Ophiuchus (Nov 30 – Dec 17) is the 13th ecliptic constellation; ancient Babylonians split the year into 12 neat 30° signs",
-      "explain": "The Sun actually spends 18 days inside Ophiuchus — more than 2.5× longer than its 7-day stay in Scorpius! Moreover, Earth's 26,000-year axial precession has shifted the real constellations roughly one full month away from horoscopes.",
+      "question": "Which thirteenth constellation does the Sun pass through in addition to the twelve zodiac constellations?",
+      "answer": "Ophiuchus.",
+      "explain": "The Sun crosses Ophiuchus from November 30 to December 17 — longer than its roughly week-long stay in Scorpius. Dividing the ecliptic into 12 equal 30° sectors was a Babylonian calendar convention.",
       "accepted": [
         "Ophiuchus"
       ]
     },
     "pr_seasons": {
-      "question": "Why do we have Summer and Winter on Earth? (Biggest astronomy myth!)",
-      "answer": "Earth's 23.4° axial tilt (NOT distance to the Sun!)",
-      "explain": "Fun proof: Earth is actually CLOSEST to the Sun (perihelion, 147M km) in early January — the dead of Northern Hemisphere winter! Tilt controls sunlight angle and day length.",
+      "question": "What causes the seasons on Earth?",
+      "answer": "Earth's 23.4° axial tilt.",
+      "explain": "Distance from the Sun plays little role: Earth reaches perihelion (closest approach) in early January during Northern Hemisphere winter. Seasons are driven by sunlight angle and day length.",
       "accepted": [
-        "Axial tilt",
-        "tilt",
+        "axial tilt",
         "23.4",
-        "23.5"
+        "Earth tilt"
       ]
     },
     "pr_solstice_equinox": {
-      "question": "What happens on the Equinoxes (Mar 20, Sep 22) vs Solstices (Jun 21, Dec 21)?",
-      "answer": "Equinox = ~12h day/night globally (Sun over Equator) · Solstice = longest/shortest day (Sun over Tropics ±23.4°)",
-      "explain": "On the equinoxes, the Sun rises due East and sets due West almost everywhere on Earth — a great way to calibrate directions from your window!",
+      "question": "Where is the Sun directly overhead at the equinoxes and at the solstices?",
+      "answer": "At the equinoxes — over the equator; at the solstices — over one of the tropics (±23.4°).",
+      "explain": "On the equinoxes (~March 20 and September 22), day and night are nearly equal and the Sun rises due east and sets due west. Solstices (~June 21 and December 21) mark the longest and shortest days.",
       "accepted": [
-        "Equinox Solstice",
-        "equal day night",
-        "longest shortest day"
+        "equator and tropics",
+        "equinox solstice"
       ]
     },
     "pr_star_colors": {
-      "question": "Which stars are hotter: blue-white stars (like Rigel) or red stars (like Betelgeuse)?",
-      "answer": "Blue-white stars are hottest (10,000–40,000 °C); red stars are coolest (~3,000 °C)",
-      "explain": "Exact opposite of tap handles — just like a gas flame where blue burns hotter than orange! Spectral classes O–B–A–F–G–K–M ('Oh Be A Fine Girl/Guy, Kiss Me') run hottest to coolest; our Sun is yellow G2 (~5,500 °C).",
+      "question": "Which stars have a higher surface temperature: blue stars or red stars?",
+      "answer": "Blue stars (10,000–40,000 °C vs ~3,000 °C for red stars).",
+      "explain": "Hotter objects peak at shorter wavelengths of light. Spectral types from hottest to coolest run O–B–A–F–G–K–M; the Sun is a yellow G2 star (~5,500 °C).",
       "accepted": [
-        "Blue hottest red coolest",
         "blue",
-        "blue-white"
+        "blue stars"
       ]
     },
     "pr_magnitude": {
-      "question": "In star catalogs, which is brighter: magnitude −1.5 (Sirius) or magnitude +6.0?",
-      "answer": "Lower (and negative!) numbers are BRIGHTER: mag −1.5 (Sirius) is ~1,000× brighter than mag +6.0",
-      "explain": "Inherited from Hipparchus's '1st-class' brightest stars: each step of 1 magnitude = 2.512× brightness, and 5 magnitudes = exactly 100×. Under pristine dark skies human eyes reach ~mag +6.0 (or ~+4.0 from suburbs).",
+      "question": "Which star is brighter: magnitude −1.5 or magnitude +6.0?",
+      "answer": "Magnitude −1.5 (lower numbers indicate brighter objects).",
+      "explain": "Each step of 1 magnitude corresponds to a brightness factor of 2.512, and 5 magnitudes equals exactly 100 times. Under dark rural skies the unaided eye reaches about magnitude +6.0.",
       "accepted": [
-        "Lower is brighter",
-        "negative brighter",
-        "Sirius",
-        "-1.5"
+        "-1.5",
+        "lower is brighter",
+        "Sirius"
       ]
     },
     "b_haumea": {

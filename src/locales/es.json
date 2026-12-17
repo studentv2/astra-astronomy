@@ -943,151 +943,150 @@
       ]
     },
     "pr_planet_vs_star": {
-      "question": "¿Cómo distinguir un planeta de una estrella a simple vista?",
-      "answer": "Los planetas brillan con luz fija; las estrellas titilan (centellean)",
-      "explain": "Las estrellas están tan lejos que actúan como puntos diminutos desviados por la turbulencia atmosférica. Los planetas muestran un pequeño disco cuya luz se promedia, y además siempre se hallan cerca de la eclíptica.",
+      "question": "¿Cómo se distingue un planeta de una estrella a simple vista?",
+      "answer": "Los planetas brillan con luz fija; las estrellas titilan.",
+      "explain": "Las estrellas lejanas actúan como puntos diminutos alterados por la turbulencia atmosférica. Los planetas tienen un pequeño disco aparente que suaviza el centelleo y siempre se ven cerca de la eclíptica.",
       "accepted": [
         "los planetas no titilan",
         "luz fija",
-        "no parpadean"
+        "las estrellas titilan"
       ]
     },
     "pr_moon_waxing": {
-      "question": "¿Cómo saber al instante si la Luna es creciente o menguante en el hemisferio norte?",
-      "answer": "Lado derecho iluminado (D) = Creciente · Lado izquierdo iluminado (C) = Menguante",
-      "explain": "¡Regla clásica: «la Luna es mentirosa»! En el hemisferio norte, cuando tiene forma de C está deCreciendo (menguante), y cuando tiene forma de D está Creciendo. (En el hemisferio sur es al revés: C = creciente, D = menguante.)",
+      "question": "En el hemisferio norte, ¿cómo saber si un creciente lunar está creciendo o menguando?",
+      "answer": "Iluminada a la derecha — creciente; a la izquierda — menguante.",
+      "explain": "Regla clásica («la Luna es mentirosa»): en el hemisferio norte, la forma de «D» corresponde a creciente y la de «C» a menguante. En el hemisferio sur es exactamente al revés.",
       "accepted": [
-        "la luna es mentirosa",
-        "D creciente C menguante",
-        "derecha creciente"
+        "derecha creciente izquierda menguante",
+        "la luna es mentirosa"
       ]
     },
     "pr_solar_eclipse": {
-      "question": "¿Cuál es la alineación exacta y la fase lunar durante un eclipse solar?",
-      "answer": "Sol → Luna → Tierra (fase de Luna nueva)",
-      "explain": "Por una coincidencia cósmica, el Sol es ~400× más grande que la Luna y está ~400× más lejos, así que ambos miden 0,5° en el cielo y permiten eclipses totales.",
+      "question": "¿En qué fase lunar se produce un eclipse solar?",
+      "answer": "En Luna nueva (Sol – Luna – Tierra).",
+      "explain": "La Luna se interpone entre la Tierra y el Sol y proyecta su sombra sobre nuestro planeta. El Sol es unas 400 veces mayor que la Luna y está 400 veces más lejos, por lo que ambos miden ~0,5° en el cielo.",
       "accepted": [
         "Luna nueva",
         "Sol Luna Tierra"
       ]
     },
     "pr_lunar_eclipse": {
-      "question": "¿Cuál es la alineación en un eclipse lunar y por qué la Luna se vuelve «roja sangre»?",
-      "answer": "Sol → Tierra → Luna (Luna llena); la atmósfera terrestre desvía luz roja de atardeceres hacia la Luna",
-      "explain": "Durante la totalidad, la atmósfera dispersa la luz azul y refracta las ondas rojas hacia la sombra terrestre, proyectando todos los amaneceres y atardeceres de la Tierra sobre la Luna.",
+      "question": "¿Por qué se vuelve roja la Luna durante un eclipse lunar total?",
+      "answer": "La atmósfera terrestre refracta la luz roja del Sol hacia su sombra.",
+      "explain": "Los eclipses lunares solo ocurren en Luna llena (Sol – Tierra – Luna). La atmósfera dispersa las ondas azules cortas y desvía las rojas largas alrededor del planeta, iluminando tenuemente el disco lunar.",
       "accepted": [
-        "Luna llena",
-        "Luna de sangre"
+        "refracción atmosférica",
+        "Luna llena"
       ]
     },
     "pr_why_not_monthly": {
-      "question": "¿Por qué no hay un eclipse solar y uno lunar cada mes?",
-      "answer": "La órbita de la Luna está inclinada ~5° respecto a la órbita terrestre (eclíptica)",
-      "explain": "Casi todos los meses, la Luna pasa ligeramente por encima o por debajo de la sombra terrestre. Los eclipses solo ocurren dos veces al año al cruzar los nodos orbitales.",
+      "question": "¿Por qué no hay eclipses en cada Luna nueva y Luna llena?",
+      "answer": "Porque la órbita lunar está inclinada unos 5° respecto a la órbita terrestre.",
+      "explain": "Casi todos los meses la Luna pasa ligeramente por encima o por debajo de la sombra de la Tierra. Los eclipses solo se producen dos veces al año, cuando la fase coincide con los nodos orbitales.",
       "accepted": [
         "inclinación de 5 grados",
-        "órbita inclinada",
-        "5 grados"
+        "órbita inclinada"
       ]
     },
     "pr_perseids": {
-      "question": "¿Cuándo alcanzan su máximo las Perseidas y por qué son la mejor lluvia para principiantes?",
-      "answer": "11–13 de agosto (hasta ~100 meteoros/hora en noches cálidas de verano)",
-      "explain": "Restos del cometa Swift-Tuttle impactan la atmósfera a 59 km/s. Conviene observar tras la medianoche lejos de luces urbanas, sin telescopio y dejando 20 min para adaptar la vista.",
+      "question": "¿En qué fechas alcanza su máximo la lluvia de meteoros de las Perseidas?",
+      "answer": "Del 11 al 13 de agosto.",
+      "explain": "Bajo cielos oscuros pueden verse entre 60 y 100 meteoros por hora. Proceden del cometa Swift-Tuttle (59 km/s) y se observan mejor tras la medianoche sin instrumentos ópticos.",
       "accepted": [
-        "12 de agosto",
         "11-13 de agosto",
+        "12 de agosto",
         "agosto"
       ]
     },
     "pr_geminids": {
-      "question": "¿Qué lluvia de meteoros de diciembre es en realidad la más intensa y fiable de todo el año?",
-      "answer": "Las Gemínidas (máximo 13–14 de diciembre, hasta ~120 meteoros brillantes y lentos/hora)",
-      "explain": "A diferencia de las lluvias cometarias, las Gemínidas provienen del asteroide rocoso 3200 Faetón, generando meteoros densos, coloridos y visibles incluso antes de medianoche.",
+      "question": "¿Cuál es la lluvia de meteoros anual más intensa del año?",
+      "answer": "Las Gemínidas (13–14 de diciembre).",
+      "explain": "En su máximo alcanza hasta ~120 meteoros brillantes y relativamente lentos por hora. Su origen no es un cometa, sino el asteroide rocoso (3200) Faetón, con radiante en Géminis.",
       "accepted": [
         "Gemínidas",
         "Geminidas"
       ]
     },
     "pr_quadrantids": {
-      "question": "¿Qué intensa lluvia invernal inaugura cada enero con un pico brevísimo de ~6 horas?",
-      "answer": "Las Cuadrántidas (máximo 3–4 de enero, hasta ~100–120/hora)",
-      "explain": "Deben su nombre a la extinta constelación Quadrans Muralis (hoy parte del Boyero, cerca del mango de la Osa Mayor).",
+      "question": "¿Qué importante lluvia de meteoros se produce a principios de enero?",
+      "answer": "Las Cuadrántidas (3–4 de enero).",
+      "explain": "Puede alcanzar 100–120 meteoros por hora, pero su máximo es muy estrecho y dura unas seis horas. Toma su nombre de la antigua constelación Quadrans Muralis, hoy parte del Boyero.",
       "accepted": [
         "Cuadrántidas",
         "Cuadrantidas"
       ]
     },
     "pr_find_north": {
-      "question": "¿Cómo hallar el Norte verdadero Y tu latitud de noche sin brújula ni teléfono?",
-      "answer": "Punteras de la Osa Mayor (Merak → Dubhe ×5) → Polaris; su altura sobre el horizonte = tu latitud",
-      "explain": "Tu puño cerrado con el brazo extendido abarca ~10° de cielo: cuenta puños desde el horizonte hasta Polaris (4,5 puños ≈ 45° N).",
+      "question": "¿A qué equivale la altura en grados de la Estrella Polar sobre el horizonte norte?",
+      "answer": "A la latitud norte del observador.",
+      "explain": "Polaris se sitúa a menos de 1° del Polo Norte celeste e indica el norte geográfico. Se encuentra prolongando unas cinco veces la línea entre las dos estrellas exteriores del Carro Mayor (Merak → Dubhe).",
       "accepted": [
-        "Polaris",
-        "Estrella Polar"
+        "latitud",
+        "latitud del observador",
+        "Polaris"
       ]
     },
     "pr_find_south": {
-      "question": "NO existe una estrella polar sur brillante — ¿cómo hallar el Sur verdadero en el hemisferio sur?",
-      "answer": "Prolongar 4,5× el eje largo de la Cruz del Sur hacia el sur y bajar en vertical al horizonte",
-      "explain": "Para mayor precisión, traza la mediatriz entre Alfa y Beta Centauri: donde cruza la línea de la Cruz del Sur está el Polo Sur celeste.",
+      "question": "¿Cómo se localiza el sur en el hemisferio sur mediante la Cruz del Sur?",
+      "answer": "Prolongando 4,5 veces su eje largo hacia el sur y bajando la vista al horizonte.",
+      "explain": "No existe una estrella brillante junto al Polo Sur celeste. El punto del polo se comprueba trazando una perpendicular desde el punto medio entre Alfa y Beta Centauri hasta cruzar el eje de la Cruz.",
       "accepted": [
         "Cruz del Sur"
       ]
     },
     "pr_ecliptic": {
-      "question": "¿Qué es la eclíptica y por qué el Sol, la Luna y los 8 planetas siempre están cerca de ella?",
-      "answer": "La trayectoria anual aparente del Sol — el plano de la órbita terrestre proyectado en el cielo",
-      "explain": "Inclinada 23,4° respecto al ecuador celeste. Como todos los planetas nacieron de un mismo disco protoplanetario plano, siempre viajan dentro de la estrecha franja del Zodíaco (±8°).",
+      "question": "¿Qué es la eclíptica?",
+      "answer": "La trayectoria anual aparente del Sol sobre la esfera celeste.",
+      "explain": "Es la proyección del plano de la órbita terrestre en el cielo, inclinada 23,4° respecto al ecuador celeste. Como la Luna y los planetas orbitan casi en el mismo plano, siempre se mueven cerca de ella.",
       "accepted": [
-        "Eclíptica",
-        "Ecliptica"
+        "trayectoria anual del Sol",
+        "eclíptica",
+        "plano orbital terrestre"
       ]
     },
     "pr_13_zodiac": {
-      "question": "¿Por qué el Sol cruza astronómicamente 13 constelaciones y no 12?",
-      "answer": "Ofiuco (30 nov.–17 dic.) es la 13.ª constelación eclíptica; los babilonios dividieron el año en 12 signos de 30°",
-      "explain": "El Sol pasa 18 días en Ofiuco — más de 2,5× más que sus 7 días en Escorpio. Además, la precesión de 26 000 años ha desplazado las constelaciones reales casi un mes respecto a los horóscopos.",
+      "question": "¿Qué decimotercera constelación atraviesa el Sol además de las doce del Zodíaco?",
+      "answer": "Ofiuco.",
+      "explain": "El Sol permanece dentro de Ofiuco del 30 de noviembre al 17 de diciembre, más tiempo que en Escorpio (alrededor de una semana). Dividir la eclíptica en 12 sectores de 30° fue una convención calendárica babilonia.",
       "accepted": [
         "Ofiuco"
       ]
     },
     "pr_seasons": {
-      "question": "¿Por qué existen el verano y el invierno en la Tierra? (¡El mayor mito astronómico!)",
-      "answer": "Por la inclinación axial terrestre de 23,4° (¡NO por la distancia al Sol!)",
-      "explain": "Prueba clave: la Tierra está MÁS CERCA del Sol (perihelio) a principios de enero — ¡en pleno invierno del hemisferio norte! La inclinación regula el ángulo solar y la duración del día.",
+      "question": "¿Cuál es la causa de las estaciones del año en la Tierra?",
+      "answer": "La inclinación del eje terrestre respecto a su órbita (23,4°).",
+      "explain": "La distancia al Sol apenas influye: la Tierra pasa por el perihelio (punto más cercano) a principios de enero, en pleno invierno boreal. Las estaciones dependen del ángulo solar y la duración del día.",
       "accepted": [
-        "inclinación axial",
         "inclinación del eje",
+        "inclinación axial",
         "23,4"
       ]
     },
     "pr_solstice_equinox": {
-      "question": "¿Qué ocurre en los equinoccios (20 mar., 22 sep.) frente a los solsticios (21 jun., 21 dic.)?",
-      "answer": "Equinoccio = ~12 h de día y noche (Sol sobre el Ecuador) · Solsticio = día más largo/corto (Sol sobre los Trópicos ±23,4°)",
-      "explain": "En los equinoccios, el Sol sale casi exactamente por el Este y se pone por el Oeste en prácticamente todo el planeta.",
+      "question": "¿Dónde se sitúa el Sol en el cenit durante los equinoccios y los solsticios?",
+      "answer": "En los equinoccios, sobre el ecuador; en los solsticios, sobre uno de los trópicos (±23,4°).",
+      "explain": "En los equinoccios (~20 de marzo y 22 de septiembre) el día dura casi igual que la noche y el Sol sale por el este y se pone por el oeste. Los solsticios (~21 de junio y 21 de diciembre) marcan los días más largo y más corto.",
       "accepted": [
-        "Equinoccio Solsticio",
-        "día y noche iguales"
+        "ecuador y trópicos",
+        "equinoccio solsticio"
       ]
     },
     "pr_star_colors": {
-      "question": "¿Qué estrellas son más calientes: las azul-blancas (Rigel) o las rojas (Betelgeuse)?",
-      "answer": "Las azul-blancas son las más calientes (10 000–40 000 °C); las rojas, las más frías (~3 000 °C)",
-      "explain": "Al revés que los grifos — igual que una llama de gas, donde el azul arde más caliente que el naranja. Las clases O–B–A–F–G–K–M van de más caliente a más fría; el Sol es G2 amarillo (~5 500 °C).",
+      "question": "¿Qué estrellas tienen mayor temperatura superficial: las azules o las rojas?",
+      "answer": "Las azules (10 000–40 000 °C frente a ~3 000 °C de las rojas).",
+      "explain": "Cuanto mayor es la temperatura, más corta es la longitud de onda emitida. Los tipos espectrales de más caliente a más fría siguen el orden O–B–A–F–G–K–M; el Sol es una estrella amarilla G2 (~5 500 °C).",
       "accepted": [
-        "azules más calientes",
         "azules",
-        "azul"
+        "las azules"
       ]
     },
     "pr_magnitude": {
-      "question": "En los catálogos estelares, ¿cuál es más brillante: magnitud −1,5 (Sirio) o magnitud +6,0?",
-      "answer": "Los números más bajos (¡y negativos!) son MÁS BRILLANTES: mag −1,5 (Sirio) es ~1 000× más brillante que +6,0",
-      "explain": "Heredado de las estrellas de «1.ª clase» de Hiparco: cada paso de 1 magnitud cambia el brillo 2,512×, y 5 magnitudes = exactamente 100×. Bajo cielos oscuros el ojo alcanza ~+6,0.",
+      "question": "¿Qué estrella es más brillante: una de magnitud −1,5 o una de magnitud +6,0?",
+      "answer": "La de magnitud −1,5 (cuanto menor es el número, mayor es el brillo).",
+      "explain": "Una diferencia de 1 magnitud supone un factor de 2,512 en brillo, y 5 magnitudes equivalen exactamente a 100 veces. Bajo cielos rurales oscuros, el ojo humano distingue estrellas hasta ~+6,0.",
       "accepted": [
+        "-1,5",
         "menor es más brillante",
-        "negativo más brillante",
         "Sirio"
       ]
     },
