@@ -15,8 +15,8 @@ unique per-language IDs so languages never collide in Anki!):
 """
 import os, re, sys, json, time, shutil, zipfile, sqlite3, hashlib, tempfile, argparse
 
-VERSION = "1.2.3"
-JS_TAG = "v123"
+VERSION = "1.4.3"
+JS_TAG = "v143"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "src", "data")
 LOC_DIR = os.path.join(ROOT, "src", "locales")
@@ -29,6 +29,7 @@ NOTE_FILES = [
     "notes_surface.json",
     "notes_night_sky.json",
     "notes_practical.json",
+    "notes_extended.json",
 ]
 
 TRANS_FIELD_MAP = {
@@ -163,7 +164,7 @@ def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
     ph_caps_lang = ph_caps_all.get(lang_code, {})
 
     for var in ("A4_BODIES", "A4_SURFACE", "A4_CONS", "A4_STARS", "A4_DEEPSKY"):
-        m = re.search(rf"(var {var} = )(\{{.*?\}})(;)", js_code)
+        m = re.search(rf"^(var {var}\s*=\s*)(\{{.*\}})(;)$", js_code, flags=re.M)
         if not m:
             continue
         cat = json.loads(m.group(2))
@@ -187,7 +188,7 @@ def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
         js_code = js_code[:m.start(2)] + json.dumps(cat, ensure_ascii=False, separators=(",", ":")) + js_code[m.end(2):]
 
     # Localize all 128 astrophotography captions in A4_PHOTO_META!
-    m_pm = re.search(r"(var A4_PHOTO_META = )(\{.*?\})(;)", js_code)
+    m_pm = re.search(r"^(var A4_PHOTO_META\s*=\s*)(\{.*\})(;)$", js_code, flags=re.M)
     if m_pm and ph_caps_lang:
         pm_cat = json.loads(m_pm.group(2))
         for pk, pobj in pm_cat.items():
@@ -218,6 +219,69 @@ def build_localized_js(js_code, lang_code, loc_obj, ui_cfg):
                 t_desc = pair[1].replace("\\", "\\\\").replace("'", "\\'")
                 body = re.sub(pat, lambda mm, tn=t_name, td=t_desc: mm.group(1) + tn + mm.group(3) + td + mm.group(5), body, count=1)
             js_code = js_code[:ach_m.start(2)] + body + js_code[ach_m.end(2):]
+
+    # Localize extended 15 bodies (exoplanets, stellar types, CMB)
+    ext_bods = loc_obj.get("ext_bodies", {})
+    if ext_bods:
+        mb = re.search(r"^(var A4_BODIES\s*=\s*)(\{.*\})(;)$", js_code, flags=re.M)
+        if mb:
+            bcat = json.loads(mb.group(2))
+            for bk, bname in ext_bods.items():
+                if bk in bcat:
+                    bcat[bk]["en"] = bname
+                    if "ru" in bcat[bk]: bcat[bk]["ru"] = ""
+            js_code = js_code[:mb.start(2)] + json.dumps(bcat, ensure_ascii=False, separators=(",", ":")) + js_code[mb.end(2):]
+
+    # Localize 149 extended entries inside A4_CONS, A4_DEEPSKY, A4_SCI_ITEMS, and A4_EXT_META
+    ext_loc = loc_obj.get("extended_notes", {})
+    if ext_loc:
+        for var in ("A4_CONS", "A4_DEEPSKY"):
+            mc = re.search(rf"^(var {var}\s*=\s*)(\{{.*\}})(;)$", js_code, flags=re.M)
+            if mc:
+                cat = json.loads(mc.group(2))
+                for k, obj in cat.items():
+                    if k in ext_loc:
+                        if ext_loc[k].get("name"): obj["en"] = ext_loc[k]["name"]
+                        if "ru" in obj: obj["ru"] = ""
+                        if var == "A4_DEEPSKY":
+                            st = ext_loc[k].get("stats", [])
+                            if len(st) >= 3 and st[2][1]: obj["con"] = st[2][1]
+                            if len(st) >= 2 and st[1][1]: obj["tp"] = st[1][1]
+                js_code = js_code[:mc.start(2)] + json.dumps(cat, ensure_ascii=False, separators=(",", ":")) + js_code[mc.end(2):]
+
+        ms = re.search(r"^(var A4_SCI_ITEMS\s*=\s*)(\[.*\])(;)$", js_code, flags=re.M)
+        if ms:
+            sc_list = json.loads(ms.group(2))
+            for sc in sc_list:
+                el = ext_loc.get(sc["id"])
+                if el:
+                    sc["en"] = el.get("name", sc["en"])
+                    sc["sub"] = el.get("badge", sc["sub"])
+                    if sc.get("sec") in meta_dict:
+                        sc["secLoc"] = meta_dict[sc["sec"]]
+            js_code = js_code[:ms.start(2)] + json.dumps(sc_list, ensure_ascii=False, separators=(",", ":")) + js_code[ms.end(2):]
+
+        me = re.search(r"^(var A4_EXT_META\s*=\s*)(\{.*\})(;)$", js_code, flags=re.M)
+        if me:
+            em_orig = json.loads(me.group(2))
+            em_new = {}
+            for orig_topic, obj in em_orig.items():
+                k = obj.get("key")
+                el = ext_loc.get(k)
+                nobj = dict(obj)
+                if el:
+                    nobj["badge"] = el.get("badge", nobj.get("badge", ""))
+                    nobj["stats"] = el.get("stats", nobj.get("stats", []))
+                    nobj["name"] = el.get("name", nobj.get("name", orig_topic))
+                    if el.get("accept"):
+                        nobj["accept"] = el["accept"]
+                    loc_topic = el.get("topic", orig_topic)
+                    em_new[loc_topic] = nobj
+                    if loc_topic != orig_topic:
+                        em_new[orig_topic] = nobj
+                else:
+                    em_new[orig_topic] = nobj
+            js_code = js_code[:me.start(2)] + json.dumps(em_new, ensure_ascii=False, separators=(",", ":")) + js_code[me.end(2):]
 
     return js_code
 
@@ -282,7 +346,7 @@ def build_variant(lang_code, out_path=None):
         new_tmpls = []
         for t in m["tmpls"]:
             nt = dict(t)
-            nt["did"] = did_map.get(t.get("did", 1), 1)
+            nt["did"] = None if t.get("did") is None else did_map.get(t.get("did", 1), 1)
             valid_flds = {f["name"] for f in nm["flds"]} | {"FrontSide", "Tags", "Type", "Deck", "Subdeck", "Card", "CardFlag"}
             nt["qfmt"] = localize_template_html(t["qfmt"], lang_code, ui_cfg["tmpl"], js_out_name, valid_flds)
             nt["afmt"] = localize_template_html(t["afmt"], lang_code, ui_cfg["tmpl"], js_out_name, valid_flds)
@@ -326,16 +390,26 @@ def build_variant(lang_code, out_path=None):
 
             # Put target language directly into PRIMARY fields (Name, HookEN, FactEN, HopEN, QuestionEN, AnswerEN, ExplainEN)
             # and clear secondary *RU fields so there are ZERO bilingual duplicates!
-            for pri_f, sec_f, lkey in TRANS_FIELD_MAP[orig_mname]:
-                if tr.get(lkey):
-                    fvals[pri_f] = tr[lkey]
-                fvals[sec_f] = ""
-
-            # Translate metadata fields (TypeEN, Category, Parent, Kind, BodyName, SubType, SeasonEN, BestMonth)
-            for mf in META_FIELDS_BY_MODEL[orig_mname]:
-                raw_v = fvals.get(mf, "")
-                if raw_v in meta_dict:
-                    fvals[mf] = meta_dict[raw_v]
+            if orig_mname == "Astra — Astronomy Atlas":
+                etr = loc_obj.get("extended_notes", {}).get(it["key"], {})
+                if etr:
+                    fvals["Topic"] = etr.get("topic", fvals.get("Topic", ""))
+                    fvals["Section"] = etr.get("section", fvals.get("Section", ""))
+                    fvals["Prompt1"] = etr.get("p1", fvals.get("Prompt1", ""))
+                    fvals["Answer1"] = etr.get("a1", fvals.get("Answer1", ""))
+                    fvals["Prompt2"] = etr.get("p2", fvals.get("Prompt2", ""))
+                    fvals["Answer2"] = etr.get("a2", fvals.get("Answer2", ""))
+                    fvals["Context"] = etr.get("context", fvals.get("Context", ""))
+                    fvals["UpdateDate"] = etr.get("date", fvals.get("UpdateDate", ""))
+            else:
+                for pri_f, sec_f, lkey in TRANS_FIELD_MAP[orig_mname]:
+                    if tr.get(lkey):
+                        fvals[pri_f] = tr[lkey]
+                    fvals[sec_f] = ""
+                for mf in META_FIELDS_BY_MODEL[orig_mname]:
+                    raw_v = fvals.get(mf, "")
+                    if raw_v in meta_dict:
+                        fvals[mf] = meta_dict[raw_v]
 
             # Accepted typing answers: native aliases first, plus English scientific fallback aliases for convenience
             if "Accepted" in fvals:
@@ -374,7 +448,7 @@ def build_variant(lang_code, out_path=None):
     shutil.rmtree(work, ignore_errors=True)
 
     if not out_path:
-        out_path = os.path.join(DIST_DIR, f"Astra_3D_Astronomy_v{VERSION}_{lang_code.upper()}.apkg")
+        out_path = os.path.join(DIST_DIR, f"Astra_3D_Astronomy_Extended_v{VERSION}_{lang_code.upper()}.apkg")
 
     media_map = {}
     with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zout:

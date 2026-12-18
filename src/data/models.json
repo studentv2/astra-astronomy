@@ -834,5 +834,144 @@
     ],
     "tags": [],
     "vers": []
+  },
+  "1984729550005": {
+    "css": "",
+    "did": 1984729550000,
+    "flds": [
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Topic",
+        "ord": 0,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Section",
+        "ord": 1,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Prompt1",
+        "ord": 2,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Answer1",
+        "ord": 3,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Prompt2",
+        "ord": 4,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Answer2",
+        "ord": 5,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Context",
+        "ord": 6,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "Source",
+        "ord": 7,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      },
+      {
+        "font": "Astra IBM Plex Sans",
+        "media": [],
+        "name": "UpdateDate",
+        "ord": 8,
+        "rtl": false,
+        "size": 20,
+        "sticky": false
+      }
+    ],
+    "id": 1984729550005,
+    "latexPost": "\\end{document}",
+    "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amsmath,amssymb}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}",
+    "mod": 1797610704,
+    "name": "Astra — Astronomy Atlas",
+    "req": [
+      [
+        0,
+        "all",
+        [
+          2
+        ]
+      ],
+      [
+        1,
+        "all",
+        [
+          4
+        ]
+      ]
+    ],
+    "sortf": 0,
+    "tags": [],
+    "tmpls": [
+      {
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-ext-topic=\"{{Topic}}\" data-ext-ord=\"1\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">3D Explorer</span>\n      <span class=\"a4-meta-pill\">{{Section}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\" style=\"padding-bottom:10px\">\n      <div class=\"a4-sub\" style=\"margin-top:0;font-weight:600\">{{Prompt1}}</div>\n    </div>\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\" style=\"font-size:18px;line-height:1.38\">{{Answer1}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Topic}}\" data-lang=\"en\" title=\"Pronounce\"></button>\n      </div>\n      <div class=\"a4-badge\" data-ext-badge=\"1\">{{Section}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\" data-ext-back-stage=\"1\"></div>\n    <div class=\"a4-section\">\n      <div class=\"a4-grid\" data-ext-grid=\"1\"></div>\n      {{#Context}}<div class=\"a4-fact\"><div>{{Context}}</div></div>{{/Context}}\n      {{#Source}}<div class=\"a4-atlas-meta\">Sources: {{Source}}{{#UpdateDate}}<div class=\"a4-atlas-date\">{{UpdateDate}}</div>{{/UpdateDate}}</div>{{/Source}}\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bafmt": "",
+        "bqfmt": "",
+        "did": null,
+        "ord": 0,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-ext-topic=\"{{Topic}}\" data-ext-ord=\"1\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">3D Explorer</span>\n      <span class=\"a4-meta-pill\">{{Section}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\" style=\"padding:20px 20px\">\n      <div class=\"a4-en\" style=\"font-size:19px;line-height:1.42\">{{Prompt1}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\" data-ext-front-stage=\"1\" style=\"display:none\"></div>\n    <div class=\"a4-type-wrap\" data-ext-typing=\"1\" style=\"display:none\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Type your answer...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "name": "01 Recall · Core Fact",
+        "browser": {
+          "css": ""
+        }
+      },
+      {
+        "afmt": "<div class=\"a4\" data-side=\"back\" data-ext-topic=\"{{Topic}}\" data-ext-ord=\"2\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Deep Concept</span>\n      <span class=\"a4-meta-pill\">{{Section}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\" style=\"padding-bottom:10px\">\n      <div class=\"a4-sub\" style=\"margin-top:0;font-weight:600\">{{Prompt2}}</div>\n    </div>\n    <div class=\"a4-section a4-answer\">\n      <div class=\"a4-title-row\">\n        <span class=\"a4-en\" style=\"font-size:18px;line-height:1.38\">{{Answer2}}</span>\n        <button type=\"button\" class=\"a4-tts-btn\" data-tts=\"{{Topic}}\" data-lang=\"en\" title=\"Pronounce\"></button>\n      </div>\n      <div class=\"a4-badge\" data-ext-badge=\"1\">{{Section}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\" data-ext-back-stage=\"1\"></div>\n    <div class=\"a4-section\">\n      <div class=\"a4-grid\" data-ext-grid=\"1\"></div>\n      {{#Context}}<div class=\"a4-fact\"><div>{{Context}}</div></div>{{/Context}}\n      {{#Source}}<div class=\"a4-atlas-meta\">Sources: {{Source}}{{#UpdateDate}}<div class=\"a4-atlas-date\">{{UpdateDate}}</div>{{/UpdateDate}}</div>{{/Source}}\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "bafmt": "",
+        "bqfmt": "",
+        "did": null,
+        "ord": 1,
+        "qfmt": "<div class=\"a4\" data-side=\"front\" data-ext-topic=\"{{Topic}}\" data-ext-ord=\"2\">\n  <div class=\"a4-head\">\n    <div class=\"a4-head-left\">\n      <span class=\"a4-task-pill\">Deep Concept</span>\n      <span class=\"a4-meta-pill\">{{Section}}</span>\n    </div>\n  </div>\n  <div class=\"a4-card\">\n    <div class=\"a4-section a4-prompt\" style=\"padding:20px 20px\">\n      <div class=\"a4-en\" style=\"font-size:19px;line-height:1.42\">{{Prompt2}}</div>\n    </div>\n    <div class=\"a4-stage-wrap\" data-ext-front-stage=\"1\" style=\"display:none\"></div>\n    <div class=\"a4-type-wrap\" data-ext-typing=\"1\" style=\"display:none\">\n      <div class=\"a4-type-row\">\n        <input type=\"text\" class=\"a4-input\" placeholder=\"Type your answer...\" autocomplete=\"off\" spellcheck=\"false\">\n        <button type=\"button\" class=\"a4-btn a4-btn-primary a4-check-btn\">Check</button>\n      </div>\n      <div class=\"a4-type-fb\"></div>\n    </div>\n  </div>\n</div>\n<script src=\"_astra-bundle-10.js\"></script>\n<script>(function(){var r=document.querySelector(\".a4\");if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);else setTimeout(function(){if(window.Astra4&&window.Astra4.boot)window.Astra4.boot(r);},80);})();</script>",
+        "name": "02 Apply · Connect the Idea",
+        "browser": {
+          "css": ""
+        }
+      }
+    ],
+    "type": 0,
+    "usn": -1,
+    "vers": []
   }
 }

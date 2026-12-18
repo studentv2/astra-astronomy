@@ -9,7 +9,8 @@
     "direction": "ltr",
     "translators": [
       "studentv2"
-    ]
+    ],
+    "version": "1.4.3"
   },
   "ui": {
     "whole_solar_system": "Celá soustava",
@@ -93,6 +94,30 @@
       "master_80": [
         "Vládce vesmíru",
         "Objev 80+ vesmírných objektů v Astra Studio"
+      ],
+      "iau_88": [
+        "Kompletní hvězdný atlas",
+        "Objevte všech 88 oficiálních souhvězdí IAU"
+      ],
+      "messier_25": [
+        "Messierův maraton",
+        "Objevte 25+ objektů z Messierova katalogu"
+      ],
+      "astro_15": [
+        "Astrofyzik",
+        "Zvládněte 15+ pojmů z astrofyziky"
+      ],
+      "galaxies_12": [
+        "Galaktický kartograf",
+        "Zvládněte 12+ témat o galaxiích a kosmické pavučině"
+      ],
+      "exo_12": [
+        "Lovec exoplanet",
+        "Zvládněte 12+ exoplanet a metod jejich hledání"
+      ],
+      "grand_200": [
+        "Velmistr kosmu",
+        "Objevte 200+ objektů v Astra Extended"
       ]
     }
   },
@@ -1186,6 +1211,5032 @@
       "accepted": [
         "Omega Centauri"
       ]
+    }
+  },
+  "ext_bodies": {
+    "b_kepler186f": "Kepler-186f",
+    "b_proximab": "Proxima Centauri b",
+    "b_hotjupiter": "Horký Jupiter",
+    "b_superearth": "Superzemě",
+    "b_rogue": "Bludná planeta",
+    "b_redgiant": "Červený obr",
+    "b_reddwarf": "Červený trpaslík (třída M)",
+    "b_whitedwarf": "Bílý trpaslík",
+    "b_neutron": "Neutronová hvězda",
+    "b_cmb": "Reliktní záření (CMB)",
+    "b_bluestar": "Modrý veleobr (třída O)",
+    "b_bstar": "Modrobílá hvězda (třída B)",
+    "b_fstar": "Žlutobílá hvězda (třída F)",
+    "b_kstar": "Oranžový trpaslík (třída K)",
+    "b_coronagraph": "Clona koronografu"
+  },
+  "extended_notes": {
+    "con_ant": {
+      "topic": "Vývěva",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Ant?",
+      "a1": "Vývěva",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Vývěva?",
+      "a2": "Ant",
+      "context": "Slabé jižní souhvězdí vzduchové vývěvy zavedené Nicolasem-Louisem de Lacaillem.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Ant",
+      "stats": [
+        [
+          "Kód IAU",
+          "Ant"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Ant (mag +4.3)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Duben"
+        ]
+      ],
+      "name": "Vývěva",
+      "accept": [
+        "Vývěva",
+        "Antlia",
+        "Ant"
+      ]
+    },
+    "con_aps": {
+      "topic": "Rajka",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Aps?",
+      "a1": "Rajka",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Rajka?",
+      "a2": "Aps",
+      "context": "Malé hluboce jižní souhvězdí představující rajku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Aps",
+      "stats": [
+        [
+          "Kód IAU",
+          "Aps"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Aps (mag +3.8)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červenec"
+        ]
+      ],
+      "name": "Rajka",
+      "accept": [
+        "Rajka",
+        "Apus",
+        "Aps"
+      ]
+    },
+    "con_ara": {
+      "topic": "Oltář",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Ara?",
+      "a1": "Oltář",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Oltář?",
+      "a2": "Ara",
+      "context": "Jižní souhvězdí oltáře v Mléčné dráze poblíž Štíra.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Ara",
+      "stats": [
+        [
+          "Kód IAU",
+          "Ara"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Ara (mag +2.8)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červenec"
+        ]
+      ],
+      "name": "Oltář",
+      "accept": [
+        "Oltář",
+        "Ara"
+      ]
+    },
+    "con_cae": {
+      "topic": "Rydlo",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Cae?",
+      "a1": "Rydlo",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Rydlo?",
+      "a2": "Cae",
+      "context": "Malé a slabé jižní souhvězdí sochařského rydla.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Cae",
+      "stats": [
+        [
+          "Kód IAU",
+          "Cae"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Cae (mag +4.5)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Leden"
+        ]
+      ],
+      "name": "Rydlo",
+      "accept": [
+        "Rydlo",
+        "Caelum",
+        "Cae"
+      ]
+    },
+    "con_cam": {
+      "topic": "Žirafa",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Cam?",
+      "a1": "Žirafa",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Žirafa?",
+      "a2": "Cam",
+      "context": "Rozsáhlé, avšak slabé severní souhvězdí mezi Velkou medvědicí a Kasiopejou.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Cam",
+      "stats": [
+        [
+          "Kód IAU",
+          "Cam"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Cam (mag +4.0)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Únor"
+        ]
+      ],
+      "name": "Žirafa",
+      "accept": [
+        "Žirafa",
+        "Camelopardalis",
+        "Cam"
+      ]
+    },
+    "con_cvn": {
+      "topic": "Honicí psi",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU CVn?",
+      "a1": "Honicí psi",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Honicí psi?",
+      "a2": "CVn",
+      "context": "Severní souhvězdí obsahující Vírovou galaxii (M51) a kulovou hvězdokupu M3.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · CVn",
+      "stats": [
+        [
+          "Kód IAU",
+          "CVn"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Cor Caroli (mag +2.9)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Květen"
+        ]
+      ],
+      "name": "Honicí psi",
+      "accept": [
+        "Honicí psi",
+        "Canes Venatici",
+        "CVn"
+      ]
+    },
+    "con_cet": {
+      "topic": "Velryba",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Cet?",
+      "a1": "Velryba",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Velryba?",
+      "a2": "Cet",
+      "context": "Rozsáhlé rovníkové souhvězdí mořské obludy s proměnnou hvězdou Mirou.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Cet",
+      "stats": [
+        [
+          "Kód IAU",
+          "Cet"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Diphda (mag +2.0)"
+        ],
+        [
+          "Polokoule",
+          "Rovníkové"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Listopad"
+        ]
+      ],
+      "name": "Velryba",
+      "accept": [
+        "Velryba",
+        "Cetus",
+        "Cet"
+      ]
+    },
+    "con_cha": {
+      "topic": "Chameleon",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Cha?",
+      "a1": "Chameleon",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Chameleon?",
+      "a2": "Cha",
+      "context": "Malé jižní souhvězdí poblíž jižního nebeského pólu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Cha",
+      "stats": [
+        [
+          "Kód IAU",
+          "Cha"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Cha (mag +4.1)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Duben"
+        ]
+      ],
+      "name": "Chameleon",
+      "accept": [
+        "Chameleon",
+        "Chamaeleon",
+        "Cha"
+      ]
+    },
+    "con_cir": {
+      "topic": "Kružítko",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Cir?",
+      "a1": "Kružítko",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Kružítko?",
+      "a2": "Cir",
+      "context": "Kompaktní jižní souhvězdí kružítka poblíž Kentaura a Jižního trojúhelníku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Cir",
+      "stats": [
+        [
+          "Kód IAU",
+          "Cir"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Cir (mag +3.2)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červen"
+        ]
+      ],
+      "name": "Kružítko",
+      "accept": [
+        "Kružítko",
+        "Circinus",
+        "Cir"
+      ]
+    },
+    "con_col": {
+      "topic": "Holubice",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Col?",
+      "a1": "Holubice",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Holubice?",
+      "a2": "Col",
+      "context": "Jižní souhvězdí holubice jižně od Zajíce a poblíž Velkého psa.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Col",
+      "stats": [
+        [
+          "Kód IAU",
+          "Col"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Phact (mag +2.6)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Únor"
+        ]
+      ],
+      "name": "Holubice",
+      "accept": [
+        "Holubice",
+        "Columba",
+        "Col"
+      ]
+    },
+    "con_com": {
+      "topic": "Vlasy Bereniky",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Com?",
+      "a1": "Vlasy Bereniky",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Vlasy Bereniky?",
+      "a2": "Com",
+      "context": "Severní souhvězdí, v němž leží kupa galaxií Coma.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Com",
+      "stats": [
+        [
+          "Kód IAU",
+          "Com"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Com (mag +4.3)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Květen"
+        ]
+      ],
+      "name": "Vlasy Bereniky",
+      "accept": [
+        "Vlasy Bereniky",
+        "Coma Berenices",
+        "Com"
+      ]
+    },
+    "con_cra": {
+      "topic": "Jižní koruna",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU CrA?",
+      "a1": "Jižní koruna",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Jižní koruna?",
+      "a2": "CrA",
+      "context": "Malé jižní souhvězdí koruny poblíž Střelce a Štíra.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · CrA",
+      "stats": [
+        [
+          "Kód IAU",
+          "CrA"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Meridiana (mag +4.1)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Srpen"
+        ]
+      ],
+      "name": "Jižní koruna",
+      "accept": [
+        "Jižní koruna",
+        "Corona Australis",
+        "CrA"
+      ]
+    },
+    "con_crv": {
+      "topic": "Havran",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Crv?",
+      "a1": "Havran",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Havran?",
+      "a2": "Crv",
+      "context": "Kompaktní jižní souhvězdí, jehož čtyři nejjasnější hvězdy tvoří výrazný čtyřúhelník.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Crv",
+      "stats": [
+        [
+          "Kód IAU",
+          "Crv"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Gienah (mag +2.6)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Květen"
+        ]
+      ],
+      "name": "Havran",
+      "accept": [
+        "Havran",
+        "Corvus",
+        "Crv"
+      ]
+    },
+    "con_crt": {
+      "topic": "Pohár",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Crt?",
+      "a1": "Pohár",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Pohár?",
+      "a2": "Crt",
+      "context": "Slabé jižní souhvězdí číše poblíž Havrana a Panny.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Crt",
+      "stats": [
+        [
+          "Kód IAU",
+          "Crt"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "δ Crt (mag +3.6)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Duben"
+        ]
+      ],
+      "name": "Pohár",
+      "accept": [
+        "Pohár",
+        "Crater",
+        "Crt"
+      ]
+    },
+    "con_dor": {
+      "topic": "Mečoun",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Dor?",
+      "a1": "Mečoun",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Mečoun?",
+      "a2": "Dor",
+      "context": "Jižní souhvězdí obsahující většinu plochy Velkého Magellanova oblaku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Dor",
+      "stats": [
+        [
+          "Kód IAU",
+          "Dor"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Dor (mag +3.3)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Leden"
+        ]
+      ],
+      "name": "Mečoun",
+      "accept": [
+        "Mečoun",
+        "Dorado",
+        "Dor"
+      ]
+    },
+    "con_equ": {
+      "topic": "Koníček",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Equ?",
+      "a1": "Koníček",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Koníček?",
+      "a2": "Equ",
+      "context": "Drobné severní souhvězdí těsně západně od Pegase.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Equ",
+      "stats": [
+        [
+          "Kód IAU",
+          "Equ"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Kitalpha (mag +3.9)"
+        ],
+        [
+          "Polokoule",
+          "Rovníkové"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Září"
+        ]
+      ],
+      "name": "Koníček",
+      "accept": [
+        "Koníček",
+        "Equuleus",
+        "Equ"
+      ]
+    },
+    "con_for": {
+      "topic": "Pec",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU For?",
+      "a1": "Pec",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Pec?",
+      "a2": "For",
+      "context": "Jižní souhvězdí chemické pece; leží zde kupa galaxií v Peci.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · For",
+      "stats": [
+        [
+          "Kód IAU",
+          "For"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Dalim (mag +3.9)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Prosinec"
+        ]
+      ],
+      "name": "Pec",
+      "accept": [
+        "Pec",
+        "Fornax",
+        "For"
+      ]
+    },
+    "con_gru": {
+      "topic": "Jeřáb",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Gru?",
+      "a1": "Jeřáb",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Jeřáb?",
+      "a2": "Gru",
+      "context": "Jižní souhvězdí jeřába s nápadným řetězcem jasných hvězd.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Gru",
+      "stats": [
+        [
+          "Kód IAU",
+          "Gru"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Alnair (mag +1.7)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Říjen"
+        ]
+      ],
+      "name": "Jeřáb",
+      "accept": [
+        "Jeřáb",
+        "Grus",
+        "Gru"
+      ]
+    },
+    "con_hor": {
+      "topic": "Hodiny",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Hor?",
+      "a1": "Hodiny",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Hodiny?",
+      "a2": "Hor",
+      "context": "Slabé jižní souhvězdí kyvadlových hodin.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Hor",
+      "stats": [
+        [
+          "Kód IAU",
+          "Hor"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Hor (mag +3.9)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Prosinec"
+        ]
+      ],
+      "name": "Hodiny",
+      "accept": [
+        "Hodiny",
+        "Horologium",
+        "Hor"
+      ]
+    },
+    "con_hyi": {
+      "topic": "Malý vodní had",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Hyi?",
+      "a1": "Malý vodní had",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Malý vodní had?",
+      "a2": "Hyi",
+      "context": "Malé jižní souhvězdí vodního hada, odlišné od mnohem větší Hydry.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Hyi",
+      "stats": [
+        [
+          "Kód IAU",
+          "Hyi"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Hyi (mag +2.8)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Prosinec"
+        ]
+      ],
+      "name": "Malý vodní had",
+      "accept": [
+        "Malý vodní had",
+        "Hydrus",
+        "Hyi"
+      ]
+    },
+    "con_ind": {
+      "topic": "Indián",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Ind?",
+      "a1": "Indián",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Indián?",
+      "a2": "Ind",
+      "context": "Slabé jižní souhvězdí zavedené na hvězdných mapách raného novověku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Ind",
+      "stats": [
+        [
+          "Kód IAU",
+          "Ind"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Ind (mag +3.1)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Září"
+        ]
+      ],
+      "name": "Indián",
+      "accept": [
+        "Indián",
+        "Indus",
+        "Ind"
+      ]
+    },
+    "con_lac": {
+      "topic": "Ještěrka",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Lac?",
+      "a1": "Ještěrka",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Ještěrka?",
+      "a2": "Lac",
+      "context": "Malé severní souhvězdí ještěrky mezi Labutí a Andromedou.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Lac",
+      "stats": [
+        [
+          "Kód IAU",
+          "Lac"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Lac (mag +3.8)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Říjen"
+        ]
+      ],
+      "name": "Ještěrka",
+      "accept": [
+        "Ještěrka",
+        "Lacerta",
+        "Lac"
+      ]
+    },
+    "con_lmi": {
+      "topic": "Malý lev",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU LMi?",
+      "a1": "Malý lev",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Malý lev?",
+      "a2": "LMi",
+      "context": "Slabé severní souhvězdí mezi Lvem a Velkou medvědicí.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · LMi",
+      "stats": [
+        [
+          "Kód IAU",
+          "LMi"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Praecipua (mag +3.8)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Duben"
+        ]
+      ],
+      "name": "Malý lev",
+      "accept": [
+        "Malý lev",
+        "Leo Minor",
+        "LMi"
+      ]
+    },
+    "con_lep": {
+      "topic": "Zajíc",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Lep?",
+      "a1": "Zajíc",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Zajíc?",
+      "a2": "Lep",
+      "context": "Jižní souhvězdí zajíce přímo pod Orionem.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Lep",
+      "stats": [
+        [
+          "Kód IAU",
+          "Lep"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Arneb (mag +2.6)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Leden"
+        ]
+      ],
+      "name": "Zajíc",
+      "accept": [
+        "Zajíc",
+        "Lepus",
+        "Lep"
+      ]
+    },
+    "con_lup": {
+      "topic": "Vlk",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Lup?",
+      "a1": "Vlk",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Vlk?",
+      "a2": "Lup",
+      "context": "Jižní souhvězdí vlka mezi Kentaurem a Štírem.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Lup",
+      "stats": [
+        [
+          "Kód IAU",
+          "Lup"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Lup (mag +2.3)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červen"
+        ]
+      ],
+      "name": "Vlk",
+      "accept": [
+        "Vlk",
+        "Lupus",
+        "Lup"
+      ]
+    },
+    "con_lyn": {
+      "topic": "Rys",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Lyn?",
+      "a1": "Rys",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Rys?",
+      "a2": "Lyn",
+      "context": "Slabé severní souhvězdí, k jehož spatření je podle názvu potřeba ostrý zrak rysa.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Lyn",
+      "stats": [
+        [
+          "Kód IAU",
+          "Lyn"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Lyn (mag +3.1)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Březen"
+        ]
+      ],
+      "name": "Rys",
+      "accept": [
+        "Rys",
+        "Lynx",
+        "Lyn"
+      ]
+    },
+    "con_men": {
+      "topic": "Tabulová hora",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Men?",
+      "a1": "Tabulová hora",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Tabulová hora?",
+      "a2": "Men",
+      "context": "Slabé jižní souhvězdí Stolové hory; zasahuje do něj část Velkého Magellanova oblaku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Men",
+      "stats": [
+        [
+          "Kód IAU",
+          "Men"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Men (mag +5.1)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Leden"
+        ]
+      ],
+      "name": "Tabulová hora",
+      "accept": [
+        "Tabulová hora",
+        "Mensa",
+        "Men"
+      ]
+    },
+    "con_mic": {
+      "topic": "Mikroskop",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Mic?",
+      "a1": "Mikroskop",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Mikroskop?",
+      "a2": "Mic",
+      "context": "Slabé jižní souhvězdí mikroskopu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Mic",
+      "stats": [
+        [
+          "Kód IAU",
+          "Mic"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "γ Mic (mag +4.7)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Září"
+        ]
+      ],
+      "name": "Mikroskop",
+      "accept": [
+        "Mikroskop",
+        "Microscopium",
+        "Mic"
+      ]
+    },
+    "con_mon": {
+      "topic": "Jednorožec",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Mon?",
+      "a1": "Jednorožec",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Jednorožec?",
+      "a2": "Mon",
+      "context": "Rozsáhlé, avšak slabé rovníkové souhvězdí s mlhovinou Rozeta a hvězdokupou M50.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Mon",
+      "stats": [
+        [
+          "Kód IAU",
+          "Mon"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Mon (mag +3.7)"
+        ],
+        [
+          "Polokoule",
+          "Rovníkové"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Únor"
+        ]
+      ],
+      "name": "Jednorožec",
+      "accept": [
+        "Jednorožec",
+        "Monoceros",
+        "Mon"
+      ]
+    },
+    "con_mus": {
+      "topic": "Moucha",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Mus?",
+      "a1": "Moucha",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Moucha?",
+      "a2": "Mus",
+      "context": "Malé jižní souhvězdí u Jižního kříže a jižního nebeského pólu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Mus",
+      "stats": [
+        [
+          "Kód IAU",
+          "Mus"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Mus (mag +2.7)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Květen"
+        ]
+      ],
+      "name": "Moucha",
+      "accept": [
+        "Moucha",
+        "Musca",
+        "Mus"
+      ]
+    },
+    "con_nor": {
+      "topic": "Pravítko",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Nor?",
+      "a1": "Pravítko",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Pravítko?",
+      "a2": "Nor",
+      "context": "Malé jižní souhvězdí tesařského úhelníku v bohaté oblasti Mléčné dráhy.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Nor",
+      "stats": [
+        [
+          "Kód IAU",
+          "Nor"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "γ² Nor (mag +4.0)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červenec"
+        ]
+      ],
+      "name": "Pravítko",
+      "accept": [
+        "Pravítko",
+        "Norma",
+        "Nor"
+      ]
+    },
+    "con_oct": {
+      "topic": "Oktant",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Oct?",
+      "a1": "Oktant",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Oktant?",
+      "a2": "Oct",
+      "context": "Slabé jižní cirkumpolární souhvězdí, v jehož hranicích leží jižní nebeský pól.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Oct",
+      "stats": [
+        [
+          "Kód IAU",
+          "Oct"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "ν Oct (mag +3.7)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Říjen"
+        ]
+      ],
+      "name": "Oktant",
+      "accept": [
+        "Oktant",
+        "Octans",
+        "Oct"
+      ]
+    },
+    "con_pav": {
+      "topic": "Páv",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Pav?",
+      "a1": "Páv",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Páv?",
+      "a2": "Pav",
+      "context": "Jižní souhvězdí páva s jasnou kulovou hvězdokupou NGC 6752.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Pav",
+      "stats": [
+        [
+          "Kód IAU",
+          "Pav"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Peacock (mag +1.9)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Srpen"
+        ]
+      ],
+      "name": "Páv",
+      "accept": [
+        "Páv",
+        "Pavo",
+        "Pav"
+      ]
+    },
+    "con_phe": {
+      "topic": "Fénix",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Phe?",
+      "a1": "Fénix",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Fénix?",
+      "a2": "Phe",
+      "context": "Jižní souhvězdí fénixe; jeho nejjasnější hvězdou je Alfa Phoenicis (Ankaa).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Phe",
+      "stats": [
+        [
+          "Kód IAU",
+          "Phe"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Ankaa (mag +2.4)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Listopad"
+        ]
+      ],
+      "name": "Fénix",
+      "accept": [
+        "Fénix",
+        "Phoenix",
+        "Phe"
+      ]
+    },
+    "con_pic": {
+      "topic": "Malíř",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Pic?",
+      "a1": "Malíř",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Malíř?",
+      "a2": "Pic",
+      "context": "Jižní souhvězdí malířského stojanu s planetární soustavou hvězdy Beta Pictoris.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Pic",
+      "stats": [
+        [
+          "Kód IAU",
+          "Pic"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Pic (mag +3.3)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Leden"
+        ]
+      ],
+      "name": "Malíř",
+      "accept": [
+        "Malíř",
+        "Pictor",
+        "Pic"
+      ]
+    },
+    "con_pup": {
+      "topic": "Lodní záď",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Pup?",
+      "a1": "Lodní záď",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Lodní záď?",
+      "a2": "Pup",
+      "context": "Velké jižní souhvězdí zádě lodi Argo s otevřenými hvězdokupami M46 a M47.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Pup",
+      "stats": [
+        [
+          "Kód IAU",
+          "Pup"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Naos (mag +2.2)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Únor"
+        ]
+      ],
+      "name": "Lodní záď",
+      "accept": [
+        "Lodní záď",
+        "Puppis",
+        "Pup"
+      ]
+    },
+    "con_pyx": {
+      "topic": "Kompas",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Pyx?",
+      "a1": "Kompas",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Kompas?",
+      "a2": "Pyx",
+      "context": "Malé jižní souhvězdí námořního kompasu poblíž Vývěvy a Hydry.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Pyx",
+      "stats": [
+        [
+          "Kód IAU",
+          "Pyx"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Pyx (mag +3.7)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Březen"
+        ]
+      ],
+      "name": "Kompas",
+      "accept": [
+        "Kompas",
+        "Pyxis",
+        "Pyx"
+      ]
+    },
+    "con_ret": {
+      "topic": "Síť",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Ret?",
+      "a1": "Síť",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Síť?",
+      "a2": "Ret",
+      "context": "Malé jižní souhvězdí nitkového kříže pro astronomická měření.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Ret",
+      "stats": [
+        [
+          "Kód IAU",
+          "Ret"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Ret (mag +3.3)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Leden"
+        ]
+      ],
+      "name": "Síť",
+      "accept": [
+        "Síť",
+        "Reticulum",
+        "Ret"
+      ]
+    },
+    "con_sge": {
+      "topic": "Šíp",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Sge?",
+      "a1": "Šíp",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Šíp?",
+      "a2": "Sge",
+      "context": "Malé severní souhvězdí šípu mezi Orlem a Lištičkou.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Sge",
+      "stats": [
+        [
+          "Kód IAU",
+          "Sge"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "γ Sge (mag +3.5)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Srpen"
+        ]
+      ],
+      "name": "Šíp",
+      "accept": [
+        "Šíp",
+        "Sagitta",
+        "Sge"
+      ]
+    },
+    "con_scl": {
+      "topic": "Sochař",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Scl?",
+      "a1": "Sochař",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Sochař?",
+      "a2": "Scl",
+      "context": "Jižní souhvězdí s jasnou galaxií Sochař (NGC 253).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Scl",
+      "stats": [
+        [
+          "Kód IAU",
+          "Scl"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Scl (mag +4.3)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Listopad"
+        ]
+      ],
+      "name": "Sochař",
+      "accept": [
+        "Sochař",
+        "Sculptor",
+        "Scl"
+      ]
+    },
+    "con_sct": {
+      "topic": "Štít",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Sct?",
+      "a1": "Štít",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Štít?",
+      "a2": "Sct",
+      "context": "Malé souhvězdí štítu s otevřenou hvězdokupou Divoká kachna (M11).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Sct",
+      "stats": [
+        [
+          "Kód IAU",
+          "Sct"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Sct (mag +3.9)"
+        ],
+        [
+          "Polokoule",
+          "Rovníkové"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Srpen"
+        ]
+      ],
+      "name": "Štít",
+      "accept": [
+        "Štít",
+        "Scutum",
+        "Sct"
+      ]
+    },
+    "con_ser": {
+      "topic": "Had",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Ser?",
+      "a1": "Had",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Had?",
+      "a2": "Ser",
+      "context": "Jediné souhvězdí IAU rozdělené Hadonošem na dvě oddělené části (Hlava a Ocas Hada).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Ser",
+      "stats": [
+        [
+          "Kód IAU",
+          "Ser"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Unukalhai (mag +2.6)"
+        ],
+        [
+          "Polokoule",
+          "Rovníkové"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červenec"
+        ]
+      ],
+      "name": "Had",
+      "accept": [
+        "Had",
+        "Serpens",
+        "Ser"
+      ]
+    },
+    "con_sex": {
+      "topic": "Sextant",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Sex?",
+      "a1": "Sextant",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Sextant?",
+      "a2": "Sex",
+      "context": "Slabé rovníkové souhvězdí astronomického sextantu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Sex",
+      "stats": [
+        [
+          "Kód IAU",
+          "Sex"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Sex (mag +4.5)"
+        ],
+        [
+          "Polokoule",
+          "Rovníkové"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Duben"
+        ]
+      ],
+      "name": "Sextant",
+      "accept": [
+        "Sextant",
+        "Sextans",
+        "Sex"
+      ]
+    },
+    "con_tel": {
+      "topic": "Dalekohled",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Tel?",
+      "a1": "Dalekohled",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Dalekohled?",
+      "a2": "Tel",
+      "context": "Jižní souhvězdí dalekohledu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Tel",
+      "stats": [
+        [
+          "Kód IAU",
+          "Tel"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Tel (mag +3.5)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Srpen"
+        ]
+      ],
+      "name": "Dalekohled",
+      "accept": [
+        "Dalekohled",
+        "Telescopium",
+        "Tel"
+      ]
+    },
+    "con_tri": {
+      "topic": "Trojúhelník",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Tri?",
+      "a1": "Trojúhelník",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Trojúhelník?",
+      "a2": "Tri",
+      "context": "Malé severní souhvězdí s galaxií v Trojúhelníku (M33).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Tri",
+      "stats": [
+        [
+          "Kód IAU",
+          "Tri"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Tri (mag +3.0)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Prosinec"
+        ]
+      ],
+      "name": "Trojúhelník",
+      "accept": [
+        "Trojúhelník",
+        "Triangulum",
+        "Tri"
+      ]
+    },
+    "con_tra": {
+      "topic": "Jižní trojúhelník",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU TrA?",
+      "a1": "Jižní trojúhelník",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Jižní trojúhelník?",
+      "a2": "TrA",
+      "context": "Kompaktní jižní souhvězdí se třemi jasnými hvězdami tvořícími výrazný trojúhelník.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · TrA",
+      "stats": [
+        [
+          "Kód IAU",
+          "TrA"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Atria (mag +1.9)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Červenec"
+        ]
+      ],
+      "name": "Jižní trojúhelník",
+      "accept": [
+        "Jižní trojúhelník",
+        "Triangulum Australe",
+        "TrA"
+      ]
+    },
+    "con_tuc": {
+      "topic": "Tukan",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Tuc?",
+      "a1": "Tukan",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Tukan?",
+      "a2": "Tuc",
+      "context": "Jižní souhvězdí tukana, v jehož hranicích leží Malý Magellanův oblak.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Tuc",
+      "stats": [
+        [
+          "Kód IAU",
+          "Tuc"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "α Tuc (mag +2.9)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Listopad"
+        ]
+      ],
+      "name": "Tukan",
+      "accept": [
+        "Tukan",
+        "Tucana",
+        "Tuc"
+      ]
+    },
+    "con_vel": {
+      "topic": "Plachty",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Vel?",
+      "a1": "Plachty",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Plachty?",
+      "a2": "Vel",
+      "context": "Jižní souhvězdí plachet lodi Argo s pozůstatkem supernovy v Plachtách.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Vel",
+      "stats": [
+        [
+          "Kód IAU",
+          "Vel"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Regor (mag +1.8)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Březen"
+        ]
+      ],
+      "name": "Plachty",
+      "accept": [
+        "Plachty",
+        "Vela",
+        "Vel"
+      ]
+    },
+    "con_vol": {
+      "topic": "Létající ryba",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Vol?",
+      "a1": "Létající ryba",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Létající ryba?",
+      "a2": "Vol",
+      "context": "Malé jižní souhvězdí létající ryby.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Vol",
+      "stats": [
+        [
+          "Kód IAU",
+          "Vol"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "β Vol (mag +3.8)"
+        ],
+        [
+          "Polokoule",
+          "Jižní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Březen"
+        ]
+      ],
+      "name": "Létající ryba",
+      "accept": [
+        "Létající ryba",
+        "Volans",
+        "Vol"
+      ]
+    },
+    "con_vul": {
+      "topic": "Lištička",
+      "section": "Souhvězdí · 88 IAU",
+      "p1": "Které souhvězdí má oficiální zkratku IAU Vul?",
+      "a1": "Lištička",
+      "p2": "Jaká je oficiální třípísmenná zkratka IAU pro souhvězdí Lištička?",
+      "a2": "Vul",
+      "context": "Slabé severní souhvězdí lišky obsahující mlhovinu Činka (M27).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Souhvězdí IAU · Vul",
+      "stats": [
+        [
+          "Kód IAU",
+          "Vul"
+        ],
+        [
+          "Nejjasnější hvězda",
+          "Anser (mag +4.4)"
+        ],
+        [
+          "Polokoule",
+          "Severní"
+        ],
+        [
+          "Nejlepší viditelnost",
+          "Září"
+        ]
+      ],
+      "name": "Lištička",
+      "accept": [
+        "Lištička",
+        "Vulpecula",
+        "Vul"
+      ]
+    },
+    "ds_m1": {
+      "topic": "M1 · Krabí mlhovina",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M1?",
+      "a1": "Krabí mlhovina — pozůstatek supernovy v Býku.",
+      "p2": "Ve kterém souhvězdí leží M1 a čím je význačný?",
+      "a2": "Býk. Rozpínající se pozůstatek supernovy z roku 1054 s rychle rotujícím pulsarem.",
+      "context": "Přibližná vzdálenost: asi 6 500 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M1 · Býk",
+      "stats": [
+        [
+          "Katalog",
+          "M1"
+        ],
+        [
+          "Typ objektu",
+          "Pozůstatek supernovy"
+        ],
+        [
+          "Souhvězdí",
+          "Býk"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.4 · asi 6 500 sv. let"
+        ]
+      ],
+      "name": "M1 · Krabí mlhovina",
+      "accept": [
+        "M1",
+        "Krabí mlhovina",
+        "Crab Nebula",
+        "Býk"
+      ]
+    },
+    "ds_m2": {
+      "topic": "M2 · Messier 2",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M2?",
+      "a1": "Messier 2 — kulová hvězdokupa ve Vodnáři.",
+      "p2": "Ve kterém souhvězdí leží M2 a čím je význačný?",
+      "a2": "Vodnář. Bohatá kompaktní kulová hvězdokupa se stovkami tisíc starých hvězd.",
+      "context": "Přibližná vzdálenost: asi 55 000 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M2 · Vodnář",
+      "stats": [
+        [
+          "Katalog",
+          "M2"
+        ],
+        [
+          "Typ objektu",
+          "Kulová hvězdokupa ve vodnáři"
+        ],
+        [
+          "Souhvězdí",
+          "Vodnář"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.3 · asi 55 000 sv. let"
+        ]
+      ],
+      "name": "M2 · Messier 2",
+      "accept": [
+        "M2",
+        "Messier 2",
+        "Vodnář"
+      ]
+    },
+    "ds_m3": {
+      "topic": "M3 · Messier 3",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M3?",
+      "a1": "Messier 3 — kulová hvězdokupa v Honicích psech.",
+      "p2": "Ve kterém souhvězdí leží M3 a čím je význačný?",
+      "a2": "Honicí psi. Známá severní kulová hvězdokupa mimořádně bohatá na proměnné hvězdy.",
+      "context": "Přibližná vzdálenost: asi 34 000 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M3 · Honicí psi",
+      "stats": [
+        [
+          "Katalog",
+          "M3"
+        ],
+        [
+          "Typ objektu",
+          "Kulová hvězdokupa"
+        ],
+        [
+          "Souhvězdí",
+          "Honicí psi"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.2 · asi 34 000 sv. let"
+        ]
+      ],
+      "name": "M3 · Messier 3",
+      "accept": [
+        "M3",
+        "Messier 3",
+        "Honicí psi"
+      ]
+    },
+    "ds_m4": {
+      "topic": "M4 · Hvězdokupa Kočičí oko",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M4?",
+      "a1": "Hvězdokupa Kočičí oko — kulová hvězdokupa ve Štíru.",
+      "p2": "Ve kterém souhvězdí leží M4 a čím je význačný?",
+      "a2": "Štír. Blízká řidší kulová hvězdokupa známá velmi starými bílými trpaslíky.",
+      "context": "Přibližná vzdálenost: asi 7 200 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M4 · Štír",
+      "stats": [
+        [
+          "Katalog",
+          "M4"
+        ],
+        [
+          "Typ objektu",
+          "Kulová hvězdokupa ve štíru"
+        ],
+        [
+          "Souhvězdí",
+          "Štír"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+5.9 · asi 7 200 sv. let"
+        ]
+      ],
+      "name": "M4 · Hvězdokupa Kočičí oko",
+      "accept": [
+        "M4",
+        "Hvězdokupa Kočičí oko",
+        "Cat’s Eye Cluster",
+        "Štír"
+      ]
+    },
+    "ds_m5": {
+      "topic": "M5 · Hvězdokupa Růže",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M5?",
+      "a1": "Hvězdokupa Růže — kulová hvězdokupa v Hadu.",
+      "p2": "Ve kterém souhvězdí leží M5 a čím je význačný?",
+      "a2": "Had. Jasná prastará kulová hvězdokupa s hustým jádrem a mnoha proměnnými hvězdami.",
+      "context": "Přibližná vzdálenost: asi 24 500 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M5 · Had",
+      "stats": [
+        [
+          "Katalog",
+          "M5"
+        ],
+        [
+          "Typ objektu",
+          "Kulová hvězdokupa"
+        ],
+        [
+          "Souhvězdí",
+          "Had"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+5.7 · asi 24 500 sv. let"
+        ]
+      ],
+      "name": "M5 · Hvězdokupa Růže",
+      "accept": [
+        "M5",
+        "Hvězdokupa Růže",
+        "Rose Cluster",
+        "Had"
+      ]
+    },
+    "ds_m6": {
+      "topic": "M6 · Hvězdokupa Motýl",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M6?",
+      "a1": "Hvězdokupa Motýl — otevřená hvězdokupa ve Štíru.",
+      "p2": "Ve kterém souhvězdí leží M6 a čím je význačný?",
+      "a2": "Štír. Jasná otevřená hvězdokupa, jejíž nejjasnější hvězdy připomínají motýla.",
+      "context": "Přibližná vzdálenost: asi 1 600 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M6 · Štír",
+      "stats": [
+        [
+          "Katalog",
+          "M6"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve štíru"
+        ],
+        [
+          "Souhvězdí",
+          "Štír"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+4.2 · asi 1 600 sv. let"
+        ]
+      ],
+      "name": "M6 · Hvězdokupa Motýl",
+      "accept": [
+        "M6",
+        "Hvězdokupa Motýl",
+        "Butterfly Cluster",
+        "Štír"
+      ]
+    },
+    "ds_m7": {
+      "topic": "M7 · Ptolemaiova hvězdokupa",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M7?",
+      "a1": "Ptolemaiova hvězdokupa — otevřená hvězdokupa ve Štíru.",
+      "p2": "Ve kterém souhvězdí leží M7 a čím je význačný?",
+      "a2": "Štír. Velká jasná otevřená hvězdokupa viditelná pouhým okem na tmavé jižní obloze.",
+      "context": "Přibližná vzdálenost: asi 980 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M7 · Štír",
+      "stats": [
+        [
+          "Katalog",
+          "M7"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve štíru"
+        ],
+        [
+          "Souhvězdí",
+          "Štír"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+3.3 · asi 980 sv. let"
+        ]
+      ],
+      "name": "M7 · Ptolemaiova hvězdokupa",
+      "accept": [
+        "M7",
+        "Ptolemaiova hvězdokupa",
+        "Ptolemy Cluster",
+        "Štír"
+      ]
+    },
+    "ds_m8": {
+      "topic": "M8 · Mlhovina Laguna",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M8?",
+      "a1": "Mlhovina Laguna — emisní mlhovina ve Střelci.",
+      "p2": "Ve kterém souhvězdí leží M8 a čím je význačný?",
+      "a2": "Střelec. Rozsáhlá hvězdotvorná oblast s temnými prachovými pásy; oblíbený cíl pro triedry.",
+      "context": "Přibližná vzdálenost: asi 4 100 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M8 · Střelec",
+      "stats": [
+        [
+          "Katalog",
+          "M8"
+        ],
+        [
+          "Typ objektu",
+          "Emisní mlhovina ve střelci"
+        ],
+        [
+          "Souhvězdí",
+          "Střelec"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.0 · asi 4 100 sv. let"
+        ]
+      ],
+      "name": "M8 · Mlhovina Laguna",
+      "accept": [
+        "M8",
+        "Mlhovina Laguna",
+        "Lagoon Nebula",
+        "Střelec"
+      ]
+    },
+    "ds_m11": {
+      "topic": "M11 · Hvězdokupa Divoká kachna",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M11?",
+      "a1": "Hvězdokupa Divoká kachna — otevřená hvězdokupa ve Štítu.",
+      "p2": "Ve kterém souhvězdí leží M11 a čím je význačný?",
+      "a2": "Štít. Bohatá kompaktní otevřená hvězdokupa připomínající hejno letících kachen.",
+      "context": "Přibližná vzdálenost: asi 6 200 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M11 · Štít",
+      "stats": [
+        [
+          "Katalog",
+          "M11"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve štítu"
+        ],
+        [
+          "Souhvězdí",
+          "Štít"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+5.8 · asi 6 200 sv. let"
+        ]
+      ],
+      "name": "M11 · Hvězdokupa Divoká kachna",
+      "accept": [
+        "M11",
+        "Hvězdokupa Divoká kachna",
+        "Wild Duck Cluster",
+        "Štít"
+      ]
+    },
+    "ds_m15": {
+      "topic": "M15 · Messier 15",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M15?",
+      "a1": "Messier 15 — kulová hvězdokupa v Pegasu.",
+      "p2": "Ve kterém souhvězdí leží M15 a čím je význačný?",
+      "a2": "Pegas. Velmi hustá kulová hvězdokupa s jedním z nejzhuštěnějších jader v Mléčné dráze.",
+      "context": "Přibližná vzdálenost: asi 33 600 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M15 · Pegas",
+      "stats": [
+        [
+          "Katalog",
+          "M15"
+        ],
+        [
+          "Typ objektu",
+          "Kulová hvězdokupa"
+        ],
+        [
+          "Souhvězdí",
+          "Pegas"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.2 · asi 33 600 sv. let"
+        ]
+      ],
+      "name": "M15 · Messier 15",
+      "accept": [
+        "M15",
+        "Messier 15",
+        "Pegas"
+      ]
+    },
+    "ds_m16": {
+      "topic": "M16 · Orlí mlhovina",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M16?",
+      "a1": "Orlí mlhovina — emisní mlhovina v Hadu.",
+      "p2": "Ve kterém souhvězdí leží M16 a čím je význačný?",
+      "a2": "Had. Součástí této oblasti jsou slavné Pilíře stvoření tvarované intenzivním zářením.",
+      "context": "Přibližná vzdálenost: asi 5 700 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M16 · Had",
+      "stats": [
+        [
+          "Katalog",
+          "M16"
+        ],
+        [
+          "Typ objektu",
+          "Emisní mlhovina"
+        ],
+        [
+          "Souhvězdí",
+          "Had"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.0 · asi 5 700 sv. let"
+        ]
+      ],
+      "name": "M16 · Orlí mlhovina",
+      "accept": [
+        "M16",
+        "Orlí mlhovina",
+        "Eagle Nebula",
+        "Had"
+      ]
+    },
+    "ds_m17": {
+      "topic": "M17 · Mlhovina Omega (Labuť)",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M17?",
+      "a1": "Mlhovina Omega (Labuť) — emisní mlhovina ve Střelci.",
+      "p2": "Ve kterém souhvězdí leží M17 a čím je význačný?",
+      "a2": "Střelec. Jasná hvězdotvorná mlhovina s typickým tvarem labutě či písmene omega.",
+      "context": "Přibližná vzdálenost: asi 5 500 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M17 · Střelec",
+      "stats": [
+        [
+          "Katalog",
+          "M17"
+        ],
+        [
+          "Typ objektu",
+          "Emisní mlhovina ve střelci"
+        ],
+        [
+          "Souhvězdí",
+          "Střelec"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.0 · asi 5 500 sv. let"
+        ]
+      ],
+      "name": "M17 · Mlhovina Omega (Labuť)",
+      "accept": [
+        "M17",
+        "Mlhovina Omega (Labuť)",
+        "Omega Nebula (Swan Nebula)",
+        "Střelec"
+      ]
+    },
+    "ds_m20": {
+      "topic": "M20 · Mlhovina Trifid",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M20?",
+      "a1": "Mlhovina Trifid — emisní a reflexní mlhovina ve Střelci.",
+      "p2": "Ve kterém souhvězdí leží M20 a čím je význačný?",
+      "a2": "Střelec. Zářící plyn, modrá reflexní část a temné prachové pásy ji dělí do tří laloků.",
+      "context": "Přibližná vzdálenost: asi 5 200 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M20 · Střelec",
+      "stats": [
+        [
+          "Katalog",
+          "M20"
+        ],
+        [
+          "Typ objektu",
+          "Emisní a reflexní mlhovina ve střelci"
+        ],
+        [
+          "Souhvězdí",
+          "Střelec"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.3 · asi 5 200 sv. let"
+        ]
+      ],
+      "name": "M20 · Mlhovina Trifid",
+      "accept": [
+        "M20",
+        "Mlhovina Trifid",
+        "Trifid Nebula",
+        "Střelec"
+      ]
+    },
+    "ds_m22": {
+      "topic": "M22 · Messier 22",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M22?",
+      "a1": "Messier 22 — kulová hvězdokupa ve Střelci.",
+      "p2": "Ve kterém souhvězdí leží M22 a čím je význačný?",
+      "a2": "Střelec. Jedna z nejjasnějších kulových hvězdokup oblohy a výborný cíl pro dalekohledy.",
+      "context": "Přibližná vzdálenost: asi 10 600 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M22 · Střelec",
+      "stats": [
+        [
+          "Katalog",
+          "M22"
+        ],
+        [
+          "Typ objektu",
+          "Kulová hvězdokupa ve střelci"
+        ],
+        [
+          "Souhvězdí",
+          "Střelec"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+5.1 · asi 10 600 sv. let"
+        ]
+      ],
+      "name": "M22 · Messier 22",
+      "accept": [
+        "M22",
+        "Messier 22",
+        "Střelec"
+      ]
+    },
+    "ds_m27": {
+      "topic": "M27 · Mlhovina Činka",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M27?",
+      "a1": "Mlhovina Činka — planetární mlhovina v Lištičce.",
+      "p2": "Ve kterém souhvězdí leží M27 a čím je význačný?",
+      "a2": "Lištička. Blízká planetární mlhovina hvězdy podobné Slunci s horkým bílým trpaslíkem uprostřed.",
+      "context": "Přibližná vzdálenost: asi 1 360 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M27 · Lištička",
+      "stats": [
+        [
+          "Katalog",
+          "M27"
+        ],
+        [
+          "Typ objektu",
+          "Planetární mlhovina"
+        ],
+        [
+          "Souhvězdí",
+          "Lištička"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+7.5 · asi 1 360 sv. let"
+        ]
+      ],
+      "name": "M27 · Mlhovina Činka",
+      "accept": [
+        "M27",
+        "Mlhovina Činka",
+        "Dumbbell Nebula",
+        "Lištička"
+      ]
+    },
+    "ds_m35": {
+      "topic": "M35 · Messier 35",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M35?",
+      "a1": "Messier 35 — otevřená hvězdokupa v Blížencích.",
+      "p2": "Ve kterém souhvězdí leží M35 a čím je význačný?",
+      "a2": "Blíženci. Velká jasná otevřená hvězdokupa; ve stejném poli leží vzdálenější NGC 2158.",
+      "context": "Přibližná vzdálenost: asi 2 800 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M35 · Blíženci",
+      "stats": [
+        [
+          "Katalog",
+          "M35"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa"
+        ],
+        [
+          "Souhvězdí",
+          "Blíženci"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+5.3 · asi 2 800 sv. let"
+        ]
+      ],
+      "name": "M35 · Messier 35",
+      "accept": [
+        "M35",
+        "Messier 35",
+        "Blíženci"
+      ]
+    },
+    "ds_m36": {
+      "topic": "M36 · Messier 36",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M36?",
+      "a1": "Messier 36 — otevřená hvězdokupa ve Vozkovi.",
+      "p2": "Ve kterém souhvězdí leží M36 a čím je význačný?",
+      "a2": "Vozka. Mladá otevřená hvězdokupa s mnoha horkými modrobílými hvězdami.",
+      "context": "Přibližná vzdálenost: asi 4 100 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M36 · Vozka",
+      "stats": [
+        [
+          "Katalog",
+          "M36"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve vozkovi"
+        ],
+        [
+          "Souhvězdí",
+          "Vozka"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.3 · asi 4 100 sv. let"
+        ]
+      ],
+      "name": "M36 · Messier 36",
+      "accept": [
+        "M36",
+        "Messier 36",
+        "Pinwheel Cluster",
+        "Vozka"
+      ]
+    },
+    "ds_m37": {
+      "topic": "M37 · Messier 37",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M37?",
+      "a1": "Messier 37 — otevřená hvězdokupa ve Vozkovi.",
+      "p2": "Ve kterém souhvězdí leží M37 a čím je význačný?",
+      "a2": "Vozka. Nejbohatší ze tří slavných otevřených Messierových hvězdokup ve Vozkovi.",
+      "context": "Přibližná vzdálenost: asi 4 500 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M37 · Vozka",
+      "stats": [
+        [
+          "Katalog",
+          "M37"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve vozkovi"
+        ],
+        [
+          "Souhvězdí",
+          "Vozka"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.2 · asi 4 500 sv. let"
+        ]
+      ],
+      "name": "M37 · Messier 37",
+      "accept": [
+        "M37",
+        "Messier 37",
+        "Vozka"
+      ]
+    },
+    "ds_m38": {
+      "topic": "M38 · Hvězdokupa Hvězdice",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M38?",
+      "a1": "Hvězdokupa Hvězdice — otevřená hvězdokupa ve Vozkovi.",
+      "p2": "Ve kterém souhvězdí leží M38 a čím je význačný?",
+      "a2": "Vozka. Otevřená hvězdokupa, jejíž jasnější hvězdy tvoří obrazec mořské hvězdice.",
+      "context": "Přibližná vzdálenost: asi 4 200 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M38 · Vozka",
+      "stats": [
+        [
+          "Katalog",
+          "M38"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve vozkovi"
+        ],
+        [
+          "Souhvězdí",
+          "Vozka"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+7.4 · asi 4 200 sv. let"
+        ]
+      ],
+      "name": "M38 · Hvězdokupa Hvězdice",
+      "accept": [
+        "M38",
+        "Hvězdokupa Hvězdice",
+        "Starfish Cluster",
+        "Vozka"
+      ]
+    },
+    "ds_m41": {
+      "topic": "M41 · Malé Jesličky (Messier 41)",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M41?",
+      "a1": "Malé Jesličky (Messier 41) — otevřená hvězdokupa ve Velkém psu.",
+      "p2": "Ve kterém souhvězdí leží M41 a čím je význačný?",
+      "a2": "Velký pes. Jasná otevřená hvězdokupa jen pár stupňů jižně od Siria.",
+      "context": "Přibližná vzdálenost: asi 2 300 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M41 · Velký pes",
+      "stats": [
+        [
+          "Katalog",
+          "M41"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa ve velkém psu"
+        ],
+        [
+          "Souhvězdí",
+          "Velký pes"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+4.5 · asi 2 300 sv. let"
+        ]
+      ],
+      "name": "M41 · Malé Jesličky (Messier 41)",
+      "accept": [
+        "M41",
+        "Malé Jesličky (Messier 41)",
+        "Little Beehive Cluster",
+        "Velký pes"
+      ]
+    },
+    "ds_m46": {
+      "topic": "M46 · Messier 46",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M46?",
+      "a1": "Messier 46 — otevřená hvězdokupa v Lodní zádi.",
+      "p2": "Ve kterém souhvězdí leží M46 a čím je význačný?",
+      "a2": "Lodní záď. Bohatá otevřená hvězdokupa, na niž se promítá planetární mlhovina NGC 2438.",
+      "context": "Přibližná vzdálenost: asi 5 400 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M46 · Lodní záď",
+      "stats": [
+        [
+          "Katalog",
+          "M46"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa"
+        ],
+        [
+          "Souhvězdí",
+          "Lodní záď"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.1 · asi 5 400 sv. let"
+        ]
+      ],
+      "name": "M46 · Messier 46",
+      "accept": [
+        "M46",
+        "Messier 46",
+        "Lodní záď"
+      ]
+    },
+    "ds_m47": {
+      "topic": "M47 · Messier 47",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M47?",
+      "a1": "Messier 47 — otevřená hvězdokupa v Lodní zádi.",
+      "p2": "Ve kterém souhvězdí leží M47 a čím je význačný?",
+      "a2": "Lodní záď. Řidší, ale jasná otevřená hvězdokupa sousedící s M46.",
+      "context": "Přibližná vzdálenost: asi 1 600 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M47 · Lodní záď",
+      "stats": [
+        [
+          "Katalog",
+          "M47"
+        ],
+        [
+          "Typ objektu",
+          "Otevřená hvězdokupa"
+        ],
+        [
+          "Souhvězdí",
+          "Lodní záď"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+4.2 · asi 1 600 sv. let"
+        ]
+      ],
+      "name": "M47 · Messier 47",
+      "accept": [
+        "M47",
+        "Messier 47",
+        "Lodní záď"
+      ]
+    },
+    "ds_m51": {
+      "topic": "M51 · Vírová galaxie",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M51?",
+      "a1": "Vírová galaxie — interagující spirální galaxie v Honicích psech.",
+      "p2": "Ve kterém souhvězdí leží M51 a čím je význačný?",
+      "a2": "Honicí psi. Výrazná spirální galaxie interagující se svým průvodcem NGC 5195.",
+      "context": "Přibližná vzdálenost: asi 31 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M51 · Honicí psi",
+      "stats": [
+        [
+          "Katalog",
+          "M51"
+        ],
+        [
+          "Typ objektu",
+          "Interagující spirální galaxie"
+        ],
+        [
+          "Souhvězdí",
+          "Honicí psi"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.4 · asi 31 mil. sv. let"
+        ]
+      ],
+      "name": "M51 · Vírová galaxie",
+      "accept": [
+        "M51",
+        "Vírová galaxie",
+        "Whirlpool Galaxy",
+        "Honicí psi"
+      ]
+    },
+    "ds_m57": {
+      "topic": "M57 · Prstencová mlhovina",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M57?",
+      "a1": "Prstencová mlhovina — planetární mlhovina v Lyře.",
+      "p2": "Ve kterém souhvězdí leží M57 a čím je význačný?",
+      "a2": "Lyra. Zářící plynná obálka stárnoucí hvězdy s horkým bílým trpaslíkem ve středu.",
+      "context": "Přibližná vzdálenost: asi 2 500 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M57 · Lyra",
+      "stats": [
+        [
+          "Katalog",
+          "M57"
+        ],
+        [
+          "Typ objektu",
+          "Planetární mlhovina"
+        ],
+        [
+          "Souhvězdí",
+          "Lyra"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.8 · asi 2 500 sv. let"
+        ]
+      ],
+      "name": "M57 · Prstencová mlhovina",
+      "accept": [
+        "M57",
+        "Prstencová mlhovina",
+        "Ring Nebula",
+        "Lyra"
+      ]
+    },
+    "ds_m63": {
+      "topic": "M63 · Galaxie Slunečnice",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M63?",
+      "a1": "Galaxie Slunečnice — spirální galaxie v Honicích psech.",
+      "p2": "Ve kterém souhvězdí leží M63 a čím je význačný?",
+      "a2": "Honicí psi. Vločkovitá spirální galaxie s mnoha krátkými úseky spirálních ramen.",
+      "context": "Přibližná vzdálenost: asi 29 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M63 · Honicí psi",
+      "stats": [
+        [
+          "Katalog",
+          "M63"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie"
+        ],
+        [
+          "Souhvězdí",
+          "Honicí psi"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.6 · asi 29 mil. sv. let"
+        ]
+      ],
+      "name": "M63 · Galaxie Slunečnice",
+      "accept": [
+        "M63",
+        "Galaxie Slunečnice",
+        "Sunflower Galaxy",
+        "Honicí psi"
+      ]
+    },
+    "ds_m64": {
+      "topic": "M64 · Galaxie Černé oko",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M64?",
+      "a1": "Galaxie Černé oko — spirální galaxie ve Vlasech Bereniky.",
+      "p2": "Ve kterém souhvězdí leží M64 a čím je význačný?",
+      "a2": "Vlasy Bereniky. Výrazný temný prachový pás před jasným jádrem jí vynesl přezdívku Černé oko.",
+      "context": "Přibližná vzdálenost: asi 17 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M64 · Vlasy Bereniky",
+      "stats": [
+        [
+          "Katalog",
+          "M64"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie ve vlasech bereniky"
+        ],
+        [
+          "Souhvězdí",
+          "Vlasy Bereniky"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.5 · asi 17 mil. sv. let"
+        ]
+      ],
+      "name": "M64 · Galaxie Černé oko",
+      "accept": [
+        "M64",
+        "Galaxie Černé oko",
+        "Black Eye Galaxy",
+        "Vlasy Bereniky"
+      ]
+    },
+    "ds_m65": {
+      "topic": "M65 · Messier 65",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M65?",
+      "a1": "Messier 65 — spirální galaxie ve Lvu.",
+      "p2": "Ve kterém souhvězdí leží M65 a čím je význačný?",
+      "a2": "Lev. Člen Trojice galaxií ve Lvu, kompaktní skupiny vázaných galaxií.",
+      "context": "Přibližná vzdálenost: asi 35 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M65 · Lev",
+      "stats": [
+        [
+          "Katalog",
+          "M65"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie ve lvu"
+        ],
+        [
+          "Souhvězdí",
+          "Lev"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+9.3 · asi 35 mil. sv. let"
+        ]
+      ],
+      "name": "M65 · Messier 65",
+      "accept": [
+        "M65",
+        "Messier 65",
+        "Lev"
+      ]
+    },
+    "ds_m66": {
+      "topic": "M66 · Messier 66",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M66?",
+      "a1": "Messier 66 — spirální galaxie ve Lvu.",
+      "p2": "Ve kterém souhvězdí leží M66 a čím je význačný?",
+      "a2": "Lev. Člen Trojice ve Lvu s rameny narušenými gravitační interakcí.",
+      "context": "Přibližná vzdálenost: asi 35 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M66 · Lev",
+      "stats": [
+        [
+          "Katalog",
+          "M66"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie ve lvu"
+        ],
+        [
+          "Souhvězdí",
+          "Lev"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.9 · asi 35 mil. sv. let"
+        ]
+      ],
+      "name": "M66 · Messier 66",
+      "accept": [
+        "M66",
+        "Messier 66",
+        "Lev"
+      ]
+    },
+    "ds_m74": {
+      "topic": "M74 · Galaxie Fantom",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M74?",
+      "a1": "Galaxie Fantom — spirální galaxie viděná shora v Rybách.",
+      "p2": "Ve kterém souhvězdí leží M74 a čím je význačný?",
+      "a2": "Ryby. Čelně natočená spirála s nízkou plošnou jasností, vizuálně náročná.",
+      "context": "Přibližná vzdálenost: asi 32 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M74 · Ryby",
+      "stats": [
+        [
+          "Katalog",
+          "M74"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie viděná shora"
+        ],
+        [
+          "Souhvězdí",
+          "Ryby"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+9.4 · asi 32 mil. sv. let"
+        ]
+      ],
+      "name": "M74 · Galaxie Fantom",
+      "accept": [
+        "M74",
+        "Galaxie Fantom",
+        "Phantom Galaxy",
+        "Ryby"
+      ]
+    },
+    "ds_m76": {
+      "topic": "M76 · Malá Činka",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M76?",
+      "a1": "Malá Činka — planetární mlhovina v Perseovi.",
+      "p2": "Ve kterém souhvězdí leží M76 a čím je význačný?",
+      "a2": "Perseus. Kompaktní planetární mlhovina se dvěma laloky připomínající zmenšenou M27.",
+      "context": "Přibližná vzdálenost: asi 3 400 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M76 · Perseus",
+      "stats": [
+        [
+          "Katalog",
+          "M76"
+        ],
+        [
+          "Typ objektu",
+          "Planetární mlhovina"
+        ],
+        [
+          "Souhvězdí",
+          "Perseus"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+10.1 · asi 3 400 sv. let"
+        ]
+      ],
+      "name": "M76 · Malá Činka",
+      "accept": [
+        "M76",
+        "Malá Činka",
+        "Little Dumbbell Nebula",
+        "Perseus"
+      ]
+    },
+    "ds_m77": {
+      "topic": "M77 · Cetus A (Messier 77)",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M77?",
+      "a1": "Cetus A (Messier 77) — Seyfertova spirální galaxie ve Velrybě.",
+      "p2": "Ve kterém souhvězdí leží M77 a čím je význačný?",
+      "a2": "Velryba. Blízká aktivní galaxie poháněná akrecí na supermasivní černou díru.",
+      "context": "Přibližná vzdálenost: asi 47 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M77 · Velryba",
+      "stats": [
+        [
+          "Katalog",
+          "M77"
+        ],
+        [
+          "Typ objektu",
+          "Seyfertova spirální galaxie ve velrybě"
+        ],
+        [
+          "Souhvězdí",
+          "Velryba"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.9 · asi 47 mil. sv. let"
+        ]
+      ],
+      "name": "M77 · Cetus A (Messier 77)",
+      "accept": [
+        "M77",
+        "Cetus A (Messier 77)",
+        "Cetus A",
+        "Velryba"
+      ]
+    },
+    "ds_m78": {
+      "topic": "M78 · Messier 78",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M78?",
+      "a1": "Messier 78 — reflexní mlhovina v Orionu.",
+      "p2": "Ve kterém souhvězdí leží M78 a čím je význačný?",
+      "a2": "Orion. Prach odráží modré světlo mladých hvězd v molekulárním komplexu v Orionu.",
+      "context": "Přibližná vzdálenost: asi 1 600 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M78 · Orion",
+      "stats": [
+        [
+          "Katalog",
+          "M78"
+        ],
+        [
+          "Typ objektu",
+          "Reflexní mlhovina"
+        ],
+        [
+          "Souhvězdí",
+          "Orion"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.3 · asi 1 600 sv. let"
+        ]
+      ],
+      "name": "M78 · Messier 78",
+      "accept": [
+        "M78",
+        "Messier 78",
+        "Orion"
+      ]
+    },
+    "ds_m81": {
+      "topic": "M81 · Bodeho galaxie",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M81?",
+      "a1": "Bodeho galaxie — spirální galaxie ve Velké medvědici.",
+      "p2": "Ve kterém souhvězdí leží M81 a čím je význačný?",
+      "a2": "Velká medvědice. Jasná spirální galaxie tvořící interagující pár s M82.",
+      "context": "Přibližná vzdálenost: asi 12 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M81 · Velká medvědice",
+      "stats": [
+        [
+          "Katalog",
+          "M81"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie ve velké medvědici"
+        ],
+        [
+          "Souhvězdí",
+          "Velká medvědice"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+6.9 · asi 12 mil. sv. let"
+        ]
+      ],
+      "name": "M81 · Bodeho galaxie",
+      "accept": [
+        "M81",
+        "Bodeho galaxie",
+        "Bode’s Galaxy",
+        "Velká medvědice"
+      ]
+    },
+    "ds_m82": {
+      "topic": "M82 · Galaxie Doutník",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M82?",
+      "a1": "Galaxie Doutník — starburst galaxie ve Velké medvědici.",
+      "p2": "Ve kterém souhvězdí leží M82 a čím je význačný?",
+      "a2": "Velká medvědice. Blízká galaxie s překotným zrodem hvězd a mohutnými výtrysky plynu.",
+      "context": "Přibližná vzdálenost: asi 12 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M82 · Velká medvědice",
+      "stats": [
+        [
+          "Katalog",
+          "M82"
+        ],
+        [
+          "Typ objektu",
+          "Starburst galaxie ve velké medvědici"
+        ],
+        [
+          "Souhvězdí",
+          "Velká medvědice"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.4 · asi 12 mil. sv. let"
+        ]
+      ],
+      "name": "M82 · Galaxie Doutník",
+      "accept": [
+        "M82",
+        "Galaxie Doutník",
+        "Cigar Galaxy",
+        "Velká medvědice"
+      ]
+    },
+    "ds_m83": {
+      "topic": "M83 · Jižní větrník",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M83?",
+      "a1": "Jižní větrník — spirální galaxie s příčkou v Hydře.",
+      "p2": "Ve kterém souhvězdí leží M83 a čím je význačný?",
+      "a2": "Hydra. Výrazná jižní spirální galaxie s příčkou a jasnými hvězdotvornými oblastmi.",
+      "context": "Přibližná vzdálenost: asi 15 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M83 · Hydra",
+      "stats": [
+        [
+          "Katalog",
+          "M83"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie s příčkou"
+        ],
+        [
+          "Souhvězdí",
+          "Hydra"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+7.5 · asi 15 mil. sv. let"
+        ]
+      ],
+      "name": "M83 · Jižní větrník",
+      "accept": [
+        "M83",
+        "Jižní větrník",
+        "Southern Pinwheel Galaxy",
+        "Hydra"
+      ]
+    },
+    "ds_m87": {
+      "topic": "M87 · Virgo A (Messier 87)",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M87?",
+      "a1": "Virgo A (Messier 87) — obří eliptická galaxie v Panně.",
+      "p2": "Ve kterém souhvězdí leží M87 a čím je význačný?",
+      "a2": "Panna. Obří eliptická galaxie s relativistickým výtryskem a první černou dírou zobrazenou EHT.",
+      "context": "Přibližná vzdálenost: asi 53 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M87 · Panna",
+      "stats": [
+        [
+          "Katalog",
+          "M87"
+        ],
+        [
+          "Typ objektu",
+          "Obří eliptická galaxie"
+        ],
+        [
+          "Souhvězdí",
+          "Panna"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.6 · asi 53 mil. sv. let"
+        ]
+      ],
+      "name": "M87 · Virgo A (Messier 87)",
+      "accept": [
+        "M87",
+        "Virgo A (Messier 87)",
+        "Virgo A",
+        "Panna"
+      ]
+    },
+    "ds_m97": {
+      "topic": "M97 · Soví mlhovina",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M97?",
+      "a1": "Soví mlhovina — planetární mlhovina ve Velké medvědici.",
+      "p2": "Ve kterém souhvězdí leží M97 a čím je význačný?",
+      "a2": "Velká medvědice. Kulatá planetární mlhovina se dvěma tmavšími oblastmi jako soví oči.",
+      "context": "Přibližná vzdálenost: asi 2 000 sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M97 · Velká medvědice",
+      "stats": [
+        [
+          "Katalog",
+          "M97"
+        ],
+        [
+          "Typ objektu",
+          "Planetární mlhovina ve velké medvědici"
+        ],
+        [
+          "Souhvězdí",
+          "Velká medvědice"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+9.9 · asi 2 000 sv. let"
+        ]
+      ],
+      "name": "M97 · Soví mlhovina",
+      "accept": [
+        "M97",
+        "Soví mlhovina",
+        "Owl Nebula",
+        "Velká medvědice"
+      ]
+    },
+    "ds_m101": {
+      "topic": "M101 · Galaxie Větrník",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M101?",
+      "a1": "Galaxie Větrník — spirální galaxie viděná shora ve Velké medvědici.",
+      "p2": "Ve kterém souhvězdí leží M101 a čím je význačný?",
+      "a2": "Velká medvědice. Velká čelně natočená spirála s bohatým zrodem hvězd a asymetrickým tvarem.",
+      "context": "Přibližná vzdálenost: asi 21 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M101 · Velká medvědice",
+      "stats": [
+        [
+          "Katalog",
+          "M101"
+        ],
+        [
+          "Typ objektu",
+          "Spirální galaxie viděná shora ve velké medvědici"
+        ],
+        [
+          "Souhvězdí",
+          "Velká medvědice"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+7.9 · asi 21 mil. sv. let"
+        ]
+      ],
+      "name": "M101 · Galaxie Větrník",
+      "accept": [
+        "M101",
+        "Galaxie Větrník",
+        "Pinwheel Galaxy",
+        "Velká medvědice"
+      ]
+    },
+    "ds_m104": {
+      "topic": "M104 · Galaxie Sombrero",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M104?",
+      "a1": "Galaxie Sombrero — čočková / spirální galaxie v Panně.",
+      "p2": "Ve kterém souhvězdí leží M104 a čím je význačný?",
+      "a2": "Panna. Jasná centrální výduť a výrazný temný prachový pás jí dodávají tvar sombrera.",
+      "context": "Přibližná vzdálenost: asi 31 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M104 · Panna",
+      "stats": [
+        [
+          "Katalog",
+          "M104"
+        ],
+        [
+          "Typ objektu",
+          "Čočková / spirální galaxie"
+        ],
+        [
+          "Souhvězdí",
+          "Panna"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+8.0 · asi 31 mil. sv. let"
+        ]
+      ],
+      "name": "M104 · Galaxie Sombrero",
+      "accept": [
+        "M104",
+        "Galaxie Sombrero",
+        "Sombrero Galaxy",
+        "Panna"
+      ]
+    },
+    "ds_m102": {
+      "topic": "M102 · Galaxie Vřeteno (NGC 5866)",
+      "section": "Hluboký vesmír · Messierův katalog",
+      "p1": "Co je objekt M102?",
+      "a1": "Galaxie Vřeteno (NGC 5866) — čočková galaxie v Draku.",
+      "p2": "Ve kterém souhvězdí leží M102 a čím je význačný?",
+      "a2": "Drak. Obvykle ztotožňována s jasnou čočkovou galaxií NGC 5866 z boku; historická identita je sporná.",
+      "context": "Přibližná vzdálenost: asi 44 mil. sv. let. Údaje se mezi zdroji liší; slouží jako orientační měřítko.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "M102 · Drak",
+      "stats": [
+        [
+          "Katalog",
+          "M102"
+        ],
+        [
+          "Typ objektu",
+          "Čočková galaxie"
+        ],
+        [
+          "Souhvězdí",
+          "Drak"
+        ],
+        [
+          "Mag / Vzdálenost",
+          "+9.9 · asi 44 mil. sv. let"
+        ]
+      ],
+      "name": "M102 · Galaxie Vřeteno (NGC 5866)",
+      "accept": [
+        "M102",
+        "Galaxie Vřeteno (NGC 5866)",
+        "Spindle Galaxy (NGC 5866)",
+        "Drak"
+      ]
+    },
+    "sci_spectral": {
+      "topic": "Spektrální klasifikace hvězd",
+      "section": "Astrofyzika",
+      "p1": "Jaké je pořadí spektrálních tříd hvězd od nejžhavějších k nejchladnějším?",
+      "a1": "O–B–A–F–G–K–M.",
+      "p2": "Do které spektrální třídy patří Slunce?",
+      "a2": "G (přibližně G2 V); Slunce je hvězda hlavní posloupnosti typu G.",
+      "context": "Třídění vychází ze spekter a povrchové teploty hvězd; barva slouží jako vizuální pomůcka.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · O–B–A–F–G–K–M",
+      "stats": [
+        [
+          "Řada",
+          "O–B–A–F–G–K–M"
+        ],
+        [
+          "Slunce",
+          "G2 V (~5 778 K)"
+        ],
+        [
+          "Nejžhavější",
+          "Třída O (>30 000 K)"
+        ],
+        [
+          "Nejchladnější",
+          "Třída M (<3 700 K)"
+        ]
+      ],
+      "name": "Spektrální klasifikace hvězd",
+      "accept": []
+    },
+    "sci_mainseq": {
+      "topic": "Hlavní posloupnost",
+      "section": "Astrofyzika",
+      "p1": "Co definuje hvězdu hlavní posloupnosti?",
+      "a1": "Ve svém jádru stabilně slučuje vodík na helium.",
+      "p2": "Jakou část života stráví hvězda typu Slunce na hlavní posloupnosti?",
+      "a2": "Většinu života; jde o nejdelší stabilní fázi vývoje hvězdy.",
+      "context": "Tlak udržovaný energií fúze vyrovnává vlastní gravitaci hvězdy.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Fúze H → He",
+      "stats": [
+        [
+          "Zdroj",
+          "Fúze H → He v jádru"
+        ],
+        [
+          "Podíl života",
+          "~90 % života"
+        ],
+        [
+          "Rovnováha",
+          "Hydrostatická"
+        ],
+        [
+          "Příklad",
+          "Slunce (G2 V)"
+        ]
+      ],
+      "name": "Hlavní posloupnost",
+      "accept": []
+    },
+    "sci_hydro": {
+      "topic": "Hydrostatická rovnováha",
+      "section": "Astrofyzika",
+      "p1": "Co je hydrostatická rovnováha ve stabilní hvězdě?",
+      "a1": "Rovnováha mezi gravitací dovnitř a tlakem působícím ven.",
+      "p2": "Co se stane, pokud tlaková opora zeslábne?",
+      "a2": "Nitro hvězdy se začne smršťovat vlastní gravitací.",
+      "context": "Rovnováhu udržuje tlak horkého plynu a energie fúze v jádru.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Gravitace vs. Tlak",
+      "stats": [
+        [
+          "Dovnitř",
+          "Vlastní gravitace"
+        ],
+        [
+          "Ven",
+          "Tepelný a radiační tlak"
+        ],
+        [
+          "Stav",
+          "Stabilní poloměr"
+        ],
+        [
+          "Porucha",
+          "Smrštění či rozpínání"
+        ]
+      ],
+      "name": "Hydrostatická rovnováha",
+      "accept": []
+    },
+    "sci_fusion": {
+      "topic": "Hvězdná nukleosyntéza",
+      "section": "Astrofyzika",
+      "p1": "Jaký proces pohání hvězdu hlavní posloupnosti podobnou Slunci?",
+      "a1": "Termojaderná fúze vodíku na helium v jádru.",
+      "p2": "Proč fúze v jádru uvolňuje energii?",
+      "a2": "Nová jádra mají o něco menší hmotnost než výchozí; rozdíl se uvolní jako energie.",
+      "context": "Později hmotné hvězdy tvoří prvky až po železo; těžší prvky vznikají v energetických událostech.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Jaderná fúze",
+      "stats": [
+        [
+          "Cyklus",
+          "Proton-protonový"
+        ],
+        [
+          "Reakce",
+          "4 ¹H → ⁴He + energie"
+        ],
+        [
+          "Úbytek hmoty",
+          "E = mc²"
+        ],
+        [
+          "Jádro",
+          ">10 milionů K"
+        ]
+      ],
+      "name": "Hvězdná nukleosyntéza",
+      "accept": []
+    },
+    "sci_protostar": {
+      "topic": "Protohvězda",
+      "section": "Astrofyzika",
+      "p1": "Co je protohvězda?",
+      "a1": "Vznikající hvězda, která stále nabírá hmotu a smršťuje se z oblaku plynu a prachu.",
+      "p2": "Co zahřívá protohvězdu před zapálením stabilní fúze vodíku?",
+      "a2": "Gravitační smršťování mění potenciální energii na teplo.",
+      "context": "Protohvězda ještě není stabilní hvězdou hlavní posloupnosti.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Disk a výtrysky",
+      "stats": [
+        [
+          "Ohřev",
+          "Gravitační smršťování"
+        ],
+        [
+          "Struktura",
+          "Akreční disk a výtrysky"
+        ],
+        [
+          "Fáze",
+          "Před hlavní posloupností"
+        ],
+        [
+          "Přechod",
+          "Zapálení fúze H"
+        ]
+      ],
+      "name": "Protohvězda",
+      "accept": []
+    },
+    "sci_lifetime": {
+      "topic": "Hmotnost a životnost hvězd",
+      "section": "Astrofyzika",
+      "p1": "Jak počáteční hmotnost hvězdy ovlivňuje délku jejího života?",
+      "a1": "Hmotnější hvězdy spalují palivo rychleji a žijí podstatně kratší dobu.",
+      "p2": "Která hvězda žije déle: červený trpaslík, nebo hmotná modrá hvězda?",
+      "a2": "Červený trpaslík; málo hmotné hvězdy šetří palivem mimořádně pomalu.",
+      "context": "Hmotnost určuje teplotu, svítivost, délku života i konečný pozůstatek hvězdy.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · O-hvězda vs. Trpaslík",
+      "stats": [
+        [
+          "Třída O",
+          "Několik mil. let"
+        ],
+        [
+          "Jako Slunce",
+          "~10 mld. let"
+        ],
+        [
+          "Červený trpaslík",
+          "Biliony let"
+        ],
+        [
+          "Pravidlo",
+          "Vyšší hmotnost → kratší život"
+        ]
+      ],
+      "name": "Hmotnost a životnost hvězd",
+      "accept": []
+    },
+    "sci_redgiant": {
+      "topic": "Červený obr",
+      "section": "Astrofyzika",
+      "p1": "Co se stane, když hvězda podobná Slunci vyčerpá vodík v jádru?",
+      "a1": "Jádro se smrští, vnější vrstvy se rozepnou a hvězda se stane červeným obrem.",
+      "p2": "Zvětší se, nebo zmenší poloměr hvězdy ve fázi červeného obra?",
+      "a2": "Její vnější poloměr se mnohonásobně zvětší.",
+      "context": "Fúze vodíku pokračuje ve slupce kolem jádra; později může začít fúze helia.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Rozpjatá chladná obálka",
+      "stats": [
+        [
+          "Jádro",
+          "Smršťuje se a zahřívá"
+        ],
+        [
+          "Obálka",
+          "Rozpíná se a chladne"
+        ],
+        [
+          "Slupka",
+          "Fúze H ve slupce"
+        ],
+        [
+          "Slunce",
+          "~za 5 mld. let"
+        ]
+      ],
+      "name": "Červený obr",
+      "accept": []
+    },
+    "sci_pnebula": {
+      "topic": "Planetární mlhovina",
+      "section": "Astrofyzika",
+      "p1": "Co je planetární mlhovina?",
+      "a1": "Zářící plynná obálka odvržená stárnoucí hvězdou malé či střední hmotnosti.",
+      "p2": "Co zůstane uprostřed po rozptýlení plynu?",
+      "a2": "Horké obnažené jádro, z nějž se stává bílý trpaslík.",
+      "context": "Název je historický: planetární mlhoviny s planetami nesouvisejí.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Ionizovaná obálka",
+      "stats": [
+        [
+          "Původ",
+          "Stárnoucí hvězda ≤8 M☉"
+        ],
+        [
+          "Uprostřed",
+          "Horký bílý trpaslík"
+        ],
+        [
+          "Záření",
+          "UV ionizovaný plyn"
+        ],
+        [
+          "Životnost",
+          "~10 000–50 000 let"
+        ]
+      ],
+      "name": "Planetární mlhovina",
+      "accept": []
+    },
+    "sci_whitedwarf": {
+      "topic": "Bílý trpaslík",
+      "section": "Astrofyzika",
+      "p1": "Co je bílý trpaslík?",
+      "a1": "Kompaktní horké jádro, které zůstane po odvržení vnějších vrstev hvězdy malé či střední hmotnosti.",
+      "p2": "Probíhá v bílém trpaslíku běžná fúze vodíku?",
+      "a2": "Ne. Postupně chladne vyzařováním nahromaděného tepla.",
+      "context": "Má velikost přibližně Země, ale hmotnost srovnatelnou s velkou částí Slunce.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Degenerovaný zbytek",
+      "stats": [
+        [
+          "Poloměr",
+          "~velikost Země"
+        ],
+        [
+          "Hmotnost",
+          "~0,6–1,4 M☉"
+        ],
+        [
+          "Opora",
+          "Degenerace elektronů"
+        ],
+        [
+          "Fúze",
+          "Žádná (chladne)"
+        ]
+      ],
+      "name": "Bílý trpaslík",
+      "accept": []
+    },
+    "sci_chandra": {
+      "topic": "Chandrasekharova mez",
+      "section": "Astrofyzika",
+      "p1": "Jaká je hodnota Chandrasekharovy meze?",
+      "a1": "Asi 1,4 hmotnosti Slunce — přibližný horní limit hmotnosti stabilního nerotujícího bílého trpaslíka.",
+      "p2": "Co se může stát, když se bílý trpaslík v dvojhvězdě přiblíží této mezi?",
+      "a2": "Může vybuchnout jako termojaderná supernova typu Ia.",
+      "context": "Výsledek závisí na soustavě; mez vychází z tlaku degenerovaných elektronů.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · ~1,4 hmotnosti Slunce",
+      "stats": [
+        [
+          "Mez",
+          "~1,4 M☉"
+        ],
+        [
+          "Objekt",
+          "Max. hmotnost bílého trp."
+        ],
+        [
+          "Překročení",
+          "Supernova Ia / kolaps"
+        ],
+        [
+          "Opora",
+          "Degenerace elektronů"
+        ]
+      ],
+      "name": "Chandrasekharova mez",
+      "accept": []
+    },
+    "sci_supernova": {
+      "topic": "Supernova s kolapsem jádra",
+      "section": "Astrofyzika",
+      "p1": "Co je supernova s kolapsem jádra?",
+      "a1": "Výbušný zánik hmotné hvězdy, jejíž jádro už neodolá vlastní gravitaci.",
+      "p2": "Jaký kompaktní pozůstatek může zůstat?",
+      "a2": "Neutronová hvězda, nebo při dostatečně hmotném jádru černá díra.",
+      "context": "Výbuch vyvrhne hmotu do vesmíru a rozptýlí nově vzniklé těžké prvky.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Kolaps železného jádra",
+      "stats": [
+        [
+          "Hvězda",
+          "Hmotná (>8 M☉)"
+        ],
+        [
+          "Příčina",
+          "Kolaps železného jádra"
+        ],
+        [
+          "Zbytek",
+          "Neutronová hv. / ČD"
+        ],
+        [
+          "Význam",
+          "Šíří těžké prvky"
+        ]
+      ],
+      "name": "Supernova s kolapsem jádra",
+      "accept": []
+    },
+    "sci_neutron": {
+      "topic": "Neutronová hvězda",
+      "section": "Astrofyzika",
+      "p1": "Co je neutronová hvězda?",
+      "a1": "Extrémně hustý pozůstatek vzniklý kolapsem jádra hmotné hvězdy.",
+      "p2": "Jak velká je neutronová hvězda oproti své hmotnosti?",
+      "a2": "Průměrem zhruba jako město (~20 km), ale hmotností může přesáhnout Slunce.",
+      "context": "Dalšímu zhroucení brání kvantové a jaderné síly v ultrahusté hmotě.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · ~20 km ultrahustý objekt",
+      "stats": [
+        [
+          "Průměr",
+          "~20 km (město)"
+        ],
+        [
+          "Hmotnost",
+          "~1,4–2,1 M☉"
+        ],
+        [
+          "Opora",
+          "Degenerace neutronů"
+        ],
+        [
+          "Vznik",
+          "Supernova s kolapsem"
+        ]
+      ],
+      "name": "Neutronová hvězda",
+      "accept": []
+    },
+    "sci_pulsar": {
+      "topic": "Pulsar",
+      "section": "Astrofyzika",
+      "p1": "Co je pulsar?",
+      "a1": "Rychle rotující silně zmagnetizovaná neutronová hvězda, jejíž kužely záření míjejí Zemi.",
+      "p2": "Proč se zdá, že pulsar pravidelně pulzuje?",
+      "a2": "Jeho rotující svazek záření pravidelně protíná náš směr pohledu.",
+      "context": "Efekt majáku vysvětluje pozorované pulsy, zatímco hvězda rotuje spojitě.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Kosmický maják",
+      "stats": [
+        [
+          "Podstata",
+          "Zmagnetizovaná NH"
+        ],
+        [
+          "Mechanismus",
+          "Sklon magnetické osy"
+        ],
+        [
+          "Efekt",
+          "Pravidelné pulsy"
+        ],
+        [
+          "Perioda",
+          "Milisekundy až sekundy"
+        ]
+      ],
+      "name": "Pulsar",
+      "accept": []
+    },
+    "sci_blackhole": {
+      "topic": "Horizont událostí černé díry",
+      "section": "Astrofyzika",
+      "p1": "Co je horizont událostí?",
+      "a1": "Hranice kolem černé díry, zpoza níž nemůže uniknout žádný signál včetně světla.",
+      "p2": "Je horizont událostí pevný povrch?",
+      "a2": "Ne. Je to hranice v časoprostoru, nikoli hmotný povrch.",
+      "context": "Černé díry zjišťujeme podle vlivu na okolní hmotu, světlo a gravitační vlny.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Hranice časoprostoru",
+      "stats": [
+        [
+          "Hranice",
+          "Světlo neunikne"
+        ],
+        [
+          "Povrch",
+          "Není hmotný"
+        ],
+        [
+          "Poloměr",
+          "Schwarzschildův 2GM/c²"
+        ],
+        [
+          "Znak",
+          "Fotonový prstenec"
+        ]
+      ],
+      "name": "Horizont událostí černé díry",
+      "accept": []
+    },
+    "sci_accretion": {
+      "topic": "Akreční disk",
+      "section": "Astrofyzika",
+      "p1": "Co je akreční disk?",
+      "a1": "Rotující disk plynu a prachu stáčející se po spirále k hmotnému objektu.",
+      "p2": "Proč může akreční disk silně zářit?",
+      "a2": "Tření a stlačování rozžhavují padající hmotu, která intenzivně vyzařuje energii.",
+      "context": "Akreční disky najdeme u protohvězd, bílých trpaslíků, neutronových hvězd i černých děr.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Rozžhavené plazma",
+      "stats": [
+        [
+          "Pohyb",
+          "Keplerovská spirála"
+        ],
+        [
+          "Ohřev",
+          "Tření a viskozita"
+        ],
+        [
+          "Záření",
+          "Optika až rentgen"
+        ],
+        [
+          "Efekt",
+          "Dopplerovo zesílení"
+        ]
+      ],
+      "name": "Akreční disk",
+      "accept": []
+    },
+    "sci_hr": {
+      "topic": "Hertzsprungův–Russellův diagram",
+      "section": "Astrofyzika",
+      "p1": "Co porovnává Hertzsprungův–Russellův (H–R) diagram?",
+      "a1": "Svítivost (absolutní jasnost) hvězdy s její povrchovou teplotou či spektrální třídou.",
+      "p2": "Kde na H–R diagramu leží většina hvězd spalujících vodík?",
+      "a2": "Podél hlavní posloupnosti.",
+      "context": "Diagram zachycuje populace i vývojové fáze; teplota obvykle klesá zleva doprava.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Svítivost vs. Teplota",
+      "stats": [
+        [
+          "Osa X",
+          "Teplota (horké vlevo)"
+        ],
+        [
+          "Osa Y",
+          "Svítivost (jasné nahoře)"
+        ],
+        [
+          "Pás",
+          "Hlavní posloupnost"
+        ],
+        [
+          "Větve",
+          "Obři a bílí trpaslíci"
+        ]
+      ],
+      "name": "Hertzsprungův–Russellův diagram",
+      "accept": []
+    },
+    "sci_parallax": {
+      "topic": "Hvězdná paralaxa",
+      "section": "Astrofyzika",
+      "p1": "Jak měří hvězdná paralaxa vzdálenosti?",
+      "a1": "Blízká hvězda se při oběhu Země kolem Slunce zdánlivě posouvá vůči pozadí.",
+      "p2": "Na co ukazuje větší úhel paralaxy?",
+      "a2": "Na menší vzdálenost ke hvězdě.",
+      "context": "Parsek odpovídá paralaxe jedné úhlové vteřiny (~3,26 světelného roku).",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Základna 2 AU",
+      "stats": [
+        [
+          "Základna",
+          "Dráha Země (2 AU)"
+        ],
+        [
+          "Vzorec",
+          "d (pc) = 1 / p (″)"
+        ],
+        [
+          "Větší posun",
+          "Bližší hvězda"
+        ],
+        [
+          "Mise",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Hvězdná paralaxa",
+      "accept": []
+    },
+    "sci_lightyear": {
+      "topic": "Světelný rok",
+      "section": "Astrofyzika",
+      "p1": "Co je světelný rok?",
+      "a1": "Jednotka vzdálenosti: dráha, kterou světlo urazí ve vakuu za jeden rok.",
+      "p2": "Je světelný rok jednotkou času?",
+      "a2": "Ne. Je to jednotka vzdálenosti.",
+      "context": "Světlo letí ~300 000 km/s; jeden světelný rok měří asi 9,46 bilionu kilometrů.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Jednotka vzdálenosti",
+      "stats": [
+        [
+          "Typ",
+          "Jednotka vzdálenosti"
+        ],
+        [
+          "Hodnota",
+          "~9,46 bilionu km"
+        ],
+        [
+          "Rychlost",
+          "c ≈ 299 792 km/s"
+        ],
+        [
+          "1 parsek",
+          "~3,26 sv. roku"
+        ]
+      ],
+      "name": "Světelný rok",
+      "accept": []
+    },
+    "sci_redshift": {
+      "topic": "Rudý posuv",
+      "section": "Astrofyzika",
+      "p1": "Co astronomům prozrazuje kosmologický rudý posuv?",
+      "a1": "Rozpínání prostoru protahuje vlnovou délku světla vzdálených galaxií.",
+      "p2": "Naznačuje větší kosmologický rudý posuv vzdálenější galaxii?",
+      "a2": "Ve standardním modelu rozpínajícího se vesmíru ano, s ohledem na kosmologii.",
+      "context": "Rudý posuv je základním nástrojem pro studium dějin rozpínání vesmíru.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Rozpínání vesmíru",
+      "stats": [
+        [
+          "Příčina",
+          "Rozpínání prostoru"
+        ],
+        [
+          "Efekt",
+          "Prodloužení vln λ"
+        ],
+        [
+          "Parametr",
+          "z = Δλ / λ₀"
+        ],
+        [
+          "Trend",
+          "Větší z → dál"
+        ]
+      ],
+      "name": "Rudý posuv",
+      "accept": []
+    },
+    "sci_cmb": {
+      "topic": "Reliktní záření (CMB)",
+      "section": "Astrofyzika",
+      "p1": "Co je kosmické mikrovlnné pozadí (CMB)?",
+      "a1": "Reliktní záření raného vesmíru uvolněné asi 380 000 let po Velkém třesku.",
+      "p2": "Proč ho dnes pozorujeme jako mikrovlny?",
+      "a2": "Rozpínání vesmíru natáhlo jeho původní záření na mikrovlnné délky.",
+      "context": "Je téměř rovnoměrné; drobné odchylky teploty daly základ velkorozměrovým strukturám.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Reliktní světlo 2,725 K",
+      "stats": [
+        [
+          "Teplota",
+          "2,725 K (mikrovlny)"
+        ],
+        [
+          "Epocha",
+          "~380 000 let po VT"
+        ],
+        [
+          "Příčina",
+          "Rudý posuv rozpínáním"
+        ],
+        [
+          "Mapy",
+          "COBE · WMAP · Planck"
+        ]
+      ],
+      "name": "Reliktní záření (CMB)",
+      "accept": []
+    },
+    "sci_age": {
+      "topic": "Stáří vesmíru",
+      "section": "Astrofyzika",
+      "p1": "Jaké je odhadované stáří vesmíru ve standardním kosmologickém modelu?",
+      "a1": "Přibližně 13,8 miliardy let.",
+      "p2": "Jaké důkazy toto stáří upřesňují?",
+      "a2": "Reliktní záření (CMB), měření rychlosti rozpínání a stáří nejstarších hvězd.",
+      "context": "Jde o odhad v rámci modelu ΛCDM, nikoli přímé měření stopkami.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · ~13,8 mld. let",
+      "stats": [
+        [
+          "Stáří",
+          "~13,8 mld. let"
+        ],
+        [
+          "Model",
+          "Standardní ΛCDM"
+        ],
+        [
+          "Důkazy",
+          "CMB + rozpínání"
+        ],
+        [
+          "Hvězdy",
+          "V souladu (<13,8 mld.)"
+        ]
+      ],
+      "name": "Stáří vesmíru",
+      "accept": []
+    },
+    "sci_darkmatter": {
+      "topic": "Temná hmota",
+      "section": "Astrofyzika",
+      "p1": "Co je temná hmota?",
+      "a1": "Hmota odvozená z gravitace, která běžně nevyzařuje, nepohlcuje ani neodráží světlo.",
+      "p2": "Uveďte hlavní důkazy temné hmoty.",
+      "a2": "Rotační křivky galaxií, gravitační čočkování a vývoj velkorozměrové struktury.",
+      "context": "Její složení zůstává neznámé; nejde jen o slabé hvězdy či prach.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Neviditelné halo",
+      "stats": [
+        [
+          "Světlo",
+          "Nezáří / nepohlcuje"
+        ],
+        [
+          "Důkazy",
+          "Rotace a čočkování"
+        ],
+        [
+          "Podíl",
+          "~85 % hmoty"
+        ],
+        [
+          "Role",
+          "Lešení galaxií"
+        ]
+      ],
+      "name": "Temná hmota",
+      "accept": []
+    },
+    "sci_darkenergy": {
+      "topic": "Temná energie",
+      "section": "Astrofyzika",
+      "p1": "Co je temná energie?",
+      "a1": "Označení neznámého činitele pohánějícího zrychlující se rozpínání vesmíru.",
+      "p2": "Je temná energie totéž co temná hmota?",
+      "a2": "Ne. Temná hmota přitahuje gravitačně; temná energie souvisí se zrychleným rozpínáním.",
+      "context": "Její fyzikální podstata zůstává jednou z největších záhad kosmologie.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Zrychlené rozpínání",
+      "stats": [
+        [
+          "Efekt",
+          "Zrychluje rozpínání"
+        ],
+        [
+          "Rozdíl",
+          "Není temná hmota"
+        ],
+        [
+          "Důkazy",
+          "Supernovy Ia a BAO"
+        ],
+        [
+          "Podíl",
+          "~68 % energie vesmíru"
+        ]
+      ],
+      "name": "Temná energie",
+      "accept": []
+    },
+    "sci_lensing": {
+      "topic": "Gravitační čočkování",
+      "section": "Astrofyzika",
+      "p1": "Co je gravitační čočkování?",
+      "a1": "Ohyb a zesílení světla vzdálených objektů gravitací hmoty na jeho dráze.",
+      "p2": "Co odhalí čočkování o neviditelné hmotě?",
+      "a2": "Umožní zmapovat celkovou hmotu včetně temné hmoty podle zkreslení pozadí.",
+      "context": "Silné čočkování tvoří oblouky a Einsteinovy prstence; slabé jemná zkreslení.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Zakřivený časoprostor",
+      "stats": [
+        [
+          "Příčina",
+          "Zakřivení (OTR)"
+        ],
+        [
+          "Efekt",
+          "Oblouky a prstence"
+        ],
+        [
+          "Využití",
+          "Mapy temné hmoty"
+        ],
+        [
+          "Výhoda",
+          "Kosmická lupa"
+        ]
+      ],
+      "name": "Gravitační čočkování",
+      "accept": []
+    },
+    "sci_elements": {
+      "topic": "Vznik prvků",
+      "section": "Astrofyzika",
+      "p1": "Kde vznikla většina vodíku a helia ve vesmíru?",
+      "a1": "Během prvotní nukleosyntézy při Velkém třesku.",
+      "p2": "Kde vzniká většina prvků od uhlíku po železo?",
+      "a2": "Hlavně jadernou fúzí uvnitř hvězd.",
+      "context": "Prvky těžší než železo vznikají záchytem neutronů v supernovách a při splývání neutronových hvězd.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Astrofyzika · Kosmická nukleosyntéza",
+      "stats": [
+        [
+          "H a He",
+          "Velký třesk"
+        ],
+        [
+          "C až Fe",
+          "Fúze ve hvězdách"
+        ],
+        [
+          "Těžší Fe",
+          "Supernovy a srážky NH"
+        ],
+        [
+          "Výsledek",
+          "Obohacení galaxií"
+        ]
+      ],
+      "name": "Vznik prvků",
+      "accept": []
+    },
+    "sci_mw_type": {
+      "topic": "Typ Mléčné dráhy",
+      "section": "Galaxie",
+      "p1": "Jakým typem galaxie je Mléčná dráha?",
+      "a1": "Spirální galaxie s příčkou.",
+      "p2": "Co charakterizuje spirální galaxii s příčkou?",
+      "a2": "Středem prochází protáhlá hvězdná příčka, z níž vybíhají spirální ramena.",
+      "context": "Přesnou stavbu Mléčné dráhy odvozujeme z pozorování zevnitř jejího disku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Spirální s příčkou (SBbc)",
+      "stats": [
+        [
+          "Typ",
+          "Spirální s příčkou"
+        ],
+        [
+          "Střed",
+          "Hvězdná příčka"
+        ],
+        [
+          "Ramena",
+          "Persea, Štítu–Kentaura"
+        ],
+        [
+          "Průměr",
+          ">100 000 sv. let"
+        ]
+      ],
+      "name": "Typ Mléčné dráhy",
+      "accept": []
+    },
+    "sci_mw_disk": {
+      "topic": "Disk Mléčné dráhy",
+      "section": "Galaxie",
+      "p1": "Kde v Mléčné dráze leží Sluneční soustava?",
+      "a1": "V rameni (ostruze) Orionu mezi rameny Střelce a Persea.",
+      "p2": "Je Slunce blízko středu Mléčné dráhy?",
+      "a2": "Ne. Leží zhruba 26 000 světelných let od galaktického jádra.",
+      "context": "Hvězdný disk Mléčné dráhy přesahuje průměr 100 000 světelných let.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Rameno Orionu",
+      "stats": [
+        [
+          "Poloha",
+          "Ostruha Orionu"
+        ],
+        [
+          "Od jádra",
+          "~26 000 sv. let"
+        ],
+        [
+          "Disk",
+          ">100 000 sv. let"
+        ],
+        [
+          "Oběh",
+          "~230 mil. let"
+        ]
+      ],
+      "name": "Disk Mléčné dráhy",
+      "accept": []
+    },
+    "sci_sgra": {
+      "topic": "Galaktické jádro (Sagittarius A*)",
+      "section": "Galaxie",
+      "p1": "Co je Sagittarius A*?",
+      "a1": "Supermasivní černá díra ve středu Mléčné dráhy.",
+      "p2": "Jak byla určena její hmotnost?",
+      "a2": "Z oběžných drah S-hvězd obíhajících kolem kompaktního středu.",
+      "context": "Sagittarius A* má hmotnost asi čtyř milionů Sluncí.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · SMBH Sagittarius A*",
+      "stats": [
+        [
+          "Objekt",
+          "Sagittarius A*"
+        ],
+        [
+          "Hmotnost",
+          "~4 mil. hmotností Slunce"
+        ],
+        [
+          "Důkaz",
+          "Dráhy S-hvězd (S2)"
+        ],
+        [
+          "Snímek",
+          "EHT"
+        ]
+      ],
+      "name": "Galaktické jádro (Sagittarius A*)",
+      "accept": []
+    },
+    "sci_localgroup": {
+      "topic": "Místní skupina galaxií",
+      "section": "Galaxie",
+      "p1": "Co je Místní skupina?",
+      "a1": "Gravitačně vázaná skupina zahrnující Mléčnou dráhu, Andromedu a Trojúhelník.",
+      "p2": "Obsahuje Místní skupina jen velké spirální galaxie?",
+      "a2": "Ne. Zahrnuje především desítky trpasličích galaxií.",
+      "context": "Místní skupina čítá přes 50 známých galaxií.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · 50+ vázaných galaxií",
+      "stats": [
+        [
+          "Spirály",
+          "MD, M31, M33"
+        ],
+        [
+          "Složení",
+          "50+ (většinou trpaslíci)"
+        ],
+        [
+          "Rozsah",
+          "~10 mil. sv. let"
+        ],
+        [
+          "Okolí",
+          "Okraj Nadkupy v Panně"
+        ]
+      ],
+      "name": "Místní skupina galaxií",
+      "accept": []
+    },
+    "sci_andromeda": {
+      "topic": "Galaxie v Andromedě",
+      "section": "Galaxie",
+      "p1": "Jaké je běžné katalogové označení galaxie v Andromedě?",
+      "a1": "M31 (také NGC 224).",
+      "p2": "Která velká spirální galaxie je nejbližším sousedem Mléčné dráhy?",
+      "a2": "Galaxie v Andromedě.",
+      "context": "M31 leží asi 2,5 milionu světelných let daleko a je vidět pouhým okem.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · M31 · NGC 224",
+      "stats": [
+        [
+          "Katalog",
+          "M31 / NGC 224"
+        ],
+        [
+          "Vzdálenost",
+          "~2,5 mil. sv. let"
+        ],
+        [
+          "Typ",
+          "Velká spirální"
+        ],
+        [
+          "Srážka",
+          "Závisí na modelech"
+        ]
+      ],
+      "name": "Galaxie v Andromedě",
+      "accept": []
+    },
+    "sci_triangulum": {
+      "topic": "Galaxie v Trojúhelníku",
+      "section": "Galaxie",
+      "p1": "Jaké je katalogové označení galaxie v Trojúhelníku?",
+      "a1": "M33 (také NGC 598).",
+      "p2": "Jakým typem galaxie je M33?",
+      "a2": "Spirální galaxie bez příčky nebo se slabou příčkou.",
+      "context": "Patří do Místní skupiny; kvůli nízké plošné jasnosti je obtížnější než M31.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · M33 · NGC 598",
+      "stats": [
+        [
+          "Katalog",
+          "M33 / NGC 598"
+        ],
+        [
+          "Pořadí",
+          "3. v Místní skupině"
+        ],
+        [
+          "Typ",
+          "Spirální"
+        ],
+        [
+          "Vzdálenost",
+          "~2,7 mil. sv. let"
+        ]
+      ],
+      "name": "Galaxie v Trojúhelníku",
+      "accept": []
+    },
+    "sci_spiral": {
+      "topic": "Spirální galaxie",
+      "section": "Galaxie",
+      "p1": "Jaké jsou hlavní složky typické spirální galaxie?",
+      "a1": "Zploštělý disk se spirálními rameny, centrální výduť a rozsáhlé halo.",
+      "p2": "Kde nejčastěji vznikají mladé hvězdy?",
+      "a2": "V plynných spirálních ramenech a hvězdotvorných oblastech disku.",
+      "context": "Obsahují mnoho plynu a prachu; staré hvězdy převažují ve výduti a halu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Disk · Výduť · Halo",
+      "stats": [
+        [
+          "Složky",
+          "Disk, výduť, ramena, halo"
+        ],
+        [
+          "Mladé hvězdy",
+          "V ramenech"
+        ],
+        [
+          "Prostředí",
+          "Plyn a prach"
+        ],
+        [
+          "Příklady",
+          "MD, M31, M51"
+        ]
+      ],
+      "name": "Spirální galaxie",
+      "accept": []
+    },
+    "sci_elliptical": {
+      "topic": "Eliptická galaxie",
+      "section": "Galaxie",
+      "p1": "Co je eliptická galaxie?",
+      "a1": "Galaxie hladkého kulovitého či protáhlého tvaru bez zjevné spirální struktury.",
+      "p2": "Čeho mají obří eliptické galaxie méně než spirální?",
+      "a2": "Chladného plynu a prachu pro další zrod hvězd.",
+      "context": "Sahají od téměř kulových po silně protáhlé a obsahují převážně staré hvězdy.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Hladký sféroid",
+      "stats": [
+        [
+          "Tvar",
+          "Kulatý až protáhlý"
+        ],
+        [
+          "Plyn",
+          "Velmi málo chladného"
+        ],
+        [
+          "Hvězdy",
+          "Převážně staré"
+        ],
+        [
+          "Příklad",
+          "M87 (Virgo A)"
+        ]
+      ],
+      "name": "Eliptická galaxie",
+      "accept": []
+    },
+    "sci_irregular": {
+      "topic": "Nepravidelná galaxie",
+      "section": "Galaxie",
+      "p1": "Co je nepravidelná galaxie?",
+      "a1": "Galaxie bez výrazného spirálního či eliptického tvaru.",
+      "p2": "Proč v některých probíhá bouřlivý zrod hvězd?",
+      "a2": "Uchovávají dostatek plynu a prachu, často povzbuzený slapovými interakcemi.",
+      "context": "Velký a Malý Magellanův oblak jsou blízké trpasličí nepravidelné galaxie.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Asymetrický tvar",
+      "stats": [
+        [
+          "Tvar",
+          "Bez spirál i elipsy"
+        ],
+        [
+          "Prostředí",
+          "Často bohatá na plyn"
+        ],
+        [
+          "Příčina",
+          "Slapové interakce"
+        ],
+        [
+          "Příklady",
+          "VMO a MMO"
+        ]
+      ],
+      "name": "Nepravidelná galaxie",
+      "accept": []
+    },
+    "sci_lenticular": {
+      "topic": "Čočková galaxie",
+      "section": "Galaxie",
+      "p1": "Co je čočková (S0) galaxie?",
+      "a1": "Disková galaxie s centrální výdutí, ale bez zřetelných spirálních ramen.",
+      "p2": "Čím se liší od typické spirální galaxie?",
+      "a2": "Mívá méně chladného plynu, slabší zrod hvězd a postrádá jasná ramena.",
+      "context": "Tvoří přechodný typ mezi spirálními a eliptickými galaxiemi.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Třída S0",
+      "stats": [
+        [
+          "Třída",
+          "Přechodný typ S0"
+        ],
+        [
+          "Struktura",
+          "Disk + výduť"
+        ],
+        [
+          "Rozdíl",
+          "Bez jasných ramen"
+        ],
+        [
+          "Příklad",
+          "M102 / Vřeteno"
+        ]
+      ],
+      "name": "Čočková galaxie",
+      "accept": []
+    },
+    "sci_agn": {
+      "topic": "Aktivní galaktické jádro (AGN)",
+      "section": "Galaxie",
+      "p1": "Co pohání aktivní galaktické jádro (AGN)?",
+      "a1": "Akrece hmoty na supermasivní černou díru ve středu galaxie.",
+      "p2": "Vyzařuje světlo AGN samotná černá díra?",
+      "a2": "Většina záření pochází z horkého akrečního disku a okolí, ne zevnitř horizontu.",
+      "context": "AGN září napříč spektrem a mohou vysílat mohutné výtrysky.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · SMBH + Akrece + Výtrysky",
+      "stats": [
+        [
+          "Motor",
+          "Akreující SMBH"
+        ],
+        [
+          "Světlo",
+          "Disk a výtrysky"
+        ],
+        [
+          "Třídy",
+          "Seyfert, kvasary, blazary"
+        ],
+        [
+          "Jasnost",
+          "Přesvítí galaxii"
+        ]
+      ],
+      "name": "Aktivní galaktické jádro (AGN)",
+      "accept": []
+    },
+    "sci_quasar": {
+      "topic": "Kvasar",
+      "section": "Galaxie",
+      "p1": "Co je kvasar?",
+      "a1": "Extrémně svítivé aktivní galaktické jádro, často jasnější než celá hostitelská galaxie.",
+      "p2": "Co pohání jeho ohromný výkon?",
+      "a2": "Rychlá akrece plynu na supermasivní černou díru.",
+      "context": "Mnoho kvasarů leží velmi daleko a ukazuje raný vesmír.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Ultrasvítivé AGN",
+      "stats": [
+        [
+          "Svítivost",
+          "Přesvítí celé galaxie"
+        ],
+        [
+          "Motor",
+          "Rychlá akrece SMBH"
+        ],
+        [
+          "Epocha",
+          "Raný vesmír"
+        ],
+        [
+          "Název",
+          "Kvazihvězdný zdroj"
+        ]
+      ],
+      "name": "Kvasar",
+      "accept": []
+    },
+    "sci_blazar": {
+      "topic": "Blazar",
+      "section": "Galaxie",
+      "p1": "Co je blazar?",
+      "a1": "Aktivní galaxie, jejíž relativistický výtrysk míří téměř přímo k Zemi.",
+      "p2": "Proč se jasnost blazaru mění tak prudce?",
+      "a2": "Relativistické usměrnění (beaming) silně zesiluje záření výtrysku směrem k nám.",
+      "context": "Blazary jsou třídou AGN, nikoli samostatným základním tvarem galaxie.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Výtrysk k pozorovateli",
+      "stats": [
+        [
+          "Geometrie",
+          "Výtrysk míří k nám"
+        ],
+        [
+          "Efekt",
+          "Relativistický beaming"
+        ],
+        [
+          "Proměnnost",
+          "Rychlé záblesky"
+        ],
+        [
+          "Spektrum",
+          "Rádio až gama"
+        ]
+      ],
+      "name": "Blazar",
+      "accept": []
+    },
+    "sci_merger": {
+      "topic": "Interakce galaxií",
+      "section": "Galaxie",
+      "p1": "Co se děje při těsném průletu dvou galaxií?",
+      "a1": "Gravitace deformuje jejich tvar, spouští zrod hvězd a může vést ke splynutí.",
+      "p2": "Srážejí se při splynutí běžně jednotlivé hvězdy?",
+      "a2": "Ne. Mezery mezi hvězdami jsou obrovské, takže přímé srážky jsou krajně vzácné.",
+      "context": "Plynová mračna se stlačují v nové hvězdy, zatímco gravitace přetváří galaxie.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Slapové chvosty a splynutí",
+      "stats": [
+        [
+          "Efekt",
+          "Chvosty a zrod hvězd"
+        ],
+        [
+          "Hvězdy",
+          "Téměř se nesrážejí"
+        ],
+        [
+          "Plyn",
+          "Stlačení → nové hvězdy"
+        ],
+        [
+          "Příklady",
+          "M51 a Tykadla"
+        ]
+      ],
+      "name": "Interakce galaxií",
+      "accept": []
+    },
+    "sci_cluster": {
+      "topic": "Kupa galaxií",
+      "section": "Galaxie",
+      "p1": "Co je kupa galaxií?",
+      "a1": "Gravitačně vázaná soustava stovek až tisíců galaxií, horkého plynu a temné hmoty.",
+      "p2": "Která složka hmotnosti v kupě dominuje?",
+      "a2": "Temná hmota.",
+      "context": "Kupy patří k největším gravitačně vázaným strukturám ve vesmíru.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Vázaná soustava",
+      "stats": [
+        [
+          "Členové",
+          "Stovky až tisíce galaxií"
+        ],
+        [
+          "Hmota",
+          "Halo temné hmoty"
+        ],
+        [
+          "Plyn",
+          "Horký rentgenový"
+        ],
+        [
+          "Příklady",
+          "V Panně a Coma"
+        ]
+      ],
+      "name": "Kupa galaxií",
+      "accept": []
+    },
+    "sci_cosmicweb": {
+      "topic": "Kosmická pavučina",
+      "section": "Galaxie",
+      "p1": "Co je kosmická pavučina?",
+      "a1": "Velkorozměrová síť galaktických vláken, stěn, kup a obřích prázdnot (voidů).",
+      "p2": "Co vykresluje velkorozměrové rozložení hmoty?",
+      "a2": "Galaxie a plyn uspořádané podél gravitačních vláken a stěn.",
+      "context": "Temná hmota tvoří gravitační kostru kosmické pavučiny.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Galaxie · Vlákna a prázdnoty",
+      "stats": [
+        [
+          "Stavba",
+          "Vlákna, uzly a voidy"
+        ],
+        [
+          "Uzly",
+          "Hmotné kupy"
+        ],
+        [
+          "Kostra",
+          "Temná hmota"
+        ],
+        [
+          "Měřítko",
+          "Stovky mil. sv. let"
+        ]
+      ],
+      "name": "Kosmická pavučina",
+      "accept": []
+    },
+    "sci_exo_def": {
+      "topic": "Exoplaneta",
+      "section": "Exoplanety",
+      "p1": "Co je exoplaneta?",
+      "a1": "Planeta obíhající kolem jiné hvězdy než Slunce.",
+      "p2": "Jsou všechny exoplanety v Mléčné dráze?",
+      "a2": "Téměř všechny potvrzené leží v Mléčné dráze; extragalaktické kandidáty je velmi těžké ověřit.",
+      "context": "Zahrnují kamenné světy i plynné obry na rozmanitých drahách.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Mimosluneční svět",
+      "stats": [
+        [
+          "Definice",
+          "Obíhá jinou hvězdu"
+        ],
+        [
+          "Galaxie",
+          "Téměř vše v MD"
+        ],
+        [
+          "Typy",
+          "Kamenné až obři"
+        ],
+        [
+          "Archiv",
+          "NASA Exoplanet Archive"
+        ]
+      ],
+      "name": "Exoplaneta",
+      "accept": []
+    },
+    "sci_transit": {
+      "topic": "Tranzitní metoda",
+      "section": "Exoplanety",
+      "p1": "Jak tranzitní metoda odhaluje exoplanetu?",
+      "a1": "Měří drobný opakovaný pokles jasnosti hvězdy při přechodu planety před jejím kotoučem.",
+      "p2": "Co primárně určuje hloubka tranzitu?",
+      "a2": "Poměr poloměru planety a hvězdy (při známé geometrii a poloměru hvězdy).",
+      "context": "Tranzit nastává, je-li dráha planety natočena téměř hranou k nám.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Světelná křivka",
+      "stats": [
+        [
+          "Signál",
+          "Pokles jasnosti hvězdy"
+        ],
+        [
+          "Určuje",
+          "Poměr R_p/R_*"
+        ],
+        [
+          "Podmínka",
+          "Dráha z boku"
+        ],
+        [
+          "Mise",
+          "Kepler · TESS"
+        ]
+      ],
+      "name": "Tranzitní metoda",
+      "accept": []
+    },
+    "sci_radvel": {
+      "topic": "Radiální rychlosti",
+      "section": "Exoplanety",
+      "p1": "Jak metoda radiálních rychlostí odhaluje exoplanety?",
+      "a1": "Měří periodické Dopplerovy posuvy spektra hvězdy vyvolané pohybem kolem těžiště.",
+      "p2": "Co poskytuje nejbezprostředněji?",
+      "a2": "Minimální hmotnost planety (M sin i) a parametry dráhy.",
+      "context": "V kombinaci s tranzitem umožňuje určit skutečnou hmotnost i hustotu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Dopplerův posuv",
+      "stats": [
+        [
+          "Signál",
+          "Posuv spektra hvězdy"
+        ],
+        [
+          "Příčina",
+          "Pohyb kolem těžiště"
+        ],
+        [
+          "Určuje",
+          "Min. hmotnost (M sin i)"
+        ],
+        [
+          "Synergie",
+          "S tranzitem → hustota"
+        ]
+      ],
+      "name": "Radiální rychlosti",
+      "accept": []
+    },
+    "sci_direct": {
+      "topic": "Přímé zobrazení",
+      "section": "Exoplanety",
+      "p1": "Co je přímé zobrazení exoplanety?",
+      "a1": "Oddělení a zachycení světla samotné planety namísto nepřímého odvozování z hvězdy.",
+      "p2": "Proč je přímé zobrazení tak obtížné?",
+      "a2": "Mateřská hvězda bývá nesrovnatelně jasnější a na obloze leží těsně vedle planety.",
+      "context": "Nejlépe funguje pro mladé, horké a jasné obry daleko od hvězdy.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Koronograf a AO",
+      "stats": [
+        [
+          "Cíl",
+          "Vlastní světlo planety"
+        ],
+        [
+          "Překážka",
+          "Oslnění od hvězdy"
+        ],
+        [
+          "Cíle",
+          "Mladí horký obři"
+        ],
+        [
+          "Nástroj",
+          "Koronograf + AO"
+        ]
+      ],
+      "name": "Přímé zobrazení",
+      "accept": []
+    },
+    "sci_microlens": {
+      "topic": "Mikročočkování",
+      "section": "Exoplanety",
+      "p1": "Jak gravitační mikročočkování odhalí exoplanetu?",
+      "a1": "Bližší hvězda zesílí světlo hvězdy v pozadí a planeta přidá krátký vrchol na světelné křivce.",
+      "p2": "Jaké planety nachází obzvlášť dobře?",
+      "a2": "Planety na širokých drahách i volně plující bludné planety.",
+      "context": "Úkaz je zpravidla jednorázový, takže opakované měření je složité.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Špička křivky",
+      "stats": [
+        [
+          "Mechanismus",
+          "Gravitační zesílení"
+        ],
+        [
+          "Znak",
+          "Krátký druhý vrchol"
+        ],
+        [
+          "Výhoda",
+          "Chladné a bludné"
+        ],
+        [
+          "Omezení",
+          "Jednorázová událost"
+        ]
+      ],
+      "name": "Mikročočkování",
+      "accept": []
+    },
+    "sci_astrometry": {
+      "topic": "Astrometrie",
+      "section": "Exoplanety",
+      "p1": "Jak detekuje exoplanety astrometrie?",
+      "a1": "Měří nepatrné kývání polohy hvězdy na obloze vlivem obíhající planety.",
+      "p2": "Co pomáhá určit?",
+      "a2": "Trojrozměrnou dráhu a skutečnou hmotnost planety.",
+      "context": "Doplňuje radiální rychlosti, které měří pohyb podél zorného paprsku.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Kývání na obloze",
+      "stats": [
+        [
+          "Signál",
+          "2D mikrokývání hvězdy"
+        ],
+        [
+          "Určuje",
+          "Skutečnou hmotnost a dráhu"
+        ],
+        [
+          "Cíle",
+          "Obři na širokých drahách"
+        ],
+        [
+          "Mise",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Astrometrie",
+      "accept": []
+    },
+    "sci_habzone": {
+      "topic": "Obyvatelná zóna",
+      "section": "Exoplanety",
+      "p1": "Co je obyvatelná zóna kolem hvězdy?",
+      "a1": "Rozsah vzdáleností, kde by kamenná planeta s vhodnou atmosférou mohla udržet kapalnou vodu.",
+      "p2": "Dokazuje poloha v obyvatelné zóně, že je planeta obyvatelná či obydlená?",
+      "a2": "Ne. Rozhoduje atmosféra, geologie, aktivita hvězdy a řada dalších faktorů.",
+      "context": "Je to jen první výběrový filtr, nikoli důkaz života.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Pás kapalné vody",
+      "stats": [
+        [
+          "Podmínka",
+          "Kapalná voda na povrchu"
+        ],
+        [
+          "Faktor",
+          "Svítivost hvězdy"
+        ],
+        [
+          "Pozor",
+          "Nedokazuje život"
+        ],
+        [
+          "Příklady",
+          "Země, Kepler-186f"
+        ]
+      ],
+      "name": "Obyvatelná zóna",
+      "accept": []
+    },
+    "sci_hotjup": {
+      "topic": "Horký Jupiter",
+      "section": "Exoplanety",
+      "p1": "Co je horký Jupiter?",
+      "a1": "Plynný obr na velmi těsné dráze u hvězdy, často s oběžnou dobou jen několik dnů.",
+      "p2": "Proč je snazší je odhalit než planety podobné Zemi?",
+      "a2": "Velký rozměr a těsná dráha vytvářejí silné tranzity i výrazné radiální rychlosti.",
+      "context": "Jejich objev změnil představy, že obři mohou obíhat jen daleko od hvězd.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Těsný plynný obr",
+      "stats": [
+        [
+          "Dráha",
+          "Velmi těsná (dny)"
+        ],
+        [
+          "Typ",
+          "Obr typu Jupiteru"
+        ],
+        [
+          "Detekce",
+          "Silný tranzit i RV"
+        ],
+        [
+          "Prototyp",
+          "51 Pegasi b"
+        ]
+      ],
+      "name": "Horký Jupiter",
+      "accept": []
+    },
+    "sci_superearth": {
+      "topic": "Superzemě",
+      "section": "Exoplanety",
+      "p1": "Co obvykle označuje pojem superzemě?",
+      "a1": "Planetu hmotnější než Země, ale podstatně lehčí než ledoví obři Sluneční soustavy.",
+      "p2": "Znamená superzemě automaticky povrch podobný Zemi?",
+      "a2": "Ne. Jde jen o kategorii hmotnosti či velikosti, nikoli potvrzený povrch.",
+      "context": "Některé jsou kamenné, jiné mohou mít husté plynné obálky.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · 1–10 hmotností Země",
+      "stats": [
+        [
+          "Rozsah",
+          "> Země, < Neptun"
+        ],
+        [
+          "Povaha",
+          "Kámen, oceán nebo plyn"
+        ],
+        [
+          "Pozor",
+          "Ne nutně jako Země"
+        ],
+        [
+          "Výskyt",
+          "Velmi běžné"
+        ]
+      ],
+      "name": "Superzemě",
+      "accept": []
+    },
+    "sci_transspec": {
+      "topic": "Transmisní spektroskopie",
+      "section": "Exoplanety",
+      "p1": "Jak se zkoumá atmosféra exoplanety během tranzitu?",
+      "a1": "Měřením změn ve spektru hvězdy, když její světlo prochází okrajem atmosféry planety.",
+      "p2": "Co odhalují absorpční čáry?",
+      "a2": "Přítomnost atmosférických molekul nebo mraků podle kvality dat a modelů.",
+      "context": "JWST a další observatoře tuto metodu využívají k výzkumu atmosfér.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Filtrované světlo",
+      "stats": [
+        [
+          "Okamžik",
+          "Během tranzitu"
+        ],
+        [
+          "Fyzika",
+          "Pohlcování na λ plynů"
+        ],
+        [
+          "Hledá",
+          "H₂O, CO₂, CH₄, Na, mraky"
+        ],
+        [
+          "Dalekohled",
+          "JWST"
+        ]
+      ],
+      "name": "Transmisní spektroskopie",
+      "accept": []
+    },
+    "sci_density": {
+      "topic": "Hustota planety",
+      "section": "Exoplanety",
+      "p1": "Jak se odhaduje průměrná hustota exoplanety?",
+      "a1": "Spojením poloměru z tranzitu a hmotnosti z radiálních rychlostí.",
+      "p2": "Co hustota napovídá o složení?",
+      "a2": "Zda jde spíše o kamenný, vodnatý nebo plynný svět (s jistou nejednoznačností).",
+      "context": "Přesnost závisí na nejistotě měření a modelech nitra.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Hmotnost ÷ Objem",
+      "stats": [
+        [
+          "Poloměr",
+          "Z hloubky tranzitu"
+        ],
+        [
+          "Hmotnost",
+          "Z radiálních rychlostí"
+        ],
+        [
+          "Vysoká ρ",
+          "Kamenná / železo"
+        ],
+        [
+          "Nízká ρ",
+          "Plynná obálka / voda"
+        ]
+      ],
+      "name": "Hustota planety",
+      "accept": []
+    },
+    "sci_51pegb": {
+      "topic": "51 Pegasi b",
+      "section": "Exoplanety",
+      "p1": "Proč je 51 Pegasi b historicky zásadní?",
+      "a1": "První exoplaneta objevená u hvězdy podobné Slunci (1995).",
+      "p2": "Jakým typem planety je 51 Pegasi b?",
+      "a2": "Horký Jupiter.",
+      "context": "Objev M. Mayora a D. Queloze (Nobelova cena 2019) odstartoval novou éru.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · 1. u sluneční hvězdy",
+      "stats": [
+        [
+          "Rok",
+          "1995 (Mayor & Queloz)"
+        ],
+        [
+          "Cena",
+          "Nobelova cena 2019"
+        ],
+        [
+          "Typ",
+          "Horký Jupiter (4,2 dne)"
+        ],
+        [
+          "Metoda",
+          "Radiální rychlosti"
+        ]
+      ],
+      "name": "51 Pegasi b",
+      "accept": []
+    },
+    "sci_kepler186f": {
+      "topic": "Kepler-186f",
+      "section": "Exoplanety",
+      "p1": "Proč je Kepler-186f přelomová exoplaneta?",
+      "a1": "První planeta velikosti Země nalezená v obyvatelné zóně jiné hvězdy.",
+      "p2": "Dokazuje to přítomnost oceánů či života?",
+      "a2": "Ne. Její atmosféru ani povrch zatím dostatečně neznáme.",
+      "context": "Kepler-186 je malý a chladný červený trpaslík.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · 1. velikosti Země v OZ",
+      "stats": [
+        [
+          "Velikost",
+          "~1,17 poloměru Země"
+        ],
+        [
+          "Hvězda",
+          "Červený trpaslík"
+        ],
+        [
+          "Dráha",
+          "Vnější okraj OZ"
+        ],
+        [
+          "Milník",
+          "1. velikosti Země v OZ"
+        ]
+      ],
+      "name": "Kepler-186f",
+      "accept": []
+    },
+    "sci_proximab": {
+      "topic": "Proxima Centauri b",
+      "section": "Exoplanety",
+      "p1": "Co je Proxima Centauri b?",
+      "a1": "Planeta u Proximy Centauri, nejbližší hvězdy ke Slunci (~4,2 sv. roku).",
+      "p2": "Zaručuje její dráha u červeného trpaslíka obyvatelné klima?",
+      "a2": "Ne. Silné erupce hvězdy, udržení atmosféry a klima zůstávají neznámou.",
+      "context": "Oznámena roku 2016; klíčový blízký cíl výzkumu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Nejbližší (4,24 ly)",
+      "stats": [
+        [
+          "Vzdálenost",
+          "4,24 sv. roku"
+        ],
+        [
+          "Hvězda",
+          "Červený trpaslík Proxima"
+        ],
+        [
+          "Perioda",
+          "~11,2 dne"
+        ],
+        [
+          "Riziko",
+          "Silné hvězdné erupce"
+        ]
+      ],
+      "name": "Proxima Centauri b",
+      "accept": []
+    },
+    "sci_trappist1": {
+      "topic": "Soustava TRAPPIST-1",
+      "section": "Exoplanety",
+      "p1": "Čím je soustava TRAPPIST-1 výjimečná?",
+      "a1": "Sedm planet zhruba velikosti Země kolem ultrachladného červeného trpaslíka ~40 sv. let daleko.",
+      "p2": "Proč je vhodná pro studium atmosfér?",
+      "a2": "Kompaktní soustava s tranzity umožňuje opakovaně sledovat více kamenných světů.",
+      "context": "Planety nesou označení b až h; jejich atmosféry zkoumá JWST.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · 7 světů velikosti Země",
+      "stats": [
+        [
+          "Planety",
+          "7 světů (b–h)"
+        ],
+        [
+          "Hvězda",
+          "Ultrachladný trpaslík"
+        ],
+        [
+          "Vzdálenost",
+          "~40 sv. let (Vodnář)"
+        ],
+        [
+          "Význam",
+          "Hlavní cíl JWST"
+        ]
+      ],
+      "name": "Soustava TRAPPIST-1",
+      "accept": []
+    },
+    "sci_rogue": {
+      "topic": "Bludná planeta",
+      "section": "Exoplanety",
+      "p1": "Co je bludná (volně plující) planeta?",
+      "a1": "Objekt planetární hmotnosti neobíhající kolem žádné hvězdy.",
+      "p2": "Umí mikročočkování odhalit bludné planety?",
+      "a2": "Ano. Jejich gravitace krátce zesílí světlo hvězdy v pozadí.",
+      "context": "Část mohla být vyvržena z planetárních soustav, jiné vznikly samostatně.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Volně plující svět",
+      "stats": [
+        [
+          "Dráha",
+          "Bez hvězdy"
+        ],
+        [
+          "Původ",
+          "Vyvržení či kolaps"
+        ],
+        [
+          "Hledání",
+          "Mikročočkování a IR"
+        ],
+        [
+          "Teplo",
+          "Pouze vnitřní"
+        ]
+      ],
+      "name": "Bludná planeta",
+      "accept": []
+    },
+    "sci_exocount": {
+      "topic": "Počet potvrzených exoplanet",
+      "section": "Exoplanety",
+      "p1": "Kolik potvrzených exoplanet evidoval NASA Exoplanet Archive k 10. prosinci 2026?",
+      "a1": "6 477 potvrzených planet (stav archivu 10. 12. 2026).",
+      "p2": "Proč musí celkový počet exoplanet vždy obsahovat datum?",
+      "a2": "Číslo se průběžně mění s ověřováním nových objevů a úpravami katalogů.",
+      "context": "Jde o datovaný snímek archivu, nikoli stálou konstantu.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · 6 477 světů (pros. 2026)",
+      "stats": [
+        [
+          "Potvrzeno",
+          "6 477 exoplanet"
+        ],
+        [
+          "Datum",
+          "10. prosince 2026"
+        ],
+        [
+          "Zdroj",
+          "NASA Exoplanet Archive"
+        ],
+        [
+          "Pravidlo",
+          "Vždy uvádět datum"
+        ]
+      ],
+      "name": "Počet potvrzených exoplanet",
+      "accept": []
+    },
+    "sci_life": {
+      "topic": "Důkazy života",
+      "section": "Exoplanety",
+      "p1": "Znamená planeta v obyvatelné zóně nález života?",
+      "a1": "Ne. Označuje jen dráhu, kde by za vhodných podmínek mohla existovat kapalná voda.",
+      "p2": "Co vědci potřebují k posouzení obyvatelnosti?",
+      "a2": "Složení atmosféry, hvězdné prostředí, klima, povrch a nezávislé linie důkazů.",
+      "context": "Potvrzený důkaz mimozemského života zatím neexistuje.",
+      "date": "Ověřeno 17. 12. 2026",
+      "badge": "Exoplanety · Kontext biosignatur",
+      "stats": [
+        [
+          "Pouze OZ",
+          "Není důkazem života"
+        ],
+        [
+          "Nutné",
+          "Atmosféra a biosignatury"
+        ],
+        [
+          "Riziko",
+          "Abiotické plyny"
+        ],
+        [
+          "Kontext",
+          "Aktivita hvězdy"
+        ]
+      ],
+      "name": "Důkazy života",
+      "accept": []
     }
   }
 }

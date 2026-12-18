@@ -230,5 +230,150 @@
     "conf": 1,
     "extendNew": 0,
     "extendRev": 0
+  },
+  "1984729550700": {
+    "id": 1984729550700,
+    "name": "Astra — 3D Astronomy::07 Messier Catalogue",
+    "mod": 1797535691,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "40 additional high-value Messier objects; the original five Messier objects remain in the interactive Night Sky set. Distances are approximate.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550800": {
+    "id": 1984729550800,
+    "name": "Astra — 3D Astronomy::08 Constellations — Complete 88",
+    "mod": 1797535691,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "The 50 constellations missing from the original 38, completing the 88 IAU constellation names and abbreviations. Atlas reference cards (not 3D star-pattern scenes).",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729550900": {
+    "id": 1984729550900,
+    "name": "Astra — 3D Astronomy::09 Astrophysics",
+    "mod": 1797535691,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "Stellar structure and evolution, compact objects, radiation, cosmology, and major astrophysical concepts.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729551000": {
+    "id": 1984729551000,
+    "name": "Astra — 3D Astronomy::10 Galaxies",
+    "mod": 1797535691,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "Galaxy morphology, Milky Way structure, Local Group, active galaxies, and large-scale structure.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
+  },
+  "1984729551100": {
+    "id": 1984729551100,
+    "name": "Astra — 3D Astronomy::11 Exoplanets",
+    "mod": 1797535691,
+    "usn": -1,
+    "lrnToday": [
+      0,
+      0
+    ],
+    "revToday": [
+      0,
+      0
+    ],
+    "newToday": [
+      0,
+      0
+    ],
+    "timeToday": [
+      0,
+      0
+    ],
+    "collapsed": false,
+    "browserCollapsed": false,
+    "desc": "Exoplanet detection, properties, example systems, atmospheric study, and time-stamped archive statistics.",
+    "dyn": 0,
+    "conf": 1,
+    "extendNew": 0,
+    "extendRev": 0
   }
 }

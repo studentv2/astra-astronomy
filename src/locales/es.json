@@ -9,7 +9,8 @@
     "direction": "ltr",
     "translators": [
       "studentv2"
-    ]
+    ],
+    "version": "1.4.3"
   },
   "ui": {
     "whole_solar_system": "Todo el sistema",
@@ -93,6 +94,30 @@
       "master_80": [
         "Maestro del cosmos",
         "Descubre 80+ objetos en Astra Studio"
+      ],
+      "iau_88": [
+        "Atlas celeste completo",
+        "Descubre las 88 constelaciones oficiales de la UAI"
+      ],
+      "messier_25": [
+        "Maratón Messier",
+        "Descubre 25+ objetos de cielo profundo de Messier"
+      ],
+      "astro_15": [
+        "Astrofísico",
+        "Domina 15+ conceptos de astrofísica"
+      ],
+      "galaxies_12": [
+        "Cartógrafo galáctico",
+        "Domina 12+ temas de galaxias y red cósmica"
+      ],
+      "exo_12": [
+        "Cazador de exoplanetas",
+        "Domina 12+ exoplanetas y métodos de detección"
+      ],
+      "grand_200": [
+        "Gran maestro cósmico",
+        "Descubre 200+ objetos en Astra Extended"
       ]
     }
   },
@@ -1190,6 +1215,5073 @@
       "accepted": [
         "Omega Centauri"
       ]
+    }
+  },
+  "ext_bodies": {
+    "b_kepler186f": "Kepler-186f",
+    "b_proximab": "Próxima Centauri b",
+    "b_hotjupiter": "Júpiter caliente",
+    "b_superearth": "Supertierra",
+    "b_rogue": "Planeta errante",
+    "b_redgiant": "Gigante roja",
+    "b_reddwarf": "Enana roja (Tipo M)",
+    "b_whitedwarf": "Enana blanca",
+    "b_neutron": "Estrella de neutrones",
+    "b_cmb": "Fondo cósmico de microondas",
+    "b_bluestar": "Supergigante azul (Tipo O)",
+    "b_bstar": "Estrella blancoazulada (B)",
+    "b_fstar": "Estrella blancoamarilla (F)",
+    "b_kstar": "Enana naranja (Tipo K)",
+    "b_coronagraph": "Máscara del coronógrafo"
+  },
+  "extended_notes": {
+    "con_ant": {
+      "topic": "Máquina Neumática (Antlia)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Ant?",
+      "a1": "Máquina Neumática (Antlia)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Máquina Neumática (Antlia)?",
+      "a2": "Ant",
+      "context": "Constelación austral tenue que representa una bomba de aire; introducida por Nicolas-Louis de Lacaille.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Ant",
+      "stats": [
+        [
+          "Código UAI",
+          "Ant"
+        ],
+        [
+          "Estrella más brillante",
+          "α Ant (mag +4.3)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Abril"
+        ]
+      ],
+      "name": "Máquina Neumática",
+      "accept": [
+        "Máquina Neumática",
+        "Máquina Neumática (Antlia)",
+        "Antlia",
+        "Ant"
+      ]
+    },
+    "con_aps": {
+      "topic": "Ave del Paraíso (Apus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Aps?",
+      "a1": "Ave del Paraíso (Apus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Ave del Paraíso (Apus)?",
+      "a2": "Aps",
+      "context": "Pequeña constelación muy austral que representa un ave del paraíso.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Aps",
+      "stats": [
+        [
+          "Código UAI",
+          "Aps"
+        ],
+        [
+          "Estrella más brillante",
+          "α Aps (mag +3.8)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Julio"
+        ]
+      ],
+      "name": "Ave del Paraíso",
+      "accept": [
+        "Ave del Paraíso",
+        "Ave del Paraíso (Apus)",
+        "Apus",
+        "Aps"
+      ]
+    },
+    "con_ara": {
+      "topic": "Altar (Ara)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Ara?",
+      "a1": "Altar (Ara)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Altar (Ara)?",
+      "a2": "Ara",
+      "context": "Constelación austral que representa un altar en la Vía Láctea, junto a Escorpio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Ara",
+      "stats": [
+        [
+          "Código UAI",
+          "Ara"
+        ],
+        [
+          "Estrella más brillante",
+          "β Ara (mag +2.8)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Julio"
+        ]
+      ],
+      "name": "Altar",
+      "accept": [
+        "Altar",
+        "Altar (Ara)",
+        "Ara"
+      ]
+    },
+    "con_cae": {
+      "topic": "Cincel (Caelum)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Cae?",
+      "a1": "Cincel (Caelum)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Cincel (Caelum)?",
+      "a2": "Cae",
+      "context": "Pequeña y tenue constelación austral que representa un cincel de escultor.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Cae",
+      "stats": [
+        [
+          "Código UAI",
+          "Cae"
+        ],
+        [
+          "Estrella más brillante",
+          "α Cae (mag +4.5)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Enero"
+        ]
+      ],
+      "name": "Cincel",
+      "accept": [
+        "Cincel",
+        "Cincel (Caelum)",
+        "Caelum",
+        "Cae"
+      ]
+    },
+    "con_cam": {
+      "topic": "Jirafa (Camelopardalis)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Cam?",
+      "a1": "Jirafa (Camelopardalis)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Jirafa (Camelopardalis)?",
+      "a2": "Cam",
+      "context": "Extensa pero tenue constelación boreal entre la Osa Mayor y Casiopea.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Cam",
+      "stats": [
+        [
+          "Código UAI",
+          "Cam"
+        ],
+        [
+          "Estrella más brillante",
+          "β Cam (mag +4.0)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Febrero"
+        ]
+      ],
+      "name": "Jirafa",
+      "accept": [
+        "Jirafa",
+        "Jirafa (Camelopardalis)",
+        "Camelopardalis",
+        "Cam"
+      ]
+    },
+    "con_cvn": {
+      "topic": "Perros de Caza (Canes Venatici)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI CVn?",
+      "a1": "Perros de Caza (Canes Venatici)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Perros de Caza (Canes Venatici)?",
+      "a2": "CVn",
+      "context": "Constelación boreal que alberga la galaxia del Remolino (M51) y el cúmulo globular M3.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · CVn",
+      "stats": [
+        [
+          "Código UAI",
+          "CVn"
+        ],
+        [
+          "Estrella más brillante",
+          "Cor Caroli (mag +2.9)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Mayo"
+        ]
+      ],
+      "name": "Perros de Caza",
+      "accept": [
+        "Perros de Caza",
+        "Perros de Caza (Canes Venatici)",
+        "Canes Venatici",
+        "CVn"
+      ]
+    },
+    "con_cet": {
+      "topic": "Ballena (Cetus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Cet?",
+      "a1": "Ballena (Cetus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Ballena (Cetus)?",
+      "a2": "Cet",
+      "context": "Gran constelación ecuatorial de un monstruo marino; contiene la estrella variable Mira.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Cet",
+      "stats": [
+        [
+          "Código UAI",
+          "Cet"
+        ],
+        [
+          "Estrella más brillante",
+          "Diphda (mag +2.0)"
+        ],
+        [
+          "Hemisferio",
+          "Ecuatorial"
+        ],
+        [
+          "Mejor observación",
+          "Noviembre"
+        ]
+      ],
+      "name": "Ballena",
+      "accept": [
+        "Ballena",
+        "Ballena (Cetus)",
+        "Cetus",
+        "Cet"
+      ]
+    },
+    "con_cha": {
+      "topic": "Camaleón (Chamaeleon)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Cha?",
+      "a1": "Camaleón (Chamaeleon)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Camaleón (Chamaeleon)?",
+      "a2": "Cha",
+      "context": "Pequeña constelación austral próxima al polo sur celeste.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Cha",
+      "stats": [
+        [
+          "Código UAI",
+          "Cha"
+        ],
+        [
+          "Estrella más brillante",
+          "α Cha (mag +4.1)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Abril"
+        ]
+      ],
+      "name": "Camaleón",
+      "accept": [
+        "Camaleón",
+        "Camaleón (Chamaeleon)",
+        "Chamaeleon",
+        "Cha"
+      ]
+    },
+    "con_cir": {
+      "topic": "Compás (Circinus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Cir?",
+      "a1": "Compás (Circinus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Compás (Circinus)?",
+      "a2": "Cir",
+      "context": "Constelación austral compacta de un compás junto a Centauro y Triángulo Austral.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Cir",
+      "stats": [
+        [
+          "Código UAI",
+          "Cir"
+        ],
+        [
+          "Estrella más brillante",
+          "α Cir (mag +3.2)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Junio"
+        ]
+      ],
+      "name": "Compás",
+      "accept": [
+        "Compás",
+        "Compás (Circinus)",
+        "Circinus",
+        "Cir"
+      ]
+    },
+    "con_col": {
+      "topic": "Paloma (Columba)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Col?",
+      "a1": "Paloma (Columba)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Paloma (Columba)?",
+      "a2": "Col",
+      "context": "Constelación austral de una paloma, al sur de la Liebre y cerca del Can Mayor.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Col",
+      "stats": [
+        [
+          "Código UAI",
+          "Col"
+        ],
+        [
+          "Estrella más brillante",
+          "Phact (mag +2.6)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Febrero"
+        ]
+      ],
+      "name": "Paloma",
+      "accept": [
+        "Paloma",
+        "Paloma (Columba)",
+        "Columba",
+        "Col"
+      ]
+    },
+    "con_com": {
+      "topic": "Cabellera de Berenice",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Com?",
+      "a1": "Cabellera de Berenice",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Cabellera de Berenice?",
+      "a2": "Com",
+      "context": "Constelación boreal donde se ubica el cúmulo de galaxias de Coma.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Com",
+      "stats": [
+        [
+          "Código UAI",
+          "Com"
+        ],
+        [
+          "Estrella más brillante",
+          "β Com (mag +4.3)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Mayo"
+        ]
+      ],
+      "name": "Cabellera de Berenice",
+      "accept": [
+        "Cabellera de Berenice",
+        "Coma Berenices",
+        "Com"
+      ]
+    },
+    "con_cra": {
+      "topic": "Corona Austral",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI CrA?",
+      "a1": "Corona Austral",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Corona Austral?",
+      "a2": "CrA",
+      "context": "Pequeña constelación austral en forma de corona cerca de Sagitario y Escorpio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · CrA",
+      "stats": [
+        [
+          "Código UAI",
+          "CrA"
+        ],
+        [
+          "Estrella más brillante",
+          "Meridiana (mag +4.1)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Agosto"
+        ]
+      ],
+      "name": "Corona Austral",
+      "accept": [
+        "Corona Austral",
+        "Corona Australis",
+        "CrA"
+      ]
+    },
+    "con_crv": {
+      "topic": "Cuervo (Corvus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Crv?",
+      "a1": "Cuervo (Corvus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Cuervo (Corvus)?",
+      "a2": "Crv",
+      "context": "Constelación austral compacta cuyas cuatro estrellas principales forman un cuadrilátero inconfundible.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Crv",
+      "stats": [
+        [
+          "Código UAI",
+          "Crv"
+        ],
+        [
+          "Estrella más brillante",
+          "Gienah (mag +2.6)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Mayo"
+        ]
+      ],
+      "name": "Cuervo",
+      "accept": [
+        "Cuervo",
+        "Cuervo (Corvus)",
+        "Corvus",
+        "Crv"
+      ]
+    },
+    "con_crt": {
+      "topic": "Copa (Crater)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Crt?",
+      "a1": "Copa (Crater)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Copa (Crater)?",
+      "a2": "Crt",
+      "context": "Constelación austral tenue que representa una copa, junto a Cuervo y Virgo.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Crt",
+      "stats": [
+        [
+          "Código UAI",
+          "Crt"
+        ],
+        [
+          "Estrella más brillante",
+          "δ Crt (mag +3.6)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Abril"
+        ]
+      ],
+      "name": "Copa",
+      "accept": [
+        "Copa",
+        "Copa (Crater)",
+        "Crater",
+        "Crt"
+      ]
+    },
+    "con_dor": {
+      "topic": "Dorado",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Dor?",
+      "a1": "Dorado",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Dorado?",
+      "a2": "Dor",
+      "context": "Constelación austral que alberga gran parte de la Gran Nube de Magallanes.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Dor",
+      "stats": [
+        [
+          "Código UAI",
+          "Dor"
+        ],
+        [
+          "Estrella más brillante",
+          "α Dor (mag +3.3)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Enero"
+        ]
+      ],
+      "name": "Dorado",
+      "accept": [
+        "Dorado",
+        "Dor"
+      ]
+    },
+    "con_equ": {
+      "topic": "Caballito (Equuleus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Equ?",
+      "a1": "Caballito (Equuleus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Caballito (Equuleus)?",
+      "a2": "Equ",
+      "context": "Diminuta constelación boreal situada justo al oeste de Pegaso.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Equ",
+      "stats": [
+        [
+          "Código UAI",
+          "Equ"
+        ],
+        [
+          "Estrella más brillante",
+          "Kitalpha (mag +3.9)"
+        ],
+        [
+          "Hemisferio",
+          "Ecuatorial"
+        ],
+        [
+          "Mejor observación",
+          "Septiembre"
+        ]
+      ],
+      "name": "Caballito",
+      "accept": [
+        "Caballito",
+        "Caballito (Equuleus)",
+        "Equuleus",
+        "Equ"
+      ]
+    },
+    "con_for": {
+      "topic": "Horno (Fornax)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI For?",
+      "a1": "Horno (Fornax)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Horno (Fornax)?",
+      "a2": "For",
+      "context": "Constelación austral de un horno químico; alberga el cúmulo de galaxias de Fornax.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · For",
+      "stats": [
+        [
+          "Código UAI",
+          "For"
+        ],
+        [
+          "Estrella más brillante",
+          "Dalim (mag +3.9)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Diciembre"
+        ]
+      ],
+      "name": "Horno",
+      "accept": [
+        "Horno",
+        "Horno (Fornax)",
+        "Fornax",
+        "For"
+      ]
+    },
+    "con_gru": {
+      "topic": "Grulla (Grus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Gru?",
+      "a1": "Grulla (Grus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Grulla (Grus)?",
+      "a2": "Gru",
+      "context": "Constelación austral de una grulla con una reconocible cadena de estrellas brillantes.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Gru",
+      "stats": [
+        [
+          "Código UAI",
+          "Gru"
+        ],
+        [
+          "Estrella más brillante",
+          "Alnair (mag +1.7)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Octubre"
+        ]
+      ],
+      "name": "Grulla",
+      "accept": [
+        "Grulla",
+        "Grulla (Grus)",
+        "Grus",
+        "Gru"
+      ]
+    },
+    "con_hor": {
+      "topic": "Reloj (Horologium)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Hor?",
+      "a1": "Reloj (Horologium)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Reloj (Horologium)?",
+      "a2": "Hor",
+      "context": "Constelación austral tenue que representa un reloj de péndulo.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Hor",
+      "stats": [
+        [
+          "Código UAI",
+          "Hor"
+        ],
+        [
+          "Estrella más brillante",
+          "α Hor (mag +3.9)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Diciembre"
+        ]
+      ],
+      "name": "Reloj",
+      "accept": [
+        "Reloj",
+        "Reloj (Horologium)",
+        "Horologium",
+        "Hor"
+      ]
+    },
+    "con_hyi": {
+      "topic": "Hidra Macho (Hydrus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Hyi?",
+      "a1": "Hidra Macho (Hydrus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Hidra Macho (Hydrus)?",
+      "a2": "Hyi",
+      "context": "Pequeña constelación austral de una serpiente marina, distinta de la mucho mayor Hidra.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Hyi",
+      "stats": [
+        [
+          "Código UAI",
+          "Hyi"
+        ],
+        [
+          "Estrella más brillante",
+          "β Hyi (mag +2.8)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Diciembre"
+        ]
+      ],
+      "name": "Hidra Macho",
+      "accept": [
+        "Hidra Macho",
+        "Hidra Macho (Hydrus)",
+        "Hydrus",
+        "Hyi"
+      ]
+    },
+    "con_ind": {
+      "topic": "Indio (Indus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Ind?",
+      "a1": "Indio (Indus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Indio (Indus)?",
+      "a2": "Ind",
+      "context": "Constelación austral tenue introducida en los mapas celestes de la Edad Moderna.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Ind",
+      "stats": [
+        [
+          "Código UAI",
+          "Ind"
+        ],
+        [
+          "Estrella más brillante",
+          "α Ind (mag +3.1)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Septiembre"
+        ]
+      ],
+      "name": "Indio",
+      "accept": [
+        "Indio",
+        "Indio (Indus)",
+        "Indus",
+        "Ind"
+      ]
+    },
+    "con_lac": {
+      "topic": "Lagarto (Lacerta)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Lac?",
+      "a1": "Lagarto (Lacerta)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Lagarto (Lacerta)?",
+      "a2": "Lac",
+      "context": "Pequeña constelación boreal de un lagarto entre el Cisne y Andrómeda.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Lac",
+      "stats": [
+        [
+          "Código UAI",
+          "Lac"
+        ],
+        [
+          "Estrella más brillante",
+          "α Lac (mag +3.8)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Octubre"
+        ]
+      ],
+      "name": "Lagarto",
+      "accept": [
+        "Lagarto",
+        "Lagarto (Lacerta)",
+        "Lacerta",
+        "Lac"
+      ]
+    },
+    "con_lmi": {
+      "topic": "León Menor (Leo Minor)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI LMi?",
+      "a1": "León Menor (Leo Minor)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para León Menor (Leo Minor)?",
+      "a2": "LMi",
+      "context": "Constelación boreal tenue situada entre Leo y la Osa Mayor.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · LMi",
+      "stats": [
+        [
+          "Código UAI",
+          "LMi"
+        ],
+        [
+          "Estrella más brillante",
+          "Praecipua (mag +3.8)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Abril"
+        ]
+      ],
+      "name": "León Menor",
+      "accept": [
+        "León Menor",
+        "León Menor (Leo Minor)",
+        "Leo Minor",
+        "LMi"
+      ]
+    },
+    "con_lep": {
+      "topic": "Liebre (Lepus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Lep?",
+      "a1": "Liebre (Lepus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Liebre (Lepus)?",
+      "a2": "Lep",
+      "context": "Constelación austral de una liebre, justo debajo de Orión.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Lep",
+      "stats": [
+        [
+          "Código UAI",
+          "Lep"
+        ],
+        [
+          "Estrella más brillante",
+          "Arneb (mag +2.6)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Enero"
+        ]
+      ],
+      "name": "Liebre",
+      "accept": [
+        "Liebre",
+        "Liebre (Lepus)",
+        "Lepus",
+        "Lep"
+      ]
+    },
+    "con_lup": {
+      "topic": "Lobo (Lupus)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Lup?",
+      "a1": "Lobo (Lupus)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Lobo (Lupus)?",
+      "a2": "Lup",
+      "context": "Constelación austral de un lobo entre Centauro y Escorpio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Lup",
+      "stats": [
+        [
+          "Código UAI",
+          "Lup"
+        ],
+        [
+          "Estrella más brillante",
+          "α Lup (mag +2.3)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Junio"
+        ]
+      ],
+      "name": "Lobo",
+      "accept": [
+        "Lobo",
+        "Lobo (Lupus)",
+        "Lupus",
+        "Lup"
+      ]
+    },
+    "con_lyn": {
+      "topic": "Lince (Lynx)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Lyn?",
+      "a1": "Lince (Lynx)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Lince (Lynx)?",
+      "a2": "Lyn",
+      "context": "Constelación boreal tenue cuyo nombre alude a la aguda vista necesaria para distinguirla.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Lyn",
+      "stats": [
+        [
+          "Código UAI",
+          "Lyn"
+        ],
+        [
+          "Estrella más brillante",
+          "α Lyn (mag +3.1)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Marzo"
+        ]
+      ],
+      "name": "Lince",
+      "accept": [
+        "Lince",
+        "Lince (Lynx)",
+        "Lynx",
+        "Lyn"
+      ]
+    },
+    "con_men": {
+      "topic": "Mesa (Mensa)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Men?",
+      "a1": "Mesa (Mensa)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Mesa (Mensa)?",
+      "a2": "Men",
+      "context": "Constelación muy austral dedicada a la Montaña de la Mesa; parte de la Gran Nube de Magallanes se extiende hacia ella.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Men",
+      "stats": [
+        [
+          "Código UAI",
+          "Men"
+        ],
+        [
+          "Estrella más brillante",
+          "α Men (mag +5.1)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Enero"
+        ]
+      ],
+      "name": "Mesa",
+      "accept": [
+        "Mesa",
+        "Mesa (Mensa)",
+        "Mensa",
+        "Men"
+      ]
+    },
+    "con_mic": {
+      "topic": "Microscopio (Microscopium)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Mic?",
+      "a1": "Microscopio (Microscopium)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Microscopio (Microscopium)?",
+      "a2": "Mic",
+      "context": "Constelación austral tenue que representa un microscopio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Mic",
+      "stats": [
+        [
+          "Código UAI",
+          "Mic"
+        ],
+        [
+          "Estrella más brillante",
+          "γ Mic (mag +4.7)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Septiembre"
+        ]
+      ],
+      "name": "Microscopio",
+      "accept": [
+        "Microscopio",
+        "Microscopio (Microscopium)",
+        "Microscopium",
+        "Mic"
+      ]
+    },
+    "con_mon": {
+      "topic": "Unicornio (Monoceros)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Mon?",
+      "a1": "Unicornio (Monoceros)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Unicornio (Monoceros)?",
+      "a2": "Mon",
+      "context": "Extensa pero tenue constelación ecuatorial; alberga la nebulosa Roseta y M50.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Mon",
+      "stats": [
+        [
+          "Código UAI",
+          "Mon"
+        ],
+        [
+          "Estrella más brillante",
+          "β Mon (mag +3.7)"
+        ],
+        [
+          "Hemisferio",
+          "Ecuatorial"
+        ],
+        [
+          "Mejor observación",
+          "Febrero"
+        ]
+      ],
+      "name": "Unicornio",
+      "accept": [
+        "Unicornio",
+        "Unicornio (Monoceros)",
+        "Monoceros",
+        "Mon"
+      ]
+    },
+    "con_mus": {
+      "topic": "Mosca (Musca)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Mus?",
+      "a1": "Mosca (Musca)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Mosca (Musca)?",
+      "a2": "Mus",
+      "context": "Pequeña constelación austral junto a la Cruz del Sur y el polo sur celeste.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Mus",
+      "stats": [
+        [
+          "Código UAI",
+          "Mus"
+        ],
+        [
+          "Estrella más brillante",
+          "α Mus (mag +2.7)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Mayo"
+        ]
+      ],
+      "name": "Mosca",
+      "accept": [
+        "Mosca",
+        "Mosca (Musca)",
+        "Musca",
+        "Mus"
+      ]
+    },
+    "con_nor": {
+      "topic": "Escuadra (Norma)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Nor?",
+      "a1": "Escuadra (Norma)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Escuadra (Norma)?",
+      "a2": "Nor",
+      "context": "Pequeña constelación austral de una escuadra de carpintero en la Vía Láctea.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Nor",
+      "stats": [
+        [
+          "Código UAI",
+          "Nor"
+        ],
+        [
+          "Estrella más brillante",
+          "γ² Nor (mag +4.0)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Julio"
+        ]
+      ],
+      "name": "Escuadra",
+      "accept": [
+        "Escuadra",
+        "Escuadra (Norma)",
+        "Norma",
+        "Nor"
+      ]
+    },
+    "con_oct": {
+      "topic": "Octante (Octans)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Oct?",
+      "a1": "Octante (Octans)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Octante (Octans)?",
+      "a2": "Oct",
+      "context": "Constelación austral circumpolar tenue en cuyo interior se encuentra el polo sur celeste.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Oct",
+      "stats": [
+        [
+          "Código UAI",
+          "Oct"
+        ],
+        [
+          "Estrella más brillante",
+          "ν Oct (mag +3.7)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Octubre"
+        ]
+      ],
+      "name": "Octante",
+      "accept": [
+        "Octante",
+        "Octante (Octans)",
+        "Octans",
+        "Oct"
+      ]
+    },
+    "con_pav": {
+      "topic": "Pavo",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Pav?",
+      "a1": "Pavo",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Pavo?",
+      "a2": "Pav",
+      "context": "Constelación austral de un pavo real; alberga el brillante cúmulo globular NGC 6752.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Pav",
+      "stats": [
+        [
+          "Código UAI",
+          "Pav"
+        ],
+        [
+          "Estrella más brillante",
+          "Peacock (mag +1.9)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Agosto"
+        ]
+      ],
+      "name": "Pavo",
+      "accept": [
+        "Pavo",
+        "Pav"
+      ]
+    },
+    "con_phe": {
+      "topic": "Fénix (Phoenix)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Phe?",
+      "a1": "Fénix (Phoenix)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Fénix (Phoenix)?",
+      "a2": "Phe",
+      "context": "Constelación austral del ave fénix; su estrella más brillante es Alfa Phoenicis (Ankaa).",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Phe",
+      "stats": [
+        [
+          "Código UAI",
+          "Phe"
+        ],
+        [
+          "Estrella más brillante",
+          "Ankaa (mag +2.4)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Noviembre"
+        ]
+      ],
+      "name": "Fénix",
+      "accept": [
+        "Fénix",
+        "Fénix (Phoenix)",
+        "Phoenix",
+        "Phe"
+      ]
+    },
+    "con_pic": {
+      "topic": "Pintor (Pictor)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Pic?",
+      "a1": "Pintor (Pictor)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Pintor (Pictor)?",
+      "a2": "Pic",
+      "context": "Constelación austral de un caballete; alberga el sistema planetario de Beta Pictoris.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Pic",
+      "stats": [
+        [
+          "Código UAI",
+          "Pic"
+        ],
+        [
+          "Estrella más brillante",
+          "α Pic (mag +3.3)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Enero"
+        ]
+      ],
+      "name": "Pintor",
+      "accept": [
+        "Pintor",
+        "Pintor (Pictor)",
+        "Pictor",
+        "Pic"
+      ]
+    },
+    "con_pup": {
+      "topic": "Popa (Puppis)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Pup?",
+      "a1": "Popa (Puppis)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Popa (Puppis)?",
+      "a2": "Pup",
+      "context": "Gran constelación austral de la popa del navío Argo; alberga los cúmulos abiertos M46 y M47.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Pup",
+      "stats": [
+        [
+          "Código UAI",
+          "Pup"
+        ],
+        [
+          "Estrella más brillante",
+          "Naos (mag +2.2)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Febrero"
+        ]
+      ],
+      "name": "Popa",
+      "accept": [
+        "Popa",
+        "Popa (Puppis)",
+        "Puppis",
+        "Pup"
+      ]
+    },
+    "con_pyx": {
+      "topic": "Brújula (Pyxis)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Pyx?",
+      "a1": "Brújula (Pyxis)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Brújula (Pyxis)?",
+      "a2": "Pyx",
+      "context": "Pequeña constelación austral de una brújula náutica cerca de Antlia e Hidra.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Pyx",
+      "stats": [
+        [
+          "Código UAI",
+          "Pyx"
+        ],
+        [
+          "Estrella más brillante",
+          "α Pyx (mag +3.7)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Marzo"
+        ]
+      ],
+      "name": "Brújula",
+      "accept": [
+        "Brújula",
+        "Brújula (Pyxis)",
+        "Pyxis",
+        "Pyx"
+      ]
+    },
+    "con_ret": {
+      "topic": "Retículo (Reticulum)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Ret?",
+      "a1": "Retículo (Reticulum)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Retículo (Reticulum)?",
+      "a2": "Ret",
+      "context": "Pequeña constelación austral que representa una retícula de medición astronómica.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Ret",
+      "stats": [
+        [
+          "Código UAI",
+          "Ret"
+        ],
+        [
+          "Estrella más brillante",
+          "α Ret (mag +3.3)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Enero"
+        ]
+      ],
+      "name": "Retículo",
+      "accept": [
+        "Retículo",
+        "Retículo (Reticulum)",
+        "Reticulum",
+        "Ret"
+      ]
+    },
+    "con_sge": {
+      "topic": "Flecha (Sagitta)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Sge?",
+      "a1": "Flecha (Sagitta)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Flecha (Sagitta)?",
+      "a2": "Sge",
+      "context": "Pequeña constelación boreal de una flecha entre el Águila y la Zorra.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Sge",
+      "stats": [
+        [
+          "Código UAI",
+          "Sge"
+        ],
+        [
+          "Estrella más brillante",
+          "γ Sge (mag +3.5)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Agosto"
+        ]
+      ],
+      "name": "Flecha",
+      "accept": [
+        "Flecha",
+        "Flecha (Sagitta)",
+        "Sagitta",
+        "Sge"
+      ]
+    },
+    "con_scl": {
+      "topic": "Escultor (Sculptor)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Scl?",
+      "a1": "Escultor (Sculptor)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Escultor (Sculptor)?",
+      "a2": "Scl",
+      "context": "Constelación austral que alberga la galaxia del Escultor (NGC 253).",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Scl",
+      "stats": [
+        [
+          "Código UAI",
+          "Scl"
+        ],
+        [
+          "Estrella más brillante",
+          "α Scl (mag +4.3)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Noviembre"
+        ]
+      ],
+      "name": "Escultor",
+      "accept": [
+        "Escultor",
+        "Escultor (Sculptor)",
+        "Sculptor",
+        "Scl"
+      ]
+    },
+    "con_sct": {
+      "topic": "Escudo (Scutum)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Sct?",
+      "a1": "Escudo (Scutum)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Escudo (Scutum)?",
+      "a2": "Sct",
+      "context": "Pequeña constelación de un escudo; alberga el cúmulo del Pato Salvaje (M11).",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Sct",
+      "stats": [
+        [
+          "Código UAI",
+          "Sct"
+        ],
+        [
+          "Estrella más brillante",
+          "α Sct (mag +3.9)"
+        ],
+        [
+          "Hemisferio",
+          "Ecuatorial"
+        ],
+        [
+          "Mejor observación",
+          "Agosto"
+        ]
+      ],
+      "name": "Escudo",
+      "accept": [
+        "Escudo",
+        "Escudo (Scutum)",
+        "Scutum",
+        "Sct"
+      ]
+    },
+    "con_ser": {
+      "topic": "Serpiente (Serpens)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Ser?",
+      "a1": "Serpiente (Serpens)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Serpiente (Serpens)?",
+      "a2": "Ser",
+      "context": "Única constelación de la UAI dividida en dos áreas separadas —Cabeza y Cola— por Ofiuco.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Ser",
+      "stats": [
+        [
+          "Código UAI",
+          "Ser"
+        ],
+        [
+          "Estrella más brillante",
+          "Unukalhai (mag +2.6)"
+        ],
+        [
+          "Hemisferio",
+          "Ecuatorial"
+        ],
+        [
+          "Mejor observación",
+          "Julio"
+        ]
+      ],
+      "name": "Serpiente",
+      "accept": [
+        "Serpiente",
+        "Serpiente (Serpens)",
+        "Serpens",
+        "Ser"
+      ]
+    },
+    "con_sex": {
+      "topic": "Sextante (Sextans)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Sex?",
+      "a1": "Sextante (Sextans)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Sextante (Sextans)?",
+      "a2": "Sex",
+      "context": "Constelación ecuatorial tenue que representa un sextante.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Sex",
+      "stats": [
+        [
+          "Código UAI",
+          "Sex"
+        ],
+        [
+          "Estrella más brillante",
+          "α Sex (mag +4.5)"
+        ],
+        [
+          "Hemisferio",
+          "Ecuatorial"
+        ],
+        [
+          "Mejor observación",
+          "Abril"
+        ]
+      ],
+      "name": "Sextante",
+      "accept": [
+        "Sextante",
+        "Sextante (Sextans)",
+        "Sextans",
+        "Sex"
+      ]
+    },
+    "con_tel": {
+      "topic": "Telescopio (Telescopium)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Tel?",
+      "a1": "Telescopio (Telescopium)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Telescopio (Telescopium)?",
+      "a2": "Tel",
+      "context": "Constelación austral que representa un telescopio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Tel",
+      "stats": [
+        [
+          "Código UAI",
+          "Tel"
+        ],
+        [
+          "Estrella más brillante",
+          "α Tel (mag +3.5)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Agosto"
+        ]
+      ],
+      "name": "Telescopio",
+      "accept": [
+        "Telescopio",
+        "Telescopio (Telescopium)",
+        "Telescopium",
+        "Tel"
+      ]
+    },
+    "con_tri": {
+      "topic": "Triángulo (Triangulum)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Tri?",
+      "a1": "Triángulo (Triangulum)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Triángulo (Triangulum)?",
+      "a2": "Tri",
+      "context": "Pequeña constelación boreal en la que se encuentra la galaxia del Triángulo (M33).",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Tri",
+      "stats": [
+        [
+          "Código UAI",
+          "Tri"
+        ],
+        [
+          "Estrella más brillante",
+          "β Tri (mag +3.0)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Diciembre"
+        ]
+      ],
+      "name": "Triángulo",
+      "accept": [
+        "Triángulo",
+        "Triángulo (Triangulum)",
+        "Triangulum",
+        "Tri"
+      ]
+    },
+    "con_tra": {
+      "topic": "Triángulo Austral",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI TrA?",
+      "a1": "Triángulo Austral",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Triángulo Austral?",
+      "a2": "TrA",
+      "context": "Constelación austral compacta cuyas tres estrellas brillantes forman un triángulo nítido.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · TrA",
+      "stats": [
+        [
+          "Código UAI",
+          "TrA"
+        ],
+        [
+          "Estrella más brillante",
+          "Atria (mag +1.9)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Julio"
+        ]
+      ],
+      "name": "Triángulo Austral",
+      "accept": [
+        "Triángulo Austral",
+        "Triangulum Australe",
+        "TrA"
+      ]
+    },
+    "con_tuc": {
+      "topic": "Tucán (Tucana)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Tuc?",
+      "a1": "Tucán (Tucana)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Tucán (Tucana)?",
+      "a2": "Tuc",
+      "context": "Constelación austral de un tucán; alberga la Pequeña Nube de Magallanes.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Tuc",
+      "stats": [
+        [
+          "Código UAI",
+          "Tuc"
+        ],
+        [
+          "Estrella más brillante",
+          "α Tuc (mag +2.9)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Noviembre"
+        ]
+      ],
+      "name": "Tucán",
+      "accept": [
+        "Tucán",
+        "Tucán (Tucana)",
+        "Tucana",
+        "Tuc"
+      ]
+    },
+    "con_vel": {
+      "topic": "Vela",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Vel?",
+      "a1": "Vela",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Vela?",
+      "a2": "Vel",
+      "context": "Constelación austral de las velas del navío Argo; contiene el remanente de supernova de Vela.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Vel",
+      "stats": [
+        [
+          "Código UAI",
+          "Vel"
+        ],
+        [
+          "Estrella más brillante",
+          "Regor (mag +1.8)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Marzo"
+        ]
+      ],
+      "name": "Vela",
+      "accept": [
+        "Vela",
+        "Vel"
+      ]
+    },
+    "con_vol": {
+      "topic": "Pez Volador (Volans)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Vol?",
+      "a1": "Pez Volador (Volans)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Pez Volador (Volans)?",
+      "a2": "Vol",
+      "context": "Pequeña constelación austral de un pez volador.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Vol",
+      "stats": [
+        [
+          "Código UAI",
+          "Vol"
+        ],
+        [
+          "Estrella más brillante",
+          "β Vol (mag +3.8)"
+        ],
+        [
+          "Hemisferio",
+          "Sur"
+        ],
+        [
+          "Mejor observación",
+          "Marzo"
+        ]
+      ],
+      "name": "Pez Volador",
+      "accept": [
+        "Pez Volador",
+        "Pez Volador (Volans)",
+        "Volans",
+        "Vol"
+      ]
+    },
+    "con_vul": {
+      "topic": "Zorra (Vulpecula)",
+      "section": "Constelaciones · 88 UAI",
+      "p1": "¿Qué constelación tiene la abreviatura oficial de la UAI Vul?",
+      "a1": "Zorra (Vulpecula)",
+      "p2": "¿Cuál es la abreviatura oficial de tres letras de la UAI para Zorra (Vulpecula)?",
+      "a2": "Vul",
+      "context": "Constelación boreal tenue de un zorro; contiene la nebulosa Dumbbell (M27).",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Constelación UAI · Vul",
+      "stats": [
+        [
+          "Código UAI",
+          "Vul"
+        ],
+        [
+          "Estrella más brillante",
+          "Anser (mag +4.4)"
+        ],
+        [
+          "Hemisferio",
+          "Norte"
+        ],
+        [
+          "Mejor observación",
+          "Septiembre"
+        ]
+      ],
+      "name": "Zorra",
+      "accept": [
+        "Zorra",
+        "Zorra (Vulpecula)",
+        "Vulpecula",
+        "Vul"
+      ]
+    },
+    "ds_m1": {
+      "topic": "M1 · Nebulosa del Cangrejo",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M1?",
+      "a1": "Nebulosa del Cangrejo — remanente de supernova en Tauro.",
+      "p2": "¿En qué constelación se encuentra M1 y cuál es su rasgo más notable?",
+      "a2": "Tauro. Remanente en expansión de la supernova de 1054 d. C. con un púlsar de rápida rotación.",
+      "context": "Distancia aproximada: unos 6.500 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M1 · Tauro",
+      "stats": [
+        [
+          "Catálogo",
+          "M1"
+        ],
+        [
+          "Tipo de objeto",
+          "Remanente de supernova"
+        ],
+        [
+          "Constelación",
+          "Tauro"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.4 · unos 6.500 años luz"
+        ]
+      ],
+      "name": "M1 · Nebulosa del Cangrejo",
+      "accept": [
+        "M1",
+        "Nebulosa del Cangrejo",
+        "Crab Nebula",
+        "Tauro"
+      ]
+    },
+    "ds_m2": {
+      "topic": "M2 · Messier 2",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M2?",
+      "a1": "Messier 2 — cúmulo globular en Acuario.",
+      "p2": "¿En qué constelación se encuentra M2 y cuál es su rasgo más notable?",
+      "a2": "Acuario. Cúmulo globular rico y compacto con cientos de miles de estrellas antiguas.",
+      "context": "Distancia aproximada: unos 55.000 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M2 · Acuario",
+      "stats": [
+        [
+          "Catálogo",
+          "M2"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo globular"
+        ],
+        [
+          "Constelación",
+          "Acuario"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.3 · unos 55.000 años luz"
+        ]
+      ],
+      "name": "M2 · Messier 2",
+      "accept": [
+        "M2",
+        "Messier 2",
+        "Acuario"
+      ]
+    },
+    "ds_m3": {
+      "topic": "M3 · Messier 3",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M3?",
+      "a1": "Messier 3 — cúmulo globular en Perros de Caza.",
+      "p2": "¿En qué constelación se encuentra M3 y cuál es su rasgo más notable?",
+      "a2": "Perros de Caza. Uno de los cúmulos globulares boreales más célebres, muy rico en estrellas variables.",
+      "context": "Distancia aproximada: unos 34.000 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M3 · Perros de Caza",
+      "stats": [
+        [
+          "Catálogo",
+          "M3"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo globular"
+        ],
+        [
+          "Constelación",
+          "Perros de Caza"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.2 · unos 34.000 años luz"
+        ]
+      ],
+      "name": "M3 · Messier 3",
+      "accept": [
+        "M3",
+        "Messier 3",
+        "Perros de Caza"
+      ]
+    },
+    "ds_m4": {
+      "topic": "M4 · Cúmulo Ojo de Gato",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M4?",
+      "a1": "Cúmulo Ojo de Gato — cúmulo globular en Escorpio.",
+      "p2": "¿En qué constelación se encuentra M4 y cuál es su rasgo más notable?",
+      "a2": "Escorpio. Cúmulo globular cercano y poco concentrado, célebre por sus antiguas enanas blancas.",
+      "context": "Distancia aproximada: unos 7.200 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M4 · Escorpio",
+      "stats": [
+        [
+          "Catálogo",
+          "M4"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo globular"
+        ],
+        [
+          "Constelación",
+          "Escorpio"
+        ],
+        [
+          "Mag. / Distancia",
+          "+5.9 · unos 7.200 años luz"
+        ]
+      ],
+      "name": "M4 · Cúmulo Ojo de Gato",
+      "accept": [
+        "M4",
+        "Cúmulo Ojo de Gato",
+        "Cat’s Eye Cluster",
+        "Escorpio"
+      ]
+    },
+    "ds_m5": {
+      "topic": "M5 · Cúmulo de la Rosa",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M5?",
+      "a1": "Cúmulo de la Rosa — cúmulo globular en la Serpiente.",
+      "p2": "¿En qué constelación se encuentra M5 y cuál es su rasgo más notable?",
+      "a2": "Serpiente. Brillante y antiguo cúmulo globular con núcleo denso y numerosas variables.",
+      "context": "Distancia aproximada: unos 24.500 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M5 · Serpiente",
+      "stats": [
+        [
+          "Catálogo",
+          "M5"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo globular"
+        ],
+        [
+          "Constelación",
+          "Serpiente"
+        ],
+        [
+          "Mag. / Distancia",
+          "+5.7 · unos 24.500 años luz"
+        ]
+      ],
+      "name": "M5 · Cúmulo de la Rosa",
+      "accept": [
+        "M5",
+        "Cúmulo de la Rosa",
+        "Rose Cluster",
+        "Serpiente"
+      ]
+    },
+    "ds_m6": {
+      "topic": "M6 · Cúmulo de la Mariposa",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M6?",
+      "a1": "Cúmulo de la Mariposa — cúmulo abierto en Escorpio.",
+      "p2": "¿En qué constelación se encuentra M6 y cuál es su rasgo más notable?",
+      "a2": "Escorpio. Brillante cúmulo abierto cuyas estrellas dibujan la silueta de una mariposa.",
+      "context": "Distancia aproximada: unos 1.600 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M6 · Escorpio",
+      "stats": [
+        [
+          "Catálogo",
+          "M6"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Escorpio"
+        ],
+        [
+          "Mag. / Distancia",
+          "+4.2 · unos 1.600 años luz"
+        ]
+      ],
+      "name": "M6 · Cúmulo de la Mariposa",
+      "accept": [
+        "M6",
+        "Cúmulo de la Mariposa",
+        "Butterfly Cluster",
+        "Escorpio"
+      ]
+    },
+    "ds_m7": {
+      "topic": "M7 · Cúmulo de Ptolomeo",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M7?",
+      "a1": "Cúmulo de Ptolomeo — cúmulo abierto en Escorpio.",
+      "p2": "¿En qué constelación se encuentra M7 y cuál es su rasgo más notable?",
+      "a2": "Escorpio. Gran cúmulo abierto brillante visible a simple vista bajo cielos australes oscuros.",
+      "context": "Distancia aproximada: unos 980 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M7 · Escorpio",
+      "stats": [
+        [
+          "Catálogo",
+          "M7"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Escorpio"
+        ],
+        [
+          "Mag. / Distancia",
+          "+3.3 · unos 980 años luz"
+        ]
+      ],
+      "name": "M7 · Cúmulo de Ptolomeo",
+      "accept": [
+        "M7",
+        "Cúmulo de Ptolomeo",
+        "Ptolemy Cluster",
+        "Escorpio"
+      ]
+    },
+    "ds_m8": {
+      "topic": "M8 · Nebulosa de la Laguna",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M8?",
+      "a1": "Nebulosa de la Laguna — nebulosa de emisión en Sagitario.",
+      "p2": "¿En qué constelación se encuentra M8 y cuál es su rasgo más notable?",
+      "a2": "Sagitario. Gran nube de formación estelar con jóvenes estrellas y bandas de polvo; ideal para prismáticos.",
+      "context": "Distancia aproximada: unos 4.100 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M8 · Sagitario",
+      "stats": [
+        [
+          "Catálogo",
+          "M8"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa de emisión"
+        ],
+        [
+          "Constelación",
+          "Sagitario"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.0 · unos 4.100 años luz"
+        ]
+      ],
+      "name": "M8 · Nebulosa de la Laguna",
+      "accept": [
+        "M8",
+        "Nebulosa de la Laguna",
+        "Lagoon Nebula",
+        "Sagitario"
+      ]
+    },
+    "ds_m11": {
+      "topic": "M11 · Cúmulo del Pato Salvaje",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M11?",
+      "a1": "Cúmulo del Pato Salvaje — cúmulo abierto en el Escudo.",
+      "p2": "¿En qué constelación se encuentra M11 y cuál es su rasgo más notable?",
+      "a2": "Escudo. Cúmulo abierto rico y compacto comparado con una bandada de patos en vuelo.",
+      "context": "Distancia aproximada: unos 6.200 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M11 · Escudo",
+      "stats": [
+        [
+          "Catálogo",
+          "M11"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Escudo"
+        ],
+        [
+          "Mag. / Distancia",
+          "+5.8 · unos 6.200 años luz"
+        ]
+      ],
+      "name": "M11 · Cúmulo del Pato Salvaje",
+      "accept": [
+        "M11",
+        "Cúmulo del Pato Salvaje",
+        "Wild Duck Cluster",
+        "Escudo"
+      ]
+    },
+    "ds_m15": {
+      "topic": "M15 · Messier 15",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M15?",
+      "a1": "Messier 15 — cúmulo globular en Pegaso.",
+      "p2": "¿En qué constelación se encuentra M15 y cuál es su rasgo más notable?",
+      "a2": "Pegaso. Cúmulo globular muy denso con uno de los núcleos más concentrados de la Vía Láctea.",
+      "context": "Distancia aproximada: unos 33.600 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M15 · Pegaso",
+      "stats": [
+        [
+          "Catálogo",
+          "M15"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo globular"
+        ],
+        [
+          "Constelación",
+          "Pegaso"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.2 · unos 33.600 años luz"
+        ]
+      ],
+      "name": "M15 · Messier 15",
+      "accept": [
+        "M15",
+        "Messier 15",
+        "Pegaso"
+      ]
+    },
+    "ds_m16": {
+      "topic": "M16 · Nebulosa del Águila",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M16?",
+      "a1": "Nebulosa del Águila — nebulosa de emisión en la Serpiente.",
+      "p2": "¿En qué constelación se encuentra M16 y cuál es su rasgo más notable?",
+      "a2": "Serpiente. Alberga los célebres Pilares de la Creación, columnas de gas y polvo esculpidas por la radiación.",
+      "context": "Distancia aproximada: unos 5.700 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M16 · Serpiente",
+      "stats": [
+        [
+          "Catálogo",
+          "M16"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa de emisión"
+        ],
+        [
+          "Constelación",
+          "Serpiente"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.0 · unos 5.700 años luz"
+        ]
+      ],
+      "name": "M16 · Nebulosa del Águila",
+      "accept": [
+        "M16",
+        "Nebulosa del Águila",
+        "Eagle Nebula",
+        "Serpiente"
+      ]
+    },
+    "ds_m17": {
+      "topic": "M17 · Nebulosa Omega (del Cisne)",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M17?",
+      "a1": "Nebulosa Omega (del Cisne) — nebulosa de emisión en Sagitario.",
+      "p2": "¿En qué constelación se encuentra M17 y cuál es su rasgo más notable?",
+      "a2": "Sagitario. Brillante nebulosa de formación estelar con forma característica de cisne u omega.",
+      "context": "Distancia aproximada: unos 5.500 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M17 · Sagitario",
+      "stats": [
+        [
+          "Catálogo",
+          "M17"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa de emisión"
+        ],
+        [
+          "Constelación",
+          "Sagitario"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.0 · unos 5.500 años luz"
+        ]
+      ],
+      "name": "M17 · Nebulosa Omega (del Cisne)",
+      "accept": [
+        "M17",
+        "Nebulosa Omega (del Cisne)",
+        "Omega Nebula (Swan Nebula)",
+        "Sagitario"
+      ]
+    },
+    "ds_m20": {
+      "topic": "M20 · Nebulosa Trífida",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M20?",
+      "a1": "Nebulosa Trífida — nebulosa de emisión y reflexión en Sagitario.",
+      "p2": "¿En qué constelación se encuentra M20 y cuál es su rasgo más notable?",
+      "a2": "Sagitario. Gas luminoso, zona azul de reflexión y bandas de polvo crean su aspecto trilobulado.",
+      "context": "Distancia aproximada: unos 5.200 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M20 · Sagitario",
+      "stats": [
+        [
+          "Catálogo",
+          "M20"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa de emisión y reflexión"
+        ],
+        [
+          "Constelación",
+          "Sagitario"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.3 · unos 5.200 años luz"
+        ]
+      ],
+      "name": "M20 · Nebulosa Trífida",
+      "accept": [
+        "M20",
+        "Nebulosa Trífida",
+        "Trifid Nebula",
+        "Sagitario"
+      ]
+    },
+    "ds_m22": {
+      "topic": "M22 · Messier 22",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M22?",
+      "a1": "Messier 22 — cúmulo globular en Sagitario.",
+      "p2": "¿En qué constelación se encuentra M22 y cuál es su rasgo más notable?",
+      "a2": "Sagitario. Uno de los cúmulos globulares más brillantes del cielo y excelente objetivo telescópico.",
+      "context": "Distancia aproximada: unos 10.600 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M22 · Sagitario",
+      "stats": [
+        [
+          "Catálogo",
+          "M22"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo globular"
+        ],
+        [
+          "Constelación",
+          "Sagitario"
+        ],
+        [
+          "Mag. / Distancia",
+          "+5.1 · unos 10.600 años luz"
+        ]
+      ],
+      "name": "M22 · Messier 22",
+      "accept": [
+        "M22",
+        "Messier 22",
+        "Sagitario"
+      ]
+    },
+    "ds_m27": {
+      "topic": "M27 · Nebulosa Dumbbell",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M27?",
+      "a1": "Nebulosa Dumbbell — nebulosa planetaria en la Zorra.",
+      "p2": "¿En qué constelación se encuentra M27 y cuál es su rasgo más notable?",
+      "a2": "Zorra. Nebulosa planetaria cercana expulsada por una estrella similar al Sol con enana blanca central.",
+      "context": "Distancia aproximada: unos 1.360 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M27 · Zorra",
+      "stats": [
+        [
+          "Catálogo",
+          "M27"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa planetaria"
+        ],
+        [
+          "Constelación",
+          "Zorra"
+        ],
+        [
+          "Mag. / Distancia",
+          "+7.5 · unos 1.360 años luz"
+        ]
+      ],
+      "name": "M27 · Nebulosa Dumbbell",
+      "accept": [
+        "M27",
+        "Nebulosa Dumbbell",
+        "Dumbbell Nebula",
+        "Zorra"
+      ]
+    },
+    "ds_m35": {
+      "topic": "M35 · Messier 35",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M35?",
+      "a1": "Messier 35 — cúmulo abierto en Géminis.",
+      "p2": "¿En qué constelación se encuentra M35 y cuál es su rasgo más notable?",
+      "a2": "Géminis. Gran cúmulo abierto brillante; en el mismo campo destaca el lejano cúmulo NGC 2158.",
+      "context": "Distancia aproximada: unos 2.800 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M35 · Géminis",
+      "stats": [
+        [
+          "Catálogo",
+          "M35"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Géminis"
+        ],
+        [
+          "Mag. / Distancia",
+          "+5.3 · unos 2.800 años luz"
+        ]
+      ],
+      "name": "M35 · Messier 35",
+      "accept": [
+        "M35",
+        "Messier 35",
+        "Géminis"
+      ]
+    },
+    "ds_m36": {
+      "topic": "M36 · Messier 36",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M36?",
+      "a1": "Messier 36 — cúmulo abierto en Auriga.",
+      "p2": "¿En qué constelación se encuentra M36 y cuál es su rasgo más notable?",
+      "a2": "Auriga. Cúmulo abierto joven poblado por numerosas estrellas calientes blancoazuladas.",
+      "context": "Distancia aproximada: unos 4.100 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M36 · Auriga",
+      "stats": [
+        [
+          "Catálogo",
+          "M36"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Auriga"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.3 · unos 4.100 años luz"
+        ]
+      ],
+      "name": "M36 · Messier 36",
+      "accept": [
+        "M36",
+        "Messier 36",
+        "Pinwheel Cluster",
+        "Auriga"
+      ]
+    },
+    "ds_m37": {
+      "topic": "M37 · Messier 37",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M37?",
+      "a1": "Messier 37 — cúmulo abierto en Auriga.",
+      "p2": "¿En qué constelación se encuentra M37 y cuál es su rasgo más notable?",
+      "a2": "Auriga. El más rico de los tres célebres cúmulos abiertos de Messier en Auriga.",
+      "context": "Distancia aproximada: unos 4.500 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M37 · Auriga",
+      "stats": [
+        [
+          "Catálogo",
+          "M37"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Auriga"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.2 · unos 4.500 años luz"
+        ]
+      ],
+      "name": "M37 · Messier 37",
+      "accept": [
+        "M37",
+        "Messier 37",
+        "Auriga"
+      ]
+    },
+    "ds_m38": {
+      "topic": "M38 · Cúmulo Estrella de Mar",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M38?",
+      "a1": "Cúmulo Estrella de Mar — cúmulo abierto en Auriga.",
+      "p2": "¿En qué constelación se encuentra M38 y cuál es su rasgo más notable?",
+      "a2": "Auriga. Cúmulo abierto cuyas estrellas brillantes evocan la forma de una estrella de mar.",
+      "context": "Distancia aproximada: unos 4.200 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M38 · Auriga",
+      "stats": [
+        [
+          "Catálogo",
+          "M38"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Auriga"
+        ],
+        [
+          "Mag. / Distancia",
+          "+7.4 · unos 4.200 años luz"
+        ]
+      ],
+      "name": "M38 · Cúmulo Estrella de Mar",
+      "accept": [
+        "M38",
+        "Cúmulo Estrella de Mar",
+        "Starfish Cluster",
+        "Auriga"
+      ]
+    },
+    "ds_m41": {
+      "topic": "M41 · Cúmulo Pequeña Colmena",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M41?",
+      "a1": "Cúmulo Pequeña Colmena — cúmulo abierto en el Can Mayor.",
+      "p2": "¿En qué constelación se encuentra M41 y cuál es su rasgo más notable?",
+      "a2": "Can Mayor. Brillante cúmulo abierto situado a pocos grados al sur de Sirio.",
+      "context": "Distancia aproximada: unos 2.300 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M41 · Can Mayor",
+      "stats": [
+        [
+          "Catálogo",
+          "M41"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Can Mayor"
+        ],
+        [
+          "Mag. / Distancia",
+          "+4.5 · unos 2.300 años luz"
+        ]
+      ],
+      "name": "M41 · Cúmulo Pequeña Colmena",
+      "accept": [
+        "M41",
+        "Cúmulo Pequeña Colmena",
+        "Little Beehive Cluster",
+        "Can Mayor"
+      ]
+    },
+    "ds_m46": {
+      "topic": "M46 · Messier 46",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M46?",
+      "a1": "Messier 46 — cúmulo abierto en la Popa.",
+      "p2": "¿En qué constelación se encuentra M46 y cuál es su rasgo más notable?",
+      "a2": "Popa. Rico cúmulo abierto sobre el que se proyecta la nebulosa planetaria NGC 2438.",
+      "context": "Distancia aproximada: unos 5.400 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M46 · Popa",
+      "stats": [
+        [
+          "Catálogo",
+          "M46"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Popa"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.1 · unos 5.400 años luz"
+        ]
+      ],
+      "name": "M46 · Messier 46",
+      "accept": [
+        "M46",
+        "Messier 46",
+        "Popa"
+      ]
+    },
+    "ds_m47": {
+      "topic": "M47 · Messier 47",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M47?",
+      "a1": "Messier 47 — cúmulo abierto en la Popa.",
+      "p2": "¿En qué constelación se encuentra M47 y cuál es su rasgo más notable?",
+      "a2": "Popa. Cúmulo abierto relativamente suelto y brillante cercano a M46.",
+      "context": "Distancia aproximada: unos 1.600 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M47 · Popa",
+      "stats": [
+        [
+          "Catálogo",
+          "M47"
+        ],
+        [
+          "Tipo de objeto",
+          "Cúmulo abierto"
+        ],
+        [
+          "Constelación",
+          "Popa"
+        ],
+        [
+          "Mag. / Distancia",
+          "+4.2 · unos 1.600 años luz"
+        ]
+      ],
+      "name": "M47 · Messier 47",
+      "accept": [
+        "M47",
+        "Messier 47",
+        "Popa"
+      ]
+    },
+    "ds_m51": {
+      "topic": "M51 · Galaxia del Remolino",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M51?",
+      "a1": "Galaxia del Remolino — galaxia espiral en interacción en Perros de Caza.",
+      "p2": "¿En qué constelación se encuentra M51 y cuál es su rasgo más notable?",
+      "a2": "Perros de Caza. Espiral de gran diseño en interacción con su compañera NGC 5195.",
+      "context": "Distancia aproximada: unos 31 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M51 · Perros de Caza",
+      "stats": [
+        [
+          "Catálogo",
+          "M51"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral"
+        ],
+        [
+          "Constelación",
+          "Perros de Caza"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.4 · unos 31 millones de años luz"
+        ]
+      ],
+      "name": "M51 · Galaxia del Remolino",
+      "accept": [
+        "M51",
+        "Galaxia del Remolino",
+        "Whirlpool Galaxy",
+        "Perros de Caza"
+      ]
+    },
+    "ds_m57": {
+      "topic": "M57 · Nebulosa del Anillo",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M57?",
+      "a1": "Nebulosa del Anillo — nebulosa planetaria en Lira.",
+      "p2": "¿En qué constelación se encuentra M57 y cuál es su rasgo más notable?",
+      "a2": "Lira. Envoltura luminosa de gas expulsada por una estrella envejecida, con enana blanca central.",
+      "context": "Distancia aproximada: unos 2.500 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M57 · Lira",
+      "stats": [
+        [
+          "Catálogo",
+          "M57"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa planetaria"
+        ],
+        [
+          "Constelación",
+          "Lira"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.8 · unos 2.500 años luz"
+        ]
+      ],
+      "name": "M57 · Nebulosa del Anillo",
+      "accept": [
+        "M57",
+        "Nebulosa del Anillo",
+        "Ring Nebula",
+        "Lira"
+      ]
+    },
+    "ds_m63": {
+      "topic": "M63 · Galaxia del Girasol",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M63?",
+      "a1": "Galaxia del Girasol — galaxia espiral en Perros de Caza.",
+      "p2": "¿En qué constelación se encuentra M63 y cuál es su rasgo más notable?",
+      "a2": "Perros de Caza. Espiral floculenta formada por numerosos segmentos cortos de brazos.",
+      "context": "Distancia aproximada: unos 29 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M63 · Perros de Caza",
+      "stats": [
+        [
+          "Catálogo",
+          "M63"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral"
+        ],
+        [
+          "Constelación",
+          "Perros de Caza"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.6 · unos 29 millones de años luz"
+        ]
+      ],
+      "name": "M63 · Galaxia del Girasol",
+      "accept": [
+        "M63",
+        "Galaxia del Girasol",
+        "Sunflower Galaxy",
+        "Perros de Caza"
+      ]
+    },
+    "ds_m64": {
+      "topic": "M64 · Galaxia del Ojo Negro",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M64?",
+      "a1": "Galaxia del Ojo Negro — galaxia espiral en Cabellera de Berenice.",
+      "p2": "¿En qué constelación se encuentra M64 y cuál es su rasgo más notable?",
+      "a2": "Cabellera de Berenice. Una prominente banda oscura de polvo frente a su núcleo brillante le da su nombre.",
+      "context": "Distancia aproximada: unos 17 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M64 · Cabellera de Berenice",
+      "stats": [
+        [
+          "Catálogo",
+          "M64"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral"
+        ],
+        [
+          "Constelación",
+          "Cabellera de Berenice"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.5 · unos 17 millones de años luz"
+        ]
+      ],
+      "name": "M64 · Galaxia del Ojo Negro",
+      "accept": [
+        "M64",
+        "Galaxia del Ojo Negro",
+        "Black Eye Galaxy",
+        "Cabellera de Berenice"
+      ]
+    },
+    "ds_m65": {
+      "topic": "M65 · Messier 65",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M65?",
+      "a1": "Messier 65 — galaxia espiral en Leo.",
+      "p2": "¿En qué constelación se encuentra M65 y cuál es su rasgo más notable?",
+      "a2": "Leo. Miembro del Triplete de Leo, un grupo compacto de galaxias asociadas.",
+      "context": "Distancia aproximada: unos 35 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M65 · Leo",
+      "stats": [
+        [
+          "Catálogo",
+          "M65"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral"
+        ],
+        [
+          "Constelación",
+          "Leo"
+        ],
+        [
+          "Mag. / Distancia",
+          "+9.3 · unos 35 millones de años luz"
+        ]
+      ],
+      "name": "M65 · Messier 65",
+      "accept": [
+        "M65",
+        "Messier 65",
+        "Leo"
+      ]
+    },
+    "ds_m66": {
+      "topic": "M66 · Messier 66",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M66?",
+      "a1": "Messier 66 — galaxia espiral en Leo.",
+      "p2": "¿En qué constelación se encuentra M66 y cuál es su rasgo más notable?",
+      "a2": "Leo. Miembro del Triplete de Leo con brazos espirales deformados por interacción gravitacional.",
+      "context": "Distancia aproximada: unos 35 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M66 · Leo",
+      "stats": [
+        [
+          "Catálogo",
+          "M66"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral"
+        ],
+        [
+          "Constelación",
+          "Leo"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.9 · unos 35 millones de años luz"
+        ]
+      ],
+      "name": "M66 · Messier 66",
+      "accept": [
+        "M66",
+        "Messier 66",
+        "Leo"
+      ]
+    },
+    "ds_m74": {
+      "topic": "M74 · Galaxia Fantasma",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M74?",
+      "a1": "Galaxia Fantasma — galaxia espiral vista de frente en Piscis.",
+      "p2": "¿En qué constelación se encuentra M74 y cuál es su rasgo más notable?",
+      "a2": "Piscis. Espiral de frente con brazos finos y bajo brillo superficial, difícil visualmente.",
+      "context": "Distancia aproximada: unos 32 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M74 · Piscis",
+      "stats": [
+        [
+          "Catálogo",
+          "M74"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral vista de frente"
+        ],
+        [
+          "Constelación",
+          "Piscis"
+        ],
+        [
+          "Mag. / Distancia",
+          "+9.4 · unos 32 millones de años luz"
+        ]
+      ],
+      "name": "M74 · Galaxia Fantasma",
+      "accept": [
+        "M74",
+        "Galaxia Fantasma",
+        "Phantom Galaxy",
+        "Piscis"
+      ]
+    },
+    "ds_m76": {
+      "topic": "M76 · Pequeña Nebulosa Dumbbell",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M76?",
+      "a1": "Pequeña Nebulosa Dumbbell — nebulosa planetaria en Perseo.",
+      "p2": "¿En qué constelación se encuentra M76 y cuál es su rasgo más notable?",
+      "a2": "Perseo. Nebulosa planetaria compacta con dos lóbulos, semejante a una M27 en miniatura.",
+      "context": "Distancia aproximada: unos 3.400 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M76 · Perseo",
+      "stats": [
+        [
+          "Catálogo",
+          "M76"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa planetaria"
+        ],
+        [
+          "Constelación",
+          "Perseo"
+        ],
+        [
+          "Mag. / Distancia",
+          "+10.1 · unos 3.400 años luz"
+        ]
+      ],
+      "name": "M76 · Pequeña Nebulosa Dumbbell",
+      "accept": [
+        "M76",
+        "Pequeña Nebulosa Dumbbell",
+        "Little Dumbbell Nebula",
+        "Perseo"
+      ]
+    },
+    "ds_m77": {
+      "topic": "M77 · Cetus A (Messier 77)",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M77?",
+      "a1": "Cetus A (Messier 77) — galaxia espiral Seyfert en la Ballena.",
+      "p2": "¿En qué constelación se encuentra M77 y cuál es su rasgo más notable?",
+      "a2": "Ballena. Galaxia activa cercana alimentada por acreción sobre un agujero negro supermasivo.",
+      "context": "Distancia aproximada: unos 47 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M77 · Ballena",
+      "stats": [
+        [
+          "Catálogo",
+          "M77"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral seyfert"
+        ],
+        [
+          "Constelación",
+          "Ballena"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.9 · unos 47 millones de años luz"
+        ]
+      ],
+      "name": "M77 · Cetus A (Messier 77)",
+      "accept": [
+        "M77",
+        "Cetus A (Messier 77)",
+        "Cetus A",
+        "Ballena"
+      ]
+    },
+    "ds_m78": {
+      "topic": "M78 · Messier 78",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M78?",
+      "a1": "Messier 78 — nebulosa de reflexión en Orión.",
+      "p2": "¿En qué constelación se encuentra M78 y cuál es su rasgo más notable?",
+      "a2": "Orión. El polvo refleja la luz azul de jóvenes estrellas dentro del complejo molecular de Orión.",
+      "context": "Distancia aproximada: unos 1.600 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M78 · Orión",
+      "stats": [
+        [
+          "Catálogo",
+          "M78"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa de reflexión"
+        ],
+        [
+          "Constelación",
+          "Orión"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.3 · unos 1.600 años luz"
+        ]
+      ],
+      "name": "M78 · Messier 78",
+      "accept": [
+        "M78",
+        "Messier 78",
+        "Orión"
+      ]
+    },
+    "ds_m81": {
+      "topic": "M81 · Galaxia de Bode",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M81?",
+      "a1": "Galaxia de Bode — galaxia espiral en la Osa Mayor.",
+      "p2": "¿En qué constelación se encuentra M81 y cuál es su rasgo más notable?",
+      "a2": "Osa Mayor. Brillante galaxia espiral de gran diseño en interacción con su vecina M82.",
+      "context": "Distancia aproximada: unos 12 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M81 · Osa Mayor",
+      "stats": [
+        [
+          "Catálogo",
+          "M81"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral"
+        ],
+        [
+          "Constelación",
+          "Osa Mayor"
+        ],
+        [
+          "Mag. / Distancia",
+          "+6.9 · unos 12 millones de años luz"
+        ]
+      ],
+      "name": "M81 · Galaxia de Bode",
+      "accept": [
+        "M81",
+        "Galaxia de Bode",
+        "Bode’s Galaxy",
+        "Osa Mayor"
+      ]
+    },
+    "ds_m82": {
+      "topic": "M82 · Galaxia del Cigarro",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M82?",
+      "a1": "Galaxia del Cigarro — galaxia con brote estelar en la Osa Mayor.",
+      "p2": "¿En qué constelación se encuentra M82 y cuál es su rasgo más notable?",
+      "a2": "Osa Mayor. Galaxia cercana con intensa formación estelar y potentes flujos de gas centrales.",
+      "context": "Distancia aproximada: unos 12 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M82 · Osa Mayor",
+      "stats": [
+        [
+          "Catálogo",
+          "M82"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia con brote estelar"
+        ],
+        [
+          "Constelación",
+          "Osa Mayor"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.4 · unos 12 millones de años luz"
+        ]
+      ],
+      "name": "M82 · Galaxia del Cigarro",
+      "accept": [
+        "M82",
+        "Galaxia del Cigarro",
+        "Cigar Galaxy",
+        "Osa Mayor"
+      ]
+    },
+    "ds_m83": {
+      "topic": "M83 · Galaxia del Molinillo Austral",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M83?",
+      "a1": "Galaxia del Molinillo Austral — galaxia espiral barrada en Hidra.",
+      "p2": "¿En qué constelación se encuentra M83 y cuál es su rasgo más notable?",
+      "a2": "Hidra. Destacada espiral barrada austral con brillantes regiones de formación estelar.",
+      "context": "Distancia aproximada: unos 15 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M83 · Hidra",
+      "stats": [
+        [
+          "Catálogo",
+          "M83"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral barrada"
+        ],
+        [
+          "Constelación",
+          "Hidra"
+        ],
+        [
+          "Mag. / Distancia",
+          "+7.5 · unos 15 millones de años luz"
+        ]
+      ],
+      "name": "M83 · Galaxia del Molinillo Austral",
+      "accept": [
+        "M83",
+        "Galaxia del Molinillo Austral",
+        "Southern Pinwheel Galaxy",
+        "Hidra"
+      ]
+    },
+    "ds_m87": {
+      "topic": "M87 · Virgo A (Messier 87)",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M87?",
+      "a1": "Virgo A (Messier 87) — galaxia elíptica gigante en Virgo.",
+      "p2": "¿En qué constelación se encuentra M87 y cuál es su rasgo más notable?",
+      "a2": "Virgo. Elíptica gigante famosa por su chorro relativista y el primer agujero negro fotografiado por el EHT.",
+      "context": "Distancia aproximada: unos 53 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M87 · Virgo",
+      "stats": [
+        [
+          "Catálogo",
+          "M87"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia elíptica gigante"
+        ],
+        [
+          "Constelación",
+          "Virgo"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.6 · unos 53 millones de años luz"
+        ]
+      ],
+      "name": "M87 · Virgo A (Messier 87)",
+      "accept": [
+        "M87",
+        "Virgo A (Messier 87)",
+        "Virgo A",
+        "Virgo"
+      ]
+    },
+    "ds_m97": {
+      "topic": "M97 · Nebulosa del Búho",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M97?",
+      "a1": "Nebulosa del Búho — nebulosa planetaria en la Osa Mayor.",
+      "p2": "¿En qué constelación se encuentra M97 y cuál es su rasgo más notable?",
+      "a2": "Osa Mayor. Nebulosa planetaria redondeada con dos zonas oscuras que evocan ojos de búho.",
+      "context": "Distancia aproximada: unos 2.000 años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M97 · Osa Mayor",
+      "stats": [
+        [
+          "Catálogo",
+          "M97"
+        ],
+        [
+          "Tipo de objeto",
+          "Nebulosa planetaria"
+        ],
+        [
+          "Constelación",
+          "Osa Mayor"
+        ],
+        [
+          "Mag. / Distancia",
+          "+9.9 · unos 2.000 años luz"
+        ]
+      ],
+      "name": "M97 · Nebulosa del Búho",
+      "accept": [
+        "M97",
+        "Nebulosa del Búho",
+        "Owl Nebula",
+        "Osa Mayor"
+      ]
+    },
+    "ds_m101": {
+      "topic": "M101 · Galaxia del Molinete",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M101?",
+      "a1": "Galaxia del Molinete — galaxia espiral vista de frente en la Osa Mayor.",
+      "p2": "¿En qué constelación se encuentra M101 y cuál es su rasgo más notable?",
+      "a2": "Osa Mayor. Gran espiral de frente con extensas regiones de formación estelar y forma asimétrica.",
+      "context": "Distancia aproximada: unos 21 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M101 · Osa Mayor",
+      "stats": [
+        [
+          "Catálogo",
+          "M101"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia espiral vista de frente"
+        ],
+        [
+          "Constelación",
+          "Osa Mayor"
+        ],
+        [
+          "Mag. / Distancia",
+          "+7.9 · unos 21 millones de años luz"
+        ]
+      ],
+      "name": "M101 · Galaxia del Molinete",
+      "accept": [
+        "M101",
+        "Galaxia del Molinete",
+        "Pinwheel Galaxy",
+        "Osa Mayor"
+      ]
+    },
+    "ds_m104": {
+      "topic": "M104 · Galaxia del Sombrero",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M104?",
+      "a1": "Galaxia del Sombrero — galaxia lenticular / espiral en Virgo.",
+      "p2": "¿En qué constelación se encuentra M104 y cuál es su rasgo más notable?",
+      "a2": "Virgo. Su brillante bulbo central y marcada banda oscura de polvo forman un sombrero.",
+      "context": "Distancia aproximada: unos 31 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M104 · Virgo",
+      "stats": [
+        [
+          "Catálogo",
+          "M104"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia lenticular / espiral"
+        ],
+        [
+          "Constelación",
+          "Virgo"
+        ],
+        [
+          "Mag. / Distancia",
+          "+8.0 · unos 31 millones de años luz"
+        ]
+      ],
+      "name": "M104 · Galaxia del Sombrero",
+      "accept": [
+        "M104",
+        "Galaxia del Sombrero",
+        "Sombrero Galaxy",
+        "Virgo"
+      ]
+    },
+    "ds_m102": {
+      "topic": "M102 · Galaxia del Huso (NGC 5866)",
+      "section": "Cielo profundo · Catálogo Messier",
+      "p1": "¿Qué es M102?",
+      "a1": "Galaxia del Huso (NGC 5866) — galaxia lenticular en Dragón.",
+      "p2": "¿En qué constelación se encuentra M102 y cuál es su rasgo más notable?",
+      "a2": "Dragón. Identificada habitualmente con la brillante lenticular de canto NGC 5866, aunque su identidad histórica se debate.",
+      "context": "Distancia aproximada: unos 44 millones de años luz. Las cifras varían según la fuente; úsala como referencia de escala.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "M102 · Dragón",
+      "stats": [
+        [
+          "Catálogo",
+          "M102"
+        ],
+        [
+          "Tipo de objeto",
+          "Galaxia lenticular"
+        ],
+        [
+          "Constelación",
+          "Dragón"
+        ],
+        [
+          "Mag. / Distancia",
+          "+9.9 · unos 44 millones de años luz"
+        ]
+      ],
+      "name": "M102 · Galaxia del Huso (NGC 5866)",
+      "accept": [
+        "M102",
+        "Galaxia del Huso (NGC 5866)",
+        "Spindle Galaxy (NGC 5866)",
+        "Dragón"
+      ]
+    },
+    "sci_spectral": {
+      "topic": "Secuencia espectral estelar",
+      "section": "Astrofísica",
+      "p1": "¿Cuál es la secuencia espectral estelar de las estrellas más calientes a las más frías?",
+      "a1": "O–B–A–F–G–K–M.",
+      "p2": "¿A qué clase espectral pertenece el Sol?",
+      "a2": "G (aproximadamente G2 V); el Sol es una estrella de secuencia principal tipo G.",
+      "context": "Clasifica las estrellas según su espectro y temperatura superficial; el color es un apoyo visual.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · O–B–A–F–G–K–M",
+      "stats": [
+        [
+          "Secuencia",
+          "O–B–A–F–G–K–M"
+        ],
+        [
+          "Sol",
+          "G2 V (~5.778 K)"
+        ],
+        [
+          "Calientes",
+          "Tipo O (>30.000 K)"
+        ],
+        [
+          "Frías",
+          "Tipo M (<3.700 K)"
+        ]
+      ],
+      "name": "Secuencia espectral estelar",
+      "accept": []
+    },
+    "sci_mainseq": {
+      "topic": "Secuencia principal",
+      "section": "Astrofísica",
+      "p1": "¿Qué define a una estrella de la secuencia principal?",
+      "a1": "Fusiona de forma estable hidrógeno en helio en su núcleo.",
+      "p2": "¿Qué fracción de su vida pasa una estrella solar en la secuencia principal?",
+      "a2": "La mayor parte; es la etapa estable más larga de su vida.",
+      "context": "La presión generada por la fusión nuclear equilibra la gravedad hacia adentro.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Fusión H → He",
+      "stats": [
+        [
+          "Fuente",
+          "Fusión H → He"
+        ],
+        [
+          "Duración",
+          "~90% de la vida"
+        ],
+        [
+          "Equilibrio",
+          "Hidrostático"
+        ],
+        [
+          "Ejemplo",
+          "Sol (G2 V)"
+        ]
+      ],
+      "name": "Secuencia principal",
+      "accept": []
+    },
+    "sci_hydro": {
+      "topic": "Equilibrio hidrostático",
+      "section": "Astrofísica",
+      "p1": "¿Qué es el equilibrio hidrostático en una estrella estable?",
+      "a1": "El balance entre la gravedad hacia adentro y la presión hacia afuera.",
+      "p2": "¿Qué pasaría si la presión de soporte se debilitara demasiado?",
+      "a2": "El interior estelar se contraería bajo su propia gravedad.",
+      "context": "La presión del gas caliente y la energía de fusión mantienen este equilibrio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Gravedad vs. Presión",
+      "stats": [
+        [
+          "Interna",
+          "Autogravedad"
+        ],
+        [
+          "Externa",
+          "Presión térmica y radiativa"
+        ],
+        [
+          "Estado",
+          "Radio estable"
+        ],
+        [
+          "Desbalance",
+          "Contracción o expansión"
+        ]
+      ],
+      "name": "Equilibrio hidrostático",
+      "accept": []
+    },
+    "sci_fusion": {
+      "topic": "Nucleosíntesis estelar",
+      "section": "Astrofísica",
+      "p1": "¿Qué proceso alimenta a una estrella de secuencia principal como el Sol?",
+      "a1": "La fusión nuclear convierte hidrógeno en helio en el núcleo.",
+      "p2": "¿Por qué la fusión libera energía en el núcleo?",
+      "a2": "Los núcleos resultantes tienen ligeramente menos masa; esa diferencia se libera como energía.",
+      "context": "Las estrellas masivas forjan elementos hasta el hierro; los más pesados nacen en eventos energéticos.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Fusión nuclear",
+      "stats": [
+        [
+          "Ciclo",
+          "Cadena protón-protón"
+        ],
+        [
+          "Reacción",
+          "4 ¹H → ⁴He + energía"
+        ],
+        [
+          "Defecto",
+          "E = mc²"
+        ],
+        [
+          "Núcleo",
+          ">10 millones K"
+        ]
+      ],
+      "name": "Nucleosíntesis estelar",
+      "accept": []
+    },
+    "sci_protostar": {
+      "topic": "Protoestrella",
+      "section": "Astrofísica",
+      "p1": "¿Qué es una protoestrella?",
+      "a1": "Una estrella en formación que acumula materia y se contrae en una nube de gas y polvo.",
+      "p2": "¿Qué calienta a una protoestrella antes de la fusión estable de hidrógeno?",
+      "a2": "La contracción gravitatoria convierte energía potencial en calor.",
+      "context": "Todavía no es una estrella estable de la secuencia principal.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Disco y chorros",
+      "stats": [
+        [
+          "Calor",
+          "Contracción gravitatoria"
+        ],
+        [
+          "Estructura",
+          "Disco de acreción y chorros"
+        ],
+        [
+          "Etapa",
+          "Pre-secuencia principal"
+        ],
+        [
+          "Inicio",
+          "Ignición de fusión H"
+        ]
+      ],
+      "name": "Protoestrella",
+      "accept": []
+    },
+    "sci_lifetime": {
+      "topic": "Masa y vida útil estelar",
+      "section": "Astrofísica",
+      "p1": "¿Cómo influye la masa inicial en la vida de una estrella?",
+      "a1": "Las estrellas más masivas agotan su combustible más rápido y viven menos.",
+      "p2": "¿Cuál suele vivir más: una enana roja o una estrella azul masiva?",
+      "a2": "Una enana roja; consume combustible con enorme lentitud.",
+      "context": "La masa decide temperatura, luminosidad, longevidad y remanente final.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Estrella O vs. Enana roja",
+      "stats": [
+        [
+          "Tipo O",
+          "Pocos millones de años"
+        ],
+        [
+          "Solar (G)",
+          "~10.000 millones de años"
+        ],
+        [
+          "Enana roja",
+          "Billones de años"
+        ],
+        [
+          "Regla",
+          "Más masa → vida más corta"
+        ]
+      ],
+      "name": "Masa y vida útil estelar",
+      "accept": []
+    },
+    "sci_redgiant": {
+      "topic": "Gigante roja",
+      "section": "Astrofísica",
+      "p1": "¿Qué ocurre cuando una estrella como el Sol agota el hidrógeno nuclear?",
+      "a1": "El núcleo se contrae y las capas externas se expanden formando una gigante roja.",
+      "p2": "¿Aumenta o disminuye el tamaño estelar en fase de gigante roja?",
+      "a2": "Su radio exterior aumenta drásticamente.",
+      "context": "La fusión de hidrógeno continúa en una capa; luego puede encenderse el helio nuclear.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Envoltura fría expandida",
+      "stats": [
+        [
+          "Núcleo",
+          "Se contrae y calienta"
+        ],
+        [
+          "Envoltura",
+          "Se expande y enfría"
+        ],
+        [
+          "Capa",
+          "Fusión de H en capa"
+        ],
+        [
+          "Sol",
+          "~en 5.000 millones de años"
+        ]
+      ],
+      "name": "Gigante roja",
+      "accept": []
+    },
+    "sci_pnebula": {
+      "topic": "Nebulosa planetaria",
+      "section": "Astrofísica",
+      "p1": "¿Qué es una nebulosa planetaria?",
+      "a1": "Una envoltura brillante de gas expulsada por una estrella envejecida de masa baja o media.",
+      "p2": "¿Qué queda en el centro al dispersarse el gas?",
+      "a2": "Un remanente caliente que evoluciona a enana blanca.",
+      "context": "El nombre es histórico: no son planetas ni se forman de ellos.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Envoltura ionizada",
+      "stats": [
+        [
+          "Origen",
+          "Estrella vieja ≤8 M☉"
+        ],
+        [
+          "Centro",
+          "Enana blanca caliente"
+        ],
+        [
+          "Brillo",
+          "Gas ionizado por UV"
+        ],
+        [
+          "Duración",
+          "~10.000–50.000 años"
+        ]
+      ],
+      "name": "Nebulosa planetaria",
+      "accept": []
+    },
+    "sci_whitedwarf": {
+      "topic": "Enana blanca",
+      "section": "Astrofísica",
+      "p1": "¿Qué es una enana blanca?",
+      "a1": "El núcleo compacto y caliente que queda tras perder sus capas una estrella de masa baja o media.",
+      "p2": "¿Mantiene fusión ordinaria de hidrógeno en su núcleo?",
+      "a2": "No. Se enfría lentamente irradiando su calor almacenado.",
+      "context": "Tiene aproximadamente el tamaño de la Tierra pero concentra gran parte de una masa solar.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Remanente degenerado",
+      "stats": [
+        [
+          "Radio",
+          "~tamaño de la Tierra"
+        ],
+        [
+          "Masa",
+          "~0,6–1,4 M☉"
+        ],
+        [
+          "Soporte",
+          "Degeneración electrónica"
+        ],
+        [
+          "Fusión",
+          "Ninguna (se enfría)"
+        ]
+      ],
+      "name": "Enana blanca",
+      "accept": []
+    },
+    "sci_chandra": {
+      "topic": "Límite de Chandrasekhar",
+      "section": "Astrofísica",
+      "p1": "¿Qué es el límite de Chandrasekhar?",
+      "a1": "Unas 1,4 masas solares, el límite superior aproximado de una enana blanca estable sin rotación.",
+      "p2": "¿Qué puede suceder si una enana blanca binaria se acerca a ese límite?",
+      "a2": "Puede explotar como supernova termonuclear de tipo Ia.",
+      "context": "El resultado depende del sistema y deriva de la presión de degeneración electrónica.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · ~1,4 masas solares",
+      "stats": [
+        [
+          "Límite",
+          "~1,4 M☉"
+        ],
+        [
+          "Objeto",
+          "Masa máx. enana blanca"
+        ],
+        [
+          "Al superar",
+          "Supernova Ia / colapso"
+        ],
+        [
+          "Soporte",
+          "Degeneración electrónica"
+        ]
+      ],
+      "name": "Límite de Chandrasekhar",
+      "accept": []
+    },
+    "sci_supernova": {
+      "topic": "Supernova de colapso de núcleo",
+      "section": "Astrofísica",
+      "p1": "¿Qué es una supernova de colapso de núcleo?",
+      "a1": "La muerte explosiva de una estrella masiva cuando su núcleo cede ante la gravedad.",
+      "p2": "¿Qué remanente compacto puede dejar?",
+      "a2": "Una estrella de neutrones o, si la masa basta, un agujero negro.",
+      "context": "La explosión dispersa materia estelar y elementos pesados recién formados.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Colapso de núcleo de hierro",
+      "stats": [
+        [
+          "Estrella",
+          "Masiva (>8 M☉)"
+        ],
+        [
+          "Causa",
+          "Colapso de núcleo férrico"
+        ],
+        [
+          "Resto",
+          "Estrella de neutrones / AN"
+        ],
+        [
+          "Papel",
+          "Siembra elementos pesados"
+        ]
+      ],
+      "name": "Supernova de colapso de núcleo",
+      "accept": []
+    },
+    "sci_neutron": {
+      "topic": "Estrella de neutrones",
+      "section": "Astrofísica",
+      "p1": "¿Qué es una estrella de neutrones?",
+      "a1": "Un remanente ultradenso formado en el colapso del núcleo de una estrella masiva.",
+      "p2": "¿Cómo es su tamaño frente a su masa?",
+      "a2": "Mide unos 20 km (una ciudad), pero puede superar la masa del Sol.",
+      "context": "Efectos cuánticos y nucleares frenan un colapso mayor.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · ~20 km ultradensa",
+      "stats": [
+        [
+          "Diámetro",
+          "~20 km (ciudad)"
+        ],
+        [
+          "Masa",
+          "~1,4–2,1 M☉"
+        ],
+        [
+          "Soporte",
+          "Degeneración neutrónica"
+        ],
+        [
+          "Origen",
+          "Supernova de colapso"
+        ]
+      ],
+      "name": "Estrella de neutrones",
+      "accept": []
+    },
+    "sci_pulsar": {
+      "topic": "Púlsar",
+      "section": "Astrofísica",
+      "p1": "¿Qué es un púlsar?",
+      "a1": "Una estrella de neutrones muy magnetizada y veloz cuyos haces barren la Tierra.",
+      "p2": "¿Por qué parece pulsar con regularidad?",
+      "a2": "Su haz giratorio cruza nuestra línea de visión a intervalos constantes.",
+      "context": "La analogía del faro explica los pulsos; la estrella rota sin cesar.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Faro cósmico",
+      "stats": [
+        [
+          "Objeto",
+          "Estrella de neutrones"
+        ],
+        [
+          "Mecanismo",
+          "Eje magnético inclinado"
+        ],
+        [
+          "Efecto",
+          "Pulsos periódicos"
+        ],
+        [
+          "Periodo",
+          "Milisegundos a segundos"
+        ]
+      ],
+      "name": "Púlsar",
+      "accept": []
+    },
+    "sci_blackhole": {
+      "topic": "Horizonte de sucesos",
+      "section": "Astrofísica",
+      "p1": "¿Qué es un horizonte de sucesos?",
+      "a1": "La frontera en torno a un agujero negro de la que ni siquiera la luz puede escapar.",
+      "p2": "¿Es el horizonte de sucesos una superficie sólida?",
+      "a2": "No. Es un límite en el espacio-tiempo, no una superficie material.",
+      "context": "Se detectan por su efecto en materia cercana, luz y ondas gravitacionales.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Frontera espacio-temporal",
+      "stats": [
+        [
+          "Límite",
+          "La luz no escapa"
+        ],
+        [
+          "Superficie",
+          "No material"
+        ],
+        [
+          "Radio",
+          "Schwarzschild 2GM/c²"
+        ],
+        [
+          "Rasgo",
+          "Anillo de fotones"
+        ]
+      ],
+      "name": "Horizonte de sucesos",
+      "accept": []
+    },
+    "sci_accretion": {
+      "topic": "Disco de acreción",
+      "section": "Astrofísica",
+      "p1": "¿Qué es un disco de acreción?",
+      "a1": "Un disco giratorio de gas y polvo que cae en espiral hacia un objeto masivo.",
+      "p2": "¿Por qué puede brillar tanto un disco de acreción?",
+      "a2": "La fricción y compresión calientan la materia que cae haciéndola irradiar intensamente.",
+      "context": "Se forman en estrellas jóvenes, enanas blancas, estrellas de neutrones y agujeros negros.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Plasma sobrecalentado",
+      "stats": [
+        [
+          "Flujo",
+          "Espiral kepleriana"
+        ],
+        [
+          "Calor",
+          "Fricción y viscosidad"
+        ],
+        [
+          "Espectro",
+          "Óptico a rayos X"
+        ],
+        [
+          "Efecto",
+          "Doppler relativista"
+        ]
+      ],
+      "name": "Disco de acreción",
+      "accept": []
+    },
+    "sci_hr": {
+      "topic": "Diagrama de Hertzsprung–Russell",
+      "section": "Astrofísica",
+      "p1": "¿Qué compara el diagrama H–R?",
+      "a1": "La luminosidad de una estrella con su temperatura superficial o tipo espectral.",
+      "p2": "¿Dónde se hallan la mayoría de estrellas que fusionan hidrógeno?",
+      "a2": "A lo largo de la secuencia principal.",
+      "context": "Muestra poblaciones y evolución estelar; la temperatura suele bajar de izquierda a derecha.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Luminosidad y temperatura",
+      "stats": [
+        [
+          "Eje X",
+          "Temperatura (caliente izq.)"
+        ],
+        [
+          "Eje Y",
+          "Luminosidad (brillante arriba)"
+        ],
+        [
+          "Banda",
+          "Secuencia principal"
+        ],
+        [
+          "Ramas",
+          "Gigantes y enanas blancas"
+        ]
+      ],
+      "name": "Diagrama de Hertzsprung–Russell",
+      "accept": []
+    },
+    "sci_parallax": {
+      "topic": "Paralaje estelar",
+      "section": "Astrofísica",
+      "p1": "¿Cómo mide distancias la paralaje estelar?",
+      "a1": "Una estrella cercana parece desplazarse respecto al fondo mientras la Tierra orbita al Sol.",
+      "p2": "¿Qué indica un mayor ángulo de paralaje?",
+      "a2": "Una distancia menor hasta la estrella.",
+      "context": "Un pársec equivale a una paralaje de 1 segundo de arco (~3,26 años luz).",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Base de 2 UA",
+      "stats": [
+        [
+          "Base",
+          "Órbita terrestre (2 UA)"
+        ],
+        [
+          "Fórmula",
+          "d (pc) = 1 / p (″)"
+        ],
+        [
+          "Mayor giro",
+          "Estrella más cercana"
+        ],
+        [
+          "Misión",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Paralaje estelar",
+      "accept": []
+    },
+    "sci_lightyear": {
+      "topic": "Año luz",
+      "section": "Astrofísica",
+      "p1": "¿Qué es un año luz?",
+      "a1": "Unidad de distancia: lo que recorre la luz en el vacío en un año.",
+      "p2": "¿Es el año luz una unidad de tiempo?",
+      "a2": "No. Es una unidad de distancia.",
+      "context": "La luz viaja a ~300.000 km/s; un año luz equivale a unos 9,46 billones de km.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Unidad de distancia",
+      "stats": [
+        [
+          "Tipo",
+          "Unidad de distancia"
+        ],
+        [
+          "Valor",
+          "~9,46 billones de km"
+        ],
+        [
+          "Velocidad",
+          "c ≈ 299.792 km/s"
+        ],
+        [
+          "1 pársec",
+          "~3,26 años luz"
+        ]
+      ],
+      "name": "Año luz",
+      "accept": []
+    },
+    "sci_redshift": {
+      "topic": "Corrimiento al rojo",
+      "section": "Astrofísica",
+      "p1": "¿Qué revela el corrimiento al rojo cosmológico?",
+      "a1": "La expansión del espacio estira la longitud de onda de la luz de galaxias lejanas.",
+      "p2": "¿Indica un mayor corrimiento cosmológico una galaxia más lejana?",
+      "a2": "En el modelo estándar en expansión sí, según la relación cosmológica.",
+      "context": "Es una herramienta esencial para estudiar la historia de la expansión cósmica.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Expansión cósmica",
+      "stats": [
+        [
+          "Causa",
+          "Expansión del espacio"
+        ],
+        [
+          "Efecto",
+          "Estiramiento de λ"
+        ],
+        [
+          "Parámetro",
+          "z = Δλ / λ₀"
+        ],
+        [
+          "Tendencia",
+          "Mayor z → más lejos"
+        ]
+      ],
+      "name": "Corrimiento al rojo",
+      "accept": []
+    },
+    "sci_cmb": {
+      "topic": "Fondo cósmico de microondas",
+      "section": "Astrofísica",
+      "p1": "¿Qué es el fondo cósmico de microondas (CMB)?",
+      "a1": "Radiación reliquia liberada cuando el universo se volvió transparente unos 380.000 años tras el Big Bang.",
+      "p2": "¿Por qué hoy se observa como microondas?",
+      "a2": "La expansión cósmica estiró sus ondas originales hasta el rango de microondas.",
+      "context": "Es casi uniforme, con leves variaciones que sembraron las grandes estructuras.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Luz reliquia 2,725 K",
+      "stats": [
+        [
+          "Temp.",
+          "2,725 K (microondas)"
+        ],
+        [
+          "Época",
+          "~380.000 años tras Big Bang"
+        ],
+        [
+          "Motivo",
+          "Corrimiento cosmológico"
+        ],
+        [
+          "Mapas",
+          "COBE · WMAP · Planck"
+        ]
+      ],
+      "name": "Fondo cósmico de microondas",
+      "accept": []
+    },
+    "sci_age": {
+      "topic": "Edad del universo",
+      "section": "Astrofísica",
+      "p1": "¿Cuál es la edad estimada del universo en el modelo estándar?",
+      "a1": "Alrededor de 13.800 millones de años.",
+      "p2": "¿Qué pruebas acotan esta edad?",
+      "a2": "El CMB, las medidas de expansión y la edad de las estrellas más antiguas.",
+      "context": "Es una estimación dentro del modelo ΛCDM, no una medida directa con cronómetro.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · ~13.800 millones de años",
+      "stats": [
+        [
+          "Edad",
+          "~13.800 millones de años"
+        ],
+        [
+          "Modelo",
+          "Estándar ΛCDM"
+        ],
+        [
+          "Datos",
+          "CMB + expansión"
+        ],
+        [
+          "Estrellas",
+          "Coherentes (<13,8 Ga)"
+        ]
+      ],
+      "name": "Edad del universo",
+      "accept": []
+    },
+    "sci_darkmatter": {
+      "topic": "Materia oscura",
+      "section": "Astrofísica",
+      "p1": "¿Qué es la materia oscura?",
+      "a1": "Materia inferida por su gravedad que no emite, absorbe ni refleja luz de forma habitual.",
+      "p2": "Menciona una prueba principal de la materia oscura.",
+      "a2": "Curvas de rotación galácticas, lentes gravitacionales y crecimiento de grandes estructuras.",
+      "context": "Su composición sigue siendo desconocida; no es solo polvo ni estrellas tenues.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Halo invisible",
+      "stats": [
+        [
+          "Luz",
+          "No emite ni absorbe"
+        ],
+        [
+          "Pruebas",
+          "Rotación y lentes"
+        ],
+        [
+          "Proporción",
+          "~85% de la materia"
+        ],
+        [
+          "Papel",
+          "Andamiaje galáctico"
+        ]
+      ],
+      "name": "Materia oscura",
+      "accept": []
+    },
+    "sci_darkenergy": {
+      "topic": "Energía oscura",
+      "section": "Astrofísica",
+      "p1": "¿Qué es la energía oscura?",
+      "a1": "Nombre de la causa desconocida que impulsa la expansión acelerada del universo.",
+      "p2": "¿Es igual que la materia oscura?",
+      "a2": "No. La materia oscura atrae gravitatoriamente; la energía oscura acelera la expansión.",
+      "context": "Su naturaleza física sigue siendo uno de los mayores misterios de la cosmología.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Expansión acelerada",
+      "stats": [
+        [
+          "Efecto",
+          "Acelera la expansión"
+        ],
+        [
+          "Diferencia",
+          "No es materia oscura"
+        ],
+        [
+          "Pruebas",
+          "Supernovas Ia y BAO"
+        ],
+        [
+          "Proporción",
+          "~68% de la energía"
+        ]
+      ],
+      "name": "Energía oscura",
+      "accept": []
+    },
+    "sci_lensing": {
+      "topic": "Lente gravitacional",
+      "section": "Astrofísica",
+      "p1": "¿Qué es una lente gravitacional?",
+      "a1": "La desviación y amplificación de la luz por efecto de la gravedad en su trayectoria.",
+      "p2": "¿Qué revela sobre una masa invisible?",
+      "a2": "Permite mapear la masa total, incluida la materia oscura, por cómo distorsiona el fondo.",
+      "context": "La lente fuerte forma arcos y anillos de Einstein; la débil produce distorsiones sutiles.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Espacio-tiempo curvo",
+      "stats": [
+        [
+          "Causa",
+          "Curvatura (RG)"
+        ],
+        [
+          "Efecto",
+          "Arcos y anillos"
+        ],
+        [
+          "Uso",
+          "Mapa de materia oscura"
+        ],
+        [
+          "Ventaja",
+          "Lupa cósmica"
+        ]
+      ],
+      "name": "Lente gravitacional",
+      "accept": []
+    },
+    "sci_elements": {
+      "topic": "Origen de los elementos",
+      "section": "Astrofísica",
+      "p1": "¿Dónde se formaron casi todo el hidrógeno y helio del universo?",
+      "a1": "Durante la nucleosíntesis primordial del Big Bang.",
+      "p2": "¿Dónde nacen muchos elementos del carbono al hierro?",
+      "a2": "Principalmente por fusión nuclear dentro de las estrellas.",
+      "context": "Los más pesados que el hierro nacen por captura neutrónica en supernovas y fusiones de estrellas de neutrones.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Astrofísica · Nucleosíntesis cósmica",
+      "stats": [
+        [
+          "H y He",
+          "Big Bang"
+        ],
+        [
+          "C a Fe",
+          "Fusión en estrellas"
+        ],
+        [
+          "Más de Fe",
+          "Supernovas y fusiones EN"
+        ],
+        [
+          "Resultado",
+          "Enriquecimiento galáctico"
+        ]
+      ],
+      "name": "Origen de los elementos",
+      "accept": []
+    },
+    "sci_mw_type": {
+      "topic": "Tipo de la Vía Láctea",
+      "section": "Galaxias",
+      "p1": "¿Qué tipo de galaxia es la Vía Láctea?",
+      "a1": "Una galaxia espiral barrada.",
+      "p2": "¿Cuál es el rasgo clave de una espiral barrada?",
+      "a2": "Una barra alargada de estrellas cruza el centro y de ella surgen los brazos espirales.",
+      "context": "Su estructura se infiere a partir de observaciones realizadas desde su interior.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Espiral barrada (SBbc)",
+      "stats": [
+        [
+          "Tipo",
+          "Espiral barrada"
+        ],
+        [
+          "Centro",
+          "Barra estelar"
+        ],
+        [
+          "Brazos",
+          "Perseo, Escudo–Centauro"
+        ],
+        [
+          "Diámetro",
+          ">100.000 años luz"
+        ]
+      ],
+      "name": "Tipo de la Vía Láctea",
+      "accept": []
+    },
+    "sci_mw_disk": {
+      "topic": "Disco de la Vía Láctea",
+      "section": "Galaxias",
+      "p1": "¿Dónde está el Sistema Solar en la Vía Láctea?",
+      "a1": "En la Espuela de Orión (Brazo Local), entre los brazos de Sagitario y Perseo.",
+      "p2": "¿Está el Sol cerca del centro galáctico?",
+      "a2": "No. Dista unos 26.000 años luz del Centro Galáctico.",
+      "context": "El disco estelar supera los 100.000 años luz de diámetro.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Brazo de Orión",
+      "stats": [
+        [
+          "Posición",
+          "Espuela de Orión"
+        ],
+        [
+          "Al centro",
+          "~26.000 años luz"
+        ],
+        [
+          "Disco",
+          ">100.000 años luz"
+        ],
+        [
+          "Órbita",
+          "~230 millones de años"
+        ]
+      ],
+      "name": "Disco de la Vía Láctea",
+      "accept": []
+    },
+    "sci_sgra": {
+      "topic": "Centro galáctico (Sagitario A*)",
+      "section": "Galaxias",
+      "p1": "¿Qué es Sagitario A*?",
+      "a1": "El agujero negro supermasivo en el centro de la Vía Láctea.",
+      "p2": "¿Cómo se estimó su masa?",
+      "a2": "Mediante las órbitas de estrellas S alrededor de esa masa central compacta.",
+      "context": "Su masa ronda los cuatro millones de soles.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · ANSM Sagitario A*",
+      "stats": [
+        [
+          "Objeto",
+          "Sagitario A*"
+        ],
+        [
+          "Masa",
+          "~4 millones de soles"
+        ],
+        [
+          "Prueba",
+          "Órbitas estrellas S (S2)"
+        ],
+        [
+          "Imagen",
+          "EHT"
+        ]
+      ],
+      "name": "Centro galáctico (Sagitario A*)",
+      "accept": []
+    },
+    "sci_localgroup": {
+      "topic": "Grupo Local",
+      "section": "Galaxias",
+      "p1": "¿Qué es el Grupo Local?",
+      "a1": "El grupo de galaxias ligadas que incluye Vía Láctea, Andrómeda y Triángulo.",
+      "p2": "¿Son todas grandes espirales?",
+      "a2": "No. Incluye decenas de galaxias enanas además de las grandes espirales.",
+      "context": "Supera las 50 galaxias conocidas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · 50+ galaxias ligadas",
+      "stats": [
+        [
+          "Espirales",
+          "Vía Láctea, M31, M33"
+        ],
+        [
+          "Total",
+          "50+ (mayoría enanas)"
+        ],
+        [
+          "Tamaño",
+          "~10 millones de al"
+        ],
+        [
+          "Entorno",
+          "Borde Supercúmulo Virgo"
+        ]
+      ],
+      "name": "Grupo Local",
+      "accept": []
+    },
+    "sci_andromeda": {
+      "topic": "Galaxia de Andrómeda",
+      "section": "Galaxias",
+      "p1": "¿Cuál es la designación de catálogo común de Andrómeda?",
+      "a1": "M31 (también NGC 224).",
+      "p2": "¿Cuál es la gran galaxia espiral vecina más cercana?",
+      "a2": "La galaxia de Andrómeda.",
+      "context": "Dista unos 2,5 millones de años luz y es visible a simple vista en cielos oscuros.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · M31 · NGC 224",
+      "stats": [
+        [
+          "Catálogo",
+          "M31 / NGC 224"
+        ],
+        [
+          "Distancia",
+          "~2,5 millones de al"
+        ],
+        [
+          "Tipo",
+          "Gran espiral"
+        ],
+        [
+          "Fusión",
+          "Según modelos (2025–26)"
+        ]
+      ],
+      "name": "Galaxia de Andrómeda",
+      "accept": []
+    },
+    "sci_triangulum": {
+      "topic": "Galaxia del Triángulo",
+      "section": "Galaxias",
+      "p1": "¿Cuál es la designación de catálogo del Triángulo?",
+      "a1": "M33 (también NGC 598).",
+      "p2": "¿Qué tipo general de galaxia es M33?",
+      "a2": "Una galaxia espiral sin barra o débilmente barrada.",
+      "context": "Pertenece al Grupo Local y es más difícil de ver que M31 por su bajo brillo superficial.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · M33 · NGC 598",
+      "stats": [
+        [
+          "Catálogo",
+          "M33 / NGC 598"
+        ],
+        [
+          "Rango",
+          "3.ª del Grupo Local"
+        ],
+        [
+          "Tipo",
+          "Espiral"
+        ],
+        [
+          "Distancia",
+          "~2,7 millones de al"
+        ]
+      ],
+      "name": "Galaxia del Triángulo",
+      "accept": []
+    },
+    "sci_spiral": {
+      "topic": "Galaxia espiral",
+      "section": "Galaxias",
+      "p1": "¿Cuáles son los componentes clave de una espiral típica?",
+      "a1": "Disco aplanado con brazos espirales, bulbo central y halo extendido.",
+      "p2": "¿Dónde abundan las estrellas jóvenes y la formación estelar?",
+      "a2": "En los brazos espirales ricos en gas y regiones activas del disco.",
+      "context": "Contienen gas y polvo; las estrellas viejas pueblan el bulbo y el halo.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Disco · Bulbo · Halo",
+      "stats": [
+        [
+          "Partes",
+          "Disco, bulbo, brazos, halo"
+        ],
+        [
+          "Jóvenes",
+          "En brazos espirales"
+        ],
+        [
+          "Medio",
+          "Rico en gas y polvo"
+        ],
+        [
+          "Ejemplos",
+          "Vía Láctea, M31, M51"
+        ]
+      ],
+      "name": "Galaxia espiral",
+      "accept": []
+    },
+    "sci_elliptical": {
+      "topic": "Galaxia elíptica",
+      "section": "Galaxias",
+      "p1": "¿Qué es una galaxia elíptica?",
+      "a1": "Una galaxia lisa, redondeada o alargada, sin estructura espiral clara.",
+      "p2": "¿De qué suelen tener menos que las espirales ricas en gas?",
+      "a2": "De gas frío y polvo para formar nuevas estrellas.",
+      "context": "Albergan sobre todo poblaciones estelares antiguas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Esferoide liso",
+      "stats": [
+        [
+          "Forma",
+          "Redonda o alargada"
+        ],
+        [
+          "Gas",
+          "Muy poco gas frío"
+        ],
+        [
+          "Estrellas",
+          "Mayoría antiguas"
+        ],
+        [
+          "Ejemplo",
+          "M87 (Virgo A)"
+        ]
+      ],
+      "name": "Galaxia elíptica",
+      "accept": []
+    },
+    "sci_irregular": {
+      "topic": "Galaxia irregular",
+      "section": "Galaxias",
+      "p1": "¿Qué es una galaxia irregular?",
+      "a1": "Una galaxia sin forma espiral ni elíptica definida.",
+      "p2": "¿Por qué algunas tienen activa formación estelar?",
+      "a2": "Conservan gas y polvo, a menudo agitados por interacciones gravitacionales.",
+      "context": "Las Nubes de Magallanes son ejemplos cercanos de enanas irregulares.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Forma asimétrica",
+      "stats": [
+        [
+          "Forma",
+          "Sin espiral ni elipse"
+        ],
+        [
+          "Medio",
+          "Rica en gas"
+        ],
+        [
+          "Causa",
+          "Interacciones de marea"
+        ],
+        [
+          "Ejemplos",
+          "GNM y PNM"
+        ]
+      ],
+      "name": "Galaxia irregular",
+      "accept": []
+    },
+    "sci_lenticular": {
+      "topic": "Galaxia lenticular",
+      "section": "Galaxias",
+      "p1": "¿Qué es una galaxia lenticular (S0)?",
+      "a1": "Una galaxia de disco con bulbo central pero sin brazos espirales marcados.",
+      "p2": "¿Cómo difiere de una espiral típica?",
+      "a2": "Tiene menos gas frío, menos formación estelar y carece de brazos definidos.",
+      "context": "Es una clase intermedia entre espirales y elípticas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Clase S0",
+      "stats": [
+        [
+          "Clase",
+          "Intermedia S0"
+        ],
+        [
+          "Estructura",
+          "Disco + bulbo"
+        ],
+        [
+          "Diferencia",
+          "Sin brazos claros"
+        ],
+        [
+          "Ejemplo",
+          "M102 / Huso"
+        ]
+      ],
+      "name": "Galaxia lenticular",
+      "accept": []
+    },
+    "sci_agn": {
+      "topic": "Núcleo galáctico activo (AGN)",
+      "section": "Galaxias",
+      "p1": "¿Qué impulsa a un núcleo galáctico activo (AGN)?",
+      "a1": "La acreción de materia sobre un agujero negro supermasivo central.",
+      "p2": "¿Emite el propio agujero negro la luz visible del AGN?",
+      "a2": "Casi toda la radiación procede del disco caliente y regiones asociadas, no del horizonte.",
+      "context": "Los AGN emiten en todo el espectro y pueden lanzar chorros relativistas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · ANSM + Acreción + Chorros",
+      "stats": [
+        [
+          "Motor",
+          "ANSM en acreción"
+        ],
+        [
+          "Luz",
+          "Disco y chorros"
+        ],
+        [
+          "Clases",
+          "Seyfert, cuásares, blázares"
+        ],
+        [
+          "Brillo",
+          "Supera a la galaxia"
+        ]
+      ],
+      "name": "Núcleo galáctico activo (AGN)",
+      "accept": []
+    },
+    "sci_quasar": {
+      "topic": "Cuásar",
+      "section": "Galaxias",
+      "p1": "¿Qué es un cuásar?",
+      "a1": "Un AGN extremadamente luminoso que a menudo eclipsa a toda su galaxia.",
+      "p2": "¿Qué alimenta su enorme energía?",
+      "a2": "Rápida acreción de gas sobre un agujero negro supermasivo.",
+      "context": "Muchos cuásares se observan en el universo temprano a grandes distancias.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · AGN ultrabrillante",
+      "stats": [
+        [
+          "Brillo",
+          "Supera galaxias enteras"
+        ],
+        [
+          "Motor",
+          "Acreción rápida ANSM"
+        ],
+        [
+          "Época",
+          "Universo temprano"
+        ],
+        [
+          "Nombre",
+          "Fuente cuasiestelar"
+        ]
+      ],
+      "name": "Cuásar",
+      "accept": []
+    },
+    "sci_blazar": {
+      "topic": "Blázar",
+      "section": "Galaxias",
+      "p1": "¿Qué es un blázar?",
+      "a1": "Una galaxia activa cuyo chorro relativista apunta casi hacia la Tierra.",
+      "p2": "¿Por qué varía tan bruscamente su brillo?",
+      "a2": "El efecto Doppler relativista (beaming) amplifica la emisión hacia el observador.",
+      "context": "Es una clase de AGN, no una forma morfológica separada.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Chorro hacia nosotros",
+      "stats": [
+        [
+          "Geometría",
+          "Chorro apuntándonos"
+        ],
+        [
+          "Efecto",
+          "Amplificación relativista"
+        ],
+        [
+          "Cambio",
+          "Estallidos rápidos"
+        ],
+        [
+          "Espectro",
+          "Radio a gamma"
+        ]
+      ],
+      "name": "Blázar",
+      "accept": []
+    },
+    "sci_merger": {
+      "topic": "Interacción galáctica",
+      "section": "Galaxias",
+      "p1": "¿Qué ocurre cuando dos galaxias pasan muy cerca?",
+      "a1": "La gravedad distorsiona sus formas, activa brotes estelares y puede fusionarlas.",
+      "p2": "¿Chocan entre sí las estrellas individuales durante una fusión?",
+      "a2": "No. Las distancias estelares son inmensas y las colisiones directas son rarísimas.",
+      "context": "Las nubes de gas sí chocan y forman nuevas estrellas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Colas de marea y fusiones",
+      "stats": [
+        [
+          "Efecto",
+          "Colas y brotes estelares"
+        ],
+        [
+          "Estrellas",
+          "Casi nunca chocan"
+        ],
+        [
+          "Gas",
+          "Se comprime → estrellas"
+        ],
+        [
+          "Ejemplos",
+          "M51 y Antena"
+        ]
+      ],
+      "name": "Interacción galáctica",
+      "accept": []
+    },
+    "sci_cluster": {
+      "topic": "Cúmulo de galaxias",
+      "section": "Galaxias",
+      "p1": "¿Qué es un cúmulo de galaxias?",
+      "a1": "Un sistema ligado gravitacionalmente con cientos o miles de galaxias, gas caliente y materia oscura.",
+      "p2": "¿Qué componente domina su masa?",
+      "a2": "La materia oscura.",
+      "context": "Son unas de las mayores estructuras ligadas del universo.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Sistema ligado",
+      "stats": [
+        [
+          "Miembros",
+          "Cientos a miles"
+        ],
+        [
+          "Masa",
+          "Halo de materia oscura"
+        ],
+        [
+          "Gas",
+          "Caliente en rayos X"
+        ],
+        [
+          "Ejemplos",
+          "Virgo y Coma"
+        ]
+      ],
+      "name": "Cúmulo de galaxias",
+      "accept": []
+    },
+    "sci_cosmicweb": {
+      "topic": "Red cósmica",
+      "section": "Galaxias",
+      "p1": "¿Qué es la red cósmica?",
+      "a1": "La red a gran escala de filamentos, láminas, cúmulos y grandes vacíos.",
+      "p2": "¿Qué delinea la distribución de materia a gran escala?",
+      "a2": "Galaxias y gas dispuestos en filamentos y paredes gravitatorias.",
+      "context": "La materia oscura conforma su andamiaje gravitatorio.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Galaxias · Filamentos y vacíos",
+      "stats": [
+        [
+          "Diseño",
+          "Filamentos, nodos y vacíos"
+        ],
+        [
+          "Nodos",
+          "Cúmulos masivos"
+        ],
+        [
+          "Andamiaje",
+          "Materia oscura"
+        ],
+        [
+          "Escala",
+          "Cientos de millones de al"
+        ]
+      ],
+      "name": "Red cósmica",
+      "accept": []
+    },
+    "sci_exo_def": {
+      "topic": "Exoplaneta",
+      "section": "Exoplanetas",
+      "p1": "¿Qué es un exoplaneta?",
+      "a1": "Un planeta que orbita una estrella distinta del Sol.",
+      "p2": "¿Están todos en la Vía Láctea?",
+      "a2": "Casi todos los confirmados están en la Vía Láctea; los extragalácticos son muy difíciles de confirmar.",
+      "context": "Incluyen desde mundos rocosos hasta gigantes gaseosos en órbitas diversas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Mundo extrasolar",
+      "stats": [
+        [
+          "Definición",
+          "Orbita otra estrella"
+        ],
+        [
+          "Galaxia",
+          "Casi todos en Vía Láctea"
+        ],
+        [
+          "Tipos",
+          "Rocosos a gigantes"
+        ],
+        [
+          "Archivo",
+          "NASA Exoplanet Archive"
+        ]
+      ],
+      "name": "Exoplaneta",
+      "accept": []
+    },
+    "sci_transit": {
+      "topic": "Método de tránsito",
+      "section": "Exoplanetas",
+      "p1": "¿Cómo detecta un exoplaneta el método de tránsito?",
+      "a1": "Mide la leve caída periódica del brillo estelar cuando el planeta cruza por delante.",
+      "p2": "¿Qué acota sobre todo la profundidad del tránsito?",
+      "a2": "La relación entre el radio planetario y el estelar (con geometría y radio conocidos).",
+      "context": "Requiere una órbita alineada casi de canto respecto a nosotros.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Curva de luz",
+      "stats": [
+        [
+          "Señal",
+          "Caída periódica de luz"
+        ],
+        [
+          "Mide",
+          "Relación R_p/R_*"
+        ],
+        [
+          "Requisito",
+          "Órbita de canto"
+        ],
+        [
+          "Misiones",
+          "Kepler · TESS"
+        ]
+      ],
+      "name": "Método de tránsito",
+      "accept": []
+    },
+    "sci_radvel": {
+      "topic": "Velocidad radial",
+      "section": "Exoplanetas",
+      "p1": "¿Cómo detecta exoplanetas la velocidad radial?",
+      "a1": "Mide desplazamientos Doppler periódicos en el espectro estelar por el giro en torno al centro de masas.",
+      "p2": "¿Qué proporciona más directamente?",
+      "a2": "La masa mínima (M sin i) y los parámetros orbitales.",
+      "context": "Junto a un tránsito permite hallar la masa real y densidad.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Bamboleo Doppler",
+      "stats": [
+        [
+          "Señal",
+          "Cambio espectral Doppler"
+        ],
+        [
+          "Causa",
+          "Movimiento al baricentro"
+        ],
+        [
+          "Mide",
+          "Masa mín. (M sin i)"
+        ],
+        [
+          "Sinergia",
+          "Con tránsito → densidad"
+        ]
+      ],
+      "name": "Velocidad radial",
+      "accept": []
+    },
+    "sci_direct": {
+      "topic": "Imagen directa",
+      "section": "Exoplanetas",
+      "p1": "¿Qué es la imagen directa de un exoplaneta?",
+      "a1": "Separar y captar la luz propia del planeta en vez de inferirlo solo por su estrella.",
+      "p2": "¿Por qué es tan difícil?",
+      "a2": "La estrella es enormemente más brillante y está muy próxima en el cielo.",
+      "context": "Resulta ideal para gigantes jóvenes, calientes y alejados.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Coronografía y OA",
+      "stats": [
+        [
+          "Meta",
+          "Luz del propio planeta"
+        ],
+        [
+          "Reto",
+          "Deslumbramiento estelar"
+        ],
+        [
+          "Blancos",
+          "Gigantes jóvenes y lejanos"
+        ],
+        [
+          "Equipo",
+          "Coronógrafo + óptica adapt."
+        ]
+      ],
+      "name": "Imagen directa",
+      "accept": []
+    },
+    "sci_microlens": {
+      "topic": "Microlente gravitacional",
+      "section": "Exoplanetas",
+      "p1": "¿Cómo revela un exoplaneta la microlente?",
+      "a1": "Una estrella cercana amplifica a otra de fondo; su planeta produce un breve pico extra.",
+      "p2": "¿Qué planetas encuentra especialmente bien?",
+      "a2": "Planetas en órbitas amplias y planetas errantes libres.",
+      "context": "El alineamiento rara vez se repite, dificultando el seguimiento.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Pico de lente",
+      "stats": [
+        [
+          "Proceso",
+          "Amplificación gravitatoria"
+        ],
+        [
+          "Indicio",
+          "Breve pico secundario"
+        ],
+        [
+          "Fuerte",
+          "Fríos y errantes"
+        ],
+        [
+          "Límite",
+          "Evento único"
+        ]
+      ],
+      "name": "Microlente gravitacional",
+      "accept": []
+    },
+    "sci_astrometry": {
+      "topic": "Astrometría",
+      "section": "Exoplanetas",
+      "p1": "¿Cómo detecta exoplanetas la astrometría?",
+      "a1": "Mide el minúsculo bamboleo de la estrella sobre el cielo causado por un planeta.",
+      "p2": "¿Qué permite determinar?",
+      "a2": "La órbita tridimensional y la masa real del planeta.",
+      "context": "Complementa la velocidad radial, que mide movimiento a lo largo de la visual.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Bamboleo celeste",
+      "stats": [
+        [
+          "Señal",
+          "Microvaivén 2D estelar"
+        ],
+        [
+          "Mide",
+          "Masa real y órbita 3D"
+        ],
+        [
+          "Blancos",
+          "Gigantes lejanos"
+        ],
+        [
+          "Misión",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Astrometría",
+      "accept": []
+    },
+    "sci_habzone": {
+      "topic": "Zona habitable",
+      "section": "Exoplanetas",
+      "p1": "¿Qué es la zona habitable circunestelar?",
+      "a1": "La franja de distancias donde un planeta rocoso podría sostener agua líquida superficial.",
+      "p2": "¿Probaría estar en ella que un planeta es habitable o tiene vida?",
+      "a2": "No. Depende de atmósfera, geología, actividad estelar y muchos factores.",
+      "context": "Es un primer filtro de búsqueda, no una detección de vida.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Franja de agua líquida",
+      "stats": [
+        [
+          "Condición",
+          "Agua líquida superficial"
+        ],
+        [
+          "Factor",
+          "Luminosidad estelar"
+        ],
+        [
+          "Clave",
+          "No demuestra vida"
+        ],
+        [
+          "Ejemplos",
+          "Tierra, Kepler-186f"
+        ]
+      ],
+      "name": "Zona habitable",
+      "accept": []
+    },
+    "sci_hotjup": {
+      "topic": "Júpiter caliente",
+      "section": "Exoplanetas",
+      "p1": "¿Qué es un Júpiter caliente?",
+      "a1": "Un gigante gaseoso que orbita muy cerca de su estrella, con periodos de pocos días.",
+      "p2": "¿Por qué suelen detectarse más fácil que planetas terrestres?",
+      "a2": "Su gran tamaño y cercanía generan fuertes tránsitos y señales Doppler.",
+      "context": "Retaron las ideas previas que ubicaban gigantes solo lejos de sus estrellas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Gigante cercano",
+      "stats": [
+        [
+          "Órbita",
+          "Muy corta (días)"
+        ],
+        [
+          "Clase",
+          "Gigante tipo Júpiter"
+        ],
+        [
+          "Detección",
+          "Tránsito y VR intensos"
+        ],
+        [
+          "Prototipo",
+          "51 Pegasi b"
+        ]
+      ],
+      "name": "Júpiter caliente",
+      "accept": []
+    },
+    "sci_superearth": {
+      "topic": "Supertierra",
+      "section": "Exoplanetas",
+      "p1": "¿Qué describe el término supertierra?",
+      "a1": "Un planeta más masivo que la Tierra pero bastante menos que los gigantes de hielo.",
+      "p2": "¿Implica una superficie parecida a la Tierra?",
+      "a2": "No. Solo indica rango de masa o tamaño, no condiciones superficiales.",
+      "context": "Unas son rocosas y otras tienen gruesas envolturas gaseosas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · 1–10 masas terrestres",
+      "stats": [
+        [
+          "Rango",
+          "> Tierra, < Neptuno"
+        ],
+        [
+          "Tipo",
+          "Roca, océano o gas"
+        ],
+        [
+          "Clave",
+          "No implica habitable"
+        ],
+        [
+          "Frecuencia",
+          "Muy comunes"
+        ]
+      ],
+      "name": "Supertierra",
+      "accept": []
+    },
+    "sci_transspec": {
+      "topic": "Espectroscopia de transmisión",
+      "section": "Exoplanetas",
+      "p1": "¿Cómo se estudia la atmósfera durante un tránsito?",
+      "a1": "Midiendo cómo cambia el espectro estelar al cruzar la luz el limbo atmosférico planetario.",
+      "p2": "¿Qué revelan las líneas de absorción?",
+      "a2": "Moléculas atmosféricas o nubes, según calidad de señal y modelos.",
+      "context": "JWST y otros telescopios la emplean para caracterizar atmósferas.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Luz filtrada",
+      "stats": [
+        [
+          "Momento",
+          "Durante el tránsito"
+        ],
+        [
+          "Física",
+          "Absorción por gases"
+        ],
+        [
+          "Detecta",
+          "H₂O, CO₂, CH₄, Na, nubes"
+        ],
+        [
+          "Telescopio",
+          "JWST"
+        ]
+      ],
+      "name": "Espectroscopia de transmisión",
+      "accept": []
+    },
+    "sci_density": {
+      "topic": "Densidad planetaria",
+      "section": "Exoplanetas",
+      "p1": "¿Cómo se estima la densidad media de un exoplaneta?",
+      "a1": "Combinando el radio obtenido del tránsito con la masa de la velocidad radial.",
+      "p2": "¿Qué sugiere la densidad sobre la composición?",
+      "a2": "Si encaja con un mundo rocoso, acuoso o gaseoso (aunque con margen de ambigüedad).",
+      "context": "Depende de la precisión observacional y los modelos del interior.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Masa ÷ Volumen",
+      "stats": [
+        [
+          "Radio",
+          "De profundidad de tránsito"
+        ],
+        [
+          "Masa",
+          "De velocidad radial"
+        ],
+        [
+          "Alta ρ",
+          "Rocoso / hierro"
+        ],
+        [
+          "Baja ρ",
+          "Envoltura H/He o agua"
+        ]
+      ],
+      "name": "Densidad planetaria",
+      "accept": []
+    },
+    "sci_51pegb": {
+      "topic": "51 Pegasi b",
+      "section": "Exoplanetas",
+      "p1": "¿Por qué es histórica 51 Pegasi b?",
+      "a1": "Fue el primer exoplaneta hallado en torno a una estrella de tipo solar (1995).",
+      "p2": "¿Qué clase de planeta es?",
+      "a2": "Un Júpiter caliente.",
+      "context": "Hallado por M. Mayor y D. Queloz (Nobel 2019), transformó la ciencia planetaria.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · 1.º en estrella solar",
+      "stats": [
+        [
+          "Año",
+          "1995 (Mayor y Queloz)"
+        ],
+        [
+          "Premio",
+          "Nobel de Física 2019"
+        ],
+        [
+          "Tipo",
+          "Júpiter caliente (4,2 d)"
+        ],
+        [
+          "Método",
+          "Velocidad radial"
+        ]
+      ],
+      "name": "51 Pegasi b",
+      "accept": []
+    },
+    "sci_kepler186f": {
+      "topic": "Kepler-186f",
+      "section": "Exoplanetas",
+      "p1": "¿Por qué es emblemática Kepler-186f?",
+      "a1": "Primer planeta del tamaño de la Tierra descubierto en la zona habitable de otra estrella.",
+      "p2": "¿Demuestra eso océanos o vida?",
+      "a2": "No. Su atmósfera y superficie aún no se conocen lo suficiente.",
+      "context": "Kepler-186 es una enana roja pequeña y fría.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · 1.º tamaño Tierra en ZH",
+      "stats": [
+        [
+          "Tamaño",
+          "~1,17 radios terrestres"
+        ],
+        [
+          "Estrella",
+          "Enana roja"
+        ],
+        [
+          "Órbita",
+          "Borde externo de la ZH"
+        ],
+        [
+          "Hito",
+          "1.º tamaño Tierra en ZH"
+        ]
+      ],
+      "name": "Kepler-186f",
+      "accept": []
+    },
+    "sci_proximab": {
+      "topic": "Próxima Centauri b",
+      "section": "Exoplanetas",
+      "p1": "¿Qué es Próxima Centauri b?",
+      "a1": "Un planeta en órbita de Próxima Centauri, la estrella más cercana (~4,2 años luz).",
+      "p2": "¿Garantiza su órbita un clima habitable?",
+      "a2": "No. Las fulguraciones estelares y la retención atmosférica son grandes incógnitas.",
+      "context": "Anunciado en 2016, es un objetivo prioritario cercano.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Más cercano (4,24 al)",
+      "stats": [
+        [
+          "Distancia",
+          "4,24 años luz"
+        ],
+        [
+          "Estrella",
+          "Enana roja Próxima"
+        ],
+        [
+          "Periodo",
+          "~11,2 días"
+        ],
+        [
+          "Riesgo",
+          "Fuertes fulguraciones"
+        ]
+      ],
+      "name": "Próxima Centauri b",
+      "accept": []
+    },
+    "sci_trappist1": {
+      "topic": "Sistema TRAPPIST-1",
+      "section": "Exoplanetas",
+      "p1": "¿Por qué destaca el sistema TRAPPIST-1?",
+      "a1": "Siete planetas de tamaño terrestre alrededor de una estrella ultrafría a ~40 años luz.",
+      "p2": "¿Por qué es valioso para estudiar atmósferas?",
+      "a2": "Es compacto y sus tránsitos permiten observar repetidamente varios mundos rocosos.",
+      "context": "Los planetas b a h son objetivos clave del JWST.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · 7 mundos tamaño Tierra",
+      "stats": [
+        [
+          "Planetas",
+          "7 mundos (b–h)"
+        ],
+        [
+          "Estrella",
+          "Enana ultrafría"
+        ],
+        [
+          "Distancia",
+          "~40 años luz (Acuario)"
+        ],
+        [
+          "Valor",
+          "Objetivo clave JWST"
+        ]
+      ],
+      "name": "Sistema TRAPPIST-1",
+      "accept": []
+    },
+    "sci_rogue": {
+      "topic": "Planeta errante",
+      "section": "Exoplanetas",
+      "p1": "¿Qué es un planeta errante (de flotación libre)?",
+      "a1": "Un objeto de masa planetaria que no orbita ninguna estrella.",
+      "p2": "¿Puede la microlente hallar planetas errantes?",
+      "a2": "Sí. Su gravedad amplifica brevemente la luz de una estrella de fondo.",
+      "context": "Algunos fueron expulsados de sistemas; otros nacen aislados.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Mundo libre",
+      "stats": [
+        [
+          "Órbita",
+          "Sin estrella"
+        ],
+        [
+          "Origen",
+          "Expulsión o colapso"
+        ],
+        [
+          "Búsqueda",
+          "Microlente e IR"
+        ],
+        [
+          "Calor",
+          "Solo calor interno"
+        ]
+      ],
+      "name": "Planeta errante",
+      "accept": []
+    },
+    "sci_exocount": {
+      "topic": "Total de exoplanetas confirmados",
+      "section": "Exoplanetas",
+      "p1": "¿Cuántos exoplanetas confirmados listaba NASA Exoplanet Archive el 10 de diciembre de 2026?",
+      "a1": "6.477 planetas confirmados (corte del 10/12/2026).",
+      "p2": "¿Por qué todo recuento confirmado debe llevar fecha?",
+      "a2": "Porque varía continuamente al validarse nuevos descubrimientos y revisarse catálogos.",
+      "context": "Es una cifra fechada de archivo, no una constante fija.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · 6.477 mundos (dic. 2026)",
+      "stats": [
+        [
+          "Confirmados",
+          "6.477 exoplanetas"
+        ],
+        [
+          "Fecha",
+          "10 de diciembre de 2026"
+        ],
+        [
+          "Fuente",
+          "NASA Exoplanet Archive"
+        ],
+        [
+          "Regla",
+          "Fechar siempre el total"
+        ]
+      ],
+      "name": "Total de exoplanetas confirmados",
+      "accept": []
+    },
+    "sci_life": {
+      "topic": "Evidencia de vida",
+      "section": "Exoplanetas",
+      "p1": "¿Hallar un exoplaneta en zona habitable implica haber hallado vida?",
+      "a1": "No. Solo señala una región donde podría existir agua líquida bajo condiciones adecuadas.",
+      "p2": "¿Qué se necesita para evaluar posible habitabilidad?",
+      "a2": "Atmósfera, entorno estelar, clima, superficie y múltiples evidencias independientes.",
+      "context": "No existe hasta hoy prueba confirmada de vida fuera de la Tierra.",
+      "date": "Revisado el 17/12/2026",
+      "badge": "Exoplanetas · Contexto de biofirmas",
+      "stats": [
+        [
+          "Solo ZH",
+          "No prueba vida"
+        ],
+        [
+          "Necesario",
+          "Atmósfera y biofirmas"
+        ],
+        [
+          "Riesgo",
+          "Gases abióticos"
+        ],
+        [
+          "Contexto",
+          "Actividad estelar"
+        ]
+      ],
+      "name": "Evidencia de vida",
+      "accept": []
     }
   }
 }

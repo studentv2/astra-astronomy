@@ -9,7 +9,8 @@
     "direction": "ltr",
     "translators": [
       "studentv2"
-    ]
+    ],
+    "version": "1.4.3"
   },
   "ui": {
     "whole_solar_system": "Ganzes System",
@@ -93,6 +94,30 @@
       "master_80": [
         "Meister des Kosmos",
         "Entdecke 80+ Objekte in Astra Studio"
+      ],
+      "iau_88": [
+        "Vollständiger Himmelsatlas",
+        "Entdecke alle 88 offiziellen IAU-Sternbilder"
+      ],
+      "messier_25": [
+        "Messier-Marathon",
+        "Entdecke 25+ Deep-Sky-Objekte des Messier-Katalogs"
+      ],
+      "astro_15": [
+        "Astrophysiker",
+        "Meistere 15+ Konzepte der Astrophysik"
+      ],
+      "galaxies_12": [
+        "Galaktischer Kartograf",
+        "Meistere 12+ Themen zu Galaxien & kosmischem Netz"
+      ],
+      "exo_12": [
+        "Exoplaneten-Jäger",
+        "Meistere 12+ Exoplaneten & Nachweismethoden"
+      ],
+      "grand_200": [
+        "Großmeister des Kosmos",
+        "Entdecke 200+ Objekte in Astra Extended"
       ]
     }
   },
@@ -1183,6 +1208,5079 @@
       "accepted": [
         "Omega Centauri"
       ]
+    }
+  },
+  "ext_bodies": {
+    "b_kepler186f": "Kepler-186f",
+    "b_proximab": "Proxima Centauri b",
+    "b_hotjupiter": "Heißer Jupiter",
+    "b_superearth": "Supererde",
+    "b_rogue": "Einzelgängerplanet",
+    "b_redgiant": "Roter Riese",
+    "b_reddwarf": "Roter Zwerg (Typ M)",
+    "b_whitedwarf": "Weißer Zwerg",
+    "b_neutron": "Neutronenstern",
+    "b_cmb": "Kosmische Hintergrundstrahlung",
+    "b_bluestar": "Blauer Überriese (Typ O)",
+    "b_bstar": "Blauweißer Stern (Typ B)",
+    "b_fstar": "Gelbweißer Stern (Typ F)",
+    "b_kstar": "Oranger Zwerg (Typ K)",
+    "b_coronagraph": "Koronograf-Blende"
+  },
+  "extended_notes": {
+    "con_ant": {
+      "topic": "Luftpumpe (Antlia)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Ant?",
+      "a1": "Luftpumpe (Antlia)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Luftpumpe (Antlia)?",
+      "a2": "Ant",
+      "context": "Lichtschwaches Südsternbild einer Luftpumpe; eingeführt von Nicolas-Louis de Lacaille.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Ant",
+      "stats": [
+        [
+          "IAU-Code",
+          "Ant"
+        ],
+        [
+          "Hellster Stern",
+          "α Ant (mag +4.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "April"
+        ]
+      ],
+      "name": "Luftpumpe",
+      "accept": [
+        "Luftpumpe",
+        "Luftpumpe (Antlia)",
+        "Antlia",
+        "Ant"
+      ]
+    },
+    "con_aps": {
+      "topic": "Paradiesvogel (Apus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Aps?",
+      "a1": "Paradiesvogel (Apus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Paradiesvogel (Apus)?",
+      "a2": "Aps",
+      "context": "Kleines, weit südlich gelegenes Sternbild eines Paradiesvogels.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Aps",
+      "stats": [
+        [
+          "IAU-Code",
+          "Aps"
+        ],
+        [
+          "Hellster Stern",
+          "α Aps (mag +3.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juli"
+        ]
+      ],
+      "name": "Paradiesvogel",
+      "accept": [
+        "Paradiesvogel",
+        "Paradiesvogel (Apus)",
+        "Apus",
+        "Aps"
+      ]
+    },
+    "con_ara": {
+      "topic": "Altar (Ara)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Ara?",
+      "a1": "Altar (Ara)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Altar (Ara)?",
+      "a2": "Ara",
+      "context": "Südsternbild eines Altars in der Milchstraße nahe dem Skorpion.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Ara",
+      "stats": [
+        [
+          "IAU-Code",
+          "Ara"
+        ],
+        [
+          "Hellster Stern",
+          "β Ara (mag +2.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juli"
+        ]
+      ],
+      "name": "Altar",
+      "accept": [
+        "Altar",
+        "Altar (Ara)",
+        "Ara"
+      ]
+    },
+    "con_cae": {
+      "topic": "Grabstichel (Caelum)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Cae?",
+      "a1": "Grabstichel (Caelum)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Grabstichel (Caelum)?",
+      "a2": "Cae",
+      "context": "Kleines, lichtschwaches Südsternbild eines Bildhauerstichels.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Cae",
+      "stats": [
+        [
+          "IAU-Code",
+          "Cae"
+        ],
+        [
+          "Hellster Stern",
+          "α Cae (mag +4.5)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Januar"
+        ]
+      ],
+      "name": "Grabstichel",
+      "accept": [
+        "Grabstichel",
+        "Grabstichel (Caelum)",
+        "Caelum",
+        "Cae"
+      ]
+    },
+    "con_cam": {
+      "topic": "Giraffe (Camelopardalis)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Cam?",
+      "a1": "Giraffe (Camelopardalis)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Giraffe (Camelopardalis)?",
+      "a2": "Cam",
+      "context": "Sehr großes, aber lichtschwaches Nordsternbild zwischen Großem Bären und Kassiopeia.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Cam",
+      "stats": [
+        [
+          "IAU-Code",
+          "Cam"
+        ],
+        [
+          "Hellster Stern",
+          "β Cam (mag +4.0)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Februar"
+        ]
+      ],
+      "name": "Giraffe",
+      "accept": [
+        "Giraffe",
+        "Giraffe (Camelopardalis)",
+        "Camelopardalis",
+        "Cam"
+      ]
+    },
+    "con_cvn": {
+      "topic": "Jagdhunde (Canes Venatici)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung CVn?",
+      "a1": "Jagdhunde (Canes Venatici)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Jagdhunde (Canes Venatici)?",
+      "a2": "CVn",
+      "context": "Nordsternbild mit der Whirlpool-Galaxie (M51) und dem Kugelsternhaufen M3.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · CVn",
+      "stats": [
+        [
+          "IAU-Code",
+          "CVn"
+        ],
+        [
+          "Hellster Stern",
+          "Cor Caroli (mag +2.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Mai"
+        ]
+      ],
+      "name": "Jagdhunde",
+      "accept": [
+        "Jagdhunde",
+        "Jagdhunde (Canes Venatici)",
+        "Canes Venatici",
+        "CVn"
+      ]
+    },
+    "con_cet": {
+      "topic": "Walfisch (Cetus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Cet?",
+      "a1": "Walfisch (Cetus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Walfisch (Cetus)?",
+      "a2": "Cet",
+      "context": "Großes Äquatorsternbild eines Seeungeheuers mit dem veränderlichen Stern Mira.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Cet",
+      "stats": [
+        [
+          "IAU-Code",
+          "Cet"
+        ],
+        [
+          "Hellster Stern",
+          "Diphda (mag +2.0)"
+        ],
+        [
+          "Hemisphäre",
+          "Äquatorial"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "November"
+        ]
+      ],
+      "name": "Walfisch",
+      "accept": [
+        "Walfisch",
+        "Walfisch (Cetus)",
+        "Cetus",
+        "Cet"
+      ]
+    },
+    "con_cha": {
+      "topic": "Chamäleon (Chamaeleon)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Cha?",
+      "a1": "Chamäleon (Chamaeleon)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Chamäleon (Chamaeleon)?",
+      "a2": "Cha",
+      "context": "Kleines Südsternbild nahe dem Himmelssüdpol.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Cha",
+      "stats": [
+        [
+          "IAU-Code",
+          "Cha"
+        ],
+        [
+          "Hellster Stern",
+          "α Cha (mag +4.1)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "April"
+        ]
+      ],
+      "name": "Chamäleon",
+      "accept": [
+        "Chamäleon",
+        "Chamäleon (Chamaeleon)",
+        "Chamaeleon",
+        "Cha"
+      ]
+    },
+    "con_cir": {
+      "topic": "Zirkel (Circinus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Cir?",
+      "a1": "Zirkel (Circinus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Zirkel (Circinus)?",
+      "a2": "Cir",
+      "context": "Kompaktes Südsternbild eines Zirkels nahe Zentaur und Südlichem Dreieck.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Cir",
+      "stats": [
+        [
+          "IAU-Code",
+          "Cir"
+        ],
+        [
+          "Hellster Stern",
+          "α Cir (mag +3.2)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juni"
+        ]
+      ],
+      "name": "Zirkel",
+      "accept": [
+        "Zirkel",
+        "Zirkel (Circinus)",
+        "Circinus",
+        "Cir"
+      ]
+    },
+    "con_col": {
+      "topic": "Taube (Columba)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Col?",
+      "a1": "Taube (Columba)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Taube (Columba)?",
+      "a2": "Col",
+      "context": "Südsternbild einer Taube südlich des Hasen und nahe dem Großen Hund.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Col",
+      "stats": [
+        [
+          "IAU-Code",
+          "Col"
+        ],
+        [
+          "Hellster Stern",
+          "Phact (mag +2.6)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Februar"
+        ]
+      ],
+      "name": "Taube",
+      "accept": [
+        "Taube",
+        "Taube (Columba)",
+        "Columba",
+        "Col"
+      ]
+    },
+    "con_com": {
+      "topic": "Haar der Berenike",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Com?",
+      "a1": "Haar der Berenike",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Haar der Berenike?",
+      "a2": "Com",
+      "context": "Nordsternbild, in dem der Coma-Galaxienhaufen liegt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Com",
+      "stats": [
+        [
+          "IAU-Code",
+          "Com"
+        ],
+        [
+          "Hellster Stern",
+          "β Com (mag +4.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Mai"
+        ]
+      ],
+      "name": "Haar der Berenike",
+      "accept": [
+        "Haar der Berenike",
+        "Coma Berenices",
+        "Com"
+      ]
+    },
+    "con_cra": {
+      "topic": "Südliche Krone",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung CrA?",
+      "a1": "Südliche Krone",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Südliche Krone?",
+      "a2": "CrA",
+      "context": "Kleines Südsternbild in Kronenform nahe Schütze und Skorpion.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · CrA",
+      "stats": [
+        [
+          "IAU-Code",
+          "CrA"
+        ],
+        [
+          "Hellster Stern",
+          "Meridiana (mag +4.1)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "August"
+        ]
+      ],
+      "name": "Südliche Krone",
+      "accept": [
+        "Südliche Krone",
+        "Corona Australis",
+        "CrA"
+      ]
+    },
+    "con_crv": {
+      "topic": "Rabe (Corvus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Crv?",
+      "a1": "Rabe (Corvus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Rabe (Corvus)?",
+      "a2": "Crv",
+      "context": "Kompaktes Südsternbild, dessen vier hellste Sterne ein markantes Trapez bilden.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Crv",
+      "stats": [
+        [
+          "IAU-Code",
+          "Crv"
+        ],
+        [
+          "Hellster Stern",
+          "Gienah (mag +2.6)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Mai"
+        ]
+      ],
+      "name": "Rabe",
+      "accept": [
+        "Rabe",
+        "Rabe (Corvus)",
+        "Corvus",
+        "Crv"
+      ]
+    },
+    "con_crt": {
+      "topic": "Becher (Crater)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Crt?",
+      "a1": "Becher (Crater)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Becher (Crater)?",
+      "a2": "Crt",
+      "context": "Lichtschwaches Südsternbild eines Kelches nahe Rabe und Jungfrau.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Crt",
+      "stats": [
+        [
+          "IAU-Code",
+          "Crt"
+        ],
+        [
+          "Hellster Stern",
+          "δ Crt (mag +3.6)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "April"
+        ]
+      ],
+      "name": "Becher",
+      "accept": [
+        "Becher",
+        "Becher (Crater)",
+        "Crater",
+        "Crt"
+      ]
+    },
+    "con_dor": {
+      "topic": "Schwertfisch (Dorado)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Dor?",
+      "a1": "Schwertfisch (Dorado)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Schwertfisch (Dorado)?",
+      "a2": "Dor",
+      "context": "Südsternbild, in dem ein Großteil der Großen Magellanschen Wolke liegt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Dor",
+      "stats": [
+        [
+          "IAU-Code",
+          "Dor"
+        ],
+        [
+          "Hellster Stern",
+          "α Dor (mag +3.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Januar"
+        ]
+      ],
+      "name": "Schwertfisch",
+      "accept": [
+        "Schwertfisch",
+        "Schwertfisch (Dorado)",
+        "Dorado",
+        "Dor"
+      ]
+    },
+    "con_equ": {
+      "topic": "Füllen (Equuleus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Equ?",
+      "a1": "Füllen (Equuleus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Füllen (Equuleus)?",
+      "a2": "Equ",
+      "context": "Winziges Nordsternbild direkt westlich des Pegasus.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Equ",
+      "stats": [
+        [
+          "IAU-Code",
+          "Equ"
+        ],
+        [
+          "Hellster Stern",
+          "Kitalpha (mag +3.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Äquatorial"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "September"
+        ]
+      ],
+      "name": "Füllen",
+      "accept": [
+        "Füllen",
+        "Füllen (Equuleus)",
+        "Equuleus",
+        "Equ"
+      ]
+    },
+    "con_for": {
+      "topic": "Chemischer Ofen (Fornax)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung For?",
+      "a1": "Chemischer Ofen (Fornax)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Chemischer Ofen (Fornax)?",
+      "a2": "For",
+      "context": "Südsternbild eines Schmelzofens; beherbergt den Fornax-Galaxienhaufen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · For",
+      "stats": [
+        [
+          "IAU-Code",
+          "For"
+        ],
+        [
+          "Hellster Stern",
+          "Dalim (mag +3.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Dezember"
+        ]
+      ],
+      "name": "Chemischer Ofen",
+      "accept": [
+        "Chemischer Ofen",
+        "Chemischer Ofen (Fornax)",
+        "Fornax",
+        "For"
+      ]
+    },
+    "con_gru": {
+      "topic": "Kranich (Grus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Gru?",
+      "a1": "Kranich (Grus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Kranich (Grus)?",
+      "a2": "Gru",
+      "context": "Südsternbild eines Kranichs mit einer auffälligen Kette heller Sterne.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Gru",
+      "stats": [
+        [
+          "IAU-Code",
+          "Gru"
+        ],
+        [
+          "Hellster Stern",
+          "Alnair (mag +1.7)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Oktober"
+        ]
+      ],
+      "name": "Kranich",
+      "accept": [
+        "Kranich",
+        "Kranich (Grus)",
+        "Grus",
+        "Gru"
+      ]
+    },
+    "con_hor": {
+      "topic": "Pendeluhr (Horologium)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Hor?",
+      "a1": "Pendeluhr (Horologium)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Pendeluhr (Horologium)?",
+      "a2": "Hor",
+      "context": "Unauffälliges Südsternbild einer Pendeluhr.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Hor",
+      "stats": [
+        [
+          "IAU-Code",
+          "Hor"
+        ],
+        [
+          "Hellster Stern",
+          "α Hor (mag +3.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Dezember"
+        ]
+      ],
+      "name": "Pendeluhr",
+      "accept": [
+        "Pendeluhr",
+        "Pendeluhr (Horologium)",
+        "Horologium",
+        "Hor"
+      ]
+    },
+    "con_hyi": {
+      "topic": "Kleine Wasserschlange (Hydrus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Hyi?",
+      "a1": "Kleine Wasserschlange (Hydrus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Kleine Wasserschlange (Hydrus)?",
+      "a2": "Hyi",
+      "context": "Kleines Südsternbild einer Wasserschlange, verschieden von der größeren Hydra.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Hyi",
+      "stats": [
+        [
+          "IAU-Code",
+          "Hyi"
+        ],
+        [
+          "Hellster Stern",
+          "β Hyi (mag +2.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Dezember"
+        ]
+      ],
+      "name": "Kleine Wasserschlange",
+      "accept": [
+        "Kleine Wasserschlange",
+        "Kleine Wasserschlange (Hydrus)",
+        "Hydrus",
+        "Hyi"
+      ]
+    },
+    "con_ind": {
+      "topic": "Inder (Indus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Ind?",
+      "a1": "Inder (Indus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Inder (Indus)?",
+      "a2": "Ind",
+      "context": "Lichtschwaches Südsternbild aus den Sternkarten der frühen Neuzeit.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Ind",
+      "stats": [
+        [
+          "IAU-Code",
+          "Ind"
+        ],
+        [
+          "Hellster Stern",
+          "α Ind (mag +3.1)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "September"
+        ]
+      ],
+      "name": "Inder",
+      "accept": [
+        "Inder",
+        "Inder (Indus)",
+        "Indus",
+        "Ind"
+      ]
+    },
+    "con_lac": {
+      "topic": "Eidechse (Lacerta)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Lac?",
+      "a1": "Eidechse (Lacerta)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Eidechse (Lacerta)?",
+      "a2": "Lac",
+      "context": "Kleines Nordsternbild einer Eidechse zwischen Schwan und Andromeda.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Lac",
+      "stats": [
+        [
+          "IAU-Code",
+          "Lac"
+        ],
+        [
+          "Hellster Stern",
+          "α Lac (mag +3.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Oktober"
+        ]
+      ],
+      "name": "Eidechse",
+      "accept": [
+        "Eidechse",
+        "Eidechse (Lacerta)",
+        "Lacerta",
+        "Lac"
+      ]
+    },
+    "con_lmi": {
+      "topic": "Kleiner Löwe (Leo Minor)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung LMi?",
+      "a1": "Kleiner Löwe (Leo Minor)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Kleiner Löwe (Leo Minor)?",
+      "a2": "LMi",
+      "context": "Lichtschwaches Nordsternbild zwischen Löwe und Großem Bären.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · LMi",
+      "stats": [
+        [
+          "IAU-Code",
+          "LMi"
+        ],
+        [
+          "Hellster Stern",
+          "Praecipua (mag +3.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "April"
+        ]
+      ],
+      "name": "Kleiner Löwe",
+      "accept": [
+        "Kleiner Löwe",
+        "Kleiner Löwe (Leo Minor)",
+        "Leo Minor",
+        "LMi"
+      ]
+    },
+    "con_lep": {
+      "topic": "Hase (Lepus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Lep?",
+      "a1": "Hase (Lepus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Hase (Lepus)?",
+      "a2": "Lep",
+      "context": "Südsternbild eines Hasen direkt unterhalb des Orion.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Lep",
+      "stats": [
+        [
+          "IAU-Code",
+          "Lep"
+        ],
+        [
+          "Hellster Stern",
+          "Arneb (mag +2.6)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Januar"
+        ]
+      ],
+      "name": "Hase",
+      "accept": [
+        "Hase",
+        "Hase (Lepus)",
+        "Lepus",
+        "Lep"
+      ]
+    },
+    "con_lup": {
+      "topic": "Wolf (Lupus)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Lup?",
+      "a1": "Wolf (Lupus)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Wolf (Lupus)?",
+      "a2": "Lup",
+      "context": "Südsternbild eines Wolfes zwischen Zentaur und Skorpion.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Lup",
+      "stats": [
+        [
+          "IAU-Code",
+          "Lup"
+        ],
+        [
+          "Hellster Stern",
+          "α Lup (mag +2.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juni"
+        ]
+      ],
+      "name": "Wolf",
+      "accept": [
+        "Wolf",
+        "Wolf (Lupus)",
+        "Lupus",
+        "Lup"
+      ]
+    },
+    "con_lyn": {
+      "topic": "Luchs (Lynx)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Lyn?",
+      "a1": "Luchs (Lynx)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Luchs (Lynx)?",
+      "a2": "Lyn",
+      "context": "Lichtschwaches Nordsternbild; sein Name spielt auf die nötigen scharfen Augen an.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Lyn",
+      "stats": [
+        [
+          "IAU-Code",
+          "Lyn"
+        ],
+        [
+          "Hellster Stern",
+          "α Lyn (mag +3.1)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "März"
+        ]
+      ],
+      "name": "Luchs",
+      "accept": [
+        "Luchs",
+        "Luchs (Lynx)",
+        "Lynx",
+        "Lyn"
+      ]
+    },
+    "con_men": {
+      "topic": "Tafelberg (Mensa)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Men?",
+      "a1": "Tafelberg (Mensa)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Tafelberg (Mensa)?",
+      "a2": "Men",
+      "context": "Lichtschwaches Südsternbild des Tafelbergs; ein Teil der Großen Magellanschen Wolke ragt hinein.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Men",
+      "stats": [
+        [
+          "IAU-Code",
+          "Men"
+        ],
+        [
+          "Hellster Stern",
+          "α Men (mag +5.1)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Januar"
+        ]
+      ],
+      "name": "Tafelberg",
+      "accept": [
+        "Tafelberg",
+        "Tafelberg (Mensa)",
+        "Mensa",
+        "Men"
+      ]
+    },
+    "con_mic": {
+      "topic": "Mikroskop (Microscopium)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Mic?",
+      "a1": "Mikroskop (Microscopium)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Mikroskop (Microscopium)?",
+      "a2": "Mic",
+      "context": "Lichtschwaches Südsternbild eines Mikroskops.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Mic",
+      "stats": [
+        [
+          "IAU-Code",
+          "Mic"
+        ],
+        [
+          "Hellster Stern",
+          "γ Mic (mag +4.7)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "September"
+        ]
+      ],
+      "name": "Mikroskop",
+      "accept": [
+        "Mikroskop",
+        "Mikroskop (Microscopium)",
+        "Microscopium",
+        "Mic"
+      ]
+    },
+    "con_mon": {
+      "topic": "Einhorn (Monoceros)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Mon?",
+      "a1": "Einhorn (Monoceros)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Einhorn (Monoceros)?",
+      "a2": "Mon",
+      "context": "Großes, aber lichtschwaches Äquatorsternbild mit Rosettennebel und M50.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Mon",
+      "stats": [
+        [
+          "IAU-Code",
+          "Mon"
+        ],
+        [
+          "Hellster Stern",
+          "β Mon (mag +3.7)"
+        ],
+        [
+          "Hemisphäre",
+          "Äquatorial"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Februar"
+        ]
+      ],
+      "name": "Einhorn",
+      "accept": [
+        "Einhorn",
+        "Einhorn (Monoceros)",
+        "Monoceros",
+        "Mon"
+      ]
+    },
+    "con_mus": {
+      "topic": "Fliege (Musca)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Mus?",
+      "a1": "Fliege (Musca)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Fliege (Musca)?",
+      "a2": "Mus",
+      "context": "Kleines Südsternbild nahe dem Kreuz des Südens und dem Himmelssüdpol.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Mus",
+      "stats": [
+        [
+          "IAU-Code",
+          "Mus"
+        ],
+        [
+          "Hellster Stern",
+          "α Mus (mag +2.7)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Mai"
+        ]
+      ],
+      "name": "Fliege",
+      "accept": [
+        "Fliege",
+        "Fliege (Musca)",
+        "Musca",
+        "Mus"
+      ]
+    },
+    "con_nor": {
+      "topic": "Winkelmaß (Norma)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Nor?",
+      "a1": "Winkelmaß (Norma)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Winkelmaß (Norma)?",
+      "a2": "Nor",
+      "context": "Kleines Südsternbild eines Schreinerwinkels in einer sternreichen Region der Milchstraße.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Nor",
+      "stats": [
+        [
+          "IAU-Code",
+          "Nor"
+        ],
+        [
+          "Hellster Stern",
+          "γ² Nor (mag +4.0)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juli"
+        ]
+      ],
+      "name": "Winkelmaß",
+      "accept": [
+        "Winkelmaß",
+        "Winkelmaß (Norma)",
+        "Norma",
+        "Nor"
+      ]
+    },
+    "con_oct": {
+      "topic": "Oktant (Octans)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Oct?",
+      "a1": "Oktant (Octans)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Oktant (Octans)?",
+      "a2": "Oct",
+      "context": "Lichtschwaches Südsternbild, in dessen Grenzen der Himmelssüdpol liegt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Oct",
+      "stats": [
+        [
+          "IAU-Code",
+          "Oct"
+        ],
+        [
+          "Hellster Stern",
+          "ν Oct (mag +3.7)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Oktober"
+        ]
+      ],
+      "name": "Oktant",
+      "accept": [
+        "Oktant",
+        "Oktant (Octans)",
+        "Octans",
+        "Oct"
+      ]
+    },
+    "con_pav": {
+      "topic": "Pfau (Pavo)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Pav?",
+      "a1": "Pfau (Pavo)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Pfau (Pavo)?",
+      "a2": "Pav",
+      "context": "Südsternbild eines Pfaus mit dem hellen Kugelsternhaufen NGC 6752.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Pav",
+      "stats": [
+        [
+          "IAU-Code",
+          "Pav"
+        ],
+        [
+          "Hellster Stern",
+          "Peacock (mag +1.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "August"
+        ]
+      ],
+      "name": "Pfau",
+      "accept": [
+        "Pfau",
+        "Pfau (Pavo)",
+        "Pavo",
+        "Pav"
+      ]
+    },
+    "con_phe": {
+      "topic": "Phönix (Phoenix)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Phe?",
+      "a1": "Phönix (Phoenix)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Phönix (Phoenix)?",
+      "a2": "Phe",
+      "context": "Südsternbild des mythischen Phönix; sein hellster Stern ist Alpha Phoenicis (Ankaa).",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Phe",
+      "stats": [
+        [
+          "IAU-Code",
+          "Phe"
+        ],
+        [
+          "Hellster Stern",
+          "Ankaa (mag +2.4)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "November"
+        ]
+      ],
+      "name": "Phönix",
+      "accept": [
+        "Phönix",
+        "Phönix (Phoenix)",
+        "Phoenix",
+        "Phe"
+      ]
+    },
+    "con_pic": {
+      "topic": "Maler (Pictor)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Pic?",
+      "a1": "Maler (Pictor)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Maler (Pictor)?",
+      "a2": "Pic",
+      "context": "Südsternbild einer Malerstaffelei mit dem Planetensystem um Beta Pictoris.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Pic",
+      "stats": [
+        [
+          "IAU-Code",
+          "Pic"
+        ],
+        [
+          "Hellster Stern",
+          "α Pic (mag +3.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Januar"
+        ]
+      ],
+      "name": "Maler",
+      "accept": [
+        "Maler",
+        "Maler (Pictor)",
+        "Pictor",
+        "Pic"
+      ]
+    },
+    "con_pup": {
+      "topic": "Achterdeck des Schiffs (Puppis)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Pup?",
+      "a1": "Achterdeck des Schiffs (Puppis)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Achterdeck des Schiffs (Puppis)?",
+      "a2": "Pup",
+      "context": "Großes Südsternbild des Hecks der Argo mit den offenen Sternhaufen M46 und M47.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Pup",
+      "stats": [
+        [
+          "IAU-Code",
+          "Pup"
+        ],
+        [
+          "Hellster Stern",
+          "Naos (mag +2.2)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Februar"
+        ]
+      ],
+      "name": "Achterdeck des Schiffs",
+      "accept": [
+        "Achterdeck des Schiffs",
+        "Achterdeck des Schiffs (Puppis)",
+        "Puppis",
+        "Pup"
+      ]
+    },
+    "con_pyx": {
+      "topic": "Schiffskompass (Pyxis)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Pyx?",
+      "a1": "Schiffskompass (Pyxis)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Schiffskompass (Pyxis)?",
+      "a2": "Pyx",
+      "context": "Kleines Südsternbild eines Schiffskompasses nahe Luftpumpe und Wasserschlange.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Pyx",
+      "stats": [
+        [
+          "IAU-Code",
+          "Pyx"
+        ],
+        [
+          "Hellster Stern",
+          "α Pyx (mag +3.7)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "März"
+        ]
+      ],
+      "name": "Schiffskompass",
+      "accept": [
+        "Schiffskompass",
+        "Schiffskompass (Pyxis)",
+        "Pyxis",
+        "Pyx"
+      ]
+    },
+    "con_ret": {
+      "topic": "Netz (Reticulum)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Ret?",
+      "a1": "Netz (Reticulum)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Netz (Reticulum)?",
+      "a2": "Ret",
+      "context": "Kleines Südsternbild eines Fadennetzes für astronomische Messungen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Ret",
+      "stats": [
+        [
+          "IAU-Code",
+          "Ret"
+        ],
+        [
+          "Hellster Stern",
+          "α Ret (mag +3.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Januar"
+        ]
+      ],
+      "name": "Netz",
+      "accept": [
+        "Netz",
+        "Netz (Reticulum)",
+        "Reticulum",
+        "Ret"
+      ]
+    },
+    "con_sge": {
+      "topic": "Pfeil (Sagitta)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Sge?",
+      "a1": "Pfeil (Sagitta)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Pfeil (Sagitta)?",
+      "a2": "Sge",
+      "context": "Kleines Nordsternbild eines Pfeils zwischen Adler und Fuchs.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Sge",
+      "stats": [
+        [
+          "IAU-Code",
+          "Sge"
+        ],
+        [
+          "Hellster Stern",
+          "γ Sge (mag +3.5)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "August"
+        ]
+      ],
+      "name": "Pfeil",
+      "accept": [
+        "Pfeil",
+        "Pfeil (Sagitta)",
+        "Sagitta",
+        "Sge"
+      ]
+    },
+    "con_scl": {
+      "topic": "Bildhauer (Sculptor)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Scl?",
+      "a1": "Bildhauer (Sculptor)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Bildhauer (Sculptor)?",
+      "a2": "Scl",
+      "context": "Südsternbild, in dem die Sculptor-Galaxie (NGC 253) liegt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Scl",
+      "stats": [
+        [
+          "IAU-Code",
+          "Scl"
+        ],
+        [
+          "Hellster Stern",
+          "α Scl (mag +4.3)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "November"
+        ]
+      ],
+      "name": "Bildhauer",
+      "accept": [
+        "Bildhauer",
+        "Bildhauer (Sculptor)",
+        "Sculptor",
+        "Scl"
+      ]
+    },
+    "con_sct": {
+      "topic": "Schild (Scutum)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Sct?",
+      "a1": "Schild (Scutum)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Schild (Scutum)?",
+      "a2": "Sct",
+      "context": "Kleines Sternbild eines Schildes mit dem Wildentenhaufen (M11).",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Sct",
+      "stats": [
+        [
+          "IAU-Code",
+          "Sct"
+        ],
+        [
+          "Hellster Stern",
+          "α Sct (mag +3.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Äquatorial"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "August"
+        ]
+      ],
+      "name": "Schild",
+      "accept": [
+        "Schild",
+        "Schild (Scutum)",
+        "Scutum",
+        "Sct"
+      ]
+    },
+    "con_ser": {
+      "topic": "Schlange (Serpens)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Ser?",
+      "a1": "Schlange (Serpens)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Schlange (Serpens)?",
+      "a2": "Ser",
+      "context": "Einziges IAU-Sternbild aus zwei getrennten Regionen (Kopf und Schwanz), getrennt durch den Schlangenträger.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Ser",
+      "stats": [
+        [
+          "IAU-Code",
+          "Ser"
+        ],
+        [
+          "Hellster Stern",
+          "Unukalhai (mag +2.6)"
+        ],
+        [
+          "Hemisphäre",
+          "Äquatorial"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juli"
+        ]
+      ],
+      "name": "Schlange",
+      "accept": [
+        "Schlange",
+        "Schlange (Serpens)",
+        "Serpens",
+        "Ser"
+      ]
+    },
+    "con_sex": {
+      "topic": "Sextant (Sextans)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Sex?",
+      "a1": "Sextant (Sextans)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Sextant (Sextans)?",
+      "a2": "Sex",
+      "context": "Lichtschwaches Äquatorsternbild eines Sextanten.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Sex",
+      "stats": [
+        [
+          "IAU-Code",
+          "Sex"
+        ],
+        [
+          "Hellster Stern",
+          "α Sex (mag +4.5)"
+        ],
+        [
+          "Hemisphäre",
+          "Äquatorial"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "April"
+        ]
+      ],
+      "name": "Sextant",
+      "accept": [
+        "Sextant",
+        "Sextant (Sextans)",
+        "Sextans",
+        "Sex"
+      ]
+    },
+    "con_tel": {
+      "topic": "Teleskop (Telescopium)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Tel?",
+      "a1": "Teleskop (Telescopium)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Teleskop (Telescopium)?",
+      "a2": "Tel",
+      "context": "Südsternbild eines Fernrohrs.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Tel",
+      "stats": [
+        [
+          "IAU-Code",
+          "Tel"
+        ],
+        [
+          "Hellster Stern",
+          "α Tel (mag +3.5)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "August"
+        ]
+      ],
+      "name": "Teleskop",
+      "accept": [
+        "Teleskop",
+        "Teleskop (Telescopium)",
+        "Telescopium",
+        "Tel"
+      ]
+    },
+    "con_tri": {
+      "topic": "Dreieck (Triangulum)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Tri?",
+      "a1": "Dreieck (Triangulum)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Dreieck (Triangulum)?",
+      "a2": "Tri",
+      "context": "Kleines Nordsternbild mit der Dreiecks-Galaxie (M33).",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Tri",
+      "stats": [
+        [
+          "IAU-Code",
+          "Tri"
+        ],
+        [
+          "Hellster Stern",
+          "β Tri (mag +3.0)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Dezember"
+        ]
+      ],
+      "name": "Dreieck",
+      "accept": [
+        "Dreieck",
+        "Dreieck (Triangulum)",
+        "Triangulum",
+        "Tri"
+      ]
+    },
+    "con_tra": {
+      "topic": "Südliches Dreieck",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung TrA?",
+      "a1": "Südliches Dreieck",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Südliches Dreieck?",
+      "a2": "TrA",
+      "context": "Kompaktes Südsternbild, dessen drei helle Sterne ein markantes Dreieck bilden.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · TrA",
+      "stats": [
+        [
+          "IAU-Code",
+          "TrA"
+        ],
+        [
+          "Hellster Stern",
+          "Atria (mag +1.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "Juli"
+        ]
+      ],
+      "name": "Südliches Dreieck",
+      "accept": [
+        "Südliches Dreieck",
+        "Triangulum Australe",
+        "TrA"
+      ]
+    },
+    "con_tuc": {
+      "topic": "Tukan (Tucana)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Tuc?",
+      "a1": "Tukan (Tucana)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Tukan (Tucana)?",
+      "a2": "Tuc",
+      "context": "Südsternbild eines Tukans, in dem die Kleine Magellansche Wolke liegt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Tuc",
+      "stats": [
+        [
+          "IAU-Code",
+          "Tuc"
+        ],
+        [
+          "Hellster Stern",
+          "α Tuc (mag +2.9)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "November"
+        ]
+      ],
+      "name": "Tukan",
+      "accept": [
+        "Tukan",
+        "Tukan (Tucana)",
+        "Tucana",
+        "Tuc"
+      ]
+    },
+    "con_vel": {
+      "topic": "Segel des Schiffs (Vela)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Vel?",
+      "a1": "Segel des Schiffs (Vela)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Segel des Schiffs (Vela)?",
+      "a2": "Vel",
+      "context": "Südsternbild der Segel der Argo mit dem Vela-Supernovaüberrest.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Vel",
+      "stats": [
+        [
+          "IAU-Code",
+          "Vel"
+        ],
+        [
+          "Hellster Stern",
+          "Regor (mag +1.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "März"
+        ]
+      ],
+      "name": "Segel des Schiffs",
+      "accept": [
+        "Segel des Schiffs",
+        "Segel des Schiffs (Vela)",
+        "Vela",
+        "Vel"
+      ]
+    },
+    "con_vol": {
+      "topic": "Fliegender Fisch (Volans)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Vol?",
+      "a1": "Fliegender Fisch (Volans)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Fliegender Fisch (Volans)?",
+      "a2": "Vol",
+      "context": "Kleines Südsternbild eines Fliegenden Fisches.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Vol",
+      "stats": [
+        [
+          "IAU-Code",
+          "Vol"
+        ],
+        [
+          "Hellster Stern",
+          "β Vol (mag +3.8)"
+        ],
+        [
+          "Hemisphäre",
+          "Südhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "März"
+        ]
+      ],
+      "name": "Fliegender Fisch",
+      "accept": [
+        "Fliegender Fisch",
+        "Fliegender Fisch (Volans)",
+        "Volans",
+        "Vol"
+      ]
+    },
+    "con_vul": {
+      "topic": "Fuchs (Vulpecula)",
+      "section": "Sternbilder · 88 IAU",
+      "p1": "Welches Sternbild trägt die offizielle IAU-Abkürzung Vul?",
+      "a1": "Fuchs (Vulpecula)",
+      "p2": "Wie lautet die offizielle dreibuchstabige IAU-Abkürzung für Fuchs (Vulpecula)?",
+      "a2": "Vul",
+      "context": "Lichtschwaches Nordsternbild eines Fuchses mit dem Hantelnebel (M27).",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "IAU-Sternbild · Vul",
+      "stats": [
+        [
+          "IAU-Code",
+          "Vul"
+        ],
+        [
+          "Hellster Stern",
+          "Anser (mag +4.4)"
+        ],
+        [
+          "Hemisphäre",
+          "Nordhimmel"
+        ],
+        [
+          "Beste Sichtbarkeit",
+          "September"
+        ]
+      ],
+      "name": "Fuchs",
+      "accept": [
+        "Fuchs",
+        "Fuchs (Vulpecula)",
+        "Vulpecula",
+        "Vul"
+      ]
+    },
+    "ds_m1": {
+      "topic": "M1 · Krebsnebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M1?",
+      "a1": "Krebsnebel — Supernovaüberrest im Stier.",
+      "p2": "In welchem Sternbild liegt M1 und was ist sein besonderes Merkmal?",
+      "a2": "Stier. Expandierender Überrest der Supernova von 1054 mit einem schnell rotierenden Pulsar.",
+      "context": "Ungefähre Entfernung: etwa 6.500 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M1 · Stier",
+      "stats": [
+        [
+          "Katalog",
+          "M1"
+        ],
+        [
+          "Objekttyp",
+          "Supernovaüberrest"
+        ],
+        [
+          "Sternbild",
+          "Stier"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.4 · etwa 6.500 Lichtjahre"
+        ]
+      ],
+      "name": "M1 · Krebsnebel",
+      "accept": [
+        "M1",
+        "Krebsnebel",
+        "Crab Nebula",
+        "Stier"
+      ]
+    },
+    "ds_m2": {
+      "topic": "M2 · Messier 2",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M2?",
+      "a1": "Messier 2 — Kugelsternhaufen im Wassermann.",
+      "p2": "In welchem Sternbild liegt M2 und was ist sein besonderes Merkmal?",
+      "a2": "Wassermann. Sternreicher, kompakter Kugelsternhaufen aus Hunderttausenden alter Sterne.",
+      "context": "Ungefähre Entfernung: etwa 55.000 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M2 · Wassermann",
+      "stats": [
+        [
+          "Katalog",
+          "M2"
+        ],
+        [
+          "Objekttyp",
+          "Kugelsternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Wassermann"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.3 · etwa 55.000 Lichtjahre"
+        ]
+      ],
+      "name": "M2 · Messier 2",
+      "accept": [
+        "M2",
+        "Messier 2",
+        "Wassermann"
+      ]
+    },
+    "ds_m3": {
+      "topic": "M3 · Messier 3",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M3?",
+      "a1": "Messier 3 — Kugelsternhaufen in den Jagdhunden.",
+      "p2": "In welchem Sternbild liegt M3 und was ist sein besonderes Merkmal?",
+      "a2": "Jagdhunde. Bekannter Nordhimmel-Kugelsternhaufen mit sehr vielen veränderlichen Sternen.",
+      "context": "Ungefähre Entfernung: etwa 34.000 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M3 · Jagdhunde",
+      "stats": [
+        [
+          "Katalog",
+          "M3"
+        ],
+        [
+          "Objekttyp",
+          "Kugelsternhaufen in den jagdhunden"
+        ],
+        [
+          "Sternbild",
+          "Jagdhunde"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.2 · etwa 34.000 Lichtjahre"
+        ]
+      ],
+      "name": "M3 · Messier 3",
+      "accept": [
+        "M3",
+        "Messier 3",
+        "Jagdhunde"
+      ]
+    },
+    "ds_m4": {
+      "topic": "M4 · Katzenaugenhaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M4?",
+      "a1": "Katzenaugenhaufen — Kugelsternhaufen im Skorpion.",
+      "p2": "In welchem Sternbild liegt M4 und was ist sein besonderes Merkmal?",
+      "a2": "Skorpion. Naher, lockerer Kugelsternhaufen, bekannt für uralte Weiße Zwerge im Zentrum.",
+      "context": "Ungefähre Entfernung: etwa 7.200 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M4 · Skorpion",
+      "stats": [
+        [
+          "Katalog",
+          "M4"
+        ],
+        [
+          "Objekttyp",
+          "Kugelsternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Skorpion"
+        ],
+        [
+          "Mag / Entfernung",
+          "+5.9 · etwa 7.200 Lichtjahre"
+        ]
+      ],
+      "name": "M4 · Katzenaugenhaufen",
+      "accept": [
+        "M4",
+        "Katzenaugenhaufen",
+        "Cat’s Eye Cluster",
+        "Skorpion"
+      ]
+    },
+    "ds_m5": {
+      "topic": "M5 · Rosenhaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M5?",
+      "a1": "Rosenhaufen — Kugelsternhaufen in der Schlange.",
+      "p2": "In welchem Sternbild liegt M5 und was ist sein besonderes Merkmal?",
+      "a2": "Schlange. Heller, uralter Kugelsternhaufen mit dichtem Kern und vielen Veränderlichen.",
+      "context": "Ungefähre Entfernung: etwa 24.500 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M5 · Schlange",
+      "stats": [
+        [
+          "Katalog",
+          "M5"
+        ],
+        [
+          "Objekttyp",
+          "Kugelsternhaufen in der schlange"
+        ],
+        [
+          "Sternbild",
+          "Schlange"
+        ],
+        [
+          "Mag / Entfernung",
+          "+5.7 · etwa 24.500 Lichtjahre"
+        ]
+      ],
+      "name": "M5 · Rosenhaufen",
+      "accept": [
+        "M5",
+        "Rosenhaufen",
+        "Rose Cluster",
+        "Schlange"
+      ]
+    },
+    "ds_m6": {
+      "topic": "M6 · Schmetterlingshaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M6?",
+      "a1": "Schmetterlingshaufen — offener Sternhaufen im Skorpion.",
+      "p2": "In welchem Sternbild liegt M6 und was ist sein besonderes Merkmal?",
+      "a2": "Skorpion. Heller offener Sternhaufen, dessen hellste Sterne an einen Schmetterling erinnern.",
+      "context": "Ungefähre Entfernung: etwa 1.600 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M6 · Skorpion",
+      "stats": [
+        [
+          "Katalog",
+          "M6"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Skorpion"
+        ],
+        [
+          "Mag / Entfernung",
+          "+4.2 · etwa 1.600 Lichtjahre"
+        ]
+      ],
+      "name": "M6 · Schmetterlingshaufen",
+      "accept": [
+        "M6",
+        "Schmetterlingshaufen",
+        "Butterfly Cluster",
+        "Skorpion"
+      ]
+    },
+    "ds_m7": {
+      "topic": "M7 · Ptolemäus-Sternhaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M7?",
+      "a1": "Ptolemäus-Sternhaufen — offener Sternhaufen im Skorpion.",
+      "p2": "In welchem Sternbild liegt M7 und was ist sein besonderes Merkmal?",
+      "a2": "Skorpion. Großer, heller offener Sternhaufen, unter dunklem Südhimmel mit bloßem Auge sichtbar.",
+      "context": "Ungefähre Entfernung: etwa 980 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M7 · Skorpion",
+      "stats": [
+        [
+          "Katalog",
+          "M7"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Skorpion"
+        ],
+        [
+          "Mag / Entfernung",
+          "+3.3 · etwa 980 Lichtjahre"
+        ]
+      ],
+      "name": "M7 · Ptolemäus-Sternhaufen",
+      "accept": [
+        "M7",
+        "Ptolemäus-Sternhaufen",
+        "Ptolemy Cluster",
+        "Skorpion"
+      ]
+    },
+    "ds_m8": {
+      "topic": "M8 · Lagunennebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M8?",
+      "a1": "Lagunennebel — Emissionsnebel im Schützen.",
+      "p2": "In welchem Sternbild liegt M8 und was ist sein besonderes Merkmal?",
+      "a2": "Schütze. Großes Sternentstehungsgebiet mit jungen Sternen und Staubbändern; beliebtes Fernglasziel.",
+      "context": "Ungefähre Entfernung: etwa 4.100 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M8 · Schütze",
+      "stats": [
+        [
+          "Katalog",
+          "M8"
+        ],
+        [
+          "Objekttyp",
+          "Emissionsnebel"
+        ],
+        [
+          "Sternbild",
+          "Schütze"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.0 · etwa 4.100 Lichtjahre"
+        ]
+      ],
+      "name": "M8 · Lagunennebel",
+      "accept": [
+        "M8",
+        "Lagunennebel",
+        "Lagoon Nebula",
+        "Schütze"
+      ]
+    },
+    "ds_m11": {
+      "topic": "M11 · Wildentenhaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M11?",
+      "a1": "Wildentenhaufen — offener Sternhaufen im Schild.",
+      "p2": "In welchem Sternbild liegt M11 und was ist sein besonderes Merkmal?",
+      "a2": "Schild. Sternreicher, kompakter offener Sternhaufen in Form eines Schwarms fliegender Wildenten.",
+      "context": "Ungefähre Entfernung: etwa 6.200 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M11 · Schild",
+      "stats": [
+        [
+          "Katalog",
+          "M11"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Schild"
+        ],
+        [
+          "Mag / Entfernung",
+          "+5.8 · etwa 6.200 Lichtjahre"
+        ]
+      ],
+      "name": "M11 · Wildentenhaufen",
+      "accept": [
+        "M11",
+        "Wildentenhaufen",
+        "Wild Duck Cluster",
+        "Schild"
+      ]
+    },
+    "ds_m15": {
+      "topic": "M15 · Messier 15",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M15?",
+      "a1": "Messier 15 — Kugelsternhaufen im Pegasus.",
+      "p2": "In welchem Sternbild liegt M15 und was ist sein besonderes Merkmal?",
+      "a2": "Pegasus. Sehr dichter Kugelsternhaufen mit einem der konzentriertesten Kerne der Milchstraße.",
+      "context": "Ungefähre Entfernung: etwa 33.600 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M15 · Pegasus",
+      "stats": [
+        [
+          "Katalog",
+          "M15"
+        ],
+        [
+          "Objekttyp",
+          "Kugelsternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Pegasus"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.2 · etwa 33.600 Lichtjahre"
+        ]
+      ],
+      "name": "M15 · Messier 15",
+      "accept": [
+        "M15",
+        "Messier 15",
+        "Pegasus"
+      ]
+    },
+    "ds_m16": {
+      "topic": "M16 · Adlernebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M16?",
+      "a1": "Adlernebel — Emissionsnebel in der Schlange.",
+      "p2": "In welchem Sternbild liegt M16 und was ist sein besonderes Merkmal?",
+      "a2": "Schlange. Heimat der berühmten Säulen der Schöpfung, geformt durch intensive Sternstrahlung.",
+      "context": "Ungefähre Entfernung: etwa 5.700 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M16 · Schlange",
+      "stats": [
+        [
+          "Katalog",
+          "M16"
+        ],
+        [
+          "Objekttyp",
+          "Emissionsnebel in der schlange"
+        ],
+        [
+          "Sternbild",
+          "Schlange"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.0 · etwa 5.700 Lichtjahre"
+        ]
+      ],
+      "name": "M16 · Adlernebel",
+      "accept": [
+        "M16",
+        "Adlernebel",
+        "Eagle Nebula",
+        "Schlange"
+      ]
+    },
+    "ds_m17": {
+      "topic": "M17 · Omeganebel (Schwanennebel)",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M17?",
+      "a1": "Omeganebel (Schwanennebel) — Emissionsnebel im Schützen.",
+      "p2": "In welchem Sternbild liegt M17 und was ist sein besonderes Merkmal?",
+      "a2": "Schütze. Heller Sternentstehungsnebel mit markanter Schwanen- oder Omega-Silhouette.",
+      "context": "Ungefähre Entfernung: etwa 5.500 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M17 · Schütze",
+      "stats": [
+        [
+          "Katalog",
+          "M17"
+        ],
+        [
+          "Objekttyp",
+          "Emissionsnebel"
+        ],
+        [
+          "Sternbild",
+          "Schütze"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.0 · etwa 5.500 Lichtjahre"
+        ]
+      ],
+      "name": "M17 · Omeganebel (Schwanennebel)",
+      "accept": [
+        "M17",
+        "Omeganebel (Schwanennebel)",
+        "Omega Nebula (Swan Nebula)",
+        "Schütze"
+      ]
+    },
+    "ds_m20": {
+      "topic": "M20 · Trifidnebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M20?",
+      "a1": "Trifidnebel — Emissions- und Reflexionsnebel im Schützen.",
+      "p2": "In welchem Sternbild liegt M20 und was ist sein besonderes Merkmal?",
+      "a2": "Schütze. Leuchtendes Gas, blauer Reflexionsanteil und dunkle Staubbänder erzeugen drei Lappen.",
+      "context": "Ungefähre Entfernung: etwa 5.200 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M20 · Schütze",
+      "stats": [
+        [
+          "Katalog",
+          "M20"
+        ],
+        [
+          "Objekttyp",
+          "Emissions- und reflexionsnebel"
+        ],
+        [
+          "Sternbild",
+          "Schütze"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.3 · etwa 5.200 Lichtjahre"
+        ]
+      ],
+      "name": "M20 · Trifidnebel",
+      "accept": [
+        "M20",
+        "Trifidnebel",
+        "Trifid Nebula",
+        "Schütze"
+      ]
+    },
+    "ds_m22": {
+      "topic": "M22 · Messier 22",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M22?",
+      "a1": "Messier 22 — Kugelsternhaufen im Schützen.",
+      "p2": "In welchem Sternbild liegt M22 und was ist sein besonderes Merkmal?",
+      "a2": "Schütze. Einer der hellsten Kugelsternhaufen am Himmel und ein beeindruckendes Teleskopziel.",
+      "context": "Ungefähre Entfernung: etwa 10.600 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M22 · Schütze",
+      "stats": [
+        [
+          "Katalog",
+          "M22"
+        ],
+        [
+          "Objekttyp",
+          "Kugelsternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Schütze"
+        ],
+        [
+          "Mag / Entfernung",
+          "+5.1 · etwa 10.600 Lichtjahre"
+        ]
+      ],
+      "name": "M22 · Messier 22",
+      "accept": [
+        "M22",
+        "Messier 22",
+        "Schütze"
+      ]
+    },
+    "ds_m27": {
+      "topic": "M27 · Hantelnebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M27?",
+      "a1": "Hantelnebel — planetarischer Nebel im Fuchs.",
+      "p2": "In welchem Sternbild liegt M27 und was ist sein besonderes Merkmal?",
+      "a2": "Fuchs. Naher planetarischer Nebel eines sonnenähnlichen Sterns mit heißem Weißem Zwerg im Zentrum.",
+      "context": "Ungefähre Entfernung: etwa 1.360 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M27 · Fuchs",
+      "stats": [
+        [
+          "Katalog",
+          "M27"
+        ],
+        [
+          "Objekttyp",
+          "Planetarischer nebel"
+        ],
+        [
+          "Sternbild",
+          "Fuchs"
+        ],
+        [
+          "Mag / Entfernung",
+          "+7.5 · etwa 1.360 Lichtjahre"
+        ]
+      ],
+      "name": "M27 · Hantelnebel",
+      "accept": [
+        "M27",
+        "Hantelnebel",
+        "Dumbbell Nebula",
+        "Fuchs"
+      ]
+    },
+    "ds_m35": {
+      "topic": "M35 · Messier 35",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M35?",
+      "a1": "Messier 35 — offener Sternhaufen in den Zwillingen.",
+      "p2": "In welchem Sternbild liegt M35 und was ist sein besonderes Merkmal?",
+      "a2": "Zwillinge. Großer, heller offener Haufen; der fernere Haufen NGC 2158 liegt im selben Gesichtsfeld.",
+      "context": "Ungefähre Entfernung: etwa 2.800 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M35 · Zwillinge",
+      "stats": [
+        [
+          "Katalog",
+          "M35"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen in den zwillingen"
+        ],
+        [
+          "Sternbild",
+          "Zwillinge"
+        ],
+        [
+          "Mag / Entfernung",
+          "+5.3 · etwa 2.800 Lichtjahre"
+        ]
+      ],
+      "name": "M35 · Messier 35",
+      "accept": [
+        "M35",
+        "Messier 35",
+        "Zwillinge"
+      ]
+    },
+    "ds_m36": {
+      "topic": "M36 · Messier 36",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M36?",
+      "a1": "Messier 36 — offener Sternhaufen im Fuhrmann.",
+      "p2": "In welchem Sternbild liegt M36 und was ist sein besonderes Merkmal?",
+      "a2": "Fuhrmann. Junger offener Sternhaufen mit vielen heißen, blauweißen Sternen.",
+      "context": "Ungefähre Entfernung: etwa 4.100 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M36 · Fuhrmann",
+      "stats": [
+        [
+          "Katalog",
+          "M36"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Fuhrmann"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.3 · etwa 4.100 Lichtjahre"
+        ]
+      ],
+      "name": "M36 · Messier 36",
+      "accept": [
+        "M36",
+        "Messier 36",
+        "Pinwheel Cluster",
+        "Fuhrmann"
+      ]
+    },
+    "ds_m37": {
+      "topic": "M37 · Messier 37",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M37?",
+      "a1": "Messier 37 — offener Sternhaufen im Fuhrmann.",
+      "p2": "In welchem Sternbild liegt M37 und was ist sein besonderes Merkmal?",
+      "a2": "Fuhrmann. Der sternreichste der drei berühmten offenen Messier-Haufen im Fuhrmann.",
+      "context": "Ungefähre Entfernung: etwa 4.500 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M37 · Fuhrmann",
+      "stats": [
+        [
+          "Katalog",
+          "M37"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Fuhrmann"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.2 · etwa 4.500 Lichtjahre"
+        ]
+      ],
+      "name": "M37 · Messier 37",
+      "accept": [
+        "M37",
+        "Messier 37",
+        "Fuhrmann"
+      ]
+    },
+    "ds_m38": {
+      "topic": "M38 · Seesternhaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M38?",
+      "a1": "Seesternhaufen — offener Sternhaufen im Fuhrmann.",
+      "p2": "In welchem Sternbild liegt M38 und was ist sein besonderes Merkmal?",
+      "a2": "Fuhrmann. Offener Sternhaufen, dessen hellere Sterne ein Seesternmuster bilden.",
+      "context": "Ungefähre Entfernung: etwa 4.200 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M38 · Fuhrmann",
+      "stats": [
+        [
+          "Katalog",
+          "M38"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Fuhrmann"
+        ],
+        [
+          "Mag / Entfernung",
+          "+7.4 · etwa 4.200 Lichtjahre"
+        ]
+      ],
+      "name": "M38 · Seesternhaufen",
+      "accept": [
+        "M38",
+        "Seesternhaufen",
+        "Starfish Cluster",
+        "Fuhrmann"
+      ]
+    },
+    "ds_m41": {
+      "topic": "M41 · Kleiner Bienenkorbhaufen",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M41?",
+      "a1": "Kleiner Bienenkorbhaufen — offener Sternhaufen im Großen Hund.",
+      "p2": "In welchem Sternbild liegt M41 und was ist sein besonderes Merkmal?",
+      "a2": "Großer Hund. Heller offener Sternhaufen nur wenige Grad südlich von Sirius.",
+      "context": "Ungefähre Entfernung: etwa 2.300 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M41 · Großer Hund",
+      "stats": [
+        [
+          "Katalog",
+          "M41"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Großer Hund"
+        ],
+        [
+          "Mag / Entfernung",
+          "+4.5 · etwa 2.300 Lichtjahre"
+        ]
+      ],
+      "name": "M41 · Kleiner Bienenkorbhaufen",
+      "accept": [
+        "M41",
+        "Kleiner Bienenkorbhaufen",
+        "Little Beehive Cluster",
+        "Großer Hund"
+      ]
+    },
+    "ds_m46": {
+      "topic": "M46 · Messier 46",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M46?",
+      "a1": "Messier 46 — offener Sternhaufen im Achterdeck des Schiffs.",
+      "p2": "In welchem Sternbild liegt M46 und was ist sein besonderes Merkmal?",
+      "a2": "Achterdeck des Schiffs. Sternreicher offener Haufen mit dem scheinbar darin liegenden planetarischen Nebel NGC 2438.",
+      "context": "Ungefähre Entfernung: etwa 5.400 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M46 · Achterdeck des Schiffs",
+      "stats": [
+        [
+          "Katalog",
+          "M46"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Achterdeck des Schiffs"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.1 · etwa 5.400 Lichtjahre"
+        ]
+      ],
+      "name": "M46 · Messier 46",
+      "accept": [
+        "M46",
+        "Messier 46",
+        "Achterdeck des Schiffs"
+      ]
+    },
+    "ds_m47": {
+      "topic": "M47 · Messier 47",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M47?",
+      "a1": "Messier 47 — offener Sternhaufen im Achterdeck des Schiffs.",
+      "p2": "In welchem Sternbild liegt M47 und was ist sein besonderes Merkmal?",
+      "a2": "Achterdeck des Schiffs. Lockerer, heller offener Sternhaufen direkt neben M46.",
+      "context": "Ungefähre Entfernung: etwa 1.600 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M47 · Achterdeck des Schiffs",
+      "stats": [
+        [
+          "Katalog",
+          "M47"
+        ],
+        [
+          "Objekttyp",
+          "Offener sternhaufen"
+        ],
+        [
+          "Sternbild",
+          "Achterdeck des Schiffs"
+        ],
+        [
+          "Mag / Entfernung",
+          "+4.2 · etwa 1.600 Lichtjahre"
+        ]
+      ],
+      "name": "M47 · Messier 47",
+      "accept": [
+        "M47",
+        "Messier 47",
+        "Achterdeck des Schiffs"
+      ]
+    },
+    "ds_m51": {
+      "topic": "M51 · Whirlpool-Galaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M51?",
+      "a1": "Whirlpool-Galaxie — wechselwirkende Spiralgalaxie in den Jagdhunden.",
+      "p2": "In welchem Sternbild liegt M51 und was ist sein besonderes Merkmal?",
+      "a2": "Jagdhunde. Ausgeprägte Spiralgalaxie in Wechselwirkung mit ihrer Begleitgalaxie NGC 5195.",
+      "context": "Ungefähre Entfernung: etwa 31 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M51 · Jagdhunde",
+      "stats": [
+        [
+          "Katalog",
+          "M51"
+        ],
+        [
+          "Objekttyp",
+          "Wechselwirkende spiralgalaxie in den jagdhunden"
+        ],
+        [
+          "Sternbild",
+          "Jagdhunde"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.4 · etwa 31 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M51 · Whirlpool-Galaxie",
+      "accept": [
+        "M51",
+        "Whirlpool-Galaxie",
+        "Whirlpool Galaxy",
+        "Jagdhunde"
+      ]
+    },
+    "ds_m57": {
+      "topic": "M57 · Ringnebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M57?",
+      "a1": "Ringnebel — planetarischer Nebel in der Leier.",
+      "p2": "In welchem Sternbild liegt M57 und was ist sein besonderes Merkmal?",
+      "a2": "Leier. Leuchtende Gashülle eines alternden Sterns mit heißem Weißem Zwerg im Zentrum.",
+      "context": "Ungefähre Entfernung: etwa 2.500 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M57 · Leier",
+      "stats": [
+        [
+          "Katalog",
+          "M57"
+        ],
+        [
+          "Objekttyp",
+          "Planetarischer nebel in der leier"
+        ],
+        [
+          "Sternbild",
+          "Leier"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.8 · etwa 2.500 Lichtjahre"
+        ]
+      ],
+      "name": "M57 · Ringnebel",
+      "accept": [
+        "M57",
+        "Ringnebel",
+        "Ring Nebula",
+        "Leier"
+      ]
+    },
+    "ds_m63": {
+      "topic": "M63 · Sonnenblumengalaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M63?",
+      "a1": "Sonnenblumengalaxie — Spiralgalaxie in den Jagdhunden.",
+      "p2": "In welchem Sternbild liegt M63 und was ist sein besonderes Merkmal?",
+      "a2": "Jagdhunde. Flockige Spiralgalaxie mit vielen kurzen Armsegmenten statt zweier Hauptarme.",
+      "context": "Ungefähre Entfernung: etwa 29 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M63 · Jagdhunde",
+      "stats": [
+        [
+          "Katalog",
+          "M63"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie in den jagdhunden"
+        ],
+        [
+          "Sternbild",
+          "Jagdhunde"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.6 · etwa 29 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M63 · Sonnenblumengalaxie",
+      "accept": [
+        "M63",
+        "Sonnenblumengalaxie",
+        "Sunflower Galaxy",
+        "Jagdhunde"
+      ]
+    },
+    "ds_m64": {
+      "topic": "M64 · Blackeye-Galaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M64?",
+      "a1": "Blackeye-Galaxie — Spiralgalaxie im Haar der Berenike.",
+      "p2": "In welchem Sternbild liegt M64 und was ist sein besonderes Merkmal?",
+      "a2": "Haar der Berenike. Ein markantes dunkles Staubband vor dem hellen Kern prägt ihren Beinamen.",
+      "context": "Ungefähre Entfernung: etwa 17 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M64 · Haar der Berenike",
+      "stats": [
+        [
+          "Katalog",
+          "M64"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie"
+        ],
+        [
+          "Sternbild",
+          "Haar der Berenike"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.5 · etwa 17 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M64 · Blackeye-Galaxie",
+      "accept": [
+        "M64",
+        "Blackeye-Galaxie",
+        "Black Eye Galaxy",
+        "Haar der Berenike"
+      ]
+    },
+    "ds_m65": {
+      "topic": "M65 · Messier 65",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M65?",
+      "a1": "Messier 65 — Spiralgalaxie im Löwen.",
+      "p2": "In welchem Sternbild liegt M65 und was ist sein besonderes Merkmal?",
+      "a2": "Löwe. Mitglied des Leo-Tripletts, einer kleinen Gruppe gebundener Galaxien.",
+      "context": "Ungefähre Entfernung: etwa 35 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M65 · Löwe",
+      "stats": [
+        [
+          "Katalog",
+          "M65"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie"
+        ],
+        [
+          "Sternbild",
+          "Löwe"
+        ],
+        [
+          "Mag / Entfernung",
+          "+9.3 · etwa 35 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M65 · Messier 65",
+      "accept": [
+        "M65",
+        "Messier 65",
+        "Löwe"
+      ]
+    },
+    "ds_m66": {
+      "topic": "M66 · Messier 66",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M66?",
+      "a1": "Messier 66 — Spiralgalaxie im Löwen.",
+      "p2": "In welchem Sternbild liegt M66 und was ist sein besonderes Merkmal?",
+      "a2": "Löwe. Mitglied des Leo-Tripletts; Gezeitenkräfte verzerrten ihre Spiralarme.",
+      "context": "Ungefähre Entfernung: etwa 35 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M66 · Löwe",
+      "stats": [
+        [
+          "Katalog",
+          "M66"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie"
+        ],
+        [
+          "Sternbild",
+          "Löwe"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.9 · etwa 35 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M66 · Messier 66",
+      "accept": [
+        "M66",
+        "Messier 66",
+        "Löwe"
+      ]
+    },
+    "ds_m74": {
+      "topic": "M74 · Phantomgalaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M74?",
+      "a1": "Phantomgalaxie — Spiralgalaxie in Aufsicht in den Fischen.",
+      "p2": "In welchem Sternbild liegt M74 und was ist sein besonderes Merkmal?",
+      "a2": "Fische. Von oben gesehene Spirale mit geringer Flächenhelligkeit, visuell anspruchsvoll.",
+      "context": "Ungefähre Entfernung: etwa 32 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M74 · Fische",
+      "stats": [
+        [
+          "Katalog",
+          "M74"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie in aufsicht in den fischen"
+        ],
+        [
+          "Sternbild",
+          "Fische"
+        ],
+        [
+          "Mag / Entfernung",
+          "+9.4 · etwa 32 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M74 · Phantomgalaxie",
+      "accept": [
+        "M74",
+        "Phantomgalaxie",
+        "Phantom Galaxy",
+        "Fische"
+      ]
+    },
+    "ds_m76": {
+      "topic": "M76 · Kleiner Hantelnebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M76?",
+      "a1": "Kleiner Hantelnebel — planetarischer Nebel im Perseus.",
+      "p2": "In welchem Sternbild liegt M76 und was ist sein besonderes Merkmal?",
+      "a2": "Perseus. Kompakter planetarischer Nebel mit zwei hellen Lappen, ähnlich einer kleineren M27.",
+      "context": "Ungefähre Entfernung: etwa 3.400 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M76 · Perseus",
+      "stats": [
+        [
+          "Katalog",
+          "M76"
+        ],
+        [
+          "Objekttyp",
+          "Planetarischer nebel"
+        ],
+        [
+          "Sternbild",
+          "Perseus"
+        ],
+        [
+          "Mag / Entfernung",
+          "+10.1 · etwa 3.400 Lichtjahre"
+        ]
+      ],
+      "name": "M76 · Kleiner Hantelnebel",
+      "accept": [
+        "M76",
+        "Kleiner Hantelnebel",
+        "Little Dumbbell Nebula",
+        "Perseus"
+      ]
+    },
+    "ds_m77": {
+      "topic": "M77 · Cetus A (Messier 77)",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M77?",
+      "a1": "Cetus A (Messier 77) — Seyfert-Spiralgalaxie im Walfisch.",
+      "p2": "In welchem Sternbild liegt M77 und was ist sein besonderes Merkmal?",
+      "a2": "Walfisch. Nahe aktive Galaxie, angetrieben von einem supermassereichen Schwarzen Loch.",
+      "context": "Ungefähre Entfernung: etwa 47 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M77 · Walfisch",
+      "stats": [
+        [
+          "Katalog",
+          "M77"
+        ],
+        [
+          "Objekttyp",
+          "Seyfert-spiralgalaxie"
+        ],
+        [
+          "Sternbild",
+          "Walfisch"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.9 · etwa 47 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M77 · Cetus A (Messier 77)",
+      "accept": [
+        "M77",
+        "Cetus A (Messier 77)",
+        "Cetus A",
+        "Walfisch"
+      ]
+    },
+    "ds_m78": {
+      "topic": "M78 · Messier 78",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M78?",
+      "a1": "Messier 78 — Reflexionsnebel im Orion.",
+      "p2": "In welchem Sternbild liegt M78 und was ist sein besonderes Merkmal?",
+      "a2": "Orion. Staub reflektiert blaues Licht junger Sterne im Orion-Molekülwolkenkomplex.",
+      "context": "Ungefähre Entfernung: etwa 1.600 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M78 · Orion",
+      "stats": [
+        [
+          "Katalog",
+          "M78"
+        ],
+        [
+          "Objekttyp",
+          "Reflexionsnebel"
+        ],
+        [
+          "Sternbild",
+          "Orion"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.3 · etwa 1.600 Lichtjahre"
+        ]
+      ],
+      "name": "M78 · Messier 78",
+      "accept": [
+        "M78",
+        "Messier 78",
+        "Orion"
+      ]
+    },
+    "ds_m81": {
+      "topic": "M81 · Bodes Galaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M81?",
+      "a1": "Bodes Galaxie — Spiralgalaxie im Großen Bären.",
+      "p2": "In welchem Sternbild liegt M81 und was ist sein besonderes Merkmal?",
+      "a2": "Großer Bär. Helle Spiralgalaxie in gravitativer Wechselwirkung mit M82.",
+      "context": "Ungefähre Entfernung: etwa 12 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M81 · Großer Bär",
+      "stats": [
+        [
+          "Katalog",
+          "M81"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie"
+        ],
+        [
+          "Sternbild",
+          "Großer Bär"
+        ],
+        [
+          "Mag / Entfernung",
+          "+6.9 · etwa 12 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M81 · Bodes Galaxie",
+      "accept": [
+        "M81",
+        "Bodes Galaxie",
+        "Bode’s Galaxy",
+        "Großer Bär"
+      ]
+    },
+    "ds_m82": {
+      "topic": "M82 · Zigarrengalaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M82?",
+      "a1": "Zigarrengalaxie — Starburst-Galaxie im Großen Bären.",
+      "p2": "In welchem Sternbild liegt M82 und was ist sein besonderes Merkmal?",
+      "a2": "Großer Bär. Nahe Starburst-Galaxie mit extrem starker Sternentstehung und Gasausströmen.",
+      "context": "Ungefähre Entfernung: etwa 12 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M82 · Großer Bär",
+      "stats": [
+        [
+          "Katalog",
+          "M82"
+        ],
+        [
+          "Objekttyp",
+          "Starburst-galaxie"
+        ],
+        [
+          "Sternbild",
+          "Großer Bär"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.4 · etwa 12 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M82 · Zigarrengalaxie",
+      "accept": [
+        "M82",
+        "Zigarrengalaxie",
+        "Cigar Galaxy",
+        "Großer Bär"
+      ]
+    },
+    "ds_m83": {
+      "topic": "M83 · Südliche Feuerradgalaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M83?",
+      "a1": "Südliche Feuerradgalaxie — Balkenspiralgalaxie in der Wasserschlange.",
+      "p2": "In welchem Sternbild liegt M83 und was ist sein besonderes Merkmal?",
+      "a2": "Wasserschlange. Auffällige südliche Balkenspirale mit hellen Sternentstehungsgebieten.",
+      "context": "Ungefähre Entfernung: etwa 15 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M83 · Wasserschlange",
+      "stats": [
+        [
+          "Katalog",
+          "M83"
+        ],
+        [
+          "Objekttyp",
+          "Balkenspiralgalaxie in der wasserschlange"
+        ],
+        [
+          "Sternbild",
+          "Wasserschlange"
+        ],
+        [
+          "Mag / Entfernung",
+          "+7.5 · etwa 15 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M83 · Südliche Feuerradgalaxie",
+      "accept": [
+        "M83",
+        "Südliche Feuerradgalaxie",
+        "Southern Pinwheel Galaxy",
+        "Wasserschlange"
+      ]
+    },
+    "ds_m87": {
+      "topic": "M87 · Virgo A (Messier 87)",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M87?",
+      "a1": "Virgo A (Messier 87) — riesige elliptische Galaxie in der Jungfrau.",
+      "p2": "In welchem Sternbild liegt M87 und was ist sein besonderes Merkmal?",
+      "a2": "Jungfrau. Riesige elliptische Galaxie mit relativistischem Jet und dem ersten vom EHT abgebildeten Schwarzen Loch.",
+      "context": "Ungefähre Entfernung: etwa 53 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M87 · Jungfrau",
+      "stats": [
+        [
+          "Katalog",
+          "M87"
+        ],
+        [
+          "Objekttyp",
+          "Riesige elliptische galaxie in der jungfrau"
+        ],
+        [
+          "Sternbild",
+          "Jungfrau"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.6 · etwa 53 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M87 · Virgo A (Messier 87)",
+      "accept": [
+        "M87",
+        "Virgo A (Messier 87)",
+        "Virgo A",
+        "Jungfrau"
+      ]
+    },
+    "ds_m97": {
+      "topic": "M97 · Eulennebel",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M97?",
+      "a1": "Eulennebel — planetarischer Nebel im Großen Bären.",
+      "p2": "In welchem Sternbild liegt M97 und was ist sein besonderes Merkmal?",
+      "a2": "Großer Bär. Runder planetarischer Nebel mit zwei dunklen Bereichen wie Eulenaugen.",
+      "context": "Ungefähre Entfernung: etwa 2.000 Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M97 · Großer Bär",
+      "stats": [
+        [
+          "Katalog",
+          "M97"
+        ],
+        [
+          "Objekttyp",
+          "Planetarischer nebel"
+        ],
+        [
+          "Sternbild",
+          "Großer Bär"
+        ],
+        [
+          "Mag / Entfernung",
+          "+9.9 · etwa 2.000 Lichtjahre"
+        ]
+      ],
+      "name": "M97 · Eulennebel",
+      "accept": [
+        "M97",
+        "Eulennebel",
+        "Owl Nebula",
+        "Großer Bär"
+      ]
+    },
+    "ds_m101": {
+      "topic": "M101 · Feuerradgalaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M101?",
+      "a1": "Feuerradgalaxie — Spiralgalaxie in Aufsicht im Großen Bären.",
+      "p2": "In welchem Sternbild liegt M101 und was ist sein besonderes Merkmal?",
+      "a2": "Großer Bär. Große Spirale in Aufsicht mit reicher Sternentstehung und asymmetrischen Armen.",
+      "context": "Ungefähre Entfernung: etwa 21 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M101 · Großer Bär",
+      "stats": [
+        [
+          "Katalog",
+          "M101"
+        ],
+        [
+          "Objekttyp",
+          "Spiralgalaxie in aufsicht"
+        ],
+        [
+          "Sternbild",
+          "Großer Bär"
+        ],
+        [
+          "Mag / Entfernung",
+          "+7.9 · etwa 21 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M101 · Feuerradgalaxie",
+      "accept": [
+        "M101",
+        "Feuerradgalaxie",
+        "Pinwheel Galaxy",
+        "Großer Bär"
+      ]
+    },
+    "ds_m104": {
+      "topic": "M104 · Sombrerogalaxie",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M104?",
+      "a1": "Sombrerogalaxie — linsenförmige / spiralartige Galaxie in der Jungfrau.",
+      "p2": "In welchem Sternbild liegt M104 und was ist sein besonderes Merkmal?",
+      "a2": "Jungfrau. Heller zentraler Bulge und markantes dunkles Staubband bilden die Sombrero-Form.",
+      "context": "Ungefähre Entfernung: etwa 31 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M104 · Jungfrau",
+      "stats": [
+        [
+          "Katalog",
+          "M104"
+        ],
+        [
+          "Objekttyp",
+          "Linsenförmige / spiralartige galaxie in der jungfrau"
+        ],
+        [
+          "Sternbild",
+          "Jungfrau"
+        ],
+        [
+          "Mag / Entfernung",
+          "+8.0 · etwa 31 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M104 · Sombrerogalaxie",
+      "accept": [
+        "M104",
+        "Sombrerogalaxie",
+        "Sombrero Galaxy",
+        "Jungfrau"
+      ]
+    },
+    "ds_m102": {
+      "topic": "M102 · Spindelgalaxie (NGC 5866)",
+      "section": "Deep Sky · Messier-Katalog",
+      "p1": "Was ist M102?",
+      "a1": "Spindelgalaxie (NGC 5866) — linsenförmige Galaxie im Drachen.",
+      "p2": "In welchem Sternbild liegt M102 und was ist sein besonderes Merkmal?",
+      "a2": "Drache. Meist mit der hellen Kanten-Galaxie NGC 5866 gleichgesetzt; historische Zuordnung umstritten.",
+      "context": "Ungefähre Entfernung: etwa 44 Mio. Lichtjahre. Angaben variieren je nach Quelle; als Größenordnung verstehen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "M102 · Drache",
+      "stats": [
+        [
+          "Katalog",
+          "M102"
+        ],
+        [
+          "Objekttyp",
+          "Linsenförmige galaxie"
+        ],
+        [
+          "Sternbild",
+          "Drache"
+        ],
+        [
+          "Mag / Entfernung",
+          "+9.9 · etwa 44 Mio. Lichtjahre"
+        ]
+      ],
+      "name": "M102 · Spindelgalaxie (NGC 5866)",
+      "accept": [
+        "M102",
+        "Spindelgalaxie (NGC 5866)",
+        "Spindle Galaxy (NGC 5866)",
+        "Drache"
+      ]
+    },
+    "sci_spectral": {
+      "topic": "Spektralklassen",
+      "section": "Astrophysik",
+      "p1": "Wie lautet die Spektralfolge der Sterne von heiß nach kühl?",
+      "a1": "O–B–A–F–G–K–M.",
+      "p2": "Zu welcher Spektralklasse gehört die Sonne?",
+      "a2": "G (etwa G2 V); sie ist ein Hauptreihenstern vom Typ G.",
+      "context": "Die Reihe ordnet Sterne nach Spektrum und Oberflächentemperatur; die Farbe dient als optischer Hinweis.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · O–B–A–F–G–K–M",
+      "stats": [
+        [
+          "Reihe",
+          "O–B–A–F–G–K–M"
+        ],
+        [
+          "Sonne",
+          "G2 V (~5.778 K)"
+        ],
+        [
+          "Heißeste",
+          "Typ O (>30.000 K)"
+        ],
+        [
+          "Kühlste",
+          "Typ M (<3.700 K)"
+        ]
+      ],
+      "name": "Spektralklassen",
+      "accept": []
+    },
+    "sci_mainseq": {
+      "topic": "Hauptreihe",
+      "section": "Astrophysik",
+      "p1": "Was definiert einen Hauptreihenstern?",
+      "a1": "Er verschmilzt in seinem Kern stabil Wasserstoff zu Helium.",
+      "p2": "Welchen Anteil seines Lebens verbringt ein sonnenähnlicher Stern dort?",
+      "a2": "Den größten Teil; sie ist die längste stabile Lebensphase.",
+      "context": "Der Druck aus der Fusionsenergie hält der Gravitation das Gleichgewicht.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Fusion H → He",
+      "stats": [
+        [
+          "Quelle",
+          "Fusion H → He"
+        ],
+        [
+          "Anteil",
+          "~90 % des Lebens"
+        ],
+        [
+          "Balance",
+          "Hydrostatisch"
+        ],
+        [
+          "Beispiel",
+          "Sonne (G2 V)"
+        ]
+      ],
+      "name": "Hauptreihe",
+      "accept": []
+    },
+    "sci_hydro": {
+      "topic": "Hydrostatisches Gleichgewicht",
+      "section": "Astrophysik",
+      "p1": "Was ist das hydrostatische Gleichgewicht in einem stabilen Stern?",
+      "a1": "Das Gleichgewicht zwischen nach innen wirkender Gravitation und nach außen wirkendem Druck.",
+      "p2": "Was geschieht, wenn der Druck zu schwach wird?",
+      "a2": "Das Sterninnere zieht sich unter seiner Schwerkraft zusammen.",
+      "context": "Heißer Gasdruck und Kernfusion im Zentrum halten diese Balance aufrecht.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Gravitation vs. Druck",
+      "stats": [
+        [
+          "Innen",
+          "Eigengravitation"
+        ],
+        [
+          "Außen",
+          "Gas- & Strahlungsdruck"
+        ],
+        [
+          "Zustand",
+          "Stabiler Radius"
+        ],
+        [
+          "Störung",
+          "Kontraktion oder Expansion"
+        ]
+      ],
+      "name": "Hydrostatisches Gleichgewicht",
+      "accept": []
+    },
+    "sci_fusion": {
+      "topic": "Stellare Nukleosynthese",
+      "section": "Astrophysik",
+      "p1": "Welcher Prozess treibt einen Hauptreihenstern wie die Sonne an?",
+      "a1": "Kernfusion wandelt im Kern Wasserstoff in Helium um.",
+      "p2": "Warum setzt die Fusion im Sternkern Energie frei?",
+      "a2": "Die neuen Kerne haben etwas weniger Masse; der Massendefekt wird als Energie frei.",
+      "context": "Massereiche Sterne erzeugen später Elemente bis Eisen; schwerere entstehen bei energiereichen Ereignissen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Kernfusion",
+      "stats": [
+        [
+          "Zyklus",
+          "Proton-Proton-Kette"
+        ],
+        [
+          "Reaktion",
+          "4 ¹H → ⁴He + Energie"
+        ],
+        [
+          "Defekt",
+          "E = mc²"
+        ],
+        [
+          "Kern",
+          ">10 Mio. K"
+        ]
+      ],
+      "name": "Stellare Nukleosynthese",
+      "accept": []
+    },
+    "sci_protostar": {
+      "topic": "Protostern",
+      "section": "Astrophysik",
+      "p1": "Was ist ein Protostern?",
+      "a1": "Ein entstehender Stern, der noch Gas und Staub aufsammelt und sich zusammenzieht.",
+      "p2": "Was heizt ihn vor Beginn der stabilen Wasserstofffusion auf?",
+      "a2": "Gravitative Kontraktion wandelt potenzielle Energie in Wärme um.",
+      "context": "Er ist noch kein stabiler Hauptreihenstern.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Scheibe & Jets",
+      "stats": [
+        [
+          "Heizung",
+          "Gravitative Kontraktion"
+        ],
+        [
+          "Bau",
+          "Akkretionsscheibe & Jets"
+        ],
+        [
+          "Phase",
+          "Vor-Hauptreihe"
+        ],
+        [
+          "Start",
+          "Zündung der H-Fusion"
+        ]
+      ],
+      "name": "Protostern",
+      "accept": []
+    },
+    "sci_lifetime": {
+      "topic": "Masse & Sternlebensdauer",
+      "section": "Astrophysik",
+      "p1": "Wie wirkt sich die Anfangsmasse auf die Lebensdauer aus?",
+      "a1": "Massereichere Sterne verbrauchen ihren Brennstoff viel schneller und leben kürzer.",
+      "p2": "Wer lebt länger: ein Roter Zwerg oder ein massereicher blauer Stern?",
+      "a2": "Ein Roter Zwerg; massearme Sterne brennen extrem sparsam.",
+      "context": "Die Masse bestimmt Temperatur, Leuchtkraft, Lebensdauer und Endstadium.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · O-Stern vs. Zwerg",
+      "stats": [
+        [
+          "Typ O",
+          "Wenige Mio. Jahre"
+        ],
+        [
+          "Sonne (G)",
+          "~10 Mrd. Jahre"
+        ],
+        [
+          "Roter Zwerg",
+          "Billionen Jahre"
+        ],
+        [
+          "Regel",
+          "Mehr Masse → kürzeres Leben"
+        ]
+      ],
+      "name": "Masse & Sternlebensdauer",
+      "accept": []
+    },
+    "sci_redgiant": {
+      "topic": "Roter Riese",
+      "section": "Astrophysik",
+      "p1": "Was geschieht, wenn ein sonnenähnlicher Stern den Kernwasserstoff erschöpft?",
+      "a1": "Der Kern kontrahiert, die äußeren Schichten dehnen sich stark aus — er wird zum Roten Riesen.",
+      "p2": "Wird der Stern dabei größer oder kleiner?",
+      "a2": "Sein äußerer Radius vergrößert sich gewaltig.",
+      "context": "Wasserstoff brennt in einer Schale weiter; später kann im Kern Heliumfusion einsetzen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Aufgeblähte Hülle",
+      "stats": [
+        [
+          "Kern",
+          "Kontrahiert & heizt auf"
+        ],
+        [
+          "Hülle",
+          "Dehnt sich aus & kühlt"
+        ],
+        [
+          "Schale",
+          "H-Fusion in Schale"
+        ],
+        [
+          "Sonne",
+          "~in 5 Mrd. Jahren"
+        ]
+      ],
+      "name": "Roter Riese",
+      "accept": []
+    },
+    "sci_pnebula": {
+      "topic": "Planetarischer Nebel",
+      "section": "Astrophysik",
+      "p1": "Was ist ein planetarischer Nebel?",
+      "a1": "Eine leuchtende Gashülle, abgestoßen von einem alternden Stern geringer bis mittlerer Masse.",
+      "p2": "Was bleibt im Zentrum zurück?",
+      "a2": "Ein heißer kompakter Kernrest, der zu einem Weißen Zwerg wird.",
+      "context": "Der Name ist historisch und hat nichts mit Planeten zu tun.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Ionisierte Hülle",
+      "stats": [
+        [
+          "Herkunft",
+          "Alter Stern ≤8 M☉"
+        ],
+        [
+          "Zentrum",
+          "Heißer Weißer Zwerg"
+        ],
+        [
+          "Leuchten",
+          "UV-ionisiertes Gas"
+        ],
+        [
+          "Dauer",
+          "~10.000–50.000 Jahre"
+        ]
+      ],
+      "name": "Planetarischer Nebel",
+      "accept": []
+    },
+    "sci_whitedwarf": {
+      "topic": "Weißer Zwerg",
+      "section": "Astrophysik",
+      "p1": "Was ist ein Weißer Zwerg?",
+      "a1": "Der kompakte, heiße Kernrest eines massearmen oder mittelmassigen Sterns nach Verlust seiner Hülle.",
+      "p2": "Betreibt er noch normale Wasserstofffusion?",
+      "a2": "Nein. Er kühlt allmählich ab, indem er gespeicherte Wärme abstrahlt.",
+      "context": "Etwa erdgroß, vereint er dennoch einen Großteil einer Sonnenmasse.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Entarteter Sternrest",
+      "stats": [
+        [
+          "Radius",
+          "~Erdgröße"
+        ],
+        [
+          "Masse",
+          "~0,6–1,4 M☉"
+        ],
+        [
+          "Stütze",
+          "Elektronen-Entartung"
+        ],
+        [
+          "Fusion",
+          "Keine (kühlt ab)"
+        ]
+      ],
+      "name": "Weißer Zwerg",
+      "accept": []
+    },
+    "sci_chandra": {
+      "topic": "Chandrasekhar-Grenze",
+      "section": "Astrophysik",
+      "p1": "Wie hoch ist die Chandrasekhar-Grenze?",
+      "a1": "Rund 1,4 Sonnenmassen — die ungefähre Massenobergrenze eines stabilen nicht rotierenden Weißen Zwergs.",
+      "p2": "Was kann geschehen, wenn ein Weißer Zwerg im Doppelstern diese Grenze erreicht?",
+      "a2": "Er kann als thermonukleare Supernova Typ Ia explodieren.",
+      "context": "Sie folgt aus dem quantenmechanischen Entartungsdruck der Elektronen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · ~1,4 Sonnenmassen",
+      "stats": [
+        [
+          "Grenze",
+          "~1,4 M☉"
+        ],
+        [
+          "Objekt",
+          "Max. Weißer Zwerg"
+        ],
+        [
+          "Darüber",
+          "Supernova Ia / Kollaps"
+        ],
+        [
+          "Stütze",
+          "Elektronen-Entartung"
+        ]
+      ],
+      "name": "Chandrasekhar-Grenze",
+      "accept": []
+    },
+    "sci_supernova": {
+      "topic": "Kernkollaps-Supernova",
+      "section": "Astrophysik",
+      "p1": "Was ist eine Kernkollaps-Supernova?",
+      "a1": "Die Explosion eines massereichen Sterns, sobald sein Kern der Schwerkraft nicht mehr standhält.",
+      "p2": "Welcher kompakte Rest kann entstehen?",
+      "a2": "Ein Neutronenstern oder — bei sehr schwerem Kern — ein Schwarzes Loch.",
+      "context": "Sie schleudert Sternmaterie ins All und verteilt schwere Elemente.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Eisenkern-Kollaps",
+      "stats": [
+        [
+          "Stern",
+          "Massereich (>8 M☉)"
+        ],
+        [
+          "Auslöser",
+          "Kollaps Eisenkern"
+        ],
+        [
+          "Rest",
+          "Neutronenstern / SL"
+        ],
+        [
+          "Rolle",
+          "Verteilt schwere Elemente"
+        ]
+      ],
+      "name": "Kernkollaps-Supernova",
+      "accept": []
+    },
+    "sci_neutron": {
+      "topic": "Neutronenstern",
+      "section": "Astrophysik",
+      "p1": "Was ist ein Neutronenstern?",
+      "a1": "Ein ultradichter Sternrest aus dem Kernkollaps eines massereichen Sterns.",
+      "p2": "Wie verhält sich seine Größe zu seiner Masse?",
+      "a2": "Etwa stadtgroß (~20 km), kann aber mehr Masse als die Sonne enthalten.",
+      "context": "Quanten- und Kernkräfte verhindern einen weiteren Kollaps.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · ~20 km ultradicht",
+      "stats": [
+        [
+          "Durchmesser",
+          "~20 km (Stadt)"
+        ],
+        [
+          "Masse",
+          "~1,4–2,1 M☉"
+        ],
+        [
+          "Stütze",
+          "Neutronen-Entartung"
+        ],
+        [
+          "Herkunft",
+          "Kernkollaps-Supernova"
+        ]
+      ],
+      "name": "Neutronenstern",
+      "accept": []
+    },
+    "sci_pulsar": {
+      "topic": "Pulsar",
+      "section": "Astrophysik",
+      "p1": "Was ist ein Pulsar?",
+      "a1": "Ein schnell rotierender, stark magnetisierter Neutronenstern, dessen Strahlenkegel die Erde treffen.",
+      "p2": "Warum scheint er regelmäßig zu pulsieren?",
+      "a2": "Sein rotierender Strahl überstreicht unsere Sichtlinie in festen Abständen.",
+      "context": "Der Leuchtturm-Effekt erklärt die Pulse; der Stern dreht sich gleichmäßig.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Kosmischer Leuchtturm",
+      "stats": [
+        [
+          "Objekt",
+          "Magnetisierter NS"
+        ],
+        [
+          "Ursache",
+          "Geneigte Magnetachse"
+        ],
+        [
+          "Effekt",
+          "Regelmäßige Pulse"
+        ],
+        [
+          "Periode",
+          "Millisekunden – Sekunden"
+        ]
+      ],
+      "name": "Pulsar",
+      "accept": []
+    },
+    "sci_blackhole": {
+      "topic": "Ereignishorizont",
+      "section": "Astrophysik",
+      "p1": "Was ist ein Ereignishorizont?",
+      "a1": "Die Grenze um ein Schwarzes Loch, hinter der kein Signal — auch kein Licht — entkommen kann.",
+      "p2": "Ist er eine feste Oberfläche?",
+      "a2": "Nein. Er ist eine Grenze in der Raumzeit, keine materielle Fläche.",
+      "context": "Schwarze Löcher erkennt man an ihrer Wirkung auf Materie, Licht und Gravitationswellen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Raumzeit-Grenze",
+      "stats": [
+        [
+          "Grenze",
+          "Kein Licht entkommt"
+        ],
+        [
+          "Fläche",
+          "Nicht materiell"
+        ],
+        [
+          "Radius",
+          "Schwarzschild 2GM/c²"
+        ],
+        [
+          "Merkmal",
+          "Photonenring"
+        ]
+      ],
+      "name": "Ereignishorizont",
+      "accept": []
+    },
+    "sci_accretion": {
+      "topic": "Akkretionsscheibe",
+      "section": "Astrophysik",
+      "p1": "Was ist eine Akkretionsscheibe?",
+      "a1": "Eine rotierende Scheibe aus Gas und Staub, die spiralförmig auf eine Masse stürzt.",
+      "p2": "Warum kann sie extrem hell leuchten?",
+      "a2": "Reibung und Kompression erhitzen die Materie stark, sodass sie kräftig strahlt.",
+      "context": "Sie entsteht um Protosterne, Weiße Zwerge, Neutronensterne und Schwarze Löcher.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Heißes Plasma",
+      "stats": [
+        [
+          "Fluss",
+          "Kepler-Spirale"
+        ],
+        [
+          "Heizung",
+          "Reibung & Viskosität"
+        ],
+        [
+          "Spektrum",
+          "Optisch bis Röntgen"
+        ],
+        [
+          "Effekt",
+          "Doppler-Verstärkung"
+        ]
+      ],
+      "name": "Akkretionsscheibe",
+      "accept": []
+    },
+    "sci_hr": {
+      "topic": "Hertzsprung-Russell-Diagramm",
+      "section": "Astrophysik",
+      "p1": "Was vergleicht ein HRD?",
+      "a1": "Leuchtkraft (absolute Helligkeit) mit Oberflächentemperatur bzw. Spektralklasse.",
+      "p2": "Wo liegen die meisten wasserstoffbrennenden Sterne?",
+      "a2": "Entlang der Hauptreihe.",
+      "context": "Zeigt Sternpopulationen und Entwicklung; Temperatur nimmt meist nach rechts ab.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Leuchtkraft & Temp.",
+      "stats": [
+        [
+          "X-Achse",
+          "Temperatur (heiß links)"
+        ],
+        [
+          "Y-Achse",
+          "Leuchtkraft (hell oben)"
+        ],
+        [
+          "Band",
+          "Hauptreihe"
+        ],
+        [
+          "Äste",
+          "Riesen & Weiße Zwerge"
+        ]
+      ],
+      "name": "Hertzsprung-Russell-Diagramm",
+      "accept": []
+    },
+    "sci_parallax": {
+      "topic": "Sternparallaxe",
+      "section": "Astrophysik",
+      "p1": "Wie misst die Sternparallaxe Entfernungen?",
+      "a1": "Nahe Sterne verschieben sich scheinbar vor fernen Sternen während des Erdumlaufs.",
+      "p2": "Was zeigt ein größerer Parallaxenwinkel an?",
+      "a2": "Eine kleinere Entfernung zum Stern.",
+      "context": "Ein Parsec entspricht einer Parallaxe von 1 Bogensekunde (~3,26 Lichtjahre).",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · 2-AE-Basislinie",
+      "stats": [
+        [
+          "Basis",
+          "Erdbahn (2 AE)"
+        ],
+        [
+          "Formel",
+          "d (pc) = 1 / p (″)"
+        ],
+        [
+          "Mehr Shift",
+          "Näherer Stern"
+        ],
+        [
+          "Mission",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Sternparallaxe",
+      "accept": []
+    },
+    "sci_lightyear": {
+      "topic": "Lichtjahr",
+      "section": "Astrophysik",
+      "p1": "Was ist ein Lichtjahr?",
+      "a1": "Eine Entfernungseinheit: die Strecke, die Licht im Vakuum in einem Jahr zurücklegt.",
+      "p2": "Ist ein Lichtjahr eine Zeiteinheit?",
+      "a2": "Nein. Es ist eine reine Entfernungseinheit.",
+      "context": "Licht reist ~300.000 km/s; ein Lichtjahr entspricht etwa 9,46 Billionen Kilometern.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Entfernungseinheit",
+      "stats": [
+        [
+          "Typ",
+          "Entfernungseinheit"
+        ],
+        [
+          "Wert",
+          "~9,46 Billionen km"
+        ],
+        [
+          "Tempo",
+          "c ≈ 299.792 km/s"
+        ],
+        [
+          "1 Parsec",
+          "~3,26 Lichtjahre"
+        ]
+      ],
+      "name": "Lichtjahr",
+      "accept": []
+    },
+    "sci_redshift": {
+      "topic": "Rotverschiebung",
+      "section": "Astrophysik",
+      "p1": "Was zeigt die kosmologische Rotverschiebung an?",
+      "a1": "Die Raumexpansion dehnt die Wellenlänge des Lichts ferner Galaxien.",
+      "p2": "Deutet eine größere Rotverschiebung meist auf größere Entfernung hin?",
+      "a2": "Im Standardmodell ja, wobei die exakte Distanz vom kosmologischen Modell abhängt.",
+      "context": "Sie ist ein Schlüsselwerkzeug zur Erforschung der kosmischen Expansion.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Raumexpansion",
+      "stats": [
+        [
+          "Ursache",
+          "Expansion des Raums"
+        ],
+        [
+          "Effekt",
+          "Dehnung von λ"
+        ],
+        [
+          "Wert",
+          "z = Δλ / λ₀"
+        ],
+        [
+          "Trend",
+          "Größeres z → ferner"
+        ]
+      ],
+      "name": "Rotverschiebung",
+      "accept": []
+    },
+    "sci_cmb": {
+      "topic": "Kosmische Hintergrundstrahlung",
+      "section": "Astrophysik",
+      "p1": "Was ist die kosmische Hintergrundstrahlung (CMB)?",
+      "a1": "Reliktstrahlung, die ~380.000 Jahre nach dem Urknall beim Durchsichtigwerden des Alls frei wurde.",
+      "p2": "Warum beobachten wir sie heute als Mikrowellen?",
+      "a2": "Die Expansion dehnte ihre ursprünglichen Wellenlängen bis in den Mikrowellenbereich.",
+      "context": "Winzige Temperaturschwankungen darin waren Keime späterer Galaxienstrukturen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Reliktlicht 2,725 K",
+      "stats": [
+        [
+          "Temp.",
+          "2,725 K (Mikrowellen)"
+        ],
+        [
+          "Epoche",
+          "~380.000 J. nach Urknall"
+        ],
+        [
+          "Ursache",
+          "Kosmische Dehnung"
+        ],
+        [
+          "Karten",
+          "COBE · WMAP · Planck"
+        ]
+      ],
+      "name": "Kosmische Hintergrundstrahlung",
+      "accept": []
+    },
+    "sci_age": {
+      "topic": "Alter des Universums",
+      "section": "Astrophysik",
+      "p1": "Wie alt ist das Universum laut Standardmodell?",
+      "a1": "Etwa 13,8 Milliarden Jahre.",
+      "p2": "Welche Daten grenzen dieses Alter ein?",
+      "a2": "CMB, Expansionsmessungen sowie das Alter der ältesten Sterne und Sternhaufen.",
+      "context": "Es ist eine modellgestützte Bestimmung (ΛCDM), keine direkte Stoppuhr-Messung.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · ~13,8 Mrd. Jahre",
+      "stats": [
+        [
+          "Alter",
+          "~13,8 Mrd. Jahre"
+        ],
+        [
+          "Modell",
+          "Standard ΛCDM"
+        ],
+        [
+          "Daten",
+          "CMB + Expansion"
+        ],
+        [
+          "Sterne",
+          "Konsistent (<13,8 Mrd.)"
+        ]
+      ],
+      "name": "Alter des Universums",
+      "accept": []
+    },
+    "sci_darkmatter": {
+      "topic": "Dunkle Materie",
+      "section": "Astrophysik",
+      "p1": "Was ist Dunkle Materie?",
+      "a1": "Materie, die gravitativ wirkt, aber Licht weder aussendet noch gewöhnlich absorbiert oder reflektiert.",
+      "p2": "Nenne einen Hauptbeleg für Dunkle Materie.",
+      "a2": "Galaxien-Rotationskurven, Gravitationslinsen und das Wachstum kosmischer Großstrukturen.",
+      "context": "Ihre Natur ist ungeklärt; es handelt sich nicht bloß um schwache Sterne oder Staub.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Unsichtbarer Halo",
+      "stats": [
+        [
+          "Licht",
+          "Unsichtbar / nicht leuchtend"
+        ],
+        [
+          "Belege",
+          "Rotation & Linsen"
+        ],
+        [
+          "Anteil",
+          "~85 % der Materie"
+        ],
+        [
+          "Rolle",
+          "Gerüst der Galaxien"
+        ]
+      ],
+      "name": "Dunkle Materie",
+      "accept": []
+    },
+    "sci_darkenergy": {
+      "topic": "Dunkle Energie",
+      "section": "Astrophysik",
+      "p1": "Was ist Dunkle Energie?",
+      "a1": "Bezeichnung für die unbekannte Ursache der beschleunigten Ausdehnung des Universums.",
+      "p2": "Ist sie dasselbe wie Dunkle Materie?",
+      "a2": "Nein. Dunkle Materie zieht an; Dunkle Energie treibt die beschleunigte Expansion.",
+      "context": "Ihre physikalische Natur ist eine der größten offenen Fragen der Kosmologie.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Beschleunigte Expansion",
+      "stats": [
+        [
+          "Effekt",
+          "Beschleunigt Expansion"
+        ],
+        [
+          "Unterschied",
+          "Nicht Dunkle Materie"
+        ],
+        [
+          "Belege",
+          "Supernovae Ia & BAO"
+        ],
+        [
+          "Anteil",
+          "~68 % der Energie"
+        ]
+      ],
+      "name": "Dunkle Energie",
+      "accept": []
+    },
+    "sci_lensing": {
+      "topic": "Gravitationslinseneffekt",
+      "section": "Astrophysik",
+      "p1": "Was ist der Gravitationslinseneffekt?",
+      "a1": "Ablenkung und Verstärkung von Licht durch Schwerkraft entlang seines Weges.",
+      "p2": "Was verrät er über unsichtbare Massen?",
+      "a2": "Er kartiert die Gesamtmasse samt Dunkler Materie über verzerrtes Hintergrundlicht.",
+      "context": "Starke Linsen zeigen Bögen und Einstein-Ringe; schwache erzeugen feine Verzerrungen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Raumzeitkrümmung",
+      "stats": [
+        [
+          "Ursache",
+          "Krümmung (ART)"
+        ],
+        [
+          "Effekt",
+          "Bögen & Ringe"
+        ],
+        [
+          "Nutzen",
+          "Kartiert Dunkle Materie"
+        ],
+        [
+          "Bonus",
+          "Kosmische Lupe"
+        ]
+      ],
+      "name": "Gravitationslinseneffekt",
+      "accept": []
+    },
+    "sci_elements": {
+      "topic": "Elemententstehung",
+      "section": "Astrophysik",
+      "p1": "Wo entstand der Großteil von Wasserstoff und Helium?",
+      "a1": "Bei der primordialen Nukleosynthese kurz nach dem Urknall.",
+      "p2": "Wo entstehen viele Elemente von Kohlenstoff bis Eisen?",
+      "a2": "Hauptsächlich durch Kernfusion im Inneren von Sternen.",
+      "context": "Elemente schwerer als Eisen entstehen durch Neutroneneinfang bei Supernovae und NS-Verschmelzungen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Astrophysik · Nukleosynthese",
+      "stats": [
+        [
+          "H & He",
+          "Urknall"
+        ],
+        [
+          "C bis Fe",
+          "Sternfusion"
+        ],
+        [
+          "Schwerer Fe",
+          "Supernovae & NS-Merger"
+        ],
+        [
+          "Ergebnis",
+          "Kosmische Anreicherung"
+        ]
+      ],
+      "name": "Elemententstehung",
+      "accept": []
+    },
+    "sci_mw_type": {
+      "topic": "Typ der Milchstraße",
+      "section": "Galaxien",
+      "p1": "Welcher Galaxientyp ist die Milchstraße?",
+      "a1": "Eine Balkenspiralgalaxie.",
+      "p2": "Was kennzeichnet eine Balkenspirale?",
+      "a2": "Ein länglicher Sternbalken kreuzt das Zentrum, an seinen Enden setzen die Spiralarme an.",
+      "context": "Ihre Form wird aus Beobachtungen von innerhalb der Scheibe erschlossen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Balkenspirale (SBbc)",
+      "stats": [
+        [
+          "Typ",
+          "Balkenspirale"
+        ],
+        [
+          "Zentrum",
+          "Sternbalken"
+        ],
+        [
+          "Arme",
+          "Perseus, Scutum–Centaurus"
+        ],
+        [
+          "Durchmesser",
+          ">100.000 Lj"
+        ]
+      ],
+      "name": "Typ der Milchstraße",
+      "accept": []
+    },
+    "sci_mw_disk": {
+      "topic": "Scheibe der Milchstraße",
+      "section": "Galaxien",
+      "p1": "Wo liegt das Sonnensystem in der Milchstraße?",
+      "a1": "Im Orion-Arm (Lokaler Sporn) zwischen Sagittarius- und Perseus-Arm.",
+      "p2": "Liegt die Sonne nahe dem Zentrum?",
+      "a2": "Nein. Sie ist etwa 26.000 Lichtjahre vom Galaktischen Zentrum entfernt.",
+      "context": "Die Sternenscheibe überspannt mehr als 100.000 Lichtjahre.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Orion-Arm",
+      "stats": [
+        [
+          "Ort",
+          "Orion-Arm"
+        ],
+        [
+          "Zum Zentrum",
+          "~26.000 Lj"
+        ],
+        [
+          "Scheibe",
+          ">100.000 Lj"
+        ],
+        [
+          "Umlauf",
+          "~230 Mio. Jahre"
+        ]
+      ],
+      "name": "Scheibe der Milchstraße",
+      "accept": []
+    },
+    "sci_sgra": {
+      "topic": "Galaktisches Zentrum (Sgr A*)",
+      "section": "Galaxien",
+      "p1": "Was ist Sagittarius A*?",
+      "a1": "Das supermassereiche Schwarze Loch im Zentrum der Milchstraße.",
+      "p2": "Wie wurde seine Masse bestimmt?",
+      "a2": "Aus den Umlaufbahnen naher S-Sterne um die kompakte Zentralmasse.",
+      "context": "Es besitzt rund vier Millionen Sonnenmassen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · SMBH Sagittarius A*",
+      "stats": [
+        [
+          "Objekt",
+          "Sagittarius A*"
+        ],
+        [
+          "Masse",
+          "~4 Mio. Sonnenmassen"
+        ],
+        [
+          "Beweis",
+          "S-Stern-Bahnen (S2)"
+        ],
+        [
+          "Bild",
+          "EHT"
+        ]
+      ],
+      "name": "Galaktisches Zentrum (Sgr A*)",
+      "accept": []
+    },
+    "sci_localgroup": {
+      "topic": "Lokale Gruppe",
+      "section": "Galaxien",
+      "p1": "Was ist die Lokale Gruppe?",
+      "a1": "Die gebundene Galaxiengruppe mit Milchstraße, Andromeda und Dreiecksgalaxie.",
+      "p2": "Besteht sie nur aus großen Spiralen?",
+      "a2": "Nein. Sie enthält vor allem Dutzende Zwerggalaxien.",
+      "context": "Sie zählt über 50 bekannte Mitglieder.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · 50+ Galaxien",
+      "stats": [
+        [
+          "Spiralen",
+          "Milchstraße, M31, M33"
+        ],
+        [
+          "Bestand",
+          "50+ (meist Zwerge)"
+        ],
+        [
+          "Größe",
+          "~10 Mio. Lj"
+        ],
+        [
+          "Lage",
+          "Rand Virgo-Superhaufen"
+        ]
+      ],
+      "name": "Lokale Gruppe",
+      "accept": []
+    },
+    "sci_andromeda": {
+      "topic": "Andromedagalaxie",
+      "section": "Galaxien",
+      "p1": "Welche Katalognummer trägt die Andromedagalaxie meist?",
+      "a1": "M31 (auch NGC 224).",
+      "p2": "Welche große Spirale ist unsere nächste Nachbarin?",
+      "a2": "Die Andromedagalaxie.",
+      "context": "Rund 2,5 Millionen Lichtjahre entfernt und an dunklen Orten freiäugig sichtbar.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · M31 · NGC 224",
+      "stats": [
+        [
+          "Katalog",
+          "M31 / NGC 224"
+        ],
+        [
+          "Distanz",
+          "~2,5 Mio. Lj"
+        ],
+        [
+          "Typ",
+          "Große Spirale"
+        ],
+        [
+          "Merger",
+          "Modellabhängig"
+        ]
+      ],
+      "name": "Andromedagalaxie",
+      "accept": []
+    },
+    "sci_triangulum": {
+      "topic": "Dreiecksgalaxie",
+      "section": "Galaxien",
+      "p1": "Welche Katalognummer trägt die Dreiecksgalaxie?",
+      "a1": "M33 (auch NGC 598).",
+      "p2": "Welcher Galaxientyp ist M33?",
+      "a2": "Eine balkenlose oder schwach gebalkte Spiralgalaxie.",
+      "context": "Mitglied der Lokalen Gruppe; wegen geringer Flächenhelligkeit schwerer sichtbar als M31.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · M33 · NGC 598",
+      "stats": [
+        [
+          "Katalog",
+          "M33 / NGC 598"
+        ],
+        [
+          "Rang",
+          "3. Lokale Gruppe"
+        ],
+        [
+          "Typ",
+          "Spirale"
+        ],
+        [
+          "Distanz",
+          "~2,7 Mio. Lj"
+        ]
+      ],
+      "name": "Dreiecksgalaxie",
+      "accept": []
+    },
+    "sci_spiral": {
+      "topic": "Spiralgalaxie",
+      "section": "Galaxien",
+      "p1": "Was sind die Hauptteile einer Spiralgalaxie?",
+      "a1": "Flache Scheibe mit Spiralarmen, zentraler Bulge und ausgedehnter Halo.",
+      "p2": "Wo finden sich junge Sterne und aktive Sternentstehung?",
+      "a2": "In den gasreichen Spiralarmen und Sternentstehungsgebieten der Scheibe.",
+      "context": "Spiralen sind gas- und staubreich; ältere Sterne prägen Bulge und Halo.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Scheibe · Bulge · Halo",
+      "stats": [
+        [
+          "Teile",
+          "Scheibe, Bulge, Arme, Halo"
+        ],
+        [
+          "Junge Sterne",
+          "In Spiralarmen"
+        ],
+        [
+          "Medium",
+          "Gas & Staub"
+        ],
+        [
+          "Beispiele",
+          "Milchstraße, M31, M51"
+        ]
+      ],
+      "name": "Spiralgalaxie",
+      "accept": []
+    },
+    "sci_elliptical": {
+      "topic": "Elliptische Galaxie",
+      "section": "Galaxien",
+      "p1": "Was ist eine elliptische Galaxie?",
+      "a1": "Eine glatte, runde bis längliche Galaxie ohne deutliche Spiralstruktur.",
+      "p2": "Wovon haben Riesenellipsen weniger als Spiralen?",
+      "a2": "Von kaltem Gas und Staub für laufende Sternbildung.",
+      "context": "Sie enthalten überwiegend ältere Sternpopulationen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Glattes Sphäroid",
+      "stats": [
+        [
+          "Form",
+          "Rund bis länglich"
+        ],
+        [
+          "Gas",
+          "Sehr wenig kaltes Gas"
+        ],
+        [
+          "Sterne",
+          "Meist alt"
+        ],
+        [
+          "Beispiel",
+          "M87 (Virgo A)"
+        ]
+      ],
+      "name": "Elliptische Galaxie",
+      "accept": []
+    },
+    "sci_irregular": {
+      "topic": "Irreguläre Galaxie",
+      "section": "Galaxien",
+      "p1": "Was ist eine irreguläre Galaxie?",
+      "a1": "Eine Galaxie ohne klare Spiral- oder Ellipsenform.",
+      "p2": "Warum zeigen manche starke Sternentstehung?",
+      "a2": "Sie bewahren Gas und Staub, oft angeregt durch Gezeitenwechselwirkungen.",
+      "context": "Große und Kleine Magellansche Wolke sind nahe Beispiele.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Asymmetrische Form",
+      "stats": [
+        [
+          "Form",
+          "Weder Spirale noch Ellipse"
+        ],
+        [
+          "Medium",
+          "Oft gasreich"
+        ],
+        [
+          "Ursache",
+          "Gezeitenkräfte"
+        ],
+        [
+          "Beispiele",
+          "GMW & KMW"
+        ]
+      ],
+      "name": "Irreguläre Galaxie",
+      "accept": []
+    },
+    "sci_lenticular": {
+      "topic": "Linsenförmige Galaxie",
+      "section": "Galaxien",
+      "p1": "Was ist eine linsenförmige (S0-)Galaxie?",
+      "a1": "Eine Scheibengalaxie mit zentralem Bulge, aber ohne ausgeprägte Spiralarme.",
+      "p2": "Wie unterscheidet sie sich von typischen Spiralen?",
+      "a2": "Weniger kaltes Gas, kaum Sternbildung und keine klaren Spiralarme.",
+      "context": "Sie gilt als Übergangsklasse zwischen Spiral- und elliptischen Galaxien.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Klasse S0",
+      "stats": [
+        [
+          "Klasse",
+          "Übergang S0"
+        ],
+        [
+          "Bau",
+          "Scheibe + Bulge"
+        ],
+        [
+          "Unterschied",
+          "Keine klaren Arme"
+        ],
+        [
+          "Beispiel",
+          "M102 / Spindel"
+        ]
+      ],
+      "name": "Linsenförmige Galaxie",
+      "accept": []
+    },
+    "sci_agn": {
+      "topic": "Aktiver Galaxienkern (AGN)",
+      "section": "Galaxien",
+      "p1": "Was treibt einen aktiven Galaxienkern (AGN) an?",
+      "a1": "Akkretion von Materie auf ein supermassereiches Schwarzes Loch im Zentrum.",
+      "p2": "Sendet das Schwarze Loch selbst das sichtbare Licht aus?",
+      "a2": "Der Großteil stammt aus der heißen Akkretionsscheibe und Umgebung, nicht aus dem Horizont.",
+      "context": "AGN strahlen im gesamten Spektrum und können mächtige Jets starten.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · SMBH + Akkretion + Jets",
+      "stats": [
+        [
+          "Antrieb",
+          "Akkretierendes SMBH"
+        ],
+        [
+          "Licht",
+          "Scheibe & Jets"
+        ],
+        [
+          "Klassen",
+          "Seyfert, Quasare, Blazare"
+        ],
+        [
+          "Helligkeit",
+          "Überstrahlt Galaxie"
+        ]
+      ],
+      "name": "Aktiver Galaxienkern (AGN)",
+      "accept": []
+    },
+    "sci_quasar": {
+      "topic": "Quasar",
+      "section": "Galaxien",
+      "p1": "Was ist ein Quasar?",
+      "a1": "Ein extrem leuchtkräftiger AGN, der oft seine gesamte Heimatgalaxie überstrahlt.",
+      "p2": "Was speist diese enorme Leistung?",
+      "a2": "Rasche Gasakkretion auf ein supermassereiches Schwarzes Loch.",
+      "context": "Viele Quasare liegen in riesiger Entfernung und zeigen das frühe Universum.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Extrem heller AGN",
+      "stats": [
+        [
+          "Leuchtkraft",
+          "Überstrahlt Galaxien"
+        ],
+        [
+          "Antrieb",
+          "Schnelle SMBH-Akkretion"
+        ],
+        [
+          "Epoche",
+          "Frühes Universum"
+        ],
+        [
+          "Name",
+          "Quasistellare Quelle"
+        ]
+      ],
+      "name": "Quasar",
+      "accept": []
+    },
+    "sci_blazar": {
+      "topic": "Blazar",
+      "section": "Galaxien",
+      "p1": "Was ist ein Blazar?",
+      "a1": "Eine aktive Galaxie, deren relativistischer Jet fast genau auf uns gerichtet ist.",
+      "p2": "Warum schwankt seine Helligkeit so stark?",
+      "a2": "Relativistisches Beaming verstärkt die Jetstrahlung enorm Richtung Beobachter.",
+      "context": "Blazare sind eine AGN-Unterklasse, keine eigene Grundform.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Jet auf uns gerichtet",
+      "stats": [
+        [
+          "Geometrie",
+          "Jet zeigt zur Erde"
+        ],
+        [
+          "Effekt",
+          "Relativistisches Beaming"
+        ],
+        [
+          "Wechsel",
+          "Rasche Ausbrüche"
+        ],
+        [
+          "Spektrum",
+          "Radio bis Gamma"
+        ]
+      ],
+      "name": "Blazar",
+      "accept": []
+    },
+    "sci_merger": {
+      "topic": "Galaxienwechselwirkung",
+      "section": "Galaxien",
+      "p1": "Was passiert bei einer engen Begegnung zweier Galaxien?",
+      "a1": "Gravitation verformt sie, löst Sternbildung aus und kann zur Verschmelzung führen.",
+      "p2": "Stoßen einzelne Sterne dabei meist zusammen?",
+      "a2": "Nein. Die Sternabstände sind riesig, direkte Kollisionen extrem selten.",
+      "context": "Gaswolken verdichten sich zu neuen Sternen, während Schwerkraft die Form prägt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Gezeitenschweife & Merger",
+      "stats": [
+        [
+          "Folge",
+          "Schweife & Starburst"
+        ],
+        [
+          "Sterne",
+          "Kollidieren fast nie"
+        ],
+        [
+          "Gas",
+          "Verdichtung → Sterne"
+        ],
+        [
+          "Beispiele",
+          "M51 & Antennen"
+        ]
+      ],
+      "name": "Galaxienwechselwirkung",
+      "accept": []
+    },
+    "sci_cluster": {
+      "topic": "Galaxienhaufen",
+      "section": "Galaxien",
+      "p1": "Was ist ein Galaxienhaufen?",
+      "a1": "Ein gebundenes System aus Hunderten bis Tausenden Galaxien, Heißgas und Dunkler Materie.",
+      "p2": "Welche Massenkomponente dominiert?",
+      "a2": "Dunkle Materie.",
+      "context": "Sie gehören zu den größten gravitativ gebundenen Strukturen im All.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Gebundenes System",
+      "stats": [
+        [
+          "Mitglieder",
+          "Hunderte bis Tausende"
+        ],
+        [
+          "Masse",
+          "Halo Dunkler Materie"
+        ],
+        [
+          "Gas",
+          "Röntgen-Heißgas"
+        ],
+        [
+          "Beispiele",
+          "Virgo & Coma"
+        ]
+      ],
+      "name": "Galaxienhaufen",
+      "accept": []
+    },
+    "sci_cosmicweb": {
+      "topic": "Kosmisches Netz",
+      "section": "Galaxien",
+      "p1": "Was ist das kosmische Netz?",
+      "a1": "Das großräumige Geflecht aus Filamenten, Wänden, Galaxienhaufen und Leerräumen (Voids).",
+      "p2": "Was zeichnet diese Materieverteilung nach?",
+      "a2": "Galaxien und Gas entlang gravitativ geformter Filamente und Wände.",
+      "context": "Dunkle Materie bildet das tragende Gravitationsgerüst.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Galaxien · Filamente & Voids",
+      "stats": [
+        [
+          "Bau",
+          "Filamente, Knoten & Voids"
+        ],
+        [
+          "Knoten",
+          "Massereiche Haufen"
+        ],
+        [
+          "Gerüst",
+          "Dunkle Materie"
+        ],
+        [
+          "Skala",
+          "Hunderte Mio. Lj"
+        ]
+      ],
+      "name": "Kosmisches Netz",
+      "accept": []
+    },
+    "sci_exo_def": {
+      "topic": "Exoplanet",
+      "section": "Exoplaneten",
+      "p1": "Was ist ein Exoplanet?",
+      "a1": "Ein Planet, der einen anderen Stern als die Sonne umkreist.",
+      "p2": "Liegen alle Exoplaneten in der Milchstraße?",
+      "a2": "Fast alle bestätigten liegen dort; extragalaktische Kandidaten sind kaum überprüfbar.",
+      "context": "Sie reichen von Gesteinswelten bis zu Gasriesen auf verschiedensten Bahnen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Extrasolare Welt",
+      "stats": [
+        [
+          "Definition",
+          "Umkreist fremden Stern"
+        ],
+        [
+          "Galaxie",
+          "Fast alle in Milchstraße"
+        ],
+        [
+          "Typen",
+          "Felsig bis Gasriese"
+        ],
+        [
+          "Archiv",
+          "NASA Exoplanet Archive"
+        ]
+      ],
+      "name": "Exoplanet",
+      "accept": []
+    },
+    "sci_transit": {
+      "topic": "Transitmethode",
+      "section": "Exoplaneten",
+      "p1": "Wie weist die Transitmethode einen Exoplaneten nach?",
+      "a1": "Misst den kleinen, periodischen Helligkeitsabfall beim Vorbeiziehen des Planeten vor dem Stern.",
+      "p2": "Was bestimmt die Transittiefe vor allem?",
+      "a2": "Das Verhältnis von Planeten- zu Sternradius (bei bekannter Geometrie und Sternradius).",
+      "context": "Sichtbar nur, wenn die Bahn fast von der Kante her in unserer Sichtlinie liegt.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Lichtkurve",
+      "stats": [
+        [
+          "Signal",
+          "Periodischer Lichtabfall"
+        ],
+        [
+          "Misst",
+          "Verhältnis R_p/R_*"
+        ],
+        [
+          "Bedingung",
+          "Bahn fast von Kante"
+        ],
+        [
+          "Missionen",
+          "Kepler · TESS"
+        ]
+      ],
+      "name": "Transitmethode",
+      "accept": []
+    },
+    "sci_radvel": {
+      "topic": "Radialgeschwindigkeit",
+      "section": "Exoplaneten",
+      "p1": "Wie findet die Radialgeschwindigkeitsmethode Exoplaneten?",
+      "a1": "Misst periodische Dopplerverschiebungen im Sternspektrum durch den Umlauf um den Schwerpunkt.",
+      "p2": "Was liefert sie am direktesten?",
+      "a2": "Eine Mindestmasse (M sin i) und Bahnparameter.",
+      "context": "Kombiniert mit einem Transit ergeben sich wahre Masse und Dichte.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Doppler-Taumeln",
+      "stats": [
+        [
+          "Signal",
+          "Doppler-Shift im Spektrum"
+        ],
+        [
+          "Ursache",
+          "Bewegung um Schwerpunkt"
+        ],
+        [
+          "Misst",
+          "Mindestmasse (M sin i)"
+        ],
+        [
+          "Synergie",
+          "Mit Transit → Dichte"
+        ]
+      ],
+      "name": "Radialgeschwindigkeit",
+      "accept": []
+    },
+    "sci_direct": {
+      "topic": "Direkte Abbildung",
+      "section": "Exoplaneten",
+      "p1": "Was bedeutet direkte Abbildung eines Exoplaneten?",
+      "a1": "Licht des Planeten selbst abtrennen und messen statt indirekter Schlüsse über den Stern.",
+      "p2": "Warum ist sie so schwer?",
+      "a2": "Der Stern ist meist milliardenfach heller und steht am Himmel winzig nah daneben.",
+      "context": "Am besten für junge, heiße Gasriesen auf weiten Umlaufbahnen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Koronograf & AO",
+      "stats": [
+        [
+          "Ziel",
+          "Eigenes Planetenlicht"
+        ],
+        [
+          "Hürde",
+          "Überstrahlung durch Stern"
+        ],
+        [
+          "Ziele",
+          "Junge, weite, heiße Riesen"
+        ],
+        [
+          "Technik",
+          "Koronograf + AO"
+        ]
+      ],
+      "name": "Direkte Abbildung",
+      "accept": []
+    },
+    "sci_microlens": {
+      "topic": "Mikrolinsenmethode",
+      "section": "Exoplaneten",
+      "p1": "Wie enthüllt Mikrolinsen einen Exoplaneten?",
+      "a1": "Ein Vordergrundstern verstärkt einen Hintergrundstern; sein Planet erzeugt eine kurze Zusatzspitze.",
+      "p2": "Welche Planeten findet sie besonders gut?",
+      "a2": "Weit umlaufende Planeten sowie frei fliegende Einzelgängerplaneten.",
+      "context": "Das Ereignis wiederholt sich meist nicht, was Nachmessungen erschwert.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Linsen-Peak",
+      "stats": [
+        [
+          "Prinzip",
+          "Gravitationsverstärkung"
+        ],
+        [
+          "Signal",
+          "Kurze Zusatzspitze"
+        ],
+        [
+          "Stärke",
+          "Kalte & freie Planeten"
+        ],
+        [
+          "Nachteil",
+          "Einmaliges Ereignis"
+        ]
+      ],
+      "name": "Mikrolinsenmethode",
+      "accept": []
+    },
+    "sci_astrometry": {
+      "topic": "Astrometrie",
+      "section": "Exoplaneten",
+      "p1": "Wie findet Astrometrie Exoplaneten?",
+      "a1": "Misst das winzige Taumeln der Sternposition am Himmel durch einen Planeten.",
+      "p2": "Was hilft sie zu bestimmen?",
+      "a2": "Die 3D-Umlaufbahn und die wahre Planetenmasse.",
+      "context": "Ergänzt Radialgeschwindigkeiten entlang der Sichtlinie.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Taumeln am Himmel",
+      "stats": [
+        [
+          "Signal",
+          "2D-Mikrotaumeln"
+        ],
+        [
+          "Misst",
+          "Wahre Masse & 3D-Bahn"
+        ],
+        [
+          "Ziele",
+          "Weite Gasriesen"
+        ],
+        [
+          "Mission",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Astrometrie",
+      "accept": []
+    },
+    "sci_habzone": {
+      "topic": "Habitable Zone",
+      "section": "Exoplaneten",
+      "p1": "Was ist die habitable Zone um einen Stern?",
+      "a1": "Der Abstandsbereich, in dem ein Gesteinsplanet mit passender Atmosphäre flüssiges Wasser halten könnte.",
+      "p2": "Beweist diese Lage Lebensfreundlichkeit oder Leben?",
+      "a2": "Nein. Atmosphäre, Geologie, Sternaktivität und mehr sind entscheidend.",
+      "context": "Sie ist ein erstes Auswahlkriterium, kein Lebensnachweis.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Flüssigwasser-Zone",
+      "stats": [
+        [
+          "Bedingung",
+          "Flüssiges Wasser"
+        ],
+        [
+          "Faktor",
+          "Sternleuchtkraft"
+        ],
+        [
+          "Wichtig",
+          "Kein Lebensbeweis"
+        ],
+        [
+          "Beispiele",
+          "Erde, Kepler-186f"
+        ]
+      ],
+      "name": "Habitable Zone",
+      "accept": []
+    },
+    "sci_hotjup": {
+      "topic": "Heißer Jupiter",
+      "section": "Exoplaneten",
+      "p1": "Was ist ein Heißer Jupiter?",
+      "a1": "Ein Gasriese auf extrem enger Bahn um seinen Stern (Umlaufzeit oft nur Tage).",
+      "p2": "Warum sind sie leichter zu finden als erdähnliche Welten?",
+      "a2": "Größe und Nähe erzeugen starke Transits und deutliche Radialgeschwindigkeitssignale.",
+      "context": "Ihr Fund widerlegte Annahmen, Gasriesen gäbe es nur weit außen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Sternnaher Gasriese",
+      "stats": [
+        [
+          "Bahn",
+          "Sehr eng (Tage)"
+        ],
+        [
+          "Typ",
+          "Jupiter-Gasriese"
+        ],
+        [
+          "Nachweis",
+          "Starker Transit & RV"
+        ],
+        [
+          "Prototyp",
+          "51 Pegasi b"
+        ]
+      ],
+      "name": "Heißer Jupiter",
+      "accept": []
+    },
+    "sci_superearth": {
+      "topic": "Supererde",
+      "section": "Exoplaneten",
+      "p1": "Was beschreibt der Begriff Supererde?",
+      "a1": "Einen Planeten schwerer als die Erde, aber deutlich leichter als die Eisriesen.",
+      "p2": "Bedeutet das zwangsläufig eine erdähnliche Oberfläche?",
+      "a2": "Nein. Es ist eine Massen- bzw. Größenklasse, keine bestätigte Umwelt.",
+      "context": "Manche sind felsig, andere besitzen dichte Gashüllen.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · 1–10 Erdmassen",
+      "stats": [
+        [
+          "Bereich",
+          "> Erde, < Neptun"
+        ],
+        [
+          "Natur",
+          "Fels, Ozean oder Gas"
+        ],
+        [
+          "Wichtig",
+          "Nicht zwingend erdähnlich"
+        ],
+        [
+          "Häufigkeit",
+          "Sehr häufig"
+        ]
+      ],
+      "name": "Supererde",
+      "accept": []
+    },
+    "sci_transspec": {
+      "topic": "Transmissionsspektroskopie",
+      "section": "Exoplaneten",
+      "p1": "Wie erforscht man eine Exoplaneten-Atmosphäre im Transit?",
+      "a1": "Man misst, wie sich das Sternspektrum verändert, wenn Licht durch den Atmosphärenrand fällt.",
+      "p2": "Was verraten Absorptionslinien?",
+      "a2": "Atmosphärische Moleküle oder Wolken, abhängig von Datenqualität und Modellen.",
+      "context": "JWST nutzt diese Methode zur Charakterisierung ausgewählter Exoplaneten.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Gefiltertes Licht",
+      "stats": [
+        [
+          "Zeitpunkt",
+          "Während des Transits"
+        ],
+        [
+          "Physik",
+          "Gas-Absorption bei λ"
+        ],
+        [
+          "Sucht",
+          "H₂O, CO₂, CH₄, Na, Wolken"
+        ],
+        [
+          "Teleskop",
+          "JWST"
+        ]
+      ],
+      "name": "Transmissionsspektroskopie",
+      "accept": []
+    },
+    "sci_density": {
+      "topic": "Planetendichte",
+      "section": "Exoplaneten",
+      "p1": "Wie schätzt man die mittlere Dichte eines Exoplaneten?",
+      "a1": "Man kombiniert den Transit-Radius mit der Radialgeschwindigkeits-Masse.",
+      "p2": "Was deutet die Dichte an?",
+      "a2": "Ob ein Planet eher felsig, wasserreich oder gasreich ist (nicht völlig eindeutig).",
+      "context": "Sie hängt von Messfehlern und Innenmodellen ab.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Masse ÷ Volumen",
+      "stats": [
+        [
+          "Radius",
+          "Aus Transittiefe"
+        ],
+        [
+          "Masse",
+          "Aus Radialgeschwindigkeit"
+        ],
+        [
+          "Hohe ρ",
+          "Felsig / eisenreich"
+        ],
+        [
+          "Niedrige ρ",
+          "H/He-Hülle oder Wasser"
+        ]
+      ],
+      "name": "Planetendichte",
+      "accept": []
+    },
+    "sci_51pegb": {
+      "topic": "51 Pegasi b",
+      "section": "Exoplaneten",
+      "p1": "Warum ist 51 Pegasi b historisch bedeutend?",
+      "a1": "Erster entdeckter Exoplanet um einen sonnenähnlichen Stern (1995).",
+      "p2": "Welcher Planetentyp ist 51 Pegasi b?",
+      "a2": "Ein Heißer Jupiter.",
+      "context": "Entdeckt von M. Mayor & D. Queloz (Nobelpreis 2019), prägte er die Exoplanetenforschung.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · 1. bei Sonnenstern",
+      "stats": [
+        [
+          "Jahr",
+          "1995 (Mayor & Queloz)"
+        ],
+        [
+          "Preis",
+          "Nobelpreis 2019"
+        ],
+        [
+          "Typ",
+          "Heißer Jupiter (4,2 d)"
+        ],
+        [
+          "Methode",
+          "Radialgeschwindigkeit"
+        ]
+      ],
+      "name": "51 Pegasi b",
+      "accept": []
+    },
+    "sci_kepler186f": {
+      "topic": "Kepler-186f",
+      "section": "Exoplaneten",
+      "p1": "Warum ist Kepler-186f ein Meilenstein?",
+      "a1": "Erster erdgroßer Planet in der habitablen Zone eines fremden Sterns.",
+      "p2": "Beweist das Ozeane oder Leben?",
+      "a2": "Nein. Atmosphäre und Oberfläche sind noch weitgehend unbekannt.",
+      "context": "Kepler-186 ist ein kleiner, kühler Roter Zwerg.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · 1. Erdgroßer in HZ",
+      "stats": [
+        [
+          "Größe",
+          "~1,17 Erdradien"
+        ],
+        [
+          "Stern",
+          "Roter Zwerg"
+        ],
+        [
+          "Bahn",
+          "Äußerer HZ-Rand"
+        ],
+        [
+          "Meilenstein",
+          "1. erdgroßer HZ-Planet"
+        ]
+      ],
+      "name": "Kepler-186f",
+      "accept": []
+    },
+    "sci_proximab": {
+      "topic": "Proxima Centauri b",
+      "section": "Exoplaneten",
+      "p1": "Was ist Proxima Centauri b?",
+      "a1": "Ein Planet um Proxima Centauri, den sonnennächsten Stern (~4,2 Lichtjahre).",
+      "p2": "Garantiert das ein lebensfreundliches Klima?",
+      "a2": "Nein. Starke Sternflares und Atmosphärenverlust sind kritische Unbekannte.",
+      "context": "2016 angekündigt; wichtigstes nahes Forschungsziel.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Nächster (4,24 Lj)",
+      "stats": [
+        [
+          "Distanz",
+          "4,24 Lichtjahre"
+        ],
+        [
+          "Stern",
+          "Roter Zwerg Proxima"
+        ],
+        [
+          "Periode",
+          "~11,2 Tage"
+        ],
+        [
+          "Risiko",
+          "Starke Flares"
+        ]
+      ],
+      "name": "Proxima Centauri b",
+      "accept": []
+    },
+    "sci_trappist1": {
+      "topic": "TRAPPIST-1-System",
+      "section": "Exoplaneten",
+      "p1": "Was macht TRAPPIST-1 so bemerkenswert?",
+      "a1": "Sieben etwa erdgroße Planeten um einen ultrakühlen Roten Zwerg in ~40 Lj Entfernung.",
+      "p2": "Warum eignet es sich für Atmosphärenstudien?",
+      "a2": "Das kompakte Transitsystem erlaubt wiederholte Messungen mehrerer Gesteinswelten.",
+      "context": "Die Planeten b–h sind Spitzenziele des JWST.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · 7 erdgroße Welten",
+      "stats": [
+        [
+          "Planeten",
+          "7 Welten (b–h)"
+        ],
+        [
+          "Stern",
+          "Ultrakühler Zwerg"
+        ],
+        [
+          "Distanz",
+          "~40 Lj (Wassermann)"
+        ],
+        [
+          "Wert",
+          "Top-Ziel JWST"
+        ]
+      ],
+      "name": "TRAPPIST-1-System",
+      "accept": []
+    },
+    "sci_rogue": {
+      "topic": "Einzelgängerplanet",
+      "section": "Exoplaneten",
+      "p1": "Was ist ein Einzelgängerplanet (frei fliegender Planet)?",
+      "a1": "Ein Objekt planetarer Masse ohne Mutterstern.",
+      "p2": "Kann Mikrolinsen solche Kandidaten finden?",
+      "a2": "Ja. Ihre Schwerkraft verstärkt kurz das Licht eines Hintergrundsterns.",
+      "context": "Manche wurden ausgeworfen, andere entstanden isoliert.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Freie Welt",
+      "stats": [
+        [
+          "Bahn",
+          "Ohne Stern"
+        ],
+        [
+          "Herkunft",
+          "Auswurf oder Kollaps"
+        ],
+        [
+          "Suche",
+          "Mikrolinsen & IR"
+        ],
+        [
+          "Wärme",
+          "Nur Eigenwärme"
+        ]
+      ],
+      "name": "Einzelgängerplanet",
+      "accept": []
+    },
+    "sci_exocount": {
+      "topic": "Bestätigte Exoplaneten",
+      "section": "Exoplaneten",
+      "p1": "Wie viele bestätigte Exoplaneten listete das NASA Exoplanet Archive am 10. Dezember 2026?",
+      "a1": "6.477 bestätigte Planeten (Archivstand 10.12.2026).",
+      "p2": "Warum muss die Zahl stets ein Datum tragen?",
+      "a2": "Weil sie laufend steigt, wenn neue Funde bestätigt und Kataloge aktualisiert werden.",
+      "context": "Es ist ein datierter Archivstand, keine feste Konstante.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · 6.477 Welten (Dez. 2026)",
+      "stats": [
+        [
+          "Bestätigt",
+          "6.477 Exoplaneten"
+        ],
+        [
+          "Datum",
+          "10. Dezember 2026"
+        ],
+        [
+          "Quelle",
+          "NASA Exoplanet Archive"
+        ],
+        [
+          "Regel",
+          "Immer datieren"
+        ]
+      ],
+      "name": "Bestätigte Exoplaneten",
+      "accept": []
+    },
+    "sci_life": {
+      "topic": "Lebensnachweis",
+      "section": "Exoplaneten",
+      "p1": "Bedeutet ein Fund in der habitablen Zone, dass Leben entdeckt wurde?",
+      "a1": "Nein. Sie markiert nur eine Bahnzone für mögliches flüssiges Wasser unter passenden Bedingungen.",
+      "p2": "Was braucht es zur Bewertung möglicher Lebensfreundlichkeit?",
+      "a2": "Atmosphäre, Sternumfeld, Klima, Oberfläche und mehrere unabhängige Belege.",
+      "context": "Bisher gibt es keinen bestätigten Nachweis außerirdischen Lebens.",
+      "date": "Geprüft am 17.12.2026",
+      "badge": "Exoplaneten · Biosignaturen",
+      "stats": [
+        [
+          "Nur HZ",
+          "Kein Lebensbeweis"
+        ],
+        [
+          "Nötig",
+          "Atmosphäre & Biosignaturen"
+        ],
+        [
+          "Risiko",
+          "Abiotische Gase"
+        ],
+        [
+          "Kontext",
+          "Sternaktivität"
+        ]
+      ],
+      "name": "Lebensnachweis",
+      "accept": []
     }
   }
 }

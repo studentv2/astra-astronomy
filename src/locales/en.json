@@ -6,7 +6,8 @@
     "direction": "ltr",
     "bcp47": "en-US",
     "search_placeholder": "Filter by name...",
-    "auto_detect_regex": "^en"
+    "auto_detect_regex": "^en",
+    "version": "1.4.3"
   },
   "notes": {
     "b_sun": {
@@ -1189,7 +1190,4669 @@
       "master_80": [
         "Master of the Cosmos",
         "Discover 80+ objects across Astra Studio"
+      ],
+      "iau_88": [
+        "Complete Celestial Atlas",
+        "Discover all 88 official IAU Constellations"
+      ],
+      "messier_25": [
+        "Messier Marathon",
+        "Discover 25+ Messier Deep-Sky Objects"
+      ],
+      "astro_15": [
+        "Astrophysicist",
+        "Master 15+ Astrophysics concepts"
+      ],
+      "galaxies_12": [
+        "Galactic Cartographer",
+        "Master 12+ Galaxy & Cosmic Web topics"
+      ],
+      "exo_12": [
+        "Exoplanet Hunter",
+        "Master 12+ Exoplanets & detection methods"
+      ],
+      "grand_200": [
+        "Grand Cosmic Master",
+        "Discover 200+ objects across Astra Extended"
       ]
+    }
+  },
+  "ext_bodies": {
+    "b_kepler186f": "Kepler-186f",
+    "b_proximab": "Proxima Centauri b",
+    "b_hotjupiter": "Hot Jupiter",
+    "b_superearth": "Super-Earth",
+    "b_rogue": "Rogue Planet",
+    "b_redgiant": "Red Giant",
+    "b_reddwarf": "Red Dwarf (M-Type)",
+    "b_whitedwarf": "White Dwarf",
+    "b_neutron": "Neutron Star",
+    "b_cmb": "Cosmic Microwave Background",
+    "b_bluestar": "O-Type Blue Supergiant",
+    "b_bstar": "B-Type Blue-White Star",
+    "b_fstar": "F-Type Yellow-White Star",
+    "b_kstar": "K-Type Orange Dwarf",
+    "b_coronagraph": "Coronagraph Mask"
+  },
+  "extended_notes": {
+    "con_ant": {
+      "topic": "Antlia",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Ant?",
+      "a1": "Antlia",
+      "p2": "What is the official three-letter IAU abbreviation for Antlia?",
+      "a2": "Ant",
+      "context": "A faint southern constellation representing an air pump; introduced by Nicolas-Louis de Lacaille.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Ant · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Ant"
+        ],
+        [
+          "Brightest Star",
+          "α Ant (mag +4.3)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "April"
+        ]
+      ],
+      "name": "Antlia",
+      "accept": []
+    },
+    "con_aps": {
+      "topic": "Apus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Aps?",
+      "a1": "Apus",
+      "p2": "What is the official three-letter IAU abbreviation for Apus?",
+      "a2": "Aps",
+      "context": "A small far-southern constellation representing the bird-of-paradise; best placed for southern-sky observers.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Aps · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Aps"
+        ],
+        [
+          "Brightest Star",
+          "α Aps (mag +3.8)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "July"
+        ]
+      ],
+      "name": "Apus",
+      "accept": []
+    },
+    "con_ara": {
+      "topic": "Ara",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Ara?",
+      "a1": "Ara",
+      "p2": "What is the official three-letter IAU abbreviation for Ara?",
+      "a2": "Ara",
+      "context": "A southern constellation representing an altar, located in the Milky Way region near Scorpius.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Ara · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Ara"
+        ],
+        [
+          "Brightest Star",
+          "β Ara (mag +2.8)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "July"
+        ]
+      ],
+      "name": "Ara",
+      "accept": []
+    },
+    "con_cae": {
+      "topic": "Caelum",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Cae?",
+      "a1": "Caelum",
+      "p2": "What is the official three-letter IAU abbreviation for Caelum?",
+      "a2": "Cae",
+      "context": "A small, faint southern constellation representing a sculptor’s chisel.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Cae · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Cae"
+        ],
+        [
+          "Brightest Star",
+          "α Cae (mag +4.5)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "January"
+        ]
+      ],
+      "name": "Caelum",
+      "accept": []
+    },
+    "con_cam": {
+      "topic": "Camelopardalis",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Cam?",
+      "a1": "Camelopardalis",
+      "p2": "What is the official three-letter IAU abbreviation for Camelopardalis?",
+      "a2": "Cam",
+      "context": "A very large but faint northern constellation representing a giraffe; it lies between Ursa Major and Cassiopeia.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Cam · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Cam"
+        ],
+        [
+          "Brightest Star",
+          "β Cam (mag +4.0)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "February"
+        ]
+      ],
+      "name": "Camelopardalis",
+      "accept": []
+    },
+    "con_cvn": {
+      "topic": "Canes Venatici",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation CVn?",
+      "a1": "Canes Venatici",
+      "p2": "What is the official three-letter IAU abbreviation for Canes Venatici?",
+      "a2": "CVn",
+      "context": "A northern constellation of hunting dogs; it contains the Whirlpool Galaxy (M51) and globular cluster M3.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · CVn · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "CVn"
+        ],
+        [
+          "Brightest Star",
+          "Cor Caroli (mag +2.9)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "May"
+        ]
+      ],
+      "name": "Canes Venatici",
+      "accept": []
+    },
+    "con_cet": {
+      "topic": "Cetus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Cet?",
+      "a1": "Cetus",
+      "p2": "What is the official three-letter IAU abbreviation for Cetus?",
+      "a2": "Cet",
+      "context": "A large equatorial constellation representing a sea monster; it contains the variable star Mira.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Cet · Equatorial Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Cet"
+        ],
+        [
+          "Brightest Star",
+          "Diphda (mag +2.0)"
+        ],
+        [
+          "Hemisphere",
+          "Equatorial"
+        ],
+        [
+          "Best Viewing",
+          "November"
+        ]
+      ],
+      "name": "Cetus",
+      "accept": []
+    },
+    "con_cha": {
+      "topic": "Chamaeleon",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Cha?",
+      "a1": "Chamaeleon",
+      "p2": "What is the official three-letter IAU abbreviation for Chamaeleon?",
+      "a2": "Cha",
+      "context": "A small southern constellation near the south celestial pole, representing a chameleon.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Cha · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Cha"
+        ],
+        [
+          "Brightest Star",
+          "α Cha (mag +4.1)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "April"
+        ]
+      ],
+      "name": "Chamaeleon",
+      "accept": []
+    },
+    "con_cir": {
+      "topic": "Circinus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Cir?",
+      "a1": "Circinus",
+      "p2": "What is the official three-letter IAU abbreviation for Circinus?",
+      "a2": "Cir",
+      "context": "A compact southern constellation representing a compass; it lies near Centaurus and Triangulum Australe.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Cir · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Cir"
+        ],
+        [
+          "Brightest Star",
+          "α Cir (mag +3.2)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "June"
+        ]
+      ],
+      "name": "Circinus",
+      "accept": []
+    },
+    "con_col": {
+      "topic": "Columba",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Col?",
+      "a1": "Columba",
+      "p2": "What is the official three-letter IAU abbreviation for Columba?",
+      "a2": "Col",
+      "context": "A southern constellation representing a dove, located south of Lepus and near Canis Major.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Col · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Col"
+        ],
+        [
+          "Brightest Star",
+          "Phact (mag +2.6)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "February"
+        ]
+      ],
+      "name": "Columba",
+      "accept": []
+    },
+    "con_com": {
+      "topic": "Coma Berenices",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Com?",
+      "a1": "Coma Berenices",
+      "p2": "What is the official three-letter IAU abbreviation for Coma Berenices?",
+      "a2": "Com",
+      "context": "A northern constellation named for Berenice’s hair; the Coma Cluster of galaxies lies in this region.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Com · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Com"
+        ],
+        [
+          "Brightest Star",
+          "β Com (mag +4.3)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "May"
+        ]
+      ],
+      "name": "Coma Berenices",
+      "accept": []
+    },
+    "con_cra": {
+      "topic": "Corona Australis",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation CrA?",
+      "a1": "Corona Australis",
+      "p2": "What is the official three-letter IAU abbreviation for Corona Australis?",
+      "a2": "CrA",
+      "context": "A small southern constellation forming a crown near Sagittarius and Scorpius.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · CrA · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "CrA"
+        ],
+        [
+          "Brightest Star",
+          "Meridiana (mag +4.1)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "August"
+        ]
+      ],
+      "name": "Corona Australis",
+      "accept": []
+    },
+    "con_crv": {
+      "topic": "Corvus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Crv?",
+      "a1": "Corvus",
+      "p2": "What is the official three-letter IAU abbreviation for Corvus?",
+      "a2": "Crv",
+      "context": "A compact southern constellation whose four brighter stars make a distinctive quadrilateral.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Crv · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Crv"
+        ],
+        [
+          "Brightest Star",
+          "Gienah (mag +2.6)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "May"
+        ]
+      ],
+      "name": "Corvus",
+      "accept": []
+    },
+    "con_crt": {
+      "topic": "Crater",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Crt?",
+      "a1": "Crater",
+      "p2": "What is the official three-letter IAU abbreviation for Crater?",
+      "a2": "Crt",
+      "context": "A faint southern constellation representing a cup, located near Corvus and Virgo.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Crt · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Crt"
+        ],
+        [
+          "Brightest Star",
+          "δ Crt (mag +3.6)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "April"
+        ]
+      ],
+      "name": "Crater",
+      "accept": []
+    },
+    "con_dor": {
+      "topic": "Dorado",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Dor?",
+      "a1": "Dorado",
+      "p2": "What is the official three-letter IAU abbreviation for Dorado?",
+      "a2": "Dor",
+      "context": "A southern constellation containing much of the Large Magellanic Cloud’s apparent extent.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Dor · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Dor"
+        ],
+        [
+          "Brightest Star",
+          "α Dor (mag +3.3)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "January"
+        ]
+      ],
+      "name": "Dorado",
+      "accept": []
+    },
+    "con_equ": {
+      "topic": "Equuleus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Equ?",
+      "a1": "Equuleus",
+      "p2": "What is the official three-letter IAU abbreviation for Equuleus?",
+      "a2": "Equ",
+      "context": "A tiny northern constellation representing a little horse, just west of Pegasus.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Equ · Equatorial Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Equ"
+        ],
+        [
+          "Brightest Star",
+          "Kitalpha (mag +3.9)"
+        ],
+        [
+          "Hemisphere",
+          "Equatorial"
+        ],
+        [
+          "Best Viewing",
+          "September"
+        ]
+      ],
+      "name": "Equuleus",
+      "accept": []
+    },
+    "con_for": {
+      "topic": "Fornax",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation For?",
+      "a1": "Fornax",
+      "p2": "What is the official three-letter IAU abbreviation for Fornax?",
+      "a2": "For",
+      "context": "A southern constellation representing a furnace; the Fornax galaxy cluster is in this region.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · For · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "For"
+        ],
+        [
+          "Brightest Star",
+          "Dalim (mag +3.9)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "December"
+        ]
+      ],
+      "name": "Fornax",
+      "accept": []
+    },
+    "con_gru": {
+      "topic": "Grus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Gru?",
+      "a1": "Grus",
+      "p2": "What is the official three-letter IAU abbreviation for Grus?",
+      "a2": "Gru",
+      "context": "A southern constellation representing a crane, with a recognizable chain of bright stars.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Gru · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Gru"
+        ],
+        [
+          "Brightest Star",
+          "Alnair (mag +1.7)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "October"
+        ]
+      ],
+      "name": "Grus",
+      "accept": []
+    },
+    "con_hor": {
+      "topic": "Horologium",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Hor?",
+      "a1": "Horologium",
+      "p2": "What is the official three-letter IAU abbreviation for Horologium?",
+      "a2": "Hor",
+      "context": "A faint southern constellation representing a pendulum clock.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Hor · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Hor"
+        ],
+        [
+          "Brightest Star",
+          "α Hor (mag +3.9)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "December"
+        ]
+      ],
+      "name": "Horologium",
+      "accept": []
+    },
+    "con_hyi": {
+      "topic": "Hydrus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Hyi?",
+      "a1": "Hydrus",
+      "p2": "What is the official three-letter IAU abbreviation for Hydrus?",
+      "a2": "Hyi",
+      "context": "A small southern constellation representing a water snake; it is distinct from the much larger Hydra.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Hyi · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Hyi"
+        ],
+        [
+          "Brightest Star",
+          "β Hyi (mag +2.8)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "December"
+        ]
+      ],
+      "name": "Hydrus",
+      "accept": []
+    },
+    "con_ind": {
+      "topic": "Indus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Ind?",
+      "a1": "Indus",
+      "p2": "What is the official three-letter IAU abbreviation for Indus?",
+      "a2": "Ind",
+      "context": "A faint southern constellation representing an Indigenous figure, introduced on early modern star charts.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Ind · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Ind"
+        ],
+        [
+          "Brightest Star",
+          "α Ind (mag +3.1)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "September"
+        ]
+      ],
+      "name": "Indus",
+      "accept": []
+    },
+    "con_lac": {
+      "topic": "Lacerta",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Lac?",
+      "a1": "Lacerta",
+      "p2": "What is the official three-letter IAU abbreviation for Lacerta?",
+      "a2": "Lac",
+      "context": "A small northern constellation representing a lizard, between Cygnus and Andromeda.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Lac · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Lac"
+        ],
+        [
+          "Brightest Star",
+          "α Lac (mag +3.8)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "October"
+        ]
+      ],
+      "name": "Lacerta",
+      "accept": []
+    },
+    "con_lmi": {
+      "topic": "Leo Minor",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation LMi?",
+      "a1": "Leo Minor",
+      "p2": "What is the official three-letter IAU abbreviation for Leo Minor?",
+      "a2": "LMi",
+      "context": "A faint northern constellation representing a little lion, between Leo and Ursa Major.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · LMi · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "LMi"
+        ],
+        [
+          "Brightest Star",
+          "Praecipua (mag +3.8)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "April"
+        ]
+      ],
+      "name": "Leo Minor",
+      "accept": []
+    },
+    "con_lep": {
+      "topic": "Lepus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Lep?",
+      "a1": "Lepus",
+      "p2": "What is the official three-letter IAU abbreviation for Lepus?",
+      "a2": "Lep",
+      "context": "A southern constellation representing a hare, beneath Orion.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Lep · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Lep"
+        ],
+        [
+          "Brightest Star",
+          "Arneb (mag +2.6)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "January"
+        ]
+      ],
+      "name": "Lepus",
+      "accept": []
+    },
+    "con_lup": {
+      "topic": "Lupus",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Lup?",
+      "a1": "Lupus",
+      "p2": "What is the official three-letter IAU abbreviation for Lupus?",
+      "a2": "Lup",
+      "context": "A southern constellation representing a wolf, between Centaurus and Scorpius.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Lup · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Lup"
+        ],
+        [
+          "Brightest Star",
+          "α Lup (mag +2.3)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "June"
+        ]
+      ],
+      "name": "Lupus",
+      "accept": []
+    },
+    "con_lyn": {
+      "topic": "Lynx",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Lyn?",
+      "a1": "Lynx",
+      "p2": "What is the official three-letter IAU abbreviation for Lynx?",
+      "a2": "Lyn",
+      "context": "A faint northern constellation; its name reflects the need for sharp eyesight to see its stars.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Lyn · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Lyn"
+        ],
+        [
+          "Brightest Star",
+          "α Lyn (mag +3.1)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "March"
+        ]
+      ],
+      "name": "Lynx",
+      "accept": []
+    },
+    "con_men": {
+      "topic": "Mensa",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Men?",
+      "a1": "Mensa",
+      "p2": "What is the official three-letter IAU abbreviation for Mensa?",
+      "a2": "Men",
+      "context": "A faint far-southern constellation representing Table Mountain; part of the Large Magellanic Cloud extends into it.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Men · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Men"
+        ],
+        [
+          "Brightest Star",
+          "α Men (mag +5.1)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "January"
+        ]
+      ],
+      "name": "Mensa",
+      "accept": []
+    },
+    "con_mic": {
+      "topic": "Microscopium",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Mic?",
+      "a1": "Microscopium",
+      "p2": "What is the official three-letter IAU abbreviation for Microscopium?",
+      "a2": "Mic",
+      "context": "A faint southern constellation representing a microscope.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Mic · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Mic"
+        ],
+        [
+          "Brightest Star",
+          "γ Mic (mag +4.7)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "September"
+        ]
+      ],
+      "name": "Microscopium",
+      "accept": []
+    },
+    "con_mon": {
+      "topic": "Monoceros",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Mon?",
+      "a1": "Monoceros",
+      "p2": "What is the official three-letter IAU abbreviation for Monoceros?",
+      "a2": "Mon",
+      "context": "A large but faint equatorial constellation representing a unicorn; it contains the Rosette Nebula and M50.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Mon · Equatorial Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Mon"
+        ],
+        [
+          "Brightest Star",
+          "β Mon (mag +3.7)"
+        ],
+        [
+          "Hemisphere",
+          "Equatorial"
+        ],
+        [
+          "Best Viewing",
+          "February"
+        ]
+      ],
+      "name": "Monoceros",
+      "accept": []
+    },
+    "con_mus": {
+      "topic": "Musca",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Mus?",
+      "a1": "Musca",
+      "p2": "What is the official three-letter IAU abbreviation for Musca?",
+      "a2": "Mus",
+      "context": "A small southern constellation representing a fly, close to Crux and the south celestial pole.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Mus · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Mus"
+        ],
+        [
+          "Brightest Star",
+          "α Mus (mag +2.7)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "May"
+        ]
+      ],
+      "name": "Musca",
+      "accept": []
+    },
+    "con_nor": {
+      "topic": "Norma",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Nor?",
+      "a1": "Norma",
+      "p2": "What is the official three-letter IAU abbreviation for Norma?",
+      "a2": "Nor",
+      "context": "A small southern constellation representing a carpenter’s square, in a rich Milky Way region.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Nor · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Nor"
+        ],
+        [
+          "Brightest Star",
+          "γ² Nor (mag +4.0)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "July"
+        ]
+      ],
+      "name": "Norma",
+      "accept": []
+    },
+    "con_oct": {
+      "topic": "Octans",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Oct?",
+      "a1": "Octans",
+      "p2": "What is the official three-letter IAU abbreviation for Octans?",
+      "a2": "Oct",
+      "context": "A faint circumpolar southern constellation; the South Celestial Pole lies within its boundaries.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Oct · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Oct"
+        ],
+        [
+          "Brightest Star",
+          "ν Oct (mag +3.7)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "October"
+        ]
+      ],
+      "name": "Octans",
+      "accept": []
+    },
+    "con_pav": {
+      "topic": "Pavo",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Pav?",
+      "a1": "Pavo",
+      "p2": "What is the official three-letter IAU abbreviation for Pavo?",
+      "a2": "Pav",
+      "context": "A southern constellation representing a peacock; it contains the bright globular cluster NGC 6752.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Pav · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Pav"
+        ],
+        [
+          "Brightest Star",
+          "Peacock (mag +1.9)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "August"
+        ]
+      ],
+      "name": "Pavo",
+      "accept": []
+    },
+    "con_phe": {
+      "topic": "Phoenix",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Phe?",
+      "a1": "Phoenix",
+      "p2": "What is the official three-letter IAU abbreviation for Phoenix?",
+      "a2": "Phe",
+      "context": "A southern constellation representing a phoenix; its brightest star is Alpha Phoenicis, also called Ankaa.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Phe · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Phe"
+        ],
+        [
+          "Brightest Star",
+          "Ankaa (mag +2.4)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "November"
+        ]
+      ],
+      "name": "Phoenix",
+      "accept": []
+    },
+    "con_pic": {
+      "topic": "Pictor",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Pic?",
+      "a1": "Pictor",
+      "p2": "What is the official three-letter IAU abbreviation for Pictor?",
+      "a2": "Pic",
+      "context": "A southern constellation representing an easel; it is home to the planetary system around Beta Pictoris.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Pic · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Pic"
+        ],
+        [
+          "Brightest Star",
+          "α Pic (mag +3.3)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "January"
+        ]
+      ],
+      "name": "Pictor",
+      "accept": []
+    },
+    "con_pup": {
+      "topic": "Puppis",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Pup?",
+      "a1": "Puppis",
+      "p2": "What is the official three-letter IAU abbreviation for Puppis?",
+      "a2": "Pup",
+      "context": "A large southern constellation representing the stern of the ship Argo Navis; it contains open clusters M46 and M47.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Pup · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Pup"
+        ],
+        [
+          "Brightest Star",
+          "Naos (mag +2.2)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "February"
+        ]
+      ],
+      "name": "Puppis",
+      "accept": []
+    },
+    "con_pyx": {
+      "topic": "Pyxis",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Pyx?",
+      "a1": "Pyxis",
+      "p2": "What is the official three-letter IAU abbreviation for Pyxis?",
+      "a2": "Pyx",
+      "context": "A small southern constellation representing a mariner’s compass, near Antlia and Hydra.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Pyx · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Pyx"
+        ],
+        [
+          "Brightest Star",
+          "α Pyx (mag +3.7)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "March"
+        ]
+      ],
+      "name": "Pyxis",
+      "accept": []
+    },
+    "con_ret": {
+      "topic": "Reticulum",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Ret?",
+      "a1": "Reticulum",
+      "p2": "What is the official three-letter IAU abbreviation for Reticulum?",
+      "a2": "Ret",
+      "context": "A small southern constellation representing a reticle or net used in measuring.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Ret · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Ret"
+        ],
+        [
+          "Brightest Star",
+          "α Ret (mag +3.3)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "January"
+        ]
+      ],
+      "name": "Reticulum",
+      "accept": []
+    },
+    "con_sge": {
+      "topic": "Sagitta",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Sge?",
+      "a1": "Sagitta",
+      "p2": "What is the official three-letter IAU abbreviation for Sagitta?",
+      "a2": "Sge",
+      "context": "A small northern constellation representing an arrow, between Aquila and Vulpecula.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Sge · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Sge"
+        ],
+        [
+          "Brightest Star",
+          "γ Sge (mag +3.5)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "August"
+        ]
+      ],
+      "name": "Sagitta",
+      "accept": []
+    },
+    "con_scl": {
+      "topic": "Sculptor",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Scl?",
+      "a1": "Sculptor",
+      "p2": "What is the official three-letter IAU abbreviation for Sculptor?",
+      "a2": "Scl",
+      "context": "A southern constellation representing a sculptor; the Sculptor Galaxy (NGC 253) is nearby.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Scl · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Scl"
+        ],
+        [
+          "Brightest Star",
+          "α Scl (mag +4.3)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "November"
+        ]
+      ],
+      "name": "Sculptor",
+      "accept": []
+    },
+    "con_sct": {
+      "topic": "Scutum",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Sct?",
+      "a1": "Scutum",
+      "p2": "What is the official three-letter IAU abbreviation for Scutum?",
+      "a2": "Sct",
+      "context": "A small constellation representing a shield; it contains the Wild Duck Cluster (M11).",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Sct · Equatorial Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Sct"
+        ],
+        [
+          "Brightest Star",
+          "α Sct (mag +3.9)"
+        ],
+        [
+          "Hemisphere",
+          "Equatorial"
+        ],
+        [
+          "Best Viewing",
+          "August"
+        ]
+      ],
+      "name": "Scutum",
+      "accept": []
+    },
+    "con_ser": {
+      "topic": "Serpens",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Ser?",
+      "a1": "Serpens",
+      "p2": "What is the official three-letter IAU abbreviation for Serpens?",
+      "a2": "Ser",
+      "context": "The only IAU constellation split into two separate sky areas: Serpens Caput (head) and Serpens Cauda (tail), divided by Ophiuchus.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Ser · Equatorial Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Ser"
+        ],
+        [
+          "Brightest Star",
+          "Unukalhai (mag +2.6)"
+        ],
+        [
+          "Hemisphere",
+          "Equatorial"
+        ],
+        [
+          "Best Viewing",
+          "July"
+        ]
+      ],
+      "name": "Serpens",
+      "accept": []
+    },
+    "con_sex": {
+      "topic": "Sextans",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Sex?",
+      "a1": "Sextans",
+      "p2": "What is the official three-letter IAU abbreviation for Sextans?",
+      "a2": "Sex",
+      "context": "A faint equatorial constellation representing a sextant.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Sex · Equatorial Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Sex"
+        ],
+        [
+          "Brightest Star",
+          "α Sex (mag +4.5)"
+        ],
+        [
+          "Hemisphere",
+          "Equatorial"
+        ],
+        [
+          "Best Viewing",
+          "April"
+        ]
+      ],
+      "name": "Sextans",
+      "accept": []
+    },
+    "con_tel": {
+      "topic": "Telescopium",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Tel?",
+      "a1": "Telescopium",
+      "p2": "What is the official three-letter IAU abbreviation for Telescopium?",
+      "a2": "Tel",
+      "context": "A southern constellation representing a telescope.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Tel · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Tel"
+        ],
+        [
+          "Brightest Star",
+          "α Tel (mag +3.5)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "August"
+        ]
+      ],
+      "name": "Telescopium",
+      "accept": []
+    },
+    "con_tri": {
+      "topic": "Triangulum",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Tri?",
+      "a1": "Triangulum",
+      "p2": "What is the official three-letter IAU abbreviation for Triangulum?",
+      "a2": "Tri",
+      "context": "A small northern constellation whose three principal stars form a triangle; the Triangulum Galaxy (M33) lies within it.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Tri · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Tri"
+        ],
+        [
+          "Brightest Star",
+          "β Tri (mag +3.0)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "December"
+        ]
+      ],
+      "name": "Triangulum",
+      "accept": []
+    },
+    "con_tra": {
+      "topic": "Triangulum Australe",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation TrA?",
+      "a1": "Triangulum Australe",
+      "p2": "What is the official three-letter IAU abbreviation for Triangulum Australe?",
+      "a2": "TrA",
+      "context": "A compact southern constellation whose three bright stars form a distinct triangle.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · TrA · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "TrA"
+        ],
+        [
+          "Brightest Star",
+          "Atria (mag +1.9)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "July"
+        ]
+      ],
+      "name": "Triangulum Australe",
+      "accept": []
+    },
+    "con_tuc": {
+      "topic": "Tucana",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Tuc?",
+      "a1": "Tucana",
+      "p2": "What is the official three-letter IAU abbreviation for Tucana?",
+      "a2": "Tuc",
+      "context": "A southern constellation representing a toucan; the Small Magellanic Cloud lies within its boundaries.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Tuc · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Tuc"
+        ],
+        [
+          "Brightest Star",
+          "α Tuc (mag +2.9)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "November"
+        ]
+      ],
+      "name": "Tucana",
+      "accept": []
+    },
+    "con_vel": {
+      "topic": "Vela",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Vel?",
+      "a1": "Vela",
+      "p2": "What is the official three-letter IAU abbreviation for Vela?",
+      "a2": "Vel",
+      "context": "A southern constellation representing the sails of the ship Argo; it contains the Vela supernova remnant.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Vel · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Vel"
+        ],
+        [
+          "Brightest Star",
+          "Regor (mag +1.8)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "March"
+        ]
+      ],
+      "name": "Vela",
+      "accept": []
+    },
+    "con_vol": {
+      "topic": "Volans",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Vol?",
+      "a1": "Volans",
+      "p2": "What is the official three-letter IAU abbreviation for Volans?",
+      "a2": "Vol",
+      "context": "A small southern constellation representing a flying fish.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Vol · Southern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Vol"
+        ],
+        [
+          "Brightest Star",
+          "β Vol (mag +3.8)"
+        ],
+        [
+          "Hemisphere",
+          "Southern"
+        ],
+        [
+          "Best Viewing",
+          "March"
+        ]
+      ],
+      "name": "Volans",
+      "accept": []
+    },
+    "con_vul": {
+      "topic": "Vulpecula",
+      "section": "Constellations · IAU 88",
+      "p1": "Which constellation has the official IAU abbreviation Vul?",
+      "a1": "Vulpecula",
+      "p2": "What is the official three-letter IAU abbreviation for Vulpecula?",
+      "a2": "Vul",
+      "context": "A faint northern constellation representing a fox; it contains the Dumbbell Nebula (M27).",
+      "date": "Reviewed 2026-12-17",
+      "badge": "IAU Constellation · Vul · Northern Sky",
+      "stats": [
+        [
+          "IAU Code",
+          "Vul"
+        ],
+        [
+          "Brightest Star",
+          "Anser (mag +4.4)"
+        ],
+        [
+          "Hemisphere",
+          "Northern"
+        ],
+        [
+          "Best Viewing",
+          "September"
+        ]
+      ],
+      "name": "Vulpecula",
+      "accept": []
+    },
+    "ds_m1": {
+      "topic": "M1 · Crab Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M1?",
+      "a1": "Crab Nebula — supernova remnant in Taurus.",
+      "p2": "Which constellation contains M1, and what is its notable feature?",
+      "a2": "Taurus. The expanding remnant of the supernova recorded by Chinese astronomers in 1054 CE; it contains a rapidly rotating pulsar.",
+      "context": "Approximate distance: about 6,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M1 · Supernova Remnant · Taurus",
+      "stats": [
+        [
+          "Catalogue",
+          "M1"
+        ],
+        [
+          "Object Type",
+          "Supernova Remnant"
+        ],
+        [
+          "Constellation",
+          "Taurus"
+        ],
+        [
+          "Mag / Distance",
+          "+8.4 · 6,500 ly"
+        ]
+      ],
+      "name": "M1 · Crab Nebula",
+      "accept": []
+    },
+    "ds_m2": {
+      "topic": "M2 · Messier 2",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M2?",
+      "a1": "Messier 2 — globular cluster in Aquarius.",
+      "p2": "Which constellation contains M2, and what is its notable feature?",
+      "a2": "Aquarius. A rich, compact globular cluster containing hundreds of thousands of old stars.",
+      "context": "Approximate distance: about 55,000 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M2 · Globular Cluster · Aquarius",
+      "stats": [
+        [
+          "Catalogue",
+          "M2"
+        ],
+        [
+          "Object Type",
+          "Globular Cluster"
+        ],
+        [
+          "Constellation",
+          "Aquarius"
+        ],
+        [
+          "Mag / Distance",
+          "+6.3 · 55,000 ly"
+        ]
+      ],
+      "name": "M2 · Messier 2",
+      "accept": []
+    },
+    "ds_m3": {
+      "topic": "M3 · Messier 3",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M3?",
+      "a1": "Messier 3 — globular cluster in Canes Venatici.",
+      "p2": "Which constellation contains M3, and what is its notable feature?",
+      "a2": "Canes Venatici. One of the best-known northern globular clusters; it contains many variable stars.",
+      "context": "Approximate distance: about 34,000 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M3 · Globular Cluster · Canes Venatici",
+      "stats": [
+        [
+          "Catalogue",
+          "M3"
+        ],
+        [
+          "Object Type",
+          "Globular Cluster"
+        ],
+        [
+          "Constellation",
+          "Canes Venatici"
+        ],
+        [
+          "Mag / Distance",
+          "+6.2 · 34,000 ly"
+        ]
+      ],
+      "name": "M3 · Messier 3",
+      "accept": []
+    },
+    "ds_m4": {
+      "topic": "M4 · Cat’s Eye Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M4?",
+      "a1": "Cat’s Eye Cluster — globular cluster in Scorpius.",
+      "p2": "Which constellation contains M4, and what is its notable feature?",
+      "a2": "Scorpius. A nearby, loosely concentrated globular cluster; the white dwarf in its central region is a famous example of an old stellar remnant.",
+      "context": "Approximate distance: about 7,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M4 · Globular Cluster · Scorpius",
+      "stats": [
+        [
+          "Catalogue",
+          "M4"
+        ],
+        [
+          "Object Type",
+          "Globular Cluster"
+        ],
+        [
+          "Constellation",
+          "Scorpius"
+        ],
+        [
+          "Mag / Distance",
+          "+5.9 · 7,200 ly"
+        ]
+      ],
+      "name": "M4 · Cat’s Eye Cluster",
+      "accept": []
+    },
+    "ds_m5": {
+      "topic": "M5 · Rose Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M5?",
+      "a1": "Rose Cluster — globular cluster in Serpens.",
+      "p2": "Which constellation contains M5, and what is its notable feature?",
+      "a2": "Serpens. A bright, ancient globular cluster with a dense core and many variable stars.",
+      "context": "Approximate distance: about 24,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M5 · Globular Cluster · Serpens",
+      "stats": [
+        [
+          "Catalogue",
+          "M5"
+        ],
+        [
+          "Object Type",
+          "Globular Cluster"
+        ],
+        [
+          "Constellation",
+          "Serpens"
+        ],
+        [
+          "Mag / Distance",
+          "+5.7 · 24,500 ly"
+        ]
+      ],
+      "name": "M5 · Rose Cluster",
+      "accept": []
+    },
+    "ds_m6": {
+      "topic": "M6 · Butterfly Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M6?",
+      "a1": "Butterfly Cluster — open cluster in Scorpius.",
+      "p2": "Which constellation contains M6, and what is its notable feature?",
+      "a2": "Scorpius. A bright open cluster whose brighter stars form a butterfly-like pattern.",
+      "context": "Approximate distance: about 1,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M6 · Open Cluster · Scorpius",
+      "stats": [
+        [
+          "Catalogue",
+          "M6"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Scorpius"
+        ],
+        [
+          "Mag / Distance",
+          "+4.2 · 1,600 ly"
+        ]
+      ],
+      "name": "M6 · Butterfly Cluster",
+      "accept": []
+    },
+    "ds_m7": {
+      "topic": "M7 · Ptolemy Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M7?",
+      "a1": "Ptolemy Cluster — open cluster in Scorpius.",
+      "p2": "Which constellation contains M7, and what is its notable feature?",
+      "a2": "Scorpius. A large, bright open cluster visible to the unaided eye from dark southern skies.",
+      "context": "Approximate distance: about 980 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M7 · Open Cluster · Scorpius",
+      "stats": [
+        [
+          "Catalogue",
+          "M7"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Scorpius"
+        ],
+        [
+          "Mag / Distance",
+          "+3.3 · 980 ly"
+        ]
+      ],
+      "name": "M7 · Ptolemy Cluster",
+      "accept": []
+    },
+    "ds_m8": {
+      "topic": "M8 · Lagoon Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M8?",
+      "a1": "Lagoon Nebula — emission nebula / star-forming region in Sagittarius.",
+      "p2": "Which constellation contains M8, and what is its notable feature?",
+      "a2": "Sagittarius. A large star-forming cloud containing young stars and dark dust lanes; it is a popular binocular target.",
+      "context": "Approximate distance: about 4,100 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M8 · Emission Nebula · Sagittarius",
+      "stats": [
+        [
+          "Catalogue",
+          "M8"
+        ],
+        [
+          "Object Type",
+          "Emission Nebula"
+        ],
+        [
+          "Constellation",
+          "Sagittarius"
+        ],
+        [
+          "Mag / Distance",
+          "+6.0 · 4,100 ly"
+        ]
+      ],
+      "name": "M8 · Lagoon Nebula",
+      "accept": []
+    },
+    "ds_m11": {
+      "topic": "M11 · Wild Duck Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M11?",
+      "a1": "Wild Duck Cluster — open cluster in Scutum.",
+      "p2": "Which constellation contains M11, and what is its notable feature?",
+      "a2": "Scutum. A rich, compact open cluster whose pattern has been compared to a flock of ducks in flight.",
+      "context": "Approximate distance: about 6,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M11 · Rich Open Cluster · Scutum",
+      "stats": [
+        [
+          "Catalogue",
+          "M11"
+        ],
+        [
+          "Object Type",
+          "Rich Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Scutum"
+        ],
+        [
+          "Mag / Distance",
+          "+5.8 · 6,200 ly"
+        ]
+      ],
+      "name": "M11 · Wild Duck Cluster",
+      "accept": []
+    },
+    "ds_m15": {
+      "topic": "M15 · Messier 15",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M15?",
+      "a1": "Messier 15 — globular cluster in Pegasus.",
+      "p2": "Which constellation contains M15, and what is its notable feature?",
+      "a2": "Pegasus. A very dense globular cluster; its core is among the most concentrated known in the Milky Way.",
+      "context": "Approximate distance: about 33,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M15 · Globular Cluster · Pegasus",
+      "stats": [
+        [
+          "Catalogue",
+          "M15"
+        ],
+        [
+          "Object Type",
+          "Globular Cluster"
+        ],
+        [
+          "Constellation",
+          "Pegasus"
+        ],
+        [
+          "Mag / Distance",
+          "+6.2 · 35,700 ly"
+        ]
+      ],
+      "name": "M15 · Messier 15",
+      "accept": []
+    },
+    "ds_m16": {
+      "topic": "M16 · Eagle Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M16?",
+      "a1": "Eagle Nebula — emission nebula / star-forming region in Serpens.",
+      "p2": "Which constellation contains M16, and what is its notable feature?",
+      "a2": "Serpens. The famous Pillars of Creation are part of this star-forming region, where radiation sculpts columns of gas and dust.",
+      "context": "Approximate distance: about 5,700 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M16 · Emission + Pillars · Serpens",
+      "stats": [
+        [
+          "Catalogue",
+          "M16"
+        ],
+        [
+          "Object Type",
+          "Emission + Pillars"
+        ],
+        [
+          "Constellation",
+          "Serpens"
+        ],
+        [
+          "Mag / Distance",
+          "+6.0 · 5,700 ly"
+        ]
+      ],
+      "name": "M16 · Eagle Nebula",
+      "accept": []
+    },
+    "ds_m17": {
+      "topic": "M17 · Omega Nebula (Swan Nebula)",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M17?",
+      "a1": "Omega Nebula (Swan Nebula) — emission nebula / star-forming region in Sagittarius.",
+      "p2": "Which constellation contains M17, and what is its notable feature?",
+      "a2": "Sagittarius. A bright star-forming nebula with a distinctive swan-like or omega-shaped appearance.",
+      "context": "Approximate distance: about 5,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M17 · Emission Nebula · Sagittarius",
+      "stats": [
+        [
+          "Catalogue",
+          "M17"
+        ],
+        [
+          "Object Type",
+          "Emission Nebula"
+        ],
+        [
+          "Constellation",
+          "Sagittarius"
+        ],
+        [
+          "Mag / Distance",
+          "+6.0 · 5,500 ly"
+        ]
+      ],
+      "name": "M17 · Omega Nebula (Swan Nebula)",
+      "accept": []
+    },
+    "ds_m20": {
+      "topic": "M20 · Trifid Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M20?",
+      "a1": "Trifid Nebula — emission and reflection nebula in Sagittarius.",
+      "p2": "Which constellation contains M20, and what is its notable feature?",
+      "a2": "Sagittarius. Its glowing gas, blue reflection region, and dark dust lanes create a three-lobed appearance.",
+      "context": "Approximate distance: about 5,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M20 · Emission/Reflection · Sagittarius",
+      "stats": [
+        [
+          "Catalogue",
+          "M20"
+        ],
+        [
+          "Object Type",
+          "Emission/Reflection"
+        ],
+        [
+          "Constellation",
+          "Sagittarius"
+        ],
+        [
+          "Mag / Distance",
+          "+6.3 · 4,100 ly"
+        ]
+      ],
+      "name": "M20 · Trifid Nebula",
+      "accept": []
+    },
+    "ds_m22": {
+      "topic": "M22 · Messier 22",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M22?",
+      "a1": "Messier 22 — globular cluster in Sagittarius.",
+      "p2": "Which constellation contains M22, and what is its notable feature?",
+      "a2": "Sagittarius. One of the brightest globular clusters in the sky and a fine telescope target.",
+      "context": "Approximate distance: about 10,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M22 · Globular Cluster · Sagittarius",
+      "stats": [
+        [
+          "Catalogue",
+          "M22"
+        ],
+        [
+          "Object Type",
+          "Globular Cluster"
+        ],
+        [
+          "Constellation",
+          "Sagittarius"
+        ],
+        [
+          "Mag / Distance",
+          "+5.1 · 10,600 ly"
+        ]
+      ],
+      "name": "M22 · Messier 22",
+      "accept": []
+    },
+    "ds_m27": {
+      "topic": "M27 · Dumbbell Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M27?",
+      "a1": "Dumbbell Nebula — planetary nebula in Vulpecula.",
+      "p2": "Which constellation contains M27, and what is its notable feature?",
+      "a2": "Vulpecula. A nearby planetary nebula formed when a Sun-like star shed its outer layers; its central remnant is a hot white dwarf.",
+      "context": "Approximate distance: about 1,360 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M27 · Planetary Nebula · Vulpecula",
+      "stats": [
+        [
+          "Catalogue",
+          "M27"
+        ],
+        [
+          "Object Type",
+          "Planetary Nebula"
+        ],
+        [
+          "Constellation",
+          "Vulpecula"
+        ],
+        [
+          "Mag / Distance",
+          "+7.5 · 1,250 ly"
+        ]
+      ],
+      "name": "M27 · Dumbbell Nebula",
+      "accept": []
+    },
+    "ds_m35": {
+      "topic": "M35 · Messier 35",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M35?",
+      "a1": "Messier 35 — open cluster in Gemini.",
+      "p2": "Which constellation contains M35, and what is its notable feature?",
+      "a2": "Gemini. A large, bright open cluster; the much more distant cluster NGC 2158 appears nearby in the same field.",
+      "context": "Approximate distance: about 2,800 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M35 · Open Cluster · Gemini",
+      "stats": [
+        [
+          "Catalogue",
+          "M35"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Gemini"
+        ],
+        [
+          "Mag / Distance",
+          "+5.3 · 2,970 ly"
+        ]
+      ],
+      "name": "M35 · Messier 35",
+      "accept": []
+    },
+    "ds_m36": {
+      "topic": "M36 · Pinwheel Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M36?",
+      "a1": "Pinwheel Cluster — open cluster in Auriga.",
+      "p2": "Which constellation contains M36, and what is its notable feature?",
+      "a2": "Auriga. A young open cluster with many hot, blue-white stars.",
+      "context": "Approximate distance: about 4,100 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M36 · Open Cluster · Auriga",
+      "stats": [
+        [
+          "Catalogue",
+          "M36"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Auriga"
+        ],
+        [
+          "Mag / Distance",
+          "+6.3 · 4,340 ly"
+        ]
+      ],
+      "name": "M36 · Pinwheel Cluster",
+      "accept": []
+    },
+    "ds_m37": {
+      "topic": "M37 · Messier 37",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M37?",
+      "a1": "Messier 37 — open cluster in Auriga.",
+      "p2": "Which constellation contains M37, and what is its notable feature?",
+      "a2": "Auriga. The richest of the three famous Auriga Messier open clusters, containing many stars across a broad age range.",
+      "context": "Approximate distance: about 4,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M37 · Rich Open Cluster · Auriga",
+      "stats": [
+        [
+          "Catalogue",
+          "M37"
+        ],
+        [
+          "Object Type",
+          "Rich Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Auriga"
+        ],
+        [
+          "Mag / Distance",
+          "+6.2 · 4,500 ly"
+        ]
+      ],
+      "name": "M37 · Messier 37",
+      "accept": []
+    },
+    "ds_m38": {
+      "topic": "M38 · Starfish Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M38?",
+      "a1": "Starfish Cluster — open cluster in Auriga.",
+      "p2": "Which constellation contains M38, and what is its notable feature?",
+      "a2": "Auriga. An open cluster whose brighter stars form a pattern sometimes likened to a starfish.",
+      "context": "Approximate distance: about 4,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M38 · Open Cluster · Auriga",
+      "stats": [
+        [
+          "Catalogue",
+          "M38"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Auriga"
+        ],
+        [
+          "Mag / Distance",
+          "+7.4 · 3,480 ly"
+        ]
+      ],
+      "name": "M38 · Starfish Cluster",
+      "accept": []
+    },
+    "ds_m41": {
+      "topic": "M41 · Little Beehive Cluster",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M41?",
+      "a1": "Little Beehive Cluster — open cluster in Canis Major.",
+      "p2": "Which constellation contains M41, and what is its notable feature?",
+      "a2": "Canis Major. A bright open cluster a few degrees south of Sirius.",
+      "context": "Approximate distance: about 2,300 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M41 · Open Cluster · Canis Major",
+      "stats": [
+        [
+          "Catalogue",
+          "M41"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Canis Major"
+        ],
+        [
+          "Mag / Distance",
+          "+4.5 · 2,300 ly"
+        ]
+      ],
+      "name": "M41 · Little Beehive Cluster",
+      "accept": []
+    },
+    "ds_m46": {
+      "topic": "M46 · Messier 46",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M46?",
+      "a1": "Messier 46 — open cluster in Puppis.",
+      "p2": "Which constellation contains M46, and what is its notable feature?",
+      "a2": "Puppis. A rich open cluster; the planetary nebula NGC 2438 appears superimposed but is probably in the foreground.",
+      "context": "Approximate distance: about 5,400 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M46 · Open Cluster · Puppis",
+      "stats": [
+        [
+          "Catalogue",
+          "M46"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Puppis"
+        ],
+        [
+          "Mag / Distance",
+          "+6.1 · 5,400 ly"
+        ]
+      ],
+      "name": "M46 · Messier 46",
+      "accept": []
+    },
+    "ds_m47": {
+      "topic": "M47 · Messier 47",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M47?",
+      "a1": "Messier 47 — open cluster in Puppis.",
+      "p2": "Which constellation contains M47, and what is its notable feature?",
+      "a2": "Puppis. A relatively loose, bright open cluster near M46, with several conspicuous bright stars.",
+      "context": "Approximate distance: about 1,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M47 · Open Cluster · Puppis",
+      "stats": [
+        [
+          "Catalogue",
+          "M47"
+        ],
+        [
+          "Object Type",
+          "Open Cluster"
+        ],
+        [
+          "Constellation",
+          "Puppis"
+        ],
+        [
+          "Mag / Distance",
+          "+4.2 · 1,600 ly"
+        ]
+      ],
+      "name": "M47 · Messier 47",
+      "accept": []
+    },
+    "ds_m51": {
+      "topic": "M51 · Whirlpool Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M51?",
+      "a1": "Whirlpool Galaxy — interacting spiral galaxy in Canes Venatici.",
+      "p2": "Which constellation contains M51, and what is its notable feature?",
+      "a2": "Canes Venatici. A grand-design spiral galaxy interacting with its smaller companion NGC 5195; its spiral structure is especially clear in long exposures.",
+      "context": "Approximate distance: about 31 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M51 · Interacting Spiral · Canes Venatici",
+      "stats": [
+        [
+          "Catalogue",
+          "M51"
+        ],
+        [
+          "Object Type",
+          "Interacting Spiral"
+        ],
+        [
+          "Constellation",
+          "Canes Venatici"
+        ],
+        [
+          "Mag / Distance",
+          "+8.4 · 31M ly"
+        ]
+      ],
+      "name": "M51 · Whirlpool Galaxy",
+      "accept": []
+    },
+    "ds_m57": {
+      "topic": "M57 · Ring Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M57?",
+      "a1": "Ring Nebula — planetary nebula in Lyra.",
+      "p2": "Which constellation contains M57, and what is its notable feature?",
+      "a2": "Lyra. A glowing shell of gas expelled by an aging star; its central star is a hot white dwarf.",
+      "context": "Approximate distance: about 2,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M57 · Planetary Nebula · Lyra",
+      "stats": [
+        [
+          "Catalogue",
+          "M57"
+        ],
+        [
+          "Object Type",
+          "Planetary Nebula"
+        ],
+        [
+          "Constellation",
+          "Lyra"
+        ],
+        [
+          "Mag / Distance",
+          "+8.8 · 2,570 ly"
+        ]
+      ],
+      "name": "M57 · Ring Nebula",
+      "accept": []
+    },
+    "ds_m63": {
+      "topic": "M63 · Sunflower Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M63?",
+      "a1": "Sunflower Galaxy — spiral galaxy in Canes Venatici.",
+      "p2": "Which constellation contains M63, and what is its notable feature?",
+      "a2": "Canes Venatici. A flocculent spiral galaxy with many short, patchy arm segments rather than two dominant continuous arms.",
+      "context": "Approximate distance: about 29 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M63 · Flocculent Spiral · Canes Venatici",
+      "stats": [
+        [
+          "Catalogue",
+          "M63"
+        ],
+        [
+          "Object Type",
+          "Flocculent Spiral"
+        ],
+        [
+          "Constellation",
+          "Canes Venatici"
+        ],
+        [
+          "Mag / Distance",
+          "+8.6 · 29M ly"
+        ]
+      ],
+      "name": "M63 · Sunflower Galaxy",
+      "accept": []
+    },
+    "ds_m64": {
+      "topic": "M64 · Black Eye Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M64?",
+      "a1": "Black Eye Galaxy — spiral galaxy in Coma Berenices.",
+      "p2": "Which constellation contains M64, and what is its notable feature?",
+      "a2": "Coma Berenices. Its dark dust band across the bright nucleus gives it the familiar Black Eye nickname.",
+      "context": "Approximate distance: about 17 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M64 · Dust-Lane Spiral · Coma Berenices",
+      "stats": [
+        [
+          "Catalogue",
+          "M64"
+        ],
+        [
+          "Object Type",
+          "Dust-Lane Spiral"
+        ],
+        [
+          "Constellation",
+          "Coma Berenices"
+        ],
+        [
+          "Mag / Distance",
+          "+8.5 · 17M ly"
+        ]
+      ],
+      "name": "M64 · Black Eye Galaxy",
+      "accept": []
+    },
+    "ds_m65": {
+      "topic": "M65 · Messier 65",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M65?",
+      "a1": "Messier 65 — spiral galaxy in Leo.",
+      "p2": "Which constellation contains M65, and what is its notable feature?",
+      "a2": "Leo. One member of the Leo Triplet, a small group of interacting or gravitationally associated galaxies.",
+      "context": "Approximate distance: about 35 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M65 · Leo Triplet Spiral · Leo",
+      "stats": [
+        [
+          "Catalogue",
+          "M65"
+        ],
+        [
+          "Object Type",
+          "Leo Triplet Spiral"
+        ],
+        [
+          "Constellation",
+          "Leo"
+        ],
+        [
+          "Mag / Distance",
+          "+9.3 · 35M ly"
+        ]
+      ],
+      "name": "M65 · Messier 65",
+      "accept": []
+    },
+    "ds_m66": {
+      "topic": "M66 · Messier 66",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M66?",
+      "a1": "Messier 66 — spiral galaxy in Leo.",
+      "p2": "Which constellation contains M66, and what is its notable feature?",
+      "a2": "Leo. A member of the Leo Triplet; gravitational interaction has helped distort its spiral structure.",
+      "context": "Approximate distance: about 35 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M66 · Barred Spiral · Leo",
+      "stats": [
+        [
+          "Catalogue",
+          "M66"
+        ],
+        [
+          "Object Type",
+          "Barred Spiral"
+        ],
+        [
+          "Constellation",
+          "Leo"
+        ],
+        [
+          "Mag / Distance",
+          "+8.9 · 31M ly"
+        ]
+      ],
+      "name": "M66 · Messier 66",
+      "accept": []
+    },
+    "ds_m74": {
+      "topic": "M74 · Phantom Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M74?",
+      "a1": "Phantom Galaxy — face-on spiral galaxy in Pisces.",
+      "p2": "Which constellation contains M74, and what is its notable feature?",
+      "a2": "Pisces. A nearly face-on spiral with delicate arms; its low surface brightness makes it challenging to observe visually.",
+      "context": "Approximate distance: about 32 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M74 · Face-On Spiral · Pisces",
+      "stats": [
+        [
+          "Catalogue",
+          "M74"
+        ],
+        [
+          "Object Type",
+          "Face-On Spiral"
+        ],
+        [
+          "Constellation",
+          "Pisces"
+        ],
+        [
+          "Mag / Distance",
+          "+9.4 · 32M ly"
+        ]
+      ],
+      "name": "M74 · Phantom Galaxy",
+      "accept": []
+    },
+    "ds_m76": {
+      "topic": "M76 · Little Dumbbell Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M76?",
+      "a1": "Little Dumbbell Nebula — planetary nebula in Perseus.",
+      "p2": "Which constellation contains M76, and what is its notable feature?",
+      "a2": "Perseus. A compact planetary nebula with two brighter lobes, resembling a smaller version of M27.",
+      "context": "Approximate distance: about 3,400 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M76 · Planetary Nebula · Perseus",
+      "stats": [
+        [
+          "Catalogue",
+          "M76"
+        ],
+        [
+          "Object Type",
+          "Planetary Nebula"
+        ],
+        [
+          "Constellation",
+          "Perseus"
+        ],
+        [
+          "Mag / Distance",
+          "+10.1 · 2,500 ly"
+        ]
+      ],
+      "name": "M76 · Little Dumbbell Nebula",
+      "accept": []
+    },
+    "ds_m77": {
+      "topic": "M77 · Cetus A",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M77?",
+      "a1": "Cetus A — seyfert spiral galaxy in Cetus.",
+      "p2": "Which constellation contains M77, and what is its notable feature?",
+      "a2": "Cetus. A nearby active galaxy whose bright nucleus is powered by accretion onto a supermassive black hole.",
+      "context": "Approximate distance: about 47 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M77 · Seyfert Spiral · Cetus",
+      "stats": [
+        [
+          "Catalogue",
+          "M77"
+        ],
+        [
+          "Object Type",
+          "Seyfert Spiral"
+        ],
+        [
+          "Constellation",
+          "Cetus"
+        ],
+        [
+          "Mag / Distance",
+          "+8.9 · 47M ly"
+        ]
+      ],
+      "name": "M77 · Cetus A",
+      "accept": []
+    },
+    "ds_m78": {
+      "topic": "M78 · Messier 78",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M78?",
+      "a1": "Messier 78 — reflection nebula in Orion.",
+      "p2": "Which constellation contains M78, and what is its notable feature?",
+      "a2": "Orion. Dust reflects the blue light of nearby young stars; the nebula is part of the Orion molecular cloud complex.",
+      "context": "Approximate distance: about 1,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M78 · Reflection Nebula · Orion",
+      "stats": [
+        [
+          "Catalogue",
+          "M78"
+        ],
+        [
+          "Object Type",
+          "Reflection Nebula"
+        ],
+        [
+          "Constellation",
+          "Orion"
+        ],
+        [
+          "Mag / Distance",
+          "+8.3 · 1,350 ly"
+        ]
+      ],
+      "name": "M78 · Messier 78",
+      "accept": []
+    },
+    "ds_m81": {
+      "topic": "M81 · Bode’s Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M81?",
+      "a1": "Bode’s Galaxy — spiral galaxy in Ursa Major.",
+      "p2": "Which constellation contains M81, and what is its notable feature?",
+      "a2": "Ursa Major. A bright, grand-design spiral galaxy that forms a gravitationally interacting pair with M82.",
+      "context": "Approximate distance: about 12 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M81 · Grand-Design Spiral · Ursa Major",
+      "stats": [
+        [
+          "Catalogue",
+          "M81"
+        ],
+        [
+          "Object Type",
+          "Grand-Design Spiral"
+        ],
+        [
+          "Constellation",
+          "Ursa Major"
+        ],
+        [
+          "Mag / Distance",
+          "+6.9 · 11.8M ly"
+        ]
+      ],
+      "name": "M81 · Bode’s Galaxy",
+      "accept": []
+    },
+    "ds_m82": {
+      "topic": "M82 · Cigar Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M82?",
+      "a1": "Cigar Galaxy — starburst galaxy in Ursa Major.",
+      "p2": "Which constellation contains M82, and what is its notable feature?",
+      "a2": "Ursa Major. A nearby starburst galaxy with intense star formation and strong outflows of gas from its central region.",
+      "context": "Approximate distance: about 12 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M82 · Starburst Galaxy · Ursa Major",
+      "stats": [
+        [
+          "Catalogue",
+          "M82"
+        ],
+        [
+          "Object Type",
+          "Starburst Galaxy"
+        ],
+        [
+          "Constellation",
+          "Ursa Major"
+        ],
+        [
+          "Mag / Distance",
+          "+8.4 · 12M ly"
+        ]
+      ],
+      "name": "M82 · Cigar Galaxy",
+      "accept": []
+    },
+    "ds_m83": {
+      "topic": "M83 · Southern Pinwheel Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M83?",
+      "a1": "Southern Pinwheel Galaxy — barred spiral galaxy in Hydra.",
+      "p2": "Which constellation contains M83, and what is its notable feature?",
+      "a2": "Hydra. A prominent southern barred spiral galaxy with bright star-forming regions in its arms.",
+      "context": "Approximate distance: about 15 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M83 · Barred Spiral · Hydra",
+      "stats": [
+        [
+          "Catalogue",
+          "M83"
+        ],
+        [
+          "Object Type",
+          "Barred Spiral"
+        ],
+        [
+          "Constellation",
+          "Hydra"
+        ],
+        [
+          "Mag / Distance",
+          "+7.5 · 15M ly"
+        ]
+      ],
+      "name": "M83 · Southern Pinwheel Galaxy",
+      "accept": []
+    },
+    "ds_m87": {
+      "topic": "M87 · Virgo A",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M87?",
+      "a1": "Virgo A — giant elliptical galaxy in Virgo.",
+      "p2": "Which constellation contains M87, and what is its notable feature?",
+      "a2": "Virgo. A giant elliptical galaxy known for its powerful relativistic jet and the first black hole imaged by the Event Horizon Telescope.",
+      "context": "Approximate distance: about 53 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M87 · Giant Elliptical+Jet · Virgo",
+      "stats": [
+        [
+          "Catalogue",
+          "M87"
+        ],
+        [
+          "Object Type",
+          "Giant Elliptical+Jet"
+        ],
+        [
+          "Constellation",
+          "Virgo"
+        ],
+        [
+          "Mag / Distance",
+          "+8.6 · 53.5M ly"
+        ]
+      ],
+      "name": "M87 · Virgo A",
+      "accept": []
+    },
+    "ds_m97": {
+      "topic": "M97 · Owl Nebula",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M97?",
+      "a1": "Owl Nebula — planetary nebula in Ursa Major.",
+      "p2": "Which constellation contains M97, and what is its notable feature?",
+      "a2": "Ursa Major. A round planetary nebula with two darker regions that give it an owl-like face.",
+      "context": "Approximate distance: about 2,000 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M97 · Planetary Nebula · Ursa Major",
+      "stats": [
+        [
+          "Catalogue",
+          "M97"
+        ],
+        [
+          "Object Type",
+          "Planetary Nebula"
+        ],
+        [
+          "Constellation",
+          "Ursa Major"
+        ],
+        [
+          "Mag / Distance",
+          "+9.9 · 2,030 ly"
+        ]
+      ],
+      "name": "M97 · Owl Nebula",
+      "accept": []
+    },
+    "ds_m101": {
+      "topic": "M101 · Pinwheel Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M101?",
+      "a1": "Pinwheel Galaxy — face-on spiral galaxy in Ursa Major.",
+      "p2": "Which constellation contains M101, and what is its notable feature?",
+      "a2": "Ursa Major. A large face-on spiral with extensive star-forming regions; its asymmetric structure reflects gravitational interactions.",
+      "context": "Approximate distance: about 21 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M101 · Face-On Spiral · Ursa Major",
+      "stats": [
+        [
+          "Catalogue",
+          "M101"
+        ],
+        [
+          "Object Type",
+          "Face-On Spiral"
+        ],
+        [
+          "Constellation",
+          "Ursa Major"
+        ],
+        [
+          "Mag / Distance",
+          "+7.9 · 21M ly"
+        ]
+      ],
+      "name": "M101 · Pinwheel Galaxy",
+      "accept": []
+    },
+    "ds_m104": {
+      "topic": "M104 · Sombrero Galaxy",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M104?",
+      "a1": "Sombrero Galaxy — lenticular / spiral-like galaxy in Virgo.",
+      "p2": "Which constellation contains M104, and what is its notable feature?",
+      "a2": "Virgo. A bright central bulge and prominent dark dust lane create its sombrero-like appearance.",
+      "context": "Approximate distance: about 31 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M104 · Edge-On Dust Ring · Virgo",
+      "stats": [
+        [
+          "Catalogue",
+          "M104"
+        ],
+        [
+          "Object Type",
+          "Edge-On Dust Ring"
+        ],
+        [
+          "Constellation",
+          "Virgo"
+        ],
+        [
+          "Mag / Distance",
+          "+8.0 · 31M ly"
+        ]
+      ],
+      "name": "M104 · Sombrero Galaxy",
+      "accept": []
+    },
+    "ds_m102": {
+      "topic": "M102 · Spindle Galaxy (NGC 5866)",
+      "section": "Deep Sky · Messier Catalogue",
+      "p1": "What is M102?",
+      "a1": "Spindle Galaxy (NGC 5866) — lenticular galaxy in Draco.",
+      "p2": "Which constellation contains M102, and what is its notable feature?",
+      "a2": "Draco. M102 is commonly identified with NGC 5866, a bright edge-on lenticular galaxy; the historical identity of Messier’s M102 designation has been disputed.",
+      "context": "Approximate distance: about 44 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "M102 · Edge-On Lenticular · Draco",
+      "stats": [
+        [
+          "Catalogue",
+          "M102"
+        ],
+        [
+          "Object Type",
+          "Edge-On Lenticular"
+        ],
+        [
+          "Constellation",
+          "Draco"
+        ],
+        [
+          "Mag / Distance",
+          "+9.9 · 50M ly"
+        ]
+      ],
+      "name": "M102 · Spindle Galaxy (NGC 5866)",
+      "accept": []
+    },
+    "sci_spectral": {
+      "topic": "Spectral sequence",
+      "section": "Astrophysics",
+      "p1": "What is the stellar spectral sequence from hottest to coolest?",
+      "a1": "O–B–A–F–G–K–M.",
+      "p2": "Which spectral class is the Sun?",
+      "a2": "G (approximately G2 V); the Sun is a G-type main-sequence star.",
+      "context": "The sequence classifies stars primarily by their spectra and surface temperature; color is a useful visual shorthand.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · O–B–A–F–G–K–M",
+      "stats": [
+        [
+          "Sequence",
+          "O–B–A–F–G–K–M"
+        ],
+        [
+          "Sun Class",
+          "G2 V (~5,778 K)"
+        ],
+        [
+          "Hottest",
+          "O-type (>30,000 K)"
+        ],
+        [
+          "Coolest",
+          "M-type (<3,700 K)"
+        ]
+      ],
+      "name": "Spectral sequence",
+      "accept": []
+    },
+    "sci_mainseq": {
+      "topic": "Main sequence",
+      "section": "Astrophysics",
+      "p1": "What defines a main-sequence star?",
+      "a1": "It steadily fuses hydrogen into helium in its core.",
+      "p2": "What fraction of a Sun-like star’s life is spent on the main sequence?",
+      "a2": "Most of it; this is the longest stable stage of its life.",
+      "context": "The outward pressure generated by energy from fusion balances the inward pull of gravity.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Core H → He Fusion",
+      "stats": [
+        [
+          "Energy Source",
+          "Core H → He Fusion"
+        ],
+        [
+          "Lifetime Share",
+          "~90% of stellar life"
+        ],
+        [
+          "Balance",
+          "Hydrostatic Equilibrium"
+        ],
+        [
+          "Example",
+          "Sun (G2 V)"
+        ]
+      ],
+      "name": "Main sequence",
+      "accept": []
+    },
+    "sci_hydro": {
+      "topic": "Hydrostatic equilibrium",
+      "section": "Astrophysics",
+      "p1": "What is hydrostatic equilibrium in a stable star?",
+      "a1": "A balance between inward gravity and outward pressure.",
+      "p2": "What would happen if the pressure support became too weak?",
+      "a2": "The star’s interior would contract under gravity.",
+      "context": "The balance is maintained by pressure from hot gas and, in the core, energy production by nuclear fusion.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Gravity vs Pressure",
+      "stats": [
+        [
+          "Inward Force",
+          "Self-Gravity"
+        ],
+        [
+          "Outward Force",
+          "Thermal & Rad. Pressure"
+        ],
+        [
+          "State",
+          "Stable Star Size"
+        ],
+        [
+          "Imbalance",
+          "Collapse or Expansion"
+        ]
+      ],
+      "name": "Hydrostatic equilibrium",
+      "accept": []
+    },
+    "sci_fusion": {
+      "topic": "Stellar nucleosynthesis",
+      "section": "Astrophysics",
+      "p1": "What process powers a main-sequence star like the Sun?",
+      "a1": "Nuclear fusion converts hydrogen into helium in the core.",
+      "p2": "Why does fusion release energy in a star’s core?",
+      "a2": "The resulting nuclei have slightly less mass than the starting nuclei; the mass difference is released as energy.",
+      "context": "In later evolutionary stages, massive stars can build heavier nuclei up to the iron group; many elements heavier than iron are made in energetic events.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Core Nuclear Fusion",
+      "stats": [
+        [
+          "Main Cycle",
+          "Proton–Proton Chain"
+        ],
+        [
+          "Conversion",
+          "4 ¹H → ⁴He + Energy"
+        ],
+        [
+          "Mass Deficit",
+          "E = mc²"
+        ],
+        [
+          "Core Temp",
+          ">10 million K"
+        ]
+      ],
+      "name": "Stellar nucleosynthesis",
+      "accept": []
+    },
+    "sci_protostar": {
+      "topic": "Protostar",
+      "section": "Astrophysics",
+      "p1": "What is a protostar?",
+      "a1": "A forming star that is still gathering and contracting from a cloud of gas and dust.",
+      "p2": "What heats a protostar before stable hydrogen fusion begins?",
+      "a2": "Gravitational contraction converts gravitational potential energy into heat.",
+      "context": "A protostar is not yet a stable hydrogen-fusing main-sequence star.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Disk & Bipolar Jets",
+      "stats": [
+        [
+          "Heating",
+          "Gravitational Contraction"
+        ],
+        [
+          "Structure",
+          "Accretion Disk + Jets"
+        ],
+        [
+          "Stage",
+          "Pre-Main Sequence"
+        ],
+        [
+          "Trigger",
+          "Core H Fusion Ignition"
+        ]
+      ],
+      "name": "Protostar",
+      "accept": []
+    },
+    "sci_lifetime": {
+      "topic": "Mass and stellar lifetime",
+      "section": "Astrophysics",
+      "p1": "How does a star’s initial mass affect its lifetime?",
+      "a1": "More massive stars generally burn their fuel faster and live for less time.",
+      "p2": "Which tends to live longer: a red dwarf or a massive blue star?",
+      "a2": "A red dwarf; low-mass stars consume fuel much more slowly.",
+      "context": "A star’s mass is the key factor that shapes its temperature, luminosity, lifetime, and final remnant.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · O-Star vs Red Dwarf",
+      "stats": [
+        [
+          "O-Type Star",
+          "Few million years"
+        ],
+        [
+          "Sun-Like (G)",
+          "~10 billion years"
+        ],
+        [
+          "Red Dwarf (M)",
+          "Trillions of years"
+        ],
+        [
+          "Rule",
+          "Higher Mass → Shorter Life"
+        ]
+      ],
+      "name": "Mass and stellar lifetime",
+      "accept": []
+    },
+    "sci_redgiant": {
+      "topic": "Red giant",
+      "section": "Astrophysics",
+      "p1": "What happens when a Sun-like star exhausts hydrogen in its core?",
+      "a1": "Its core contracts while its outer layers expand; it becomes a red giant.",
+      "p2": "Does the star become larger or smaller during the red-giant phase?",
+      "a2": "Its outer radius becomes much larger.",
+      "context": "Hydrogen fusion continues in a shell around the contracting core; later the star can fuse helium in its core.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Expanded Cool Envelope",
+      "stats": [
+        [
+          "Core",
+          "Contracts & Heats Up"
+        ],
+        [
+          "Outer Layers",
+          "Expand & Cool (Red)"
+        ],
+        [
+          "Shell",
+          "Hydrogen-Burning Shell"
+        ],
+        [
+          "Future Sun",
+          "~5 billion years"
+        ]
+      ],
+      "name": "Red giant",
+      "accept": []
+    },
+    "sci_pnebula": {
+      "topic": "Planetary nebula",
+      "section": "Astrophysics",
+      "p1": "What is a planetary nebula?",
+      "a1": "A glowing shell of gas expelled by an aging low- or intermediate-mass star.",
+      "p2": "What remains at the center after the gas disperses?",
+      "a2": "A hot stellar remnant that becomes a white dwarf.",
+      "context": "The name is historical: planetary nebulae are not planets and are not formed from planets.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Ejected Ionized Shell",
+      "stats": [
+        [
+          "Origin",
+          "Aging Low-Mass Star"
+        ],
+        [
+          "Core Left",
+          "Hot White Dwarf"
+        ],
+        [
+          "Glow",
+          "UV-Ionized Gas Shell"
+        ],
+        [
+          "Duration",
+          "~10,000–50,000 yr"
+        ]
+      ],
+      "name": "Planetary nebula",
+      "accept": []
+    },
+    "sci_whitedwarf": {
+      "topic": "White dwarf",
+      "section": "Astrophysics",
+      "p1": "What is a white dwarf?",
+      "a1": "The compact, hot remnant core left after a low- or intermediate-mass star sheds its outer layers.",
+      "p2": "Does a white dwarf sustain ordinary hydrogen fusion in its core?",
+      "a2": "No. It gradually cools as it radiates stored thermal energy.",
+      "context": "A white dwarf is roughly Earth-sized but contains a large fraction of a Sun-like star’s former mass.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Degenerate Remnant",
+      "stats": [
+        [
+          "Radius",
+          "~Earth-Sized"
+        ],
+        [
+          "Mass",
+          "~0.6–1.4 M☉"
+        ],
+        [
+          "Support",
+          "Electron Degeneracy"
+        ],
+        [
+          "Fusion",
+          "None (Slowly Cools)"
+        ]
+      ],
+      "name": "White dwarf",
+      "accept": []
+    },
+    "sci_chandra": {
+      "topic": "Chandrasekhar limit",
+      "section": "Astrophysics",
+      "p1": "What is the Chandrasekhar limit?",
+      "a1": "About 1.4 solar masses, the approximate upper mass for a stable, non-rotating white dwarf.",
+      "p2": "What can happen when a white dwarf in a binary system approaches this limit?",
+      "a2": "It may undergo a thermonuclear Type Ia supernova.",
+      "context": "The exact outcome depends on the system; the limit is a key result of electron-degeneracy pressure in stellar remnants.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · ~1.4 Solar Masses",
+      "stats": [
+        [
+          "Limit",
+          "~1.4 M☉"
+        ],
+        [
+          "Object",
+          "White Dwarf Max Mass"
+        ],
+        [
+          "Beyond Limit",
+          "Type Ia Supernova / Collapse"
+        ],
+        [
+          "Support",
+          "Electron Degeneracy"
+        ]
+      ],
+      "name": "Chandrasekhar limit",
+      "accept": []
+    },
+    "sci_supernova": {
+      "topic": "Core-collapse supernova",
+      "section": "Astrophysics",
+      "p1": "What is a core-collapse supernova?",
+      "a1": "The explosive death of a massive star after its core can no longer support itself against gravity.",
+      "p2": "What compact remnant may be left behind?",
+      "a2": "A neutron star or, for a sufficiently massive collapsing core, a black hole.",
+      "context": "The explosion ejects stellar material into space and helps disperse newly formed elements.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Iron-Core Collapse",
+      "stats": [
+        [
+          "Progenitor",
+          "Massive Star (>8 M☉)"
+        ],
+        [
+          "Trigger",
+          "Iron Core Exhausts Fusion"
+        ],
+        [
+          "Remnant",
+          "Neutron Star or Black Hole"
+        ],
+        [
+          "Legacy",
+          "Seeds Heavy Elements"
+        ]
+      ],
+      "name": "Core-collapse supernova",
+      "accept": []
+    },
+    "sci_neutron": {
+      "topic": "Neutron star",
+      "section": "Astrophysics",
+      "p1": "What is a neutron star?",
+      "a1": "An extremely dense compact remnant formed in the collapse of a massive star’s core.",
+      "p2": "How large is a typical neutron star compared with its mass?",
+      "a2": "Roughly city-sized, yet it can contain more mass than the Sun.",
+      "context": "Neutron stars are supported against further collapse by quantum and nuclear effects in ultra-dense matter.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · ~20 km Ultra-Dense",
+      "stats": [
+        [
+          "Diameter",
+          "~20 km (City-Sized)"
+        ],
+        [
+          "Mass",
+          "~1.4–2.1 M☉"
+        ],
+        [
+          "Support",
+          "Neutron Degeneracy"
+        ],
+        [
+          "Origin",
+          "Core-Collapse Supernova"
+        ]
+      ],
+      "name": "Neutron star",
+      "accept": []
+    },
+    "sci_pulsar": {
+      "topic": "Pulsar",
+      "section": "Astrophysics",
+      "p1": "What is a pulsar?",
+      "a1": "A rapidly rotating, strongly magnetized neutron star whose beams of radiation sweep past Earth.",
+      "p2": "Why can a pulsar appear to pulse regularly?",
+      "a2": "Its rotating emission beam crosses our line of sight at regular intervals.",
+      "context": "The lighthouse analogy describes the observed pulses; the star itself is rotating continuously.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Spinning Lighthouse",
+      "stats": [
+        [
+          "Nature",
+          "Magnetized Neutron Star"
+        ],
+        [
+          "Mechanism",
+          "Misaligned Spin & Mag Axis"
+        ],
+        [
+          "Effect",
+          "Regular Sweeping Beams"
+        ],
+        [
+          "Period",
+          "Milliseconds to Seconds"
+        ]
+      ],
+      "name": "Pulsar",
+      "accept": []
+    },
+    "sci_blackhole": {
+      "topic": "Black hole event horizon",
+      "section": "Astrophysics",
+      "p1": "What is an event horizon?",
+      "a1": "The boundary around a black hole beyond which no signal, including light, can escape to distant observers.",
+      "p2": "Can the event horizon itself be seen as a solid surface?",
+      "a2": "No. It is a boundary in spacetime, not a material surface.",
+      "context": "Black holes are detected through their effects on nearby matter, light, and gravitational waves.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Spacetime Boundary",
+      "stats": [
+        [
+          "Boundary",
+          "No Light Escapes"
+        ],
+        [
+          "Surface",
+          "Not a Solid Surface"
+        ],
+        [
+          "Radius",
+          "Schwarzschild r_s = 2GM/c²"
+        ],
+        [
+          "Feature",
+          "Glowing Photon Ring"
+        ]
+      ],
+      "name": "Black hole event horizon",
+      "accept": []
+    },
+    "sci_accretion": {
+      "topic": "Accretion disk",
+      "section": "Astrophysics",
+      "p1": "What is an accretion disk?",
+      "a1": "A rotating disk of gas and dust spiraling toward a massive object.",
+      "p2": "Why can an accretion disk become extremely bright?",
+      "a2": "Friction and compression heat infalling material, causing it to radiate energy.",
+      "context": "Accretion disks occur around objects such as young stars, white dwarfs, neutron stars, and black holes.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Superheated Plasma",
+      "stats": [
+        [
+          "Motion",
+          "Keplerian Spiraling Gas"
+        ],
+        [
+          "Heating",
+          "Friction & Viscosity"
+        ],
+        [
+          "Emission",
+          "Optical to X-Rays"
+        ],
+        [
+          "Effect",
+          "Relativistic Doppler Beam"
+        ]
+      ],
+      "name": "Accretion disk",
+      "accept": []
+    },
+    "sci_hr": {
+      "topic": "Hertzsprung–Russell diagram",
+      "section": "Astrophysics",
+      "p1": "What does a Hertzsprung–Russell (H–R) diagram compare?",
+      "a1": "A star’s luminosity (or absolute brightness) with its surface temperature or spectral type.",
+      "p2": "Where are most ordinary hydrogen-fusing stars found on the H–R diagram?",
+      "a2": "Along the main sequence.",
+      "context": "The H–R diagram reveals stellar populations and evolutionary stages; temperature usually decreases from left to right.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Luminosity vs Temp",
+      "stats": [
+        [
+          "X-Axis",
+          "Temperature (Hot Left)"
+        ],
+        [
+          "Y-Axis",
+          "Luminosity (Bright Up)"
+        ],
+        [
+          "Main Band",
+          "Main Sequence (~90%)"
+        ],
+        [
+          "Branches",
+          "Giants & White Dwarfs"
+        ]
+      ],
+      "name": "Hertzsprung–Russell diagram",
+      "accept": []
+    },
+    "sci_parallax": {
+      "topic": "Parallax",
+      "section": "Astrophysics",
+      "p1": "How does stellar parallax measure distance?",
+      "a1": "A nearby star appears to shift against distant background stars as Earth orbits the Sun.",
+      "p2": "What does a larger parallax angle indicate?",
+      "a2": "A smaller distance to the star.",
+      "context": "The parsec is defined using a parallax angle of one arcsecond; one parsec is about 3.26 light-years.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Orbital Baseline Shift",
+      "stats": [
+        [
+          "Baseline",
+          "Earth Orbit (2 AU)"
+        ],
+        [
+          "Formula",
+          "d (pc) = 1 / p (arcsec)"
+        ],
+        [
+          "Larger Shift",
+          "Closer Star"
+        ],
+        [
+          "Mission",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Parallax",
+      "accept": []
+    },
+    "sci_lightyear": {
+      "topic": "Light-year",
+      "section": "Astrophysics",
+      "p1": "What is a light-year?",
+      "a1": "A unit of distance: the distance light travels in a vacuum in one year.",
+      "p2": "Is a light-year a unit of time?",
+      "a2": "No. It is a distance unit.",
+      "context": "Light travels about 300,000 km each second; one light-year is about 9.46 trillion kilometres.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Unit of Distance",
+      "stats": [
+        [
+          "Type",
+          "Unit of Distance"
+        ],
+        [
+          "Value",
+          "~9.46 trillion km"
+        ],
+        [
+          "Speed",
+          "c ≈ 299,792 km/s"
+        ],
+        [
+          "1 Parsec",
+          "~3.26 light-years"
+        ]
+      ],
+      "name": "Light-year",
+      "accept": []
+    },
+    "sci_redshift": {
+      "topic": "Redshift",
+      "section": "Astrophysics",
+      "p1": "What does cosmological redshift tell astronomers?",
+      "a1": "Expansion of space stretches the wavelength of light from distant galaxies toward longer wavelengths.",
+      "p2": "Does a larger cosmological redshift generally indicate a more distant galaxy?",
+      "a2": "In the standard expanding-universe model, yes, though the exact distance relation depends on cosmology.",
+      "context": "Redshift is a key observational tool for studying the expansion history of the universe.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Cosmic Expansion",
+      "stats": [
+        [
+          "Cause",
+          "Expansion of Space"
+        ],
+        [
+          "Effect",
+          "Wavelengths Stretch Redward"
+        ],
+        [
+          "Parameter",
+          "z = Δλ / λ₀"
+        ],
+        [
+          "Trend",
+          "Higher z → More Distant"
+        ]
+      ],
+      "name": "Redshift",
+      "accept": []
+    },
+    "sci_cmb": {
+      "topic": "Cosmic microwave background",
+      "section": "Astrophysics",
+      "p1": "What is the cosmic microwave background (CMB)?",
+      "a1": "Relic radiation from the early universe, released when the universe became transparent about 380,000 years after the Big Bang.",
+      "p2": "Why is the CMB observed today as microwaves?",
+      "a2": "The expansion of the universe stretched its original radiation to much longer wavelengths.",
+      "context": "The CMB is nearly uniform, with tiny temperature variations that seed later large-scale structure.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Relic 2.725 K Light",
+      "stats": [
+        [
+          "Temperature",
+          "2.725 K (Microwaves)"
+        ],
+        [
+          "Epoch",
+          "~380,000 yr after Big Bang"
+        ],
+        [
+          "Reason",
+          "Redshifted by Expansion"
+        ],
+        [
+          "Maps",
+          "COBE · WMAP · Planck"
+        ]
+      ],
+      "name": "Cosmic microwave background",
+      "accept": []
+    },
+    "sci_age": {
+      "topic": "Age of the universe",
+      "section": "Astrophysics",
+      "p1": "What is the estimated age of the universe in the standard cosmological model?",
+      "a1": "About 13.8 billion years.",
+      "p2": "What evidence helps constrain this age?",
+      "a2": "The CMB, cosmic expansion measurements, and the ages of the oldest stars and star clusters.",
+      "context": "The value is an estimate within a cosmological model, not a direct stopwatch measurement.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · ~13.8 Billion Years",
+      "stats": [
+        [
+          "Age",
+          "~13.8 billion years"
+        ],
+        [
+          "Model",
+          "ΛCDM Standard Model"
+        ],
+        [
+          "Evidence",
+          "CMB + Expansion Rate"
+        ],
+        [
+          "Oldest Stars",
+          "Consistent (<13.8 Gyr)"
+        ]
+      ],
+      "name": "Age of the universe",
+      "accept": []
+    },
+    "sci_darkmatter": {
+      "topic": "Dark matter",
+      "section": "Astrophysics",
+      "p1": "What is dark matter?",
+      "a1": "Matter inferred from its gravitational effects that does not emit, absorb, or reflect light in the usual ways.",
+      "p2": "Name one major line of evidence for dark matter.",
+      "a2": "Galaxy rotation curves, gravitational lensing, and the growth of large-scale structure.",
+      "context": "Its composition remains unknown; dark matter is not simply ordinary faint stars or dust.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Invisible Halo",
+      "stats": [
+        [
+          "Light",
+          "Non-Luminous / Invisible"
+        ],
+        [
+          "Evidence",
+          "Flat Rotation & Lensing"
+        ],
+        [
+          "Share",
+          "~85% of Cosmic Matter"
+        ],
+        [
+          "Role",
+          "Galaxy Scaffolding"
+        ]
+      ],
+      "name": "Dark matter",
+      "accept": []
+    },
+    "sci_darkenergy": {
+      "topic": "Dark energy",
+      "section": "Astrophysics",
+      "p1": "What is dark energy?",
+      "a1": "The name for whatever is driving the observed accelerated expansion of the universe.",
+      "p2": "Is dark energy the same as dark matter?",
+      "a2": "No. Dark matter acts gravitationally like additional matter; dark energy is associated with accelerated expansion.",
+      "context": "The physical nature of dark energy remains one of the major open questions in cosmology.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Accelerating Expansion",
+      "stats": [
+        [
+          "Effect",
+          "Accelerates Expansion"
+        ],
+        [
+          "Distinct From",
+          "Dark Matter (Attractive)"
+        ],
+        [
+          "Evidence",
+          "Type Ia SNe & BAO"
+        ],
+        [
+          "Share",
+          "~68% of Energy Budget"
+        ]
+      ],
+      "name": "Dark energy",
+      "accept": []
+    },
+    "sci_lensing": {
+      "topic": "Gravitational lensing",
+      "section": "Astrophysics",
+      "p1": "What is gravitational lensing?",
+      "a1": "The bending and magnification of light by gravity along its path.",
+      "p2": "What can lensing reveal about an otherwise invisible mass distribution?",
+      "a2": "It can map mass, including dark matter, through its effect on background light.",
+      "context": "Strong lensing can produce arcs or multiple images; weak lensing produces subtle coherent distortions.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Curved Spacetime",
+      "stats": [
+        [
+          "Cause",
+          "Spacetime Curvature (GR)"
+        ],
+        [
+          "Effect",
+          "Arcs & Einstein Rings"
+        ],
+        [
+          "Use",
+          "Maps Dark Matter Mass"
+        ],
+        [
+          "Bonus",
+          "Natural Cosmic Magnifier"
+        ]
+      ],
+      "name": "Gravitational lensing",
+      "accept": []
+    },
+    "sci_elements": {
+      "topic": "Element formation",
+      "section": "Astrophysics",
+      "p1": "Where were most hydrogen and helium in the universe produced?",
+      "a1": "During Big Bang nucleosynthesis in the early universe.",
+      "p2": "Where are many elements from carbon through iron produced?",
+      "a2": "Mainly through fusion and related processes inside stars.",
+      "context": "Elements heavier than iron are produced through neutron-capture and other energetic processes, including some supernovae and neutron-star mergers.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Astrophysics · Cosmic Nucleosynthesis",
+      "stats": [
+        [
+          "H & He",
+          "Big Bang Nucleosynthesis"
+        ],
+        [
+          "C to Fe",
+          "Fusion in Massive Stars"
+        ],
+        [
+          "Beyond Fe",
+          "SNe & NS Mergers"
+        ],
+        [
+          "Origin",
+          "Stardust Enrichment"
+        ]
+      ],
+      "name": "Element formation",
+      "accept": []
+    },
+    "sci_mw_type": {
+      "topic": "Milky Way type",
+      "section": "Galaxies",
+      "p1": "What type of galaxy is the Milky Way?",
+      "a1": "A barred spiral galaxy.",
+      "p2": "What is the defining feature of a barred spiral?",
+      "a2": "An elongated bar of stars crosses the central region, with spiral arms extending from the bar.",
+      "context": "The Milky Way’s exact structure is inferred from observations made from inside the galactic disk.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Barred Spiral (SBbc)",
+      "stats": [
+        [
+          "Morphology",
+          "Barred Spiral Galaxy"
+        ],
+        [
+          "Center",
+          "Elongated Stellar Bar"
+        ],
+        [
+          "Arms",
+          "Perseus, Scutum–Centaurus"
+        ],
+        [
+          "Diameter",
+          ">100,000 light-years"
+        ]
+      ],
+      "name": "Milky Way type",
+      "accept": []
+    },
+    "sci_mw_disk": {
+      "topic": "Milky Way disk",
+      "section": "Galaxies",
+      "p1": "Where is the Solar System located in the Milky Way?",
+      "a1": "In the Orion Spur (Local Arm), between the Sagittarius and Perseus arms.",
+      "p2": "Is the Sun near the centre of the Milky Way?",
+      "a2": "No. It is roughly 26,000 light-years from the Galactic Centre.",
+      "context": "The Milky Way’s stellar disk spans more than 100,000 light-years.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Orion Spur (~26k ly)",
+      "stats": [
+        [
+          "Sun Location",
+          "Orion Spur (Local Arm)"
+        ],
+        [
+          "Galactocentric",
+          "~26,000 ly from Center"
+        ],
+        [
+          "Disk Span",
+          ">100,000 light-years"
+        ],
+        [
+          "Galactic Year",
+          "~230 million years"
+        ]
+      ],
+      "name": "Milky Way disk",
+      "accept": []
+    },
+    "sci_sgra": {
+      "topic": "Galactic centre",
+      "section": "Galaxies",
+      "p1": "What is Sagittarius A*?",
+      "a1": "The supermassive black hole at the centre of the Milky Way.",
+      "p2": "How was its mass inferred?",
+      "a2": "From the orbits of stars moving around the compact central mass.",
+      "context": "Sagittarius A* has a mass of about four million Suns.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Sagittarius A* SMBH",
+      "stats": [
+        [
+          "Object",
+          "Sagittarius A* (SMBH)"
+        ],
+        [
+          "Mass",
+          "~4 million Solar Masses"
+        ],
+        [
+          "Proof",
+          "S-Star Orbits (e.g. S2)"
+        ],
+        [
+          "Image",
+          "Event Horizon Telescope"
+        ]
+      ],
+      "name": "Galactic centre",
+      "accept": []
+    },
+    "sci_localgroup": {
+      "topic": "Local Group",
+      "section": "Galaxies",
+      "p1": "What is the Local Group?",
+      "a1": "The gravitationally associated group of galaxies that includes the Milky Way, Andromeda, and Triangulum.",
+      "p2": "Are all Local Group galaxies large spirals?",
+      "a2": "No. It includes many dwarf galaxies as well as large spirals.",
+      "context": "The Local Group contains more than 50 known galaxies; its membership catalogue evolves as faint dwarfs are found.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · 50+ Bound Galaxies",
+      "stats": [
+        [
+          "Major Spirals",
+          "Milky Way, M31, M33"
+        ],
+        [
+          "Population",
+          "50+ Mostly Dwarf Galaxies"
+        ],
+        [
+          "Span",
+          "~10 million light-years"
+        ],
+        [
+          "Environment",
+          "Edge of Virgo Supercluster"
+        ]
+      ],
+      "name": "Local Group",
+      "accept": []
+    },
+    "sci_andromeda": {
+      "topic": "Andromeda Galaxy",
+      "section": "Galaxies",
+      "p1": "What is the common catalogue designation of the Andromeda Galaxy?",
+      "a1": "M31 (also NGC 224).",
+      "p2": "Which large galaxy is the Milky Way’s nearest major spiral neighbour?",
+      "a2": "The Andromeda Galaxy.",
+      "context": "M31 is about 2.5 million light-years away and is visible to the naked eye from a dark site.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · M31 · NGC 224",
+      "stats": [
+        [
+          "Catalogue",
+          "M31 / NGC 224"
+        ],
+        [
+          "Distance",
+          "~2.5 million light-years"
+        ],
+        [
+          "Type",
+          "Large Spiral Galaxy"
+        ],
+        [
+          "Merger Models",
+          "2025–26: Model-Dependent"
+        ]
+      ],
+      "name": "Andromeda Galaxy",
+      "accept": []
+    },
+    "sci_triangulum": {
+      "topic": "Triangulum Galaxy",
+      "section": "Galaxies",
+      "p1": "What is the catalogue designation of the Triangulum Galaxy?",
+      "a1": "M33 (also NGC 598).",
+      "p2": "What broad galaxy type is M33?",
+      "a2": "A spiral galaxy, often classified as an unbarred or weakly barred spiral.",
+      "context": "M33 is a member of the Local Group and is more difficult to see than M31 because of its low surface brightness.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · M33 · NGC 598",
+      "stats": [
+        [
+          "Catalogue",
+          "M33 / NGC 598"
+        ],
+        [
+          "Rank",
+          "3rd Largest in Local Group"
+        ],
+        [
+          "Type",
+          "Unbarred Spiral"
+        ],
+        [
+          "Distance",
+          "~2.7 million light-years"
+        ]
+      ],
+      "name": "Triangulum Galaxy",
+      "accept": []
+    },
+    "sci_spiral": {
+      "topic": "Spiral galaxy",
+      "section": "Galaxies",
+      "p1": "What are the main structural components of a typical spiral galaxy?",
+      "a1": "A flattened disk with spiral arms, a central bulge, and an extended halo.",
+      "p2": "Where are young stars and active star formation commonly found?",
+      "a2": "In gas-rich spiral arms and star-forming regions of the disk.",
+      "context": "Spiral galaxies contain gas and dust; old stars are also found in the bulge and halo.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Disk · Bulge · Halo",
+      "stats": [
+        [
+          "Components",
+          "Disk, Bulge, Arms, Halo"
+        ],
+        [
+          "Young Stars",
+          "Active in Spiral Arms"
+        ],
+        [
+          "Gas & Dust",
+          "Rich Interstellar Medium"
+        ],
+        [
+          "Examples",
+          "Milky Way, M31, M51"
+        ]
+      ],
+      "name": "Spiral galaxy",
+      "accept": []
+    },
+    "sci_elliptical": {
+      "topic": "Elliptical galaxy",
+      "section": "Galaxies",
+      "p1": "What is an elliptical galaxy?",
+      "a1": "A galaxy with a smooth, rounded or elongated shape and little obvious spiral structure.",
+      "p2": "What do giant elliptical galaxies commonly contain less of than gas-rich spirals?",
+      "a2": "Cold gas and dust available for ongoing star formation.",
+      "context": "Ellipticals range from nearly spherical to highly elongated and often contain older stellar populations.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Smooth Golden Spheroid",
+      "stats": [
+        [
+          "Shape",
+          "Rounded / Elongated"
+        ],
+        [
+          "Gas & Dust",
+          "Very Little Cold Gas"
+        ],
+        [
+          "Stars",
+          "Mostly Old Red/Yellow"
+        ],
+        [
+          "Example",
+          "M87 (Virgo A)"
+        ]
+      ],
+      "name": "Elliptical galaxy",
+      "accept": []
+    },
+    "sci_irregular": {
+      "topic": "Irregular galaxy",
+      "section": "Galaxies",
+      "p1": "What is an irregular galaxy?",
+      "a1": "A galaxy without a well-defined spiral or elliptical shape.",
+      "p2": "Why can some irregular galaxies have active star formation?",
+      "a2": "They may retain gas and dust, sometimes with activity enhanced by gravitational interactions.",
+      "context": "The Large and Small Magellanic Clouds are nearby examples of irregular dwarf galaxies.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Asymmetric Starburst",
+      "stats": [
+        [
+          "Structure",
+          "No Spiral or Elliptical Form"
+        ],
+        [
+          "Star Formation",
+          "Often Gas-Rich & Active"
+        ],
+        [
+          "Cause",
+          "Tidal Interactions"
+        ],
+        [
+          "Examples",
+          "LMC & SMC"
+        ]
+      ],
+      "name": "Irregular galaxy",
+      "accept": []
+    },
+    "sci_lenticular": {
+      "topic": "Lenticular galaxy",
+      "section": "Galaxies",
+      "p1": "What is a lenticular (S0) galaxy?",
+      "a1": "A disk galaxy with a central bulge but little or no prominent spiral-arm structure.",
+      "p2": "How does it differ from a typical spiral galaxy?",
+      "a2": "It generally has less cold gas and less ongoing star formation, and lacks clear spiral arms.",
+      "context": "Lenticular galaxies are often considered an intermediate morphological class between spirals and ellipticals.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · S0 Disk + Bulge",
+      "stats": [
+        [
+          "Class",
+          "S0 Transition Type"
+        ],
+        [
+          "Structure",
+          "Disk + Central Bulge"
+        ],
+        [
+          "Difference",
+          "No Prominent Spiral Arms"
+        ],
+        [
+          "Example",
+          "M102 / Spindle Galaxy"
+        ]
+      ],
+      "name": "Lenticular galaxy",
+      "accept": []
+    },
+    "sci_agn": {
+      "topic": "Active galactic nucleus",
+      "section": "Galaxies",
+      "p1": "What powers an active galactic nucleus (AGN)?",
+      "a1": "Accretion of matter onto a supermassive black hole at a galaxy’s centre.",
+      "p2": "Does the black hole itself emit the AGN’s visible light?",
+      "a2": "Most of the radiation comes from hot accreting material and related regions, not from inside the event horizon.",
+      "context": "AGN can emit across the electromagnetic spectrum and may launch powerful jets.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · SMBH + Accretion + Jets",
+      "stats": [
+        [
+          "Engine",
+          "Accreting Supermassive BH"
+        ],
+        [
+          "Light Source",
+          "Superheated Disk & Jets"
+        ],
+        [
+          "Classes",
+          "Seyferts, Quasars, Blazars"
+        ],
+        [
+          "Scale",
+          "Compact Core Outshines Host"
+        ]
+      ],
+      "name": "Active galactic nucleus",
+      "accept": []
+    },
+    "sci_quasar": {
+      "topic": "Quasar",
+      "section": "Galaxies",
+      "p1": "What is a quasar?",
+      "a1": "An extremely luminous active galactic nucleus, often outshining the rest of its host galaxy.",
+      "p2": "What powers a quasar’s enormous energy output?",
+      "a2": "Rapid accretion of gas onto a supermassive black hole.",
+      "context": "Many quasars are observed at great distances, so we see them as they were in the early universe.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Ultra-Luminous AGN",
+      "stats": [
+        [
+          "Luminosity",
+          "Outshines Entire Galaxies"
+        ],
+        [
+          "Engine",
+          "Rapid SMBH Accretion"
+        ],
+        [
+          "Era",
+          "Common in Early Universe"
+        ],
+        [
+          "Name",
+          "Quasi-Stellar Radio Source"
+        ]
+      ],
+      "name": "Quasar",
+      "accept": []
+    },
+    "sci_blazar": {
+      "topic": "Blazar",
+      "section": "Galaxies",
+      "p1": "What is a blazar?",
+      "a1": "An active galaxy whose relativistic jet points close to our line of sight.",
+      "p2": "Why can a blazar vary dramatically in brightness?",
+      "a2": "Relativistic beaming amplifies its jet emission toward the observer.",
+      "context": "Blazars are a class of active galactic nuclei, not a separate basic galaxy shape.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Jet Aimed at Earth",
+      "stats": [
+        [
+          "Geometry",
+          "Relativistic Jet Toward Us"
+        ],
+        [
+          "Effect",
+          "Relativistic Beaming"
+        ],
+        [
+          "Variability",
+          "Rapid Dramatic Flares"
+        ],
+        [
+          "Spectrum",
+          "Radio to Gamma-Rays"
+        ]
+      ],
+      "name": "Blazar",
+      "accept": []
+    },
+    "sci_merger": {
+      "topic": "Galaxy interaction",
+      "section": "Galaxies",
+      "p1": "What can happen when two galaxies pass close to one another?",
+      "a1": "Their mutual gravity can distort their shapes, trigger star formation, and eventually lead to a merger.",
+      "p2": "Do individual stars usually collide during a galaxy merger?",
+      "a2": "No. The distances between stars are enormous, so direct stellar collisions are rare.",
+      "context": "Gas clouds can collide and lose energy, while the galaxies’ overall stellar structures are reshaped by gravity.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Tidal Tails & Mergers",
+      "stats": [
+        [
+          "Effects",
+          "Tidal Tails & Starbursts"
+        ],
+        [
+          "Star Collisions",
+          "Almost Never (Huge Gaps)"
+        ],
+        [
+          "Gas Clouds",
+          "Compress → Star Formation"
+        ],
+        [
+          "Example",
+          "M51 Whirlpool & Antennae"
+        ]
+      ],
+      "name": "Galaxy interaction",
+      "accept": []
+    },
+    "sci_cluster": {
+      "topic": "Galaxy cluster",
+      "section": "Galaxies",
+      "p1": "What is a galaxy cluster?",
+      "a1": "A gravitationally bound system containing many galaxies, hot gas, and dark matter.",
+      "p2": "What is the dominant mass component in a typical rich galaxy cluster?",
+      "a2": "Dark matter.",
+      "context": "Clusters are among the largest gravitationally bound structures in the universe.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Bound Galaxy System",
+      "stats": [
+        [
+          "Members",
+          "Hundreds to Thousands"
+        ],
+        [
+          "Dominant Mass",
+          "Dark Matter Halo"
+        ],
+        [
+          "Gas",
+          "X-Ray Emitting Intracluster Gas"
+        ],
+        [
+          "Example",
+          "Virgo & Coma Clusters"
+        ]
+      ],
+      "name": "Galaxy cluster",
+      "accept": []
+    },
+    "sci_cosmicweb": {
+      "topic": "Cosmic web",
+      "section": "Galaxies",
+      "p1": "What is the cosmic web?",
+      "a1": "The large-scale network of galaxy filaments, sheets, clusters, and vast voids.",
+      "p2": "What traces the underlying large-scale matter distribution?",
+      "a2": "Galaxies and gas arranged along gravitationally formed filaments and walls.",
+      "context": "Dark matter plays a central role in forming the web’s gravitational scaffolding.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Galaxies · Filaments & Voids",
+      "stats": [
+        [
+          "Architecture",
+          "Filaments, Nodes & Voids"
+        ],
+        [
+          "Nodes",
+          "Massive Galaxy Clusters"
+        ],
+        [
+          "Scaffolding",
+          "Dark Matter Backbone"
+        ],
+        [
+          "Scale",
+          "Hundreds of Millions of ly"
+        ]
+      ],
+      "name": "Cosmic web",
+      "accept": []
+    },
+    "sci_exo_def": {
+      "topic": "Exoplanet definition",
+      "section": "Exoplanets",
+      "p1": "What is an exoplanet?",
+      "a1": "A planet that orbits a star other than the Sun.",
+      "p2": "Are all exoplanets in the Milky Way?",
+      "a2": "Almost all confirmed examples are in the Milky Way; extragalactic planet candidates are much harder to verify.",
+      "context": "Exoplanets range from small rocky worlds to gas giants and include planets on very short or long-period orbits.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Extrasolar World",
+      "stats": [
+        [
+          "Definition",
+          "Orbits a Star Beyond Sun"
+        ],
+        [
+          "Host Galaxy",
+          "Nearly All in Milky Way"
+        ],
+        [
+          "Diversity",
+          "Rocky to Gas Giants"
+        ],
+        [
+          "Archive",
+          "NASA Exoplanet Archive"
+        ]
+      ],
+      "name": "Exoplanet definition",
+      "accept": []
+    },
+    "sci_transit": {
+      "topic": "Transit method",
+      "section": "Exoplanets",
+      "p1": "How does the transit method detect an exoplanet?",
+      "a1": "It measures the small, repeated dip in a star’s brightness when a planet passes in front of it.",
+      "p2": "What does the transit depth primarily constrain?",
+      "a2": "The planet-to-star radius ratio, assuming the transit geometry and stellar radius are known.",
+      "context": "A transit is most likely to be observed when the planet’s orbit is aligned nearly edge-on to our line of sight.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Brightness Dip Curve",
+      "stats": [
+        [
+          "Signal",
+          "Periodic Starlight Dip"
+        ],
+        [
+          "Measures",
+          "Planet-to-Star Radius Ratio"
+        ],
+        [
+          "Requirement",
+          "Edge-On Orbit Alignment"
+        ],
+        [
+          "Missions",
+          "Kepler · TESS"
+        ]
+      ],
+      "name": "Transit method",
+      "accept": []
+    },
+    "sci_radvel": {
+      "topic": "Radial velocity",
+      "section": "Exoplanets",
+      "p1": "How does the radial-velocity method detect exoplanets?",
+      "a1": "It measures periodic Doppler shifts in a star’s spectrum caused by the star’s motion around the system’s centre of mass.",
+      "p2": "What does radial velocity provide most directly?",
+      "a2": "A minimum mass (M sin i) and orbital information.",
+      "context": "Combining radial velocity with a measured transit can often yield a much better estimate of the planet’s true mass and density.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Doppler Star Wobble",
+      "stats": [
+        [
+          "Signal",
+          "Periodic Spectral Shifts"
+        ],
+        [
+          "Cause",
+          "Orbit Around Barycenter"
+        ],
+        [
+          "Measures",
+          "Minimum Mass (M sin i)"
+        ],
+        [
+          "Synergy",
+          "Pairs with Transit Radius"
+        ]
+      ],
+      "name": "Radial velocity",
+      "accept": []
+    },
+    "sci_direct": {
+      "topic": "Direct imaging",
+      "section": "Exoplanets",
+      "p1": "What is direct imaging of an exoplanet?",
+      "a1": "Separating and detecting light from the planet itself rather than inferring it only from the star’s motion or dimming.",
+      "p2": "Why is direct imaging difficult?",
+      "a2": "The host star is usually vastly brighter than the planet and lies very close to it in the sky.",
+      "context": "It is most effective for relatively young, hot, luminous planets at wider separations, though capabilities are improving.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Coronagraph Imaging",
+      "stats": [
+        [
+          "Goal",
+          "Detect Planet Light Directly"
+        ],
+        [
+          "Challenge",
+          "Host Star Glare"
+        ],
+        [
+          "Best Targets",
+          "Young, Wide, Hot Giants"
+        ],
+        [
+          "Tool",
+          "Coronagraph + Adaptive Optics"
+        ]
+      ],
+      "name": "Direct imaging",
+      "accept": []
+    },
+    "sci_microlens": {
+      "topic": "Microlensing",
+      "section": "Exoplanets",
+      "p1": "How can gravitational microlensing reveal an exoplanet?",
+      "a1": "A foreground star magnifies a background star; a planet around the foreground star can create a short additional distortion in the light curve.",
+      "p2": "What kinds of planets can microlensing find especially well?",
+      "a2": "Planets at larger orbital separations and some free-floating planets.",
+      "context": "The alignment event is usually not repeatable, so detailed follow-up can be difficult.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Lensing Light Spike",
+      "stats": [
+        [
+          "Mechanism",
+          "Gravitational Magnification"
+        ],
+        [
+          "Planet Cue",
+          "Sharp Secondary Spike"
+        ],
+        [
+          "Strength",
+          "Finds Cold & Rogue Worlds"
+        ],
+        [
+          "Trade-Off",
+          "One-Time Alignment"
+        ]
+      ],
+      "name": "Microlensing",
+      "accept": []
+    },
+    "sci_astrometry": {
+      "topic": "Astrometry",
+      "section": "Exoplanets",
+      "p1": "How does astrometry detect exoplanets?",
+      "a1": "It measures the tiny positional wobble of a star on the sky caused by an orbiting planet.",
+      "p2": "What can astrometry help determine?",
+      "a2": "The planet’s orbit and mass, especially when inclination information is available.",
+      "context": "It is complementary to radial velocity, which measures motion along the line of sight.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Sky-Plane Wobble",
+      "stats": [
+        [
+          "Signal",
+          "Tiny 2D Star Position Loop"
+        ],
+        [
+          "Measures",
+          "True Mass & 3D Orbit"
+        ],
+        [
+          "Strength",
+          "Wide-Orbit Giant Planets"
+        ],
+        [
+          "Mission",
+          "ESA Gaia"
+        ]
+      ],
+      "name": "Astrometry",
+      "accept": []
+    },
+    "sci_habzone": {
+      "topic": "Habitable zone",
+      "section": "Exoplanets",
+      "p1": "What is the circumstellar habitable zone?",
+      "a1": "The range of distances where a rocky planet could, under suitable atmospheric conditions, maintain liquid water on its surface.",
+      "p2": "Does being in the habitable zone prove a planet is habitable or inhabited?",
+      "a2": "No. Atmosphere, geology, stellar activity, and many other conditions matter.",
+      "context": "The habitable zone is a first screening concept, not a detection of life.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Liquid-Water Band",
+      "stats": [
+        [
+          "Condition",
+          "Surface Liquid Water Range"
+        ],
+        [
+          "Depends On",
+          "Star Luminosity & Spectrum"
+        ],
+        [
+          "Caution",
+          "Does NOT Prove Life"
+        ],
+        [
+          "Examples",
+          "Earth, Kepler-186f"
+        ]
+      ],
+      "name": "Habitable zone",
+      "accept": []
+    },
+    "sci_hotjup": {
+      "topic": "Hot Jupiter",
+      "section": "Exoplanets",
+      "p1": "What is a hot Jupiter?",
+      "a1": "A gas giant orbiting very close to its host star, often with an orbital period of only a few days.",
+      "p2": "Why are hot Jupiters often easier to detect than Earth-like planets?",
+      "a2": "Their large size and close orbits can produce strong transits and radial-velocity signals.",
+      "context": "Their existence challenged early expectations that giant planets would only orbit far from their stars.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Close-In Gas Giant",
+      "stats": [
+        [
+          "Orbit",
+          "Very Close (Days Period)"
+        ],
+        [
+          "Size",
+          "Jupiter-Class Gas Giant"
+        ],
+        [
+          "Detection",
+          "Strong Transit & RV Signal"
+        ],
+        [
+          "Prototype",
+          "51 Pegasi b"
+        ]
+      ],
+      "name": "Hot Jupiter",
+      "accept": []
+    },
+    "sci_superearth": {
+      "topic": "Super-Earth",
+      "section": "Exoplanets",
+      "p1": "What does the term super-Earth usually describe?",
+      "a1": "A planet more massive than Earth but substantially less massive than the Solar System’s ice giants; definitions vary.",
+      "p2": "Does “super-Earth” necessarily mean an Earth-like surface?",
+      "a2": "No. It describes a broad size or mass category, not a confirmed surface environment.",
+      "context": "Some super-Earths may be rocky; others may have thick volatile envelopes.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · 1–10 Earth Masses",
+      "stats": [
+        [
+          "Mass Range",
+          "Larger than Earth, < Ice Giant"
+        ],
+        [
+          "Composition",
+          "Rocky, Ocean, or Thick Gas"
+        ],
+        [
+          "Caveat",
+          "Not Automatically Earth-Like"
+        ],
+        [
+          "Prevalence",
+          "Very Common in Galaxy"
+        ]
+      ],
+      "name": "Super-Earth",
+      "accept": []
+    },
+    "sci_transspec": {
+      "topic": "Atmospheric transmission spectroscopy",
+      "section": "Exoplanets",
+      "p1": "How can astronomers study an exoplanet atmosphere during a transit?",
+      "a1": "By measuring how the star’s spectrum changes as starlight passes through the planet’s atmospheric limb.",
+      "p2": "What can absorption features reveal?",
+      "a2": "The presence of atmospheric molecules or clouds, subject to signal quality and model assumptions.",
+      "context": "JWST and other observatories use transmission and emission spectroscopy to characterize selected exoplanets.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Filtered Starlight",
+      "stats": [
+        [
+          "Timing",
+          "Measured During Transit"
+        ],
+        [
+          "Physics",
+          "Gases Absorb Specific λ"
+        ],
+        [
+          "Detects",
+          "H₂O, CO₂, CH₄, Na, Clouds"
+        ],
+        [
+          "Observatory",
+          "JWST"
+        ]
+      ],
+      "name": "Atmospheric transmission spectroscopy",
+      "accept": []
+    },
+    "sci_density": {
+      "topic": "Planet density",
+      "section": "Exoplanets",
+      "p1": "How can astronomers estimate an exoplanet’s average density?",
+      "a1": "Combine a transit-derived radius with a radial-velocity-derived mass.",
+      "p2": "What can density suggest about a planet’s composition?",
+      "a2": "Whether it is broadly consistent with a rocky, water-rich, or gas-rich world, though composition is not uniquely determined.",
+      "context": "Density estimates depend on measurement uncertainties and interior models.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Mass ÷ Volume",
+      "stats": [
+        [
+          "Radius From",
+          "Transit Depth"
+        ],
+        [
+          "Mass From",
+          "Radial Velocity"
+        ],
+        [
+          "High Density",
+          "Rocky / Iron-Rich"
+        ],
+        [
+          "Low Density",
+          "H/He Envelope or Water"
+        ]
+      ],
+      "name": "Planet density",
+      "accept": []
+    },
+    "sci_51pegb": {
+      "topic": "51 Pegasi b",
+      "section": "Exoplanets",
+      "p1": "Why is 51 Pegasi b historically important?",
+      "a1": "It was the first exoplanet discovered orbiting a Sun-like star, announced in 1995.",
+      "p2": "What kind of planet is 51 Pegasi b?",
+      "a2": "A hot Jupiter.",
+      "context": "The discovery by Michel Mayor and Didier Queloz transformed the study of planetary systems beyond the Solar System.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · First Sun-Like Exoplanet",
+      "stats": [
+        [
+          "Discovery",
+          "1995 (Mayor & Queloz)"
+        ],
+        [
+          "Prize",
+          "2019 Nobel Prize in Physics"
+        ],
+        [
+          "Type",
+          "Hot Jupiter (4.2-Day Orbit)"
+        ],
+        [
+          "Method",
+          "Radial Velocity"
+        ]
+      ],
+      "name": "51 Pegasi b",
+      "accept": []
+    },
+    "sci_kepler186f": {
+      "topic": "Kepler-186f",
+      "section": "Exoplanets",
+      "p1": "Why is Kepler-186f a landmark exoplanet?",
+      "a1": "It was the first Earth-size planet found in the habitable zone of another star.",
+      "p2": "Does that discovery establish that Kepler-186f has a surface ocean or life?",
+      "a2": "No. Its atmosphere and surface conditions are not known well enough to conclude that.",
+      "context": "Kepler-186 is a small, cool red dwarf star system.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · First Earth-Size HZ World",
+      "stats": [
+        [
+          "Size",
+          "~1.17 Earth Radii"
+        ],
+        [
+          "Host Star",
+          "M-Dwarf (Kepler-186)"
+        ],
+        [
+          "Orbit",
+          "Outer Edge of Habitable Zone"
+        ],
+        [
+          "Milestone",
+          "First Earth-Size HZ Planet"
+        ]
+      ],
+      "name": "Kepler-186f",
+      "accept": []
+    },
+    "sci_proximab": {
+      "topic": "Proxima Centauri b",
+      "section": "Exoplanets",
+      "p1": "What is Proxima Centauri b?",
+      "a1": "A planet orbiting Proxima Centauri, the nearest star to the Sun, about 4.2 light-years away.",
+      "p2": "Does proximity to its red-dwarf star guarantee a habitable climate?",
+      "a2": "No. Stellar flares, atmospheric retention, and climate conditions are important unknowns.",
+      "context": "Proxima b was announced in 2016 and is a key nearby target for exoplanet research.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Nearest Exoplanet (4.24 ly)",
+      "stats": [
+        [
+          "Distance",
+          "4.24 light-years (Nearest)"
+        ],
+        [
+          "Host Star",
+          "Proxima Centauri (M-Dwarf)"
+        ],
+        [
+          "Period",
+          "~11.2 Earth days"
+        ],
+        [
+          "Challenge",
+          "Strong Stellar Flares"
+        ]
+      ],
+      "name": "Proxima Centauri b",
+      "accept": []
+    },
+    "sci_trappist1": {
+      "topic": "TRAPPIST-1 system",
+      "section": "Exoplanets",
+      "p1": "What makes the TRAPPIST-1 system notable?",
+      "a1": "It contains seven known roughly Earth-sized planets orbiting a small ultracool star about 40 light-years away.",
+      "p2": "Why is TRAPPIST-1 useful for atmospheric studies?",
+      "a2": "Its compact system and transiting planets allow repeated observations of several rocky worlds.",
+      "context": "The seven planets are designated b through h; their atmospheres and habitability remain under investigation.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · 7 Earth-Sized Worlds",
+      "stats": [
+        [
+          "Planets",
+          "7 Earth-Sized (b through h)"
+        ],
+        [
+          "Host Star",
+          "Ultra-Cool Red Dwarf"
+        ],
+        [
+          "Distance",
+          "~40 light-years (Aquarius)"
+        ],
+        [
+          "Value",
+          "Prime JWST Atmosphere Target"
+        ]
+      ],
+      "name": "TRAPPIST-1 system",
+      "accept": []
+    },
+    "sci_rogue": {
+      "topic": "Rogue planet",
+      "section": "Exoplanets",
+      "p1": "What is a rogue (free-floating) planet?",
+      "a1": "A planetary-mass object that does not orbit a star.",
+      "p2": "Can microlensing detect free-floating planet candidates?",
+      "a2": "Yes. Their gravity can briefly magnify the light of a background star.",
+      "context": "Some may have been ejected from planetary systems; others may form in different ways.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Free-Floating World",
+      "stats": [
+        [
+          "Orbit",
+          "Unbound to Any Host Star"
+        ],
+        [
+          "Origin",
+          "Ejected or Direct Collapse"
+        ],
+        [
+          "Detection",
+          "Microlensing & Infrared"
+        ],
+        [
+          "Lighting",
+          "Internal Heat Only"
+        ]
+      ],
+      "name": "Rogue planet",
+      "accept": []
+    },
+    "sci_exocount": {
+      "topic": "Confirmed exoplanet count",
+      "section": "Exoplanets",
+      "p1": "How many confirmed exoplanets were listed by the NASA Exoplanet Archive on 10 December 2026?",
+      "a1": "6,477 confirmed planets (archive snapshot dated 2026-12-10).",
+      "p2": "Why must a confirmed-planet total always include a date?",
+      "a2": "The total changes as new discoveries are validated and catalogue entries are revised.",
+      "context": "This is a time-stamped archive count, not a permanent scientific constant.",
+      "date": "Archive snapshot: 2026-12-10 (6,477 confirmed planets). Recheck before treating as current.",
+      "badge": "Exoplanets · 6,477 Worlds (Dec 2026)",
+      "stats": [
+        [
+          "Confirmed",
+          "6,477 Exoplanets"
+        ],
+        [
+          "Snapshot",
+          "December 10, 2026"
+        ],
+        [
+          "Source",
+          "NASA Exoplanet Archive"
+        ],
+        [
+          "Rule",
+          "Always Date-Stamp Totals"
+        ]
+      ],
+      "name": "Confirmed exoplanet count",
+      "accept": []
+    },
+    "sci_life": {
+      "topic": "Life evidence",
+      "section": "Exoplanets",
+      "p1": "Does detecting an exoplanet in the habitable zone mean life has been found?",
+      "a1": "No. It only identifies an orbital region where surface liquid water may be possible under suitable conditions.",
+      "p2": "What would scientists need to assess possible habitability?",
+      "a2": "Atmospheric composition, stellar environment, climate, surface conditions, and multiple independent lines of evidence.",
+      "context": "No confirmed evidence of life beyond Earth has been established.",
+      "date": "Reviewed 2026-12-17",
+      "badge": "Exoplanets · Biosignature Context",
+      "stats": [
+        [
+          "HZ Alone",
+          "Not Evidence of Life"
+        ],
+        [
+          "Needed",
+          "Atmosphere & Biosignatures"
+        ],
+        [
+          "False Positives",
+          "Must Rule Out Abiotic Gases"
+        ],
+        [
+          "Context",
+          "Star Activity & Planet History"
+        ]
+      ],
+      "name": "Life evidence",
+      "accept": []
     }
   }
 }

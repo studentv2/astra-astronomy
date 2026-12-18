@@ -8,13 +8,19 @@
       "03": "03 Night Sky — Essential",
       "04": "04 Night Sky — Extended",
       "05": "05 Bright Stars & Deep Sky",
-      "06": "06 Practical Stargazing"
+      "06": "06 Practical Stargazing",
+      "07": "07 Messier Catalogue",
+      "08": "08 Constellations — Complete 88",
+      "09": "09 Astrophysics",
+      "10": "10 Galaxies",
+      "11": "11 Exoplanets"
     },
     "models": {
       "1984729550001": "Astra (EN) — Solar System & Moons",
       "1984729550002": "Astra (EN) — Surface Landmarks",
       "1984729550003": "Astra (EN) — Night Sky",
-      "1984729550004": "Astra (EN) — Practical Stargazing"
+      "1984729550004": "Astra (EN) — Practical Stargazing",
+      "1984729550005": "Astra (EN) — Astronomy Atlas"
     },
     "tmpl": {
       "3D Orrery": "3D Orrery",
@@ -53,7 +59,12 @@
       "Name the marked bright star (EN or RU)...": "Name the marked bright star...",
       "Name this deep sky object (EN or RU)...": "Name this deep sky object...",
       "Quick answer or flip card...": "Quick answer or flip card...",
-      "Pronounce (EN)": "Pronounce"
+      "Pronounce (EN)": "Pronounce",
+      "3D Explorer": "3D Explorer",
+      "Deep Concept": "Deep Concept",
+      "Type your answer...": "Type your answer...",
+      "Sources:": "Sources:",
+      "title=\"Pronounce\"": "title=\"Pronounce\""
     },
     "js": {
       "settings_title": "Astra Settings",
@@ -191,9 +202,16 @@
       "tier_gold": "Gold",
       "tier_mythic": "Mythic",
       "tts_no_voice_pre": "Offline: no",
-      "tts_no_voice_post": "voice installed"
+      "tts_no_voice_post": "voice installed",
+      "tab_3d_model": "3D Model",
+      "tab_sky_map": "Sky Map",
+      "cat_sci": "Science"
     },
-    "meta": {}
+    "meta": {
+      "Astrophysics": "Astrophysics",
+      "Galaxies": "Galaxies",
+      "Exoplanets": "Exoplanets"
+    }
   },
   "ru": {
     "lang_offset": 2,
@@ -204,13 +222,19 @@
       "03": "03 Ночное небо — База",
       "04": "04 Ночное небо — Расширенное",
       "05": "05 Яркие звёзды и глубокий космос",
-      "06": "06 Практическая астрономия"
+      "06": "06 Практическая астрономия",
+      "07": "07 Каталог Мессье",
+      "08": "08 Созвездия — все 88 МАС",
+      "09": "09 Астрофизика",
+      "10": "10 Галактики",
+      "11": "11 Экзопланеты"
     },
     "models": {
       "1984729550001": "Astra (RU) — Солнечная система и спутники",
       "1984729550002": "Astra (RU) — Ориентиры Луны и Марса",
       "1984729550003": "Astra (RU) — Ночное небо",
-      "1984729550004": "Astra (RU) — Практическая астрономия"
+      "1984729550004": "Astra (RU) — Практическая астрономия",
+      "1984729550005": "Astra (RU) — Астрономический атлас"
     },
     "tmpl": {
       "3D Orrery": "3D Оррери",
@@ -249,7 +273,12 @@
       "Name the marked bright star (EN or RU)...": "Назовите отмеченную звезду...",
       "Name this deep sky object (EN or RU)...": "Назовите объект глубокого космоса...",
       "Quick answer or flip card...": "Быстрый ответ или переверните карточку...",
-      "Pronounce (EN)": "Озвучить"
+      "Pronounce (EN)": "Озвучить",
+      "3D Explorer": "3D-обзор",
+      "Deep Concept": "Глубокое понятие",
+      "Type your answer...": "Введите ответ...",
+      "Sources:": "Источники:",
+      "title=\"Pronounce\"": "title=\"Произнести\""
     },
     "js": {
       "settings_title": "Настройки Astra",
@@ -387,7 +416,10 @@
       "tier_gold": "Золото",
       "tier_mythic": "Мифик",
       "tts_no_voice_pre": "Офлайн: не установлен голос",
-      "tts_no_voice_post": ""
+      "tts_no_voice_post": "",
+      "tab_3d_model": "3D-модель",
+      "tab_sky_map": "Карта неба",
+      "cat_sci": "Наука"
     },
     "meta": {
       "star": "звезда",
@@ -502,7 +534,9 @@
       "Meteor Showers": "Метеорные потоки",
       "Navigation": "Навигация",
       "Sky Mechanics": "Небесная механика",
-      "Astrophysics": "Астрофизика"
+      "Astrophysics": "Астрофизика",
+      "Galaxies": "Галактики",
+      "Exoplanets": "Экзопланеты"
     }
   },
   "es": {
@@ -514,13 +548,19 @@
       "03": "03 Cielo Nocturno — Esencial",
       "04": "04 Cielo Nocturno — Ampliado",
       "05": "05 Estrellas Brillantes y Cielo Profundo",
-      "06": "06 Astronomía Práctica"
+      "06": "06 Astronomía Práctica",
+      "07": "07 Catálogo Messier",
+      "08": "08 Constelaciones — Las 88 UAI",
+      "09": "09 Astrofísica",
+      "10": "10 Galaxias",
+      "11": "11 Exoplanetas"
     },
     "models": {
       "1984729550001": "Astra (ES) — Sistema Solar y Lunas",
       "1984729550002": "Astra (ES) — Hitos de Superficie",
       "1984729550003": "Astra (ES) — Cielo Nocturno",
-      "1984729550004": "Astra (ES) — Astronomía Práctica"
+      "1984729550004": "Astra (ES) — Astronomía Práctica",
+      "1984729550005": "Astra (ES) — Atlas de Astronomía"
     },
     "tmpl": {
       "3D Orrery": "Planetario 3D",
@@ -559,7 +599,12 @@
       "Name the marked bright star (EN or RU)...": "Nombra la estrella marcada...",
       "Name this deep sky object (EN or RU)...": "Nombra este objeto de cielo profundo...",
       "Quick answer or flip card...": "Respuesta rápida o gira la tarjeta...",
-      "Pronounce (EN)": "Pronunciar"
+      "Pronounce (EN)": "Pronunciar",
+      "3D Explorer": "Explorador 3D",
+      "Deep Concept": "Concepto clave",
+      "Type your answer...": "Escribe tu respuesta...",
+      "Sources:": "Fuentes:",
+      "title=\"Pronounce\"": "title=\"Pronunciar\""
     },
     "js": {
       "settings_title": "Ajustes de Astra",
@@ -697,7 +742,10 @@
       "tier_gold": "Oro",
       "tier_mythic": "Mítico",
       "tts_no_voice_pre": "Sin conexión: no hay voz",
-      "tts_no_voice_post": "instalada"
+      "tts_no_voice_post": "instalada",
+      "tab_3d_model": "Modelo 3D",
+      "tab_sky_map": "Mapa celeste",
+      "cat_sci": "Ciencia"
     },
     "meta": {
       "star": "estrella",
@@ -812,7 +860,9 @@
       "Meteor Showers": "Lluvias de meteoros",
       "Navigation": "Navegación",
       "Sky Mechanics": "Mecánica celeste",
-      "Astrophysics": "Astrofísica"
+      "Astrophysics": "Astrofísica",
+      "Galaxies": "Galaxias",
+      "Exoplanets": "Exoplanetas"
     }
   },
   "de": {
@@ -824,13 +874,19 @@
       "03": "03 Nachthimmel — Basis",
       "04": "04 Nachthimmel — Erweitert",
       "05": "05 Helle Sterne & Deep Sky",
-      "06": "06 Praktische Himmelskunde"
+      "06": "06 Praktische Himmelskunde",
+      "07": "07 Messier-Katalog",
+      "08": "08 Sternbilder — Alle 88 IAU",
+      "09": "09 Astrophysik",
+      "10": "10 Galaxien",
+      "11": "11 Exoplaneten"
     },
     "models": {
       "1984729550001": "Astra (DE) — Sonnensystem & Monde",
       "1984729550002": "Astra (DE) — Oberflächen-Wahrzeichen",
       "1984729550003": "Astra (DE) — Nachthimmel",
-      "1984729550004": "Astra (DE) — Praktische Himmelskunde"
+      "1984729550004": "Astra (DE) — Praktische Himmelskunde",
+      "1984729550005": "Astra (DE) — Astronomie-Atlas"
     },
     "tmpl": {
       "3D Orrery": "3D-Orrery",
@@ -869,7 +925,12 @@
       "Name the marked bright star (EN or RU)...": "Benenne den markierten Stern...",
       "Name this deep sky object (EN or RU)...": "Benenne dieses Deep-Sky-Objekt...",
       "Quick answer or flip card...": "Kurze Antwort oder Karte umdrehen...",
-      "Pronounce (EN)": "Aussprechen"
+      "Pronounce (EN)": "Aussprechen",
+      "3D Explorer": "3D-Entdecker",
+      "Deep Concept": "Vertiefung",
+      "Type your answer...": "Antwort eingeben...",
+      "Sources:": "Quellen:",
+      "title=\"Pronounce\"": "title=\"Aussprechen\""
     },
     "js": {
       "settings_title": "Astra-Einstellungen",
@@ -1007,7 +1068,10 @@
       "tier_gold": "Gold",
       "tier_mythic": "Mythisch",
       "tts_no_voice_pre": "Offline: keine",
-      "tts_no_voice_post": "Stimme installiert"
+      "tts_no_voice_post": "Stimme installiert",
+      "tab_3d_model": "3D-Modell",
+      "tab_sky_map": "Sternkarte",
+      "cat_sci": "Wissenschaft"
     },
     "meta": {
       "star": "Stern",
@@ -1122,7 +1186,9 @@
       "Meteor Showers": "Meteorströme",
       "Navigation": "Navigation",
       "Sky Mechanics": "Himmelsmechanik",
-      "Astrophysics": "Astrophysik"
+      "Astrophysics": "Astrophysik",
+      "Galaxies": "Galaxien",
+      "Exoplanets": "Exoplaneten"
     }
   },
   "fr": {
@@ -1134,13 +1200,19 @@
       "03": "03 Ciel nocturne — Essentiel",
       "04": "04 Ciel nocturne — Étendu",
       "05": "05 Étoiles brillantes et ciel profond",
-      "06": "06 Astronomie pratique"
+      "06": "06 Astronomie pratique",
+      "07": "07 Catalogue de Messier",
+      "08": "08 Constellations — Les 88 UAI",
+      "09": "09 Astrophysique",
+      "10": "10 Galaxies",
+      "11": "11 Exoplanètes"
     },
     "models": {
       "1984729550001": "Astra (FR) — Système solaire et lunes",
       "1984729550002": "Astra (FR) — Repères de surface",
       "1984729550003": "Astra (FR) — Ciel nocturne",
-      "1984729550004": "Astra (FR) — Astronomie pratique"
+      "1984729550004": "Astra (FR) — Astronomie pratique",
+      "1984729550005": "Astra (FR) — Atlas d’Astronomie"
     },
     "tmpl": {
       "3D Orrery": "Orrery 3D",
@@ -1179,7 +1251,12 @@
       "Name the marked bright star (EN or RU)...": "Nommez l'étoile indiquée...",
       "Name this deep sky object (EN or RU)...": "Nommez cet objet du ciel profond...",
       "Quick answer or flip card...": "Réponse rapide ou retournez la carte...",
-      "Pronounce (EN)": "Prononcer"
+      "Pronounce (EN)": "Prononcer",
+      "3D Explorer": "Explorateur 3D",
+      "Deep Concept": "Notion clé",
+      "Type your answer...": "Saisissez votre réponse...",
+      "Sources:": "Sources :",
+      "title=\"Pronounce\"": "title=\"Prononcer\""
     },
     "js": {
       "settings_title": "Paramètres Astra",
@@ -1317,7 +1394,10 @@
       "tier_gold": "Or",
       "tier_mythic": "Mythique",
       "tts_no_voice_pre": "Hors-ligne : aucune voix",
-      "tts_no_voice_post": "installée"
+      "tts_no_voice_post": "installée",
+      "tab_3d_model": "Modèle 3D",
+      "tab_sky_map": "Carte du ciel",
+      "cat_sci": "Science"
     },
     "meta": {
       "star": "étoile",
@@ -1432,7 +1512,9 @@
       "Meteor Showers": "Pluies de météores",
       "Navigation": "Navigation",
       "Sky Mechanics": "Mécanique céleste",
-      "Astrophysics": "Astrophysique"
+      "Astrophysics": "Astrophysique",
+      "Galaxies": "Galaxies",
+      "Exoplanets": "Exoplanètes"
     }
   },
   "cs": {
@@ -1444,13 +1526,19 @@
       "03": "03 Noční obloha — Základ",
       "04": "04 Noční obloha — Rozšířená",
       "05": "05 Jasné hvězdy a hluboký vesmír",
-      "06": "06 Praktická astronomie"
+      "06": "06 Praktická astronomie",
+      "07": "07 Messierův katalog",
+      "08": "08 Souhvězdí — Všech 88 IAU",
+      "09": "09 Astrofyzika",
+      "10": "10 Galaxie",
+      "11": "11 Exoplanety"
     },
     "models": {
       "1984729550001": "Astra (CS) — Sluneční soustava a měsíce",
       "1984729550002": "Astra (CS) — Povrchové útvary",
       "1984729550003": "Astra (CS) — Noční obloha",
-      "1984729550004": "Astra (CS) — Praktická astronomie"
+      "1984729550004": "Astra (CS) — Praktická astronomie",
+      "1984729550005": "Astra (CS) — Astronomický atlas"
     },
     "tmpl": {
       "3D Orrery": "3D Orrery",
@@ -1489,7 +1577,12 @@
       "Name the marked bright star (EN or RU)...": "Pojmenujte označenou hvězdu...",
       "Name this deep sky object (EN or RU)...": "Pojmenujte objekt hlubokého vesmíru...",
       "Quick answer or flip card...": "Rychlá odpověď nebo otočte kartu...",
-      "Pronounce (EN)": "Vyslovit"
+      "Pronounce (EN)": "Vyslovit",
+      "3D Explorer": "3D průzkumník",
+      "Deep Concept": "Hlubší pojem",
+      "Type your answer...": "Napište odpověď...",
+      "Sources:": "Zdroje:",
+      "title=\"Pronounce\"": "title=\"Vyslovit\""
     },
     "js": {
       "settings_title": "Nastavení Astra",
@@ -1627,7 +1720,10 @@
       "tier_gold": "Zlato",
       "tier_mythic": "Mýtický",
       "tts_no_voice_pre": "Offline: není nainstalován hlas",
-      "tts_no_voice_post": ""
+      "tts_no_voice_post": "",
+      "tab_3d_model": "3D model",
+      "tab_sky_map": "Mapa oblohy",
+      "cat_sci": "Věda"
     },
     "meta": {
       "star": "hvězda",
@@ -1742,7 +1838,9 @@
       "Meteor Showers": "Meteorické roje",
       "Navigation": "Navigace",
       "Sky Mechanics": "Nebeská mechanika",
-      "Astrophysics": "Astrofyzika"
+      "Astrophysics": "Astrofyzika",
+      "Galaxies": "Galaxie",
+      "Exoplanets": "Exoplanety"
     }
   }
 }

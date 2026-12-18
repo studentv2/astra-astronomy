@@ -1,0 +1,5366 @@
+[
+  {
+    "id": 1799255000200,
+    "guid": "astra_ext_130_constellations_1_7bcf7574",
+    "key": "con_ant",
+    "topic_en": "Antlia",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Antlia",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Ant?",
+      "Answer1": "Antlia",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Antlia?",
+      "Answer2": "Ant",
+      "Context": "A faint southern constellation representing an air pump; introduced by Nicolas-Louis de Lacaille.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000301,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000302,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000201,
+    "guid": "astra_ext_130_constellations_2_7fac2190",
+    "key": "con_aps",
+    "topic_en": "Apus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Apus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Aps?",
+      "Answer1": "Apus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Apus?",
+      "Answer2": "Aps",
+      "Context": "A small far-southern constellation representing the bird-of-paradise; best placed for southern-sky observers.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000303,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000304,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000202,
+    "guid": "astra_ext_130_constellations_3_e91d7b73",
+    "key": "con_ara",
+    "topic_en": "Ara",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Ara",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Ara?",
+      "Answer1": "Ara",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Ara?",
+      "Answer2": "Ara",
+      "Context": "A southern constellation representing an altar, located in the Milky Way region near Scorpius.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000305,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000306,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000203,
+    "guid": "astra_ext_130_constellations_4_70884afc",
+    "key": "con_cae",
+    "topic_en": "Caelum",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Caelum",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Cae?",
+      "Answer1": "Caelum",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Caelum?",
+      "Answer2": "Cae",
+      "Context": "A small, faint southern constellation representing a sculptor’s chisel.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000307,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000308,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000204,
+    "guid": "astra_ext_130_constellations_5_76cf301d",
+    "key": "con_cam",
+    "topic_en": "Camelopardalis",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Camelopardalis",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Cam?",
+      "Answer1": "Camelopardalis",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Camelopardalis?",
+      "Answer2": "Cam",
+      "Context": "A very large but faint northern constellation representing a giraffe; it lies between Ursa Major and Cassiopeia.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000309,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000310,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000205,
+    "guid": "astra_ext_130_constellations_6_6ef1b78f",
+    "key": "con_cvn",
+    "topic_en": "Canes Venatici",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Canes Venatici",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation CVn?",
+      "Answer1": "Canes Venatici",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Canes Venatici?",
+      "Answer2": "CVn",
+      "Context": "A northern constellation of hunting dogs; it contains the Whirlpool Galaxy (M51) and globular cluster M3.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000311,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000312,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000206,
+    "guid": "astra_ext_130_constellations_7_146eca46",
+    "key": "con_cet",
+    "topic_en": "Cetus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Cetus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Cet?",
+      "Answer1": "Cetus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Cetus?",
+      "Answer2": "Cet",
+      "Context": "A large equatorial constellation representing a sea monster; it contains the variable star Mira.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000313,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000314,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000207,
+    "guid": "astra_ext_130_constellations_8_e3eb47d0",
+    "key": "con_cha",
+    "topic_en": "Chamaeleon",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Chamaeleon",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Cha?",
+      "Answer1": "Chamaeleon",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Chamaeleon?",
+      "Answer2": "Cha",
+      "Context": "A small southern constellation near the south celestial pole, representing a chameleon.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000315,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000316,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000208,
+    "guid": "astra_ext_130_constellations_9_b5c93b51",
+    "key": "con_cir",
+    "topic_en": "Circinus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Circinus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Cir?",
+      "Answer1": "Circinus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Circinus?",
+      "Answer2": "Cir",
+      "Context": "A compact southern constellation representing a compass; it lies near Centaurus and Triangulum Australe.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000317,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000318,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000209,
+    "guid": "astra_ext_130_constellations_10_d12c9d13",
+    "key": "con_col",
+    "topic_en": "Columba",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Columba",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Col?",
+      "Answer1": "Columba",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Columba?",
+      "Answer2": "Col",
+      "Context": "A southern constellation representing a dove, located south of Lepus and near Canis Major.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000319,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000320,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000210,
+    "guid": "astra_ext_130_constellations_11_80ef730e",
+    "key": "con_com",
+    "topic_en": "Coma Berenices",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Coma Berenices",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Com?",
+      "Answer1": "Coma Berenices",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Coma Berenices?",
+      "Answer2": "Com",
+      "Context": "A northern constellation named for Berenice’s hair; the Coma Cluster of galaxies lies in this region.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000321,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000322,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000211,
+    "guid": "astra_ext_130_constellations_12_a081b319",
+    "key": "con_cra",
+    "topic_en": "Corona Australis",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Corona Australis",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation CrA?",
+      "Answer1": "Corona Australis",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Corona Australis?",
+      "Answer2": "CrA",
+      "Context": "A small southern constellation forming a crown near Sagittarius and Scorpius.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000323,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000324,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000212,
+    "guid": "astra_ext_130_constellations_13_a94f981e",
+    "key": "con_crv",
+    "topic_en": "Corvus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Corvus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Crv?",
+      "Answer1": "Corvus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Corvus?",
+      "Answer2": "Crv",
+      "Context": "A compact southern constellation whose four brighter stars make a distinctive quadrilateral.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000325,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 25
+      },
+      {
+        "id": 1799355000326,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000213,
+    "guid": "astra_ext_130_constellations_14_774bbcfe",
+    "key": "con_crt",
+    "topic_en": "Crater",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Crater",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Crt?",
+      "Answer1": "Crater",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Crater?",
+      "Answer2": "Crt",
+      "Context": "A faint southern constellation representing a cup, located near Corvus and Virgo.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000327,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 27
+      },
+      {
+        "id": 1799355000328,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000214,
+    "guid": "astra_ext_130_constellations_15_d139d58a",
+    "key": "con_dor",
+    "topic_en": "Dorado",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Dorado",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Dor?",
+      "Answer1": "Dorado",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Dorado?",
+      "Answer2": "Dor",
+      "Context": "A southern constellation containing much of the Large Magellanic Cloud’s apparent extent.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000329,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 29
+      },
+      {
+        "id": 1799355000330,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000215,
+    "guid": "astra_ext_130_constellations_16_0cf2ab4e",
+    "key": "con_equ",
+    "topic_en": "Equuleus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Equuleus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Equ?",
+      "Answer1": "Equuleus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Equuleus?",
+      "Answer2": "Equ",
+      "Context": "A tiny northern constellation representing a little horse, just west of Pegasus.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000331,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 31
+      },
+      {
+        "id": 1799355000332,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000216,
+    "guid": "astra_ext_130_constellations_17_0b93c689",
+    "key": "con_for",
+    "topic_en": "Fornax",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Fornax",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation For?",
+      "Answer1": "Fornax",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Fornax?",
+      "Answer2": "For",
+      "Context": "A southern constellation representing a furnace; the Fornax galaxy cluster is in this region.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000333,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 33
+      },
+      {
+        "id": 1799355000334,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000217,
+    "guid": "astra_ext_130_constellations_18_bbf90089",
+    "key": "con_gru",
+    "topic_en": "Grus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Grus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Gru?",
+      "Answer1": "Grus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Grus?",
+      "Answer2": "Gru",
+      "Context": "A southern constellation representing a crane, with a recognizable chain of bright stars.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000335,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 35
+      },
+      {
+        "id": 1799355000336,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 36
+      }
+    ]
+  },
+  {
+    "id": 1799255000218,
+    "guid": "astra_ext_130_constellations_19_4d0f2567",
+    "key": "con_hor",
+    "topic_en": "Horologium",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Horologium",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Hor?",
+      "Answer1": "Horologium",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Horologium?",
+      "Answer2": "Hor",
+      "Context": "A faint southern constellation representing a pendulum clock.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000337,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 37
+      },
+      {
+        "id": 1799355000338,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 38
+      }
+    ]
+  },
+  {
+    "id": 1799255000219,
+    "guid": "astra_ext_130_constellations_20_3a45ff02",
+    "key": "con_hyi",
+    "topic_en": "Hydrus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Hydrus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Hyi?",
+      "Answer1": "Hydrus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Hydrus?",
+      "Answer2": "Hyi",
+      "Context": "A small southern constellation representing a water snake; it is distinct from the much larger Hydra.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000339,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 39
+      },
+      {
+        "id": 1799355000340,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 40
+      }
+    ]
+  },
+  {
+    "id": 1799255000220,
+    "guid": "astra_ext_130_constellations_21_22d81d28",
+    "key": "con_ind",
+    "topic_en": "Indus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Indus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Ind?",
+      "Answer1": "Indus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Indus?",
+      "Answer2": "Ind",
+      "Context": "A faint southern constellation representing an Indigenous figure, introduced on early modern star charts.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000341,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 41
+      },
+      {
+        "id": 1799355000342,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 42
+      }
+    ]
+  },
+  {
+    "id": 1799255000221,
+    "guid": "astra_ext_130_constellations_22_9fb1fc57",
+    "key": "con_lac",
+    "topic_en": "Lacerta",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Lacerta",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Lac?",
+      "Answer1": "Lacerta",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Lacerta?",
+      "Answer2": "Lac",
+      "Context": "A small northern constellation representing a lizard, between Cygnus and Andromeda.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000343,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 43
+      },
+      {
+        "id": 1799355000344,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 44
+      }
+    ]
+  },
+  {
+    "id": 1799255000222,
+    "guid": "astra_ext_130_constellations_23_c3b793f9",
+    "key": "con_lmi",
+    "topic_en": "Leo Minor",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Leo Minor",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation LMi?",
+      "Answer1": "Leo Minor",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Leo Minor?",
+      "Answer2": "LMi",
+      "Context": "A faint northern constellation representing a little lion, between Leo and Ursa Major.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000345,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 45
+      },
+      {
+        "id": 1799355000346,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 46
+      }
+    ]
+  },
+  {
+    "id": 1799255000223,
+    "guid": "astra_ext_130_constellations_24_e1d36f84",
+    "key": "con_lep",
+    "topic_en": "Lepus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Lepus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Lep?",
+      "Answer1": "Lepus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Lepus?",
+      "Answer2": "Lep",
+      "Context": "A southern constellation representing a hare, beneath Orion.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000347,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 47
+      },
+      {
+        "id": 1799355000348,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 48
+      }
+    ]
+  },
+  {
+    "id": 1799255000224,
+    "guid": "astra_ext_130_constellations_25_bb5e650b",
+    "key": "con_lup",
+    "topic_en": "Lupus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Lupus",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Lup?",
+      "Answer1": "Lupus",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Lupus?",
+      "Answer2": "Lup",
+      "Context": "A southern constellation representing a wolf, between Centaurus and Scorpius.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000349,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 49
+      },
+      {
+        "id": 1799355000350,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 50
+      }
+    ]
+  },
+  {
+    "id": 1799255000225,
+    "guid": "astra_ext_130_constellations_26_fc5dd9b2",
+    "key": "con_lyn",
+    "topic_en": "Lynx",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Lynx",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Lyn?",
+      "Answer1": "Lynx",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Lynx?",
+      "Answer2": "Lyn",
+      "Context": "A faint northern constellation; its name reflects the need for sharp eyesight to see its stars.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000351,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 51
+      },
+      {
+        "id": 1799355000352,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 52
+      }
+    ]
+  },
+  {
+    "id": 1799255000226,
+    "guid": "astra_ext_130_constellations_27_9ca4a6a4",
+    "key": "con_men",
+    "topic_en": "Mensa",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Mensa",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Men?",
+      "Answer1": "Mensa",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Mensa?",
+      "Answer2": "Men",
+      "Context": "A faint far-southern constellation representing Table Mountain; part of the Large Magellanic Cloud extends into it.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000353,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 53
+      },
+      {
+        "id": 1799355000354,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 54
+      }
+    ]
+  },
+  {
+    "id": 1799255000227,
+    "guid": "astra_ext_130_constellations_28_55586e1d",
+    "key": "con_mic",
+    "topic_en": "Microscopium",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Microscopium",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Mic?",
+      "Answer1": "Microscopium",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Microscopium?",
+      "Answer2": "Mic",
+      "Context": "A faint southern constellation representing a microscope.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000355,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 55
+      },
+      {
+        "id": 1799355000356,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 56
+      }
+    ]
+  },
+  {
+    "id": 1799255000228,
+    "guid": "astra_ext_130_constellations_29_7d06ad30",
+    "key": "con_mon",
+    "topic_en": "Monoceros",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Monoceros",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Mon?",
+      "Answer1": "Monoceros",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Monoceros?",
+      "Answer2": "Mon",
+      "Context": "A large but faint equatorial constellation representing a unicorn; it contains the Rosette Nebula and M50.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000357,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 57
+      },
+      {
+        "id": 1799355000358,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 58
+      }
+    ]
+  },
+  {
+    "id": 1799255000229,
+    "guid": "astra_ext_130_constellations_30_2f19f4cd",
+    "key": "con_mus",
+    "topic_en": "Musca",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Musca",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Mus?",
+      "Answer1": "Musca",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Musca?",
+      "Answer2": "Mus",
+      "Context": "A small southern constellation representing a fly, close to Crux and the south celestial pole.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000359,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 59
+      },
+      {
+        "id": 1799355000360,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 60
+      }
+    ]
+  },
+  {
+    "id": 1799255000230,
+    "guid": "astra_ext_130_constellations_31_7c62c990",
+    "key": "con_nor",
+    "topic_en": "Norma",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Norma",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Nor?",
+      "Answer1": "Norma",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Norma?",
+      "Answer2": "Nor",
+      "Context": "A small southern constellation representing a carpenter’s square, in a rich Milky Way region.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000361,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 61
+      },
+      {
+        "id": 1799355000362,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 62
+      }
+    ]
+  },
+  {
+    "id": 1799255000231,
+    "guid": "astra_ext_130_constellations_32_ca552975",
+    "key": "con_oct",
+    "topic_en": "Octans",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Octans",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Oct?",
+      "Answer1": "Octans",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Octans?",
+      "Answer2": "Oct",
+      "Context": "A faint circumpolar southern constellation; the South Celestial Pole lies within its boundaries.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000363,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 63
+      },
+      {
+        "id": 1799355000364,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 64
+      }
+    ]
+  },
+  {
+    "id": 1799255000232,
+    "guid": "astra_ext_130_constellations_33_37cdce7c",
+    "key": "con_pav",
+    "topic_en": "Pavo",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Pavo",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Pav?",
+      "Answer1": "Pavo",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Pavo?",
+      "Answer2": "Pav",
+      "Context": "A southern constellation representing a peacock; it contains the bright globular cluster NGC 6752.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000365,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 65
+      },
+      {
+        "id": 1799355000366,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 66
+      }
+    ]
+  },
+  {
+    "id": 1799255000233,
+    "guid": "astra_ext_130_constellations_34_70b4931a",
+    "key": "con_phe",
+    "topic_en": "Phoenix",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Phoenix",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Phe?",
+      "Answer1": "Phoenix",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Phoenix?",
+      "Answer2": "Phe",
+      "Context": "A southern constellation representing a phoenix; its brightest star is Alpha Phoenicis, also called Ankaa.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000367,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 67
+      },
+      {
+        "id": 1799355000368,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 68
+      }
+    ]
+  },
+  {
+    "id": 1799255000234,
+    "guid": "astra_ext_130_constellations_35_c059b574",
+    "key": "con_pic",
+    "topic_en": "Pictor",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Pictor",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Pic?",
+      "Answer1": "Pictor",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Pictor?",
+      "Answer2": "Pic",
+      "Context": "A southern constellation representing an easel; it is home to the planetary system around Beta Pictoris.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000369,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 69
+      },
+      {
+        "id": 1799355000370,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 70
+      }
+    ]
+  },
+  {
+    "id": 1799255000235,
+    "guid": "astra_ext_130_constellations_36_f401d25c",
+    "key": "con_pup",
+    "topic_en": "Puppis",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Puppis",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Pup?",
+      "Answer1": "Puppis",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Puppis?",
+      "Answer2": "Pup",
+      "Context": "A large southern constellation representing the stern of the ship Argo Navis; it contains open clusters M46 and M47.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000371,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 71
+      },
+      {
+        "id": 1799355000372,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 72
+      }
+    ]
+  },
+  {
+    "id": 1799255000236,
+    "guid": "astra_ext_130_constellations_37_997ff75d",
+    "key": "con_pyx",
+    "topic_en": "Pyxis",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Pyxis",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Pyx?",
+      "Answer1": "Pyxis",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Pyxis?",
+      "Answer2": "Pyx",
+      "Context": "A small southern constellation representing a mariner’s compass, near Antlia and Hydra.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000373,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 73
+      },
+      {
+        "id": 1799355000374,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 74
+      }
+    ]
+  },
+  {
+    "id": 1799255000237,
+    "guid": "astra_ext_130_constellations_38_772d81dc",
+    "key": "con_ret",
+    "topic_en": "Reticulum",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Reticulum",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Ret?",
+      "Answer1": "Reticulum",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Reticulum?",
+      "Answer2": "Ret",
+      "Context": "A small southern constellation representing a reticle or net used in measuring.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000375,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 75
+      },
+      {
+        "id": 1799355000376,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 76
+      }
+    ]
+  },
+  {
+    "id": 1799255000238,
+    "guid": "astra_ext_130_constellations_39_c020d0c0",
+    "key": "con_sge",
+    "topic_en": "Sagitta",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Sagitta",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Sge?",
+      "Answer1": "Sagitta",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Sagitta?",
+      "Answer2": "Sge",
+      "Context": "A small northern constellation representing an arrow, between Aquila and Vulpecula.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000377,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 77
+      },
+      {
+        "id": 1799355000378,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 78
+      }
+    ]
+  },
+  {
+    "id": 1799255000239,
+    "guid": "astra_ext_130_constellations_40_d9bf0bcb",
+    "key": "con_scl",
+    "topic_en": "Sculptor",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Sculptor",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Scl?",
+      "Answer1": "Sculptor",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Sculptor?",
+      "Answer2": "Scl",
+      "Context": "A southern constellation representing a sculptor; the Sculptor Galaxy (NGC 253) is nearby.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000379,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 79
+      },
+      {
+        "id": 1799355000380,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 80
+      }
+    ]
+  },
+  {
+    "id": 1799255000240,
+    "guid": "astra_ext_130_constellations_41_bc8e35ca",
+    "key": "con_sct",
+    "topic_en": "Scutum",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Scutum",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Sct?",
+      "Answer1": "Scutum",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Scutum?",
+      "Answer2": "Sct",
+      "Context": "A small constellation representing a shield; it contains the Wild Duck Cluster (M11).",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000381,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 81
+      },
+      {
+        "id": 1799355000382,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 82
+      }
+    ]
+  },
+  {
+    "id": 1799255000241,
+    "guid": "astra_ext_130_constellations_42_65ba651b",
+    "key": "con_ser",
+    "topic_en": "Serpens",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Serpens",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Ser?",
+      "Answer1": "Serpens",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Serpens?",
+      "Answer2": "Ser",
+      "Context": "The only IAU constellation split into two separate sky areas: Serpens Caput (head) and Serpens Cauda (tail), divided by Ophiuchus.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000383,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 83
+      },
+      {
+        "id": 1799355000384,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 84
+      }
+    ]
+  },
+  {
+    "id": 1799255000242,
+    "guid": "astra_ext_130_constellations_43_3155f78d",
+    "key": "con_sex",
+    "topic_en": "Sextans",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Sextans",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Sex?",
+      "Answer1": "Sextans",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Sextans?",
+      "Answer2": "Sex",
+      "Context": "A faint equatorial constellation representing a sextant.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000385,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 85
+      },
+      {
+        "id": 1799355000386,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 86
+      }
+    ]
+  },
+  {
+    "id": 1799255000243,
+    "guid": "astra_ext_130_constellations_44_7c7f23ac",
+    "key": "con_tel",
+    "topic_en": "Telescopium",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Telescopium",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Tel?",
+      "Answer1": "Telescopium",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Telescopium?",
+      "Answer2": "Tel",
+      "Context": "A southern constellation representing a telescope.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000387,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 87
+      },
+      {
+        "id": 1799355000388,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 88
+      }
+    ]
+  },
+  {
+    "id": 1799255000244,
+    "guid": "astra_ext_130_constellations_45_802703bb",
+    "key": "con_tri",
+    "topic_en": "Triangulum",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Triangulum",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Tri?",
+      "Answer1": "Triangulum",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Triangulum?",
+      "Answer2": "Tri",
+      "Context": "A small northern constellation whose three principal stars form a triangle; the Triangulum Galaxy (M33) lies within it.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000389,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 89
+      },
+      {
+        "id": 1799355000390,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 90
+      }
+    ]
+  },
+  {
+    "id": 1799255000245,
+    "guid": "astra_ext_130_constellations_46_ebcbf537",
+    "key": "con_tra",
+    "topic_en": "Triangulum Australe",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Triangulum Australe",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation TrA?",
+      "Answer1": "Triangulum Australe",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Triangulum Australe?",
+      "Answer2": "TrA",
+      "Context": "A compact southern constellation whose three bright stars form a distinct triangle.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000391,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 91
+      },
+      {
+        "id": 1799355000392,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 92
+      }
+    ]
+  },
+  {
+    "id": 1799255000246,
+    "guid": "astra_ext_130_constellations_47_a9f846fa",
+    "key": "con_tuc",
+    "topic_en": "Tucana",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Tucana",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Tuc?",
+      "Answer1": "Tucana",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Tucana?",
+      "Answer2": "Tuc",
+      "Context": "A southern constellation representing a toucan; the Small Magellanic Cloud lies within its boundaries.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000393,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 93
+      },
+      {
+        "id": 1799355000394,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 94
+      }
+    ]
+  },
+  {
+    "id": 1799255000247,
+    "guid": "astra_ext_130_constellations_48_13cf73c7",
+    "key": "con_vel",
+    "topic_en": "Vela",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Vela",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Vel?",
+      "Answer1": "Vela",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Vela?",
+      "Answer2": "Vel",
+      "Context": "A southern constellation representing the sails of the ship Argo; it contains the Vela supernova remnant.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000395,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 95
+      },
+      {
+        "id": 1799355000396,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 96
+      }
+    ]
+  },
+  {
+    "id": 1799255000248,
+    "guid": "astra_ext_130_constellations_49_b655340f",
+    "key": "con_vol",
+    "topic_en": "Volans",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Volans",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Vol?",
+      "Answer1": "Volans",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Volans?",
+      "Answer2": "Vol",
+      "Context": "A small southern constellation representing a flying fish.",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000397,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 97
+      },
+      {
+        "id": 1799355000398,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 98
+      }
+    ]
+  },
+  {
+    "id": 1799255000249,
+    "guid": "astra_ext_130_constellations_50_df35103f",
+    "key": "con_vul",
+    "topic_en": "Vulpecula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Constellations"
+    ],
+    "fields": {
+      "Topic": "Vulpecula",
+      "Section": "Constellations · IAU 88",
+      "Prompt1": "Which constellation has the official IAU abbreviation Vul?",
+      "Answer1": "Vulpecula",
+      "Prompt2": "What is the official three-letter IAU abbreviation for Vulpecula?",
+      "Answer2": "Vul",
+      "Context": "A faint northern constellation representing a fox; it contains the Dumbbell Nebula (M27).",
+      "Source": "<a href=\"https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx\">IAU: Constellation names and abbreviations</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000399,
+        "did": 1984729550800,
+        "ord": 0,
+        "due": 99
+      },
+      {
+        "id": 1799355000400,
+        "did": 1984729550800,
+        "ord": 1,
+        "due": 100
+      }
+    ]
+  },
+  {
+    "id": 1799255000250,
+    "guid": "astra_ext_130_messier_51_119c66bb",
+    "key": "ds_m1",
+    "topic_en": "M1 · Crab Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M1 · Crab Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M1?",
+      "Answer1": "Crab Nebula — supernova remnant in Taurus.",
+      "Prompt2": "Which constellation contains M1, and what is its notable feature?",
+      "Answer2": "Taurus. The expanding remnant of the supernova recorded by Chinese astronomers in 1054 CE; it contains a rapidly rotating pulsar.",
+      "Context": "Approximate distance: about 6,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000401,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000402,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000251,
+    "guid": "astra_ext_130_messier_52_258f0a87",
+    "key": "ds_m2",
+    "topic_en": "M2 · Messier 2",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M2 · Messier 2",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M2?",
+      "Answer1": "Messier 2 — globular cluster in Aquarius.",
+      "Prompt2": "Which constellation contains M2, and what is its notable feature?",
+      "Answer2": "Aquarius. A rich, compact globular cluster containing hundreds of thousands of old stars.",
+      "Context": "Approximate distance: about 55,000 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000403,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000404,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000252,
+    "guid": "astra_ext_130_messier_53_76fe912a",
+    "key": "ds_m3",
+    "topic_en": "M3 · Messier 3",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M3 · Messier 3",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M3?",
+      "Answer1": "Messier 3 — globular cluster in Canes Venatici.",
+      "Prompt2": "Which constellation contains M3, and what is its notable feature?",
+      "Answer2": "Canes Venatici. One of the best-known northern globular clusters; it contains many variable stars.",
+      "Context": "Approximate distance: about 34,000 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000405,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000406,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000253,
+    "guid": "astra_ext_130_messier_54_b2569e0a",
+    "key": "ds_m4",
+    "topic_en": "M4 · Cat’s Eye Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M4 · Cat’s Eye Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M4?",
+      "Answer1": "Cat’s Eye Cluster — globular cluster in Scorpius.",
+      "Prompt2": "Which constellation contains M4, and what is its notable feature?",
+      "Answer2": "Scorpius. A nearby, loosely concentrated globular cluster; the white dwarf in its central region is a famous example of an old stellar remnant.",
+      "Context": "Approximate distance: about 7,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000407,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000408,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000254,
+    "guid": "astra_ext_130_messier_55_0c1cdb76",
+    "key": "ds_m5",
+    "topic_en": "M5 · Rose Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M5 · Rose Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M5?",
+      "Answer1": "Rose Cluster — globular cluster in Serpens.",
+      "Prompt2": "Which constellation contains M5, and what is its notable feature?",
+      "Answer2": "Serpens. A bright, ancient globular cluster with a dense core and many variable stars.",
+      "Context": "Approximate distance: about 24,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000409,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000410,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000255,
+    "guid": "astra_ext_130_messier_56_452e4b2f",
+    "key": "ds_m6",
+    "topic_en": "M6 · Butterfly Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M6 · Butterfly Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M6?",
+      "Answer1": "Butterfly Cluster — open cluster in Scorpius.",
+      "Prompt2": "Which constellation contains M6, and what is its notable feature?",
+      "Answer2": "Scorpius. A bright open cluster whose brighter stars form a butterfly-like pattern.",
+      "Context": "Approximate distance: about 1,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000411,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000412,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000256,
+    "guid": "astra_ext_130_messier_57_904fdc32",
+    "key": "ds_m7",
+    "topic_en": "M7 · Ptolemy Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M7 · Ptolemy Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M7?",
+      "Answer1": "Ptolemy Cluster — open cluster in Scorpius.",
+      "Prompt2": "Which constellation contains M7, and what is its notable feature?",
+      "Answer2": "Scorpius. A large, bright open cluster visible to the unaided eye from dark southern skies.",
+      "Context": "Approximate distance: about 980 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000413,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000414,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000257,
+    "guid": "astra_ext_130_messier_58_481795be",
+    "key": "ds_m8",
+    "topic_en": "M8 · Lagoon Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M8 · Lagoon Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M8?",
+      "Answer1": "Lagoon Nebula — emission nebula / star-forming region in Sagittarius.",
+      "Prompt2": "Which constellation contains M8, and what is its notable feature?",
+      "Answer2": "Sagittarius. A large star-forming cloud containing young stars and dark dust lanes; it is a popular binocular target.",
+      "Context": "Approximate distance: about 4,100 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000415,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000416,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000258,
+    "guid": "astra_ext_130_messier_59_82c485d9",
+    "key": "ds_m11",
+    "topic_en": "M11 · Wild Duck Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M11 · Wild Duck Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M11?",
+      "Answer1": "Wild Duck Cluster — open cluster in Scutum.",
+      "Prompt2": "Which constellation contains M11, and what is its notable feature?",
+      "Answer2": "Scutum. A rich, compact open cluster whose pattern has been compared to a flock of ducks in flight.",
+      "Context": "Approximate distance: about 6,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000417,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000418,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000259,
+    "guid": "astra_ext_130_messier_60_04ceb29e",
+    "key": "ds_m15",
+    "topic_en": "M15 · Messier 15",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M15 · Messier 15",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M15?",
+      "Answer1": "Messier 15 — globular cluster in Pegasus.",
+      "Prompt2": "Which constellation contains M15, and what is its notable feature?",
+      "Answer2": "Pegasus. A very dense globular cluster; its core is among the most concentrated known in the Milky Way.",
+      "Context": "Approximate distance: about 33,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000419,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000420,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000260,
+    "guid": "astra_ext_130_messier_61_e7d062d5",
+    "key": "ds_m16",
+    "topic_en": "M16 · Eagle Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M16 · Eagle Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M16?",
+      "Answer1": "Eagle Nebula — emission nebula / star-forming region in Serpens.",
+      "Prompt2": "Which constellation contains M16, and what is its notable feature?",
+      "Answer2": "Serpens. The famous Pillars of Creation are part of this star-forming region, where radiation sculpts columns of gas and dust.",
+      "Context": "Approximate distance: about 5,700 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000421,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000422,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000261,
+    "guid": "astra_ext_130_messier_62_5ece7705",
+    "key": "ds_m17",
+    "topic_en": "M17 · Omega Nebula (Swan Nebula)",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M17 · Omega Nebula (Swan Nebula)",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M17?",
+      "Answer1": "Omega Nebula (Swan Nebula) — emission nebula / star-forming region in Sagittarius.",
+      "Prompt2": "Which constellation contains M17, and what is its notable feature?",
+      "Answer2": "Sagittarius. A bright star-forming nebula with a distinctive swan-like or omega-shaped appearance.",
+      "Context": "Approximate distance: about 5,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000423,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000424,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000262,
+    "guid": "astra_ext_130_messier_63_44c55c94",
+    "key": "ds_m20",
+    "topic_en": "M20 · Trifid Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M20 · Trifid Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M20?",
+      "Answer1": "Trifid Nebula — emission and reflection nebula in Sagittarius.",
+      "Prompt2": "Which constellation contains M20, and what is its notable feature?",
+      "Answer2": "Sagittarius. Its glowing gas, blue reflection region, and dark dust lanes create a three-lobed appearance.",
+      "Context": "Approximate distance: about 5,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000425,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 25
+      },
+      {
+        "id": 1799355000426,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000263,
+    "guid": "astra_ext_130_messier_64_4fb59a02",
+    "key": "ds_m22",
+    "topic_en": "M22 · Messier 22",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M22 · Messier 22",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M22?",
+      "Answer1": "Messier 22 — globular cluster in Sagittarius.",
+      "Prompt2": "Which constellation contains M22, and what is its notable feature?",
+      "Answer2": "Sagittarius. One of the brightest globular clusters in the sky and a fine telescope target.",
+      "Context": "Approximate distance: about 10,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000427,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 27
+      },
+      {
+        "id": 1799355000428,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000264,
+    "guid": "astra_ext_130_messier_65_3eac43c6",
+    "key": "ds_m27",
+    "topic_en": "M27 · Dumbbell Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M27 · Dumbbell Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M27?",
+      "Answer1": "Dumbbell Nebula — planetary nebula in Vulpecula.",
+      "Prompt2": "Which constellation contains M27, and what is its notable feature?",
+      "Answer2": "Vulpecula. A nearby planetary nebula formed when a Sun-like star shed its outer layers; its central remnant is a hot white dwarf.",
+      "Context": "Approximate distance: about 1,360 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000429,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 29
+      },
+      {
+        "id": 1799355000430,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000265,
+    "guid": "astra_ext_130_messier_66_b275e550",
+    "key": "ds_m35",
+    "topic_en": "M35 · Messier 35",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M35 · Messier 35",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M35?",
+      "Answer1": "Messier 35 — open cluster in Gemini.",
+      "Prompt2": "Which constellation contains M35, and what is its notable feature?",
+      "Answer2": "Gemini. A large, bright open cluster; the much more distant cluster NGC 2158 appears nearby in the same field.",
+      "Context": "Approximate distance: about 2,800 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000431,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 31
+      },
+      {
+        "id": 1799355000432,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000266,
+    "guid": "astra_ext_130_messier_67_8bde01f5",
+    "key": "ds_m36",
+    "topic_en": "M36 · Pinwheel Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M36 · Pinwheel Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M36?",
+      "Answer1": "Pinwheel Cluster — open cluster in Auriga.",
+      "Prompt2": "Which constellation contains M36, and what is its notable feature?",
+      "Answer2": "Auriga. A young open cluster with many hot, blue-white stars.",
+      "Context": "Approximate distance: about 4,100 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000433,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 33
+      },
+      {
+        "id": 1799355000434,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000267,
+    "guid": "astra_ext_130_messier_68_14710ff4",
+    "key": "ds_m37",
+    "topic_en": "M37 · Messier 37",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M37 · Messier 37",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M37?",
+      "Answer1": "Messier 37 — open cluster in Auriga.",
+      "Prompt2": "Which constellation contains M37, and what is its notable feature?",
+      "Answer2": "Auriga. The richest of the three famous Auriga Messier open clusters, containing many stars across a broad age range.",
+      "Context": "Approximate distance: about 4,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000435,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 35
+      },
+      {
+        "id": 1799355000436,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 36
+      }
+    ]
+  },
+  {
+    "id": 1799255000268,
+    "guid": "astra_ext_130_messier_69_43c91807",
+    "key": "ds_m38",
+    "topic_en": "M38 · Starfish Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M38 · Starfish Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M38?",
+      "Answer1": "Starfish Cluster — open cluster in Auriga.",
+      "Prompt2": "Which constellation contains M38, and what is its notable feature?",
+      "Answer2": "Auriga. An open cluster whose brighter stars form a pattern sometimes likened to a starfish.",
+      "Context": "Approximate distance: about 4,200 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000437,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 37
+      },
+      {
+        "id": 1799355000438,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 38
+      }
+    ]
+  },
+  {
+    "id": 1799255000269,
+    "guid": "astra_ext_130_messier_70_e7f15582",
+    "key": "ds_m41",
+    "topic_en": "M41 · Little Beehive Cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M41 · Little Beehive Cluster",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M41?",
+      "Answer1": "Little Beehive Cluster — open cluster in Canis Major.",
+      "Prompt2": "Which constellation contains M41, and what is its notable feature?",
+      "Answer2": "Canis Major. A bright open cluster a few degrees south of Sirius.",
+      "Context": "Approximate distance: about 2,300 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000439,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 39
+      },
+      {
+        "id": 1799355000440,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 40
+      }
+    ]
+  },
+  {
+    "id": 1799255000270,
+    "guid": "astra_ext_130_messier_71_b6203a53",
+    "key": "ds_m46",
+    "topic_en": "M46 · Messier 46",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M46 · Messier 46",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M46?",
+      "Answer1": "Messier 46 — open cluster in Puppis.",
+      "Prompt2": "Which constellation contains M46, and what is its notable feature?",
+      "Answer2": "Puppis. A rich open cluster; the planetary nebula NGC 2438 appears superimposed but is probably in the foreground.",
+      "Context": "Approximate distance: about 5,400 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000441,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 41
+      },
+      {
+        "id": 1799355000442,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 42
+      }
+    ]
+  },
+  {
+    "id": 1799255000271,
+    "guid": "astra_ext_130_messier_72_92dd857b",
+    "key": "ds_m47",
+    "topic_en": "M47 · Messier 47",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M47 · Messier 47",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M47?",
+      "Answer1": "Messier 47 — open cluster in Puppis.",
+      "Prompt2": "Which constellation contains M47, and what is its notable feature?",
+      "Answer2": "Puppis. A relatively loose, bright open cluster near M46, with several conspicuous bright stars.",
+      "Context": "Approximate distance: about 1,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000443,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 43
+      },
+      {
+        "id": 1799355000444,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 44
+      }
+    ]
+  },
+  {
+    "id": 1799255000272,
+    "guid": "astra_ext_130_messier_73_4242c5ab",
+    "key": "ds_m51",
+    "topic_en": "M51 · Whirlpool Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M51 · Whirlpool Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M51?",
+      "Answer1": "Whirlpool Galaxy — interacting spiral galaxy in Canes Venatici.",
+      "Prompt2": "Which constellation contains M51, and what is its notable feature?",
+      "Answer2": "Canes Venatici. A grand-design spiral galaxy interacting with its smaller companion NGC 5195; its spiral structure is especially clear in long exposures.",
+      "Context": "Approximate distance: about 31 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000445,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 45
+      },
+      {
+        "id": 1799355000446,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 46
+      }
+    ]
+  },
+  {
+    "id": 1799255000273,
+    "guid": "astra_ext_130_messier_74_f5e8706f",
+    "key": "ds_m57",
+    "topic_en": "M57 · Ring Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M57 · Ring Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M57?",
+      "Answer1": "Ring Nebula — planetary nebula in Lyra.",
+      "Prompt2": "Which constellation contains M57, and what is its notable feature?",
+      "Answer2": "Lyra. A glowing shell of gas expelled by an aging star; its central star is a hot white dwarf.",
+      "Context": "Approximate distance: about 2,500 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000447,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 47
+      },
+      {
+        "id": 1799355000448,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 48
+      }
+    ]
+  },
+  {
+    "id": 1799255000274,
+    "guid": "astra_ext_130_messier_75_bd92a496",
+    "key": "ds_m63",
+    "topic_en": "M63 · Sunflower Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M63 · Sunflower Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M63?",
+      "Answer1": "Sunflower Galaxy — spiral galaxy in Canes Venatici.",
+      "Prompt2": "Which constellation contains M63, and what is its notable feature?",
+      "Answer2": "Canes Venatici. A flocculent spiral galaxy with many short, patchy arm segments rather than two dominant continuous arms.",
+      "Context": "Approximate distance: about 29 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000449,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 49
+      },
+      {
+        "id": 1799355000450,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 50
+      }
+    ]
+  },
+  {
+    "id": 1799255000275,
+    "guid": "astra_ext_130_messier_76_aaaa0568",
+    "key": "ds_m64",
+    "topic_en": "M64 · Black Eye Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M64 · Black Eye Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M64?",
+      "Answer1": "Black Eye Galaxy — spiral galaxy in Coma Berenices.",
+      "Prompt2": "Which constellation contains M64, and what is its notable feature?",
+      "Answer2": "Coma Berenices. Its dark dust band across the bright nucleus gives it the familiar Black Eye nickname.",
+      "Context": "Approximate distance: about 17 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000451,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 51
+      },
+      {
+        "id": 1799355000452,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 52
+      }
+    ]
+  },
+  {
+    "id": 1799255000276,
+    "guid": "astra_ext_130_messier_77_a419d18e",
+    "key": "ds_m65",
+    "topic_en": "M65 · Messier 65",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M65 · Messier 65",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M65?",
+      "Answer1": "Messier 65 — spiral galaxy in Leo.",
+      "Prompt2": "Which constellation contains M65, and what is its notable feature?",
+      "Answer2": "Leo. One member of the Leo Triplet, a small group of interacting or gravitationally associated galaxies.",
+      "Context": "Approximate distance: about 35 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000453,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 53
+      },
+      {
+        "id": 1799355000454,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 54
+      }
+    ]
+  },
+  {
+    "id": 1799255000277,
+    "guid": "astra_ext_130_messier_78_264f7cc5",
+    "key": "ds_m66",
+    "topic_en": "M66 · Messier 66",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M66 · Messier 66",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M66?",
+      "Answer1": "Messier 66 — spiral galaxy in Leo.",
+      "Prompt2": "Which constellation contains M66, and what is its notable feature?",
+      "Answer2": "Leo. A member of the Leo Triplet; gravitational interaction has helped distort its spiral structure.",
+      "Context": "Approximate distance: about 35 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000455,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 55
+      },
+      {
+        "id": 1799355000456,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 56
+      }
+    ]
+  },
+  {
+    "id": 1799255000278,
+    "guid": "astra_ext_130_messier_79_02d62562",
+    "key": "ds_m74",
+    "topic_en": "M74 · Phantom Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M74 · Phantom Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M74?",
+      "Answer1": "Phantom Galaxy — face-on spiral galaxy in Pisces.",
+      "Prompt2": "Which constellation contains M74, and what is its notable feature?",
+      "Answer2": "Pisces. A nearly face-on spiral with delicate arms; its low surface brightness makes it challenging to observe visually.",
+      "Context": "Approximate distance: about 32 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000457,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 57
+      },
+      {
+        "id": 1799355000458,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 58
+      }
+    ]
+  },
+  {
+    "id": 1799255000279,
+    "guid": "astra_ext_130_messier_80_c3c85bf4",
+    "key": "ds_m76",
+    "topic_en": "M76 · Little Dumbbell Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M76 · Little Dumbbell Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M76?",
+      "Answer1": "Little Dumbbell Nebula — planetary nebula in Perseus.",
+      "Prompt2": "Which constellation contains M76, and what is its notable feature?",
+      "Answer2": "Perseus. A compact planetary nebula with two brighter lobes, resembling a smaller version of M27.",
+      "Context": "Approximate distance: about 3,400 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000459,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 59
+      },
+      {
+        "id": 1799355000460,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 60
+      }
+    ]
+  },
+  {
+    "id": 1799255000280,
+    "guid": "astra_ext_130_messier_81_db655bf0",
+    "key": "ds_m77",
+    "topic_en": "M77 · Cetus A",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M77 · Cetus A",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M77?",
+      "Answer1": "Cetus A — seyfert spiral galaxy in Cetus.",
+      "Prompt2": "Which constellation contains M77, and what is its notable feature?",
+      "Answer2": "Cetus. A nearby active galaxy whose bright nucleus is powered by accretion onto a supermassive black hole.",
+      "Context": "Approximate distance: about 47 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000461,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 61
+      },
+      {
+        "id": 1799355000462,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 62
+      }
+    ]
+  },
+  {
+    "id": 1799255000281,
+    "guid": "astra_ext_130_messier_82_3c6e2b7a",
+    "key": "ds_m78",
+    "topic_en": "M78 · Messier 78",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M78 · Messier 78",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M78?",
+      "Answer1": "Messier 78 — reflection nebula in Orion.",
+      "Prompt2": "Which constellation contains M78, and what is its notable feature?",
+      "Answer2": "Orion. Dust reflects the blue light of nearby young stars; the nebula is part of the Orion molecular cloud complex.",
+      "Context": "Approximate distance: about 1,600 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000463,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 63
+      },
+      {
+        "id": 1799355000464,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 64
+      }
+    ]
+  },
+  {
+    "id": 1799255000282,
+    "guid": "astra_ext_130_messier_83_f91b9a68",
+    "key": "ds_m81",
+    "topic_en": "M81 · Bode’s Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M81 · Bode’s Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M81?",
+      "Answer1": "Bode’s Galaxy — spiral galaxy in Ursa Major.",
+      "Prompt2": "Which constellation contains M81, and what is its notable feature?",
+      "Answer2": "Ursa Major. A bright, grand-design spiral galaxy that forms a gravitationally interacting pair with M82.",
+      "Context": "Approximate distance: about 12 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000465,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 65
+      },
+      {
+        "id": 1799355000466,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 66
+      }
+    ]
+  },
+  {
+    "id": 1799255000283,
+    "guid": "astra_ext_130_messier_84_8b66b055",
+    "key": "ds_m82",
+    "topic_en": "M82 · Cigar Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M82 · Cigar Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M82?",
+      "Answer1": "Cigar Galaxy — starburst galaxy in Ursa Major.",
+      "Prompt2": "Which constellation contains M82, and what is its notable feature?",
+      "Answer2": "Ursa Major. A nearby starburst galaxy with intense star formation and strong outflows of gas from its central region.",
+      "Context": "Approximate distance: about 12 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000467,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 67
+      },
+      {
+        "id": 1799355000468,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 68
+      }
+    ]
+  },
+  {
+    "id": 1799255000284,
+    "guid": "astra_ext_130_messier_85_59f5d361",
+    "key": "ds_m83",
+    "topic_en": "M83 · Southern Pinwheel Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M83 · Southern Pinwheel Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M83?",
+      "Answer1": "Southern Pinwheel Galaxy — barred spiral galaxy in Hydra.",
+      "Prompt2": "Which constellation contains M83, and what is its notable feature?",
+      "Answer2": "Hydra. A prominent southern barred spiral galaxy with bright star-forming regions in its arms.",
+      "Context": "Approximate distance: about 15 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000469,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 69
+      },
+      {
+        "id": 1799355000470,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 70
+      }
+    ]
+  },
+  {
+    "id": 1799255000285,
+    "guid": "astra_ext_130_messier_86_be0e6e17",
+    "key": "ds_m87",
+    "topic_en": "M87 · Virgo A",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M87 · Virgo A",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M87?",
+      "Answer1": "Virgo A — giant elliptical galaxy in Virgo.",
+      "Prompt2": "Which constellation contains M87, and what is its notable feature?",
+      "Answer2": "Virgo. A giant elliptical galaxy known for its powerful relativistic jet and the first black hole imaged by the Event Horizon Telescope.",
+      "Context": "Approximate distance: about 53 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000471,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 71
+      },
+      {
+        "id": 1799355000472,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 72
+      }
+    ]
+  },
+  {
+    "id": 1799255000286,
+    "guid": "astra_ext_130_messier_87_4a429a65",
+    "key": "ds_m97",
+    "topic_en": "M97 · Owl Nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M97 · Owl Nebula",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M97?",
+      "Answer1": "Owl Nebula — planetary nebula in Ursa Major.",
+      "Prompt2": "Which constellation contains M97, and what is its notable feature?",
+      "Answer2": "Ursa Major. A round planetary nebula with two darker regions that give it an owl-like face.",
+      "Context": "Approximate distance: about 2,000 light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000473,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 73
+      },
+      {
+        "id": 1799355000474,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 74
+      }
+    ]
+  },
+  {
+    "id": 1799255000287,
+    "guid": "astra_ext_130_messier_88_09f91d8a",
+    "key": "ds_m101",
+    "topic_en": "M101 · Pinwheel Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M101 · Pinwheel Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M101?",
+      "Answer1": "Pinwheel Galaxy — face-on spiral galaxy in Ursa Major.",
+      "Prompt2": "Which constellation contains M101, and what is its notable feature?",
+      "Answer2": "Ursa Major. A large face-on spiral with extensive star-forming regions; its asymmetric structure reflects gravitational interactions.",
+      "Context": "Approximate distance: about 21 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000475,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 75
+      },
+      {
+        "id": 1799355000476,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 76
+      }
+    ]
+  },
+  {
+    "id": 1799255000288,
+    "guid": "astra_ext_130_messier_89_96c1b10b",
+    "key": "ds_m104",
+    "topic_en": "M104 · Sombrero Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M104 · Sombrero Galaxy",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M104?",
+      "Answer1": "Sombrero Galaxy — lenticular / spiral-like galaxy in Virgo.",
+      "Prompt2": "Which constellation contains M104, and what is its notable feature?",
+      "Answer2": "Virgo. A bright central bulge and prominent dark dust lane create its sombrero-like appearance.",
+      "Context": "Approximate distance: about 31 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000477,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 77
+      },
+      {
+        "id": 1799355000478,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 78
+      }
+    ]
+  },
+  {
+    "id": 1799255000289,
+    "guid": "astra_ext_130_messier_90_439edab3",
+    "key": "ds_m102",
+    "topic_en": "M102 · Spindle Galaxy (NGC 5866)",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Messier"
+    ],
+    "fields": {
+      "Topic": "M102 · Spindle Galaxy (NGC 5866)",
+      "Section": "Deep Sky · Messier Catalogue",
+      "Prompt1": "What is M102?",
+      "Answer1": "Spindle Galaxy (NGC 5866) — lenticular galaxy in Draco.",
+      "Prompt2": "Which constellation contains M102, and what is its notable feature?",
+      "Answer2": "Draco. M102 is commonly identified with NGC 5866, a bright edge-on lenticular galaxy; the historical identity of Messier’s M102 designation has been disputed.",
+      "Context": "Approximate distance: about 44 million light-years. Distances vary among reference sources; use as scale, not precision.",
+      "Source": "<a href=\"https://heasarc.gsfc.nasa.gov/W3Browse/catalog/messier.html\">NASA HEASARC Messier catalogue</a> · <a href=\"https://www.messier-objects.com/messier-catalogue/\">Messier Objects reference</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000479,
+        "did": 1984729550700,
+        "ord": 0,
+        "due": 79
+      },
+      {
+        "id": 1799355000480,
+        "did": 1984729550700,
+        "ord": 1,
+        "due": 80
+      }
+    ]
+  },
+  {
+    "id": 1799255000290,
+    "guid": "astra_ext_130_astrophysics_91_0aff2f0e",
+    "key": "sci_spectral",
+    "topic_en": "Spectral sequence",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Spectral sequence",
+      "Section": "Astrophysics",
+      "Prompt1": "What is the stellar spectral sequence from hottest to coolest?",
+      "Answer1": "O–B–A–F–G–K–M.",
+      "Prompt2": "Which spectral class is the Sun?",
+      "Answer2": "G (approximately G2 V); the Sun is a G-type main-sequence star.",
+      "Context": "The sequence classifies stars primarily by their spectra and surface temperature; color is a useful visual shorthand.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000481,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000482,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000291,
+    "guid": "astra_ext_130_astrophysics_92_7ccb1b19",
+    "key": "sci_mainseq",
+    "topic_en": "Main sequence",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Main sequence",
+      "Section": "Astrophysics",
+      "Prompt1": "What defines a main-sequence star?",
+      "Answer1": "It steadily fuses hydrogen into helium in its core.",
+      "Prompt2": "What fraction of a Sun-like star’s life is spent on the main sequence?",
+      "Answer2": "Most of it; this is the longest stable stage of its life.",
+      "Context": "The outward pressure generated by energy from fusion balances the inward pull of gravity.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000483,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000484,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000292,
+    "guid": "astra_ext_130_astrophysics_93_661b4040",
+    "key": "sci_hydro",
+    "topic_en": "Hydrostatic equilibrium",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Hydrostatic equilibrium",
+      "Section": "Astrophysics",
+      "Prompt1": "What is hydrostatic equilibrium in a stable star?",
+      "Answer1": "A balance between inward gravity and outward pressure.",
+      "Prompt2": "What would happen if the pressure support became too weak?",
+      "Answer2": "The star’s interior would contract under gravity.",
+      "Context": "The balance is maintained by pressure from hot gas and, in the core, energy production by nuclear fusion.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000485,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000486,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000293,
+    "guid": "astra_ext_130_astrophysics_94_2b74c28d",
+    "key": "sci_fusion",
+    "topic_en": "Stellar nucleosynthesis",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Stellar nucleosynthesis",
+      "Section": "Astrophysics",
+      "Prompt1": "What process powers a main-sequence star like the Sun?",
+      "Answer1": "Nuclear fusion converts hydrogen into helium in the core.",
+      "Prompt2": "Why does fusion release energy in a star’s core?",
+      "Answer2": "The resulting nuclei have slightly less mass than the starting nuclei; the mass difference is released as energy.",
+      "Context": "In later evolutionary stages, massive stars can build heavier nuclei up to the iron group; many elements heavier than iron are made in energetic events.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000487,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000488,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000294,
+    "guid": "astra_ext_130_astrophysics_95_c9608c45",
+    "key": "sci_protostar",
+    "topic_en": "Protostar",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Protostar",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a protostar?",
+      "Answer1": "A forming star that is still gathering and contracting from a cloud of gas and dust.",
+      "Prompt2": "What heats a protostar before stable hydrogen fusion begins?",
+      "Answer2": "Gravitational contraction converts gravitational potential energy into heat.",
+      "Context": "A protostar is not yet a stable hydrogen-fusing main-sequence star.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000489,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000490,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000295,
+    "guid": "astra_ext_130_astrophysics_96_4e7a94c9",
+    "key": "sci_lifetime",
+    "topic_en": "Mass and stellar lifetime",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Mass and stellar lifetime",
+      "Section": "Astrophysics",
+      "Prompt1": "How does a star’s initial mass affect its lifetime?",
+      "Answer1": "More massive stars generally burn their fuel faster and live for less time.",
+      "Prompt2": "Which tends to live longer: a red dwarf or a massive blue star?",
+      "Answer2": "A red dwarf; low-mass stars consume fuel much more slowly.",
+      "Context": "A star’s mass is the key factor that shapes its temperature, luminosity, lifetime, and final remnant.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000491,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000492,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000296,
+    "guid": "astra_ext_130_astrophysics_97_2eccadc5",
+    "key": "sci_redgiant",
+    "topic_en": "Red giant",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Red giant",
+      "Section": "Astrophysics",
+      "Prompt1": "What happens when a Sun-like star exhausts hydrogen in its core?",
+      "Answer1": "Its core contracts while its outer layers expand; it becomes a red giant.",
+      "Prompt2": "Does the star become larger or smaller during the red-giant phase?",
+      "Answer2": "Its outer radius becomes much larger.",
+      "Context": "Hydrogen fusion continues in a shell around the contracting core; later the star can fuse helium in its core.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000493,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000494,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000297,
+    "guid": "astra_ext_130_astrophysics_98_d970293d",
+    "key": "sci_pnebula",
+    "topic_en": "Planetary nebula",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Planetary nebula",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a planetary nebula?",
+      "Answer1": "A glowing shell of gas expelled by an aging low- or intermediate-mass star.",
+      "Prompt2": "What remains at the center after the gas disperses?",
+      "Answer2": "A hot stellar remnant that becomes a white dwarf.",
+      "Context": "The name is historical: planetary nebulae are not planets and are not formed from planets.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000495,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000496,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000298,
+    "guid": "astra_ext_130_astrophysics_99_0d777956",
+    "key": "sci_whitedwarf",
+    "topic_en": "White dwarf",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "White dwarf",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a white dwarf?",
+      "Answer1": "The compact, hot remnant core left after a low- or intermediate-mass star sheds its outer layers.",
+      "Prompt2": "Does a white dwarf sustain ordinary hydrogen fusion in its core?",
+      "Answer2": "No. It gradually cools as it radiates stored thermal energy.",
+      "Context": "A white dwarf is roughly Earth-sized but contains a large fraction of a Sun-like star’s former mass.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000497,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000498,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000299,
+    "guid": "astra_ext_130_astrophysics_100_1d1946ed",
+    "key": "sci_chandra",
+    "topic_en": "Chandrasekhar limit",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Chandrasekhar limit",
+      "Section": "Astrophysics",
+      "Prompt1": "What is the Chandrasekhar limit?",
+      "Answer1": "About 1.4 solar masses, the approximate upper mass for a stable, non-rotating white dwarf.",
+      "Prompt2": "What can happen when a white dwarf in a binary system approaches this limit?",
+      "Answer2": "It may undergo a thermonuclear Type Ia supernova.",
+      "Context": "The exact outcome depends on the system; the limit is a key result of electron-degeneracy pressure in stellar remnants.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000499,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000500,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000300,
+    "guid": "astra_ext_130_astrophysics_101_98d1e6d2",
+    "key": "sci_supernova",
+    "topic_en": "Core-collapse supernova",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Core-collapse supernova",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a core-collapse supernova?",
+      "Answer1": "The explosive death of a massive star after its core can no longer support itself against gravity.",
+      "Prompt2": "What compact remnant may be left behind?",
+      "Answer2": "A neutron star or, for a sufficiently massive collapsing core, a black hole.",
+      "Context": "The explosion ejects stellar material into space and helps disperse newly formed elements.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000501,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000502,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000301,
+    "guid": "astra_ext_130_astrophysics_102_cc780dd1",
+    "key": "sci_neutron",
+    "topic_en": "Neutron star",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Neutron star",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a neutron star?",
+      "Answer1": "An extremely dense compact remnant formed in the collapse of a massive star’s core.",
+      "Prompt2": "How large is a typical neutron star compared with its mass?",
+      "Answer2": "Roughly city-sized, yet it can contain more mass than the Sun.",
+      "Context": "Neutron stars are supported against further collapse by quantum and nuclear effects in ultra-dense matter.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000503,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000504,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000302,
+    "guid": "astra_ext_130_astrophysics_103_0c9dc686",
+    "key": "sci_pulsar",
+    "topic_en": "Pulsar",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Pulsar",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a pulsar?",
+      "Answer1": "A rapidly rotating, strongly magnetized neutron star whose beams of radiation sweep past Earth.",
+      "Prompt2": "Why can a pulsar appear to pulse regularly?",
+      "Answer2": "Its rotating emission beam crosses our line of sight at regular intervals.",
+      "Context": "The lighthouse analogy describes the observed pulses; the star itself is rotating continuously.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000505,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 25
+      },
+      {
+        "id": 1799355000506,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000303,
+    "guid": "astra_ext_130_astrophysics_104_1af6b2ee",
+    "key": "sci_blackhole",
+    "topic_en": "Black hole event horizon",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Black hole event horizon",
+      "Section": "Astrophysics",
+      "Prompt1": "What is an event horizon?",
+      "Answer1": "The boundary around a black hole beyond which no signal, including light, can escape to distant observers.",
+      "Prompt2": "Can the event horizon itself be seen as a solid surface?",
+      "Answer2": "No. It is a boundary in spacetime, not a material surface.",
+      "Context": "Black holes are detected through their effects on nearby matter, light, and gravitational waves.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000507,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 27
+      },
+      {
+        "id": 1799355000508,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000304,
+    "guid": "astra_ext_130_astrophysics_105_7e9b619b",
+    "key": "sci_accretion",
+    "topic_en": "Accretion disk",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Accretion disk",
+      "Section": "Astrophysics",
+      "Prompt1": "What is an accretion disk?",
+      "Answer1": "A rotating disk of gas and dust spiraling toward a massive object.",
+      "Prompt2": "Why can an accretion disk become extremely bright?",
+      "Answer2": "Friction and compression heat infalling material, causing it to radiate energy.",
+      "Context": "Accretion disks occur around objects such as young stars, white dwarfs, neutron stars, and black holes.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000509,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 29
+      },
+      {
+        "id": 1799355000510,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000305,
+    "guid": "astra_ext_130_astrophysics_106_725f209c",
+    "key": "sci_hr",
+    "topic_en": "Hertzsprung–Russell diagram",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Hertzsprung–Russell diagram",
+      "Section": "Astrophysics",
+      "Prompt1": "What does a Hertzsprung–Russell (H–R) diagram compare?",
+      "Answer1": "A star’s luminosity (or absolute brightness) with its surface temperature or spectral type.",
+      "Prompt2": "Where are most ordinary hydrogen-fusing stars found on the H–R diagram?",
+      "Answer2": "Along the main sequence.",
+      "Context": "The H–R diagram reveals stellar populations and evolutionary stages; temperature usually decreases from left to right.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000511,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 31
+      },
+      {
+        "id": 1799355000512,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000306,
+    "guid": "astra_ext_130_astrophysics_107_d6a4b1c1",
+    "key": "sci_parallax",
+    "topic_en": "Parallax",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Parallax",
+      "Section": "Astrophysics",
+      "Prompt1": "How does stellar parallax measure distance?",
+      "Answer1": "A nearby star appears to shift against distant background stars as Earth orbits the Sun.",
+      "Prompt2": "What does a larger parallax angle indicate?",
+      "Answer2": "A smaller distance to the star.",
+      "Context": "The parsec is defined using a parallax angle of one arcsecond; one parsec is about 3.26 light-years.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000513,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 33
+      },
+      {
+        "id": 1799355000514,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000307,
+    "guid": "astra_ext_130_astrophysics_108_b5a1dee8",
+    "key": "sci_lightyear",
+    "topic_en": "Light-year",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Light-year",
+      "Section": "Astrophysics",
+      "Prompt1": "What is a light-year?",
+      "Answer1": "A unit of distance: the distance light travels in a vacuum in one year.",
+      "Prompt2": "Is a light-year a unit of time?",
+      "Answer2": "No. It is a distance unit.",
+      "Context": "Light travels about 300,000 km each second; one light-year is about 9.46 trillion kilometres.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000515,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 35
+      },
+      {
+        "id": 1799355000516,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 36
+      }
+    ]
+  },
+  {
+    "id": 1799255000308,
+    "guid": "astra_ext_130_astrophysics_109_39dc5721",
+    "key": "sci_redshift",
+    "topic_en": "Redshift",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Redshift",
+      "Section": "Astrophysics",
+      "Prompt1": "What does cosmological redshift tell astronomers?",
+      "Answer1": "Expansion of space stretches the wavelength of light from distant galaxies toward longer wavelengths.",
+      "Prompt2": "Does a larger cosmological redshift generally indicate a more distant galaxy?",
+      "Answer2": "In the standard expanding-universe model, yes, though the exact distance relation depends on cosmology.",
+      "Context": "Redshift is a key observational tool for studying the expansion history of the universe.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000517,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 37
+      },
+      {
+        "id": 1799355000518,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 38
+      }
+    ]
+  },
+  {
+    "id": 1799255000309,
+    "guid": "astra_ext_130_astrophysics_110_0bf11b74",
+    "key": "sci_cmb",
+    "topic_en": "Cosmic microwave background",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Cosmic microwave background",
+      "Section": "Astrophysics",
+      "Prompt1": "What is the cosmic microwave background (CMB)?",
+      "Answer1": "Relic radiation from the early universe, released when the universe became transparent about 380,000 years after the Big Bang.",
+      "Prompt2": "Why is the CMB observed today as microwaves?",
+      "Answer2": "The expansion of the universe stretched its original radiation to much longer wavelengths.",
+      "Context": "The CMB is nearly uniform, with tiny temperature variations that seed later large-scale structure.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000519,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 39
+      },
+      {
+        "id": 1799355000520,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 40
+      }
+    ]
+  },
+  {
+    "id": 1799255000310,
+    "guid": "astra_ext_130_astrophysics_111_b6244a6a",
+    "key": "sci_age",
+    "topic_en": "Age of the universe",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Age of the universe",
+      "Section": "Astrophysics",
+      "Prompt1": "What is the estimated age of the universe in the standard cosmological model?",
+      "Answer1": "About 13.8 billion years.",
+      "Prompt2": "What evidence helps constrain this age?",
+      "Answer2": "The CMB, cosmic expansion measurements, and the ages of the oldest stars and star clusters.",
+      "Context": "The value is an estimate within a cosmological model, not a direct stopwatch measurement.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000521,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 41
+      },
+      {
+        "id": 1799355000522,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 42
+      }
+    ]
+  },
+  {
+    "id": 1799255000311,
+    "guid": "astra_ext_130_astrophysics_112_3d32a08e",
+    "key": "sci_darkmatter",
+    "topic_en": "Dark matter",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Dark matter",
+      "Section": "Astrophysics",
+      "Prompt1": "What is dark matter?",
+      "Answer1": "Matter inferred from its gravitational effects that does not emit, absorb, or reflect light in the usual ways.",
+      "Prompt2": "Name one major line of evidence for dark matter.",
+      "Answer2": "Galaxy rotation curves, gravitational lensing, and the growth of large-scale structure.",
+      "Context": "Its composition remains unknown; dark matter is not simply ordinary faint stars or dust.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000523,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 43
+      },
+      {
+        "id": 1799355000524,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 44
+      }
+    ]
+  },
+  {
+    "id": 1799255000312,
+    "guid": "astra_ext_130_astrophysics_113_8f510dcf",
+    "key": "sci_darkenergy",
+    "topic_en": "Dark energy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Dark energy",
+      "Section": "Astrophysics",
+      "Prompt1": "What is dark energy?",
+      "Answer1": "The name for whatever is driving the observed accelerated expansion of the universe.",
+      "Prompt2": "Is dark energy the same as dark matter?",
+      "Answer2": "No. Dark matter acts gravitationally like additional matter; dark energy is associated with accelerated expansion.",
+      "Context": "The physical nature of dark energy remains one of the major open questions in cosmology.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000525,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 45
+      },
+      {
+        "id": 1799355000526,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 46
+      }
+    ]
+  },
+  {
+    "id": 1799255000313,
+    "guid": "astra_ext_130_astrophysics_114_4bd96be5",
+    "key": "sci_lensing",
+    "topic_en": "Gravitational lensing",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Gravitational lensing",
+      "Section": "Astrophysics",
+      "Prompt1": "What is gravitational lensing?",
+      "Answer1": "The bending and magnification of light by gravity along its path.",
+      "Prompt2": "What can lensing reveal about an otherwise invisible mass distribution?",
+      "Answer2": "It can map mass, including dark matter, through its effect on background light.",
+      "Context": "Strong lensing can produce arcs or multiple images; weak lensing produces subtle coherent distortions.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000527,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 47
+      },
+      {
+        "id": 1799355000528,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 48
+      }
+    ]
+  },
+  {
+    "id": 1799255000314,
+    "guid": "astra_ext_130_astrophysics_115_0e3e0d0a",
+    "key": "sci_elements",
+    "topic_en": "Element formation",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Astrophysics"
+    ],
+    "fields": {
+      "Topic": "Element formation",
+      "Section": "Astrophysics",
+      "Prompt1": "Where were most hydrogen and helium in the universe produced?",
+      "Answer1": "During Big Bang nucleosynthesis in the early universe.",
+      "Prompt2": "Where are many elements from carbon through iron produced?",
+      "Answer2": "Mainly through fusion and related processes inside stars.",
+      "Context": "Elements heavier than iron are produced through neutron-capture and other energetic processes, including some supernovae and neutron-star mergers.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/stars/\">NASA: Stars</a> · <a href=\"https://science.nasa.gov/universe/stars/types/\">NASA: Stellar types and evolution</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000529,
+        "did": 1984729550900,
+        "ord": 0,
+        "due": 49
+      },
+      {
+        "id": 1799355000530,
+        "did": 1984729550900,
+        "ord": 1,
+        "due": 50
+      }
+    ]
+  },
+  {
+    "id": 1799255000315,
+    "guid": "astra_ext_130_galaxies_116_720ac856",
+    "key": "sci_mw_type",
+    "topic_en": "Milky Way type",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Milky Way type",
+      "Section": "Galaxies",
+      "Prompt1": "What type of galaxy is the Milky Way?",
+      "Answer1": "A barred spiral galaxy.",
+      "Prompt2": "What is the defining feature of a barred spiral?",
+      "Answer2": "An elongated bar of stars crosses the central region, with spiral arms extending from the bar.",
+      "Context": "The Milky Way’s exact structure is inferred from observations made from inside the galactic disk.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000531,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000532,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000316,
+    "guid": "astra_ext_130_galaxies_117_fd8b90eb",
+    "key": "sci_mw_disk",
+    "topic_en": "Milky Way disk",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Milky Way disk",
+      "Section": "Galaxies",
+      "Prompt1": "Where is the Solar System located in the Milky Way?",
+      "Answer1": "In the Orion Spur (Local Arm), between the Sagittarius and Perseus arms.",
+      "Prompt2": "Is the Sun near the centre of the Milky Way?",
+      "Answer2": "No. It is roughly 26,000 light-years from the Galactic Centre.",
+      "Context": "The Milky Way’s stellar disk spans more than 100,000 light-years.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000533,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000534,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000317,
+    "guid": "astra_ext_130_galaxies_118_6f0323b2",
+    "key": "sci_sgra",
+    "topic_en": "Galactic centre",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Galactic centre",
+      "Section": "Galaxies",
+      "Prompt1": "What is Sagittarius A*?",
+      "Answer1": "The supermassive black hole at the centre of the Milky Way.",
+      "Prompt2": "How was its mass inferred?",
+      "Answer2": "From the orbits of stars moving around the compact central mass.",
+      "Context": "Sagittarius A* has a mass of about four million Suns.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000535,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000536,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000318,
+    "guid": "astra_ext_130_galaxies_119_9d8edf77",
+    "key": "sci_localgroup",
+    "topic_en": "Local Group",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Local Group",
+      "Section": "Galaxies",
+      "Prompt1": "What is the Local Group?",
+      "Answer1": "The gravitationally associated group of galaxies that includes the Milky Way, Andromeda, and Triangulum.",
+      "Prompt2": "Are all Local Group galaxies large spirals?",
+      "Answer2": "No. It includes many dwarf galaxies as well as large spirals.",
+      "Context": "The Local Group contains more than 50 known galaxies; its membership catalogue evolves as faint dwarfs are found.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000537,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000538,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000319,
+    "guid": "astra_ext_130_galaxies_120_32a7001d",
+    "key": "sci_andromeda",
+    "topic_en": "Andromeda Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Andromeda Galaxy",
+      "Section": "Galaxies",
+      "Prompt1": "What is the common catalogue designation of the Andromeda Galaxy?",
+      "Answer1": "M31 (also NGC 224).",
+      "Prompt2": "Which large galaxy is the Milky Way’s nearest major spiral neighbour?",
+      "Answer2": "The Andromeda Galaxy.",
+      "Context": "M31 is about 2.5 million light-years away and is visible to the naked eye from a dark site.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000539,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000540,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000320,
+    "guid": "astra_ext_130_galaxies_121_4d08cd6e",
+    "key": "sci_triangulum",
+    "topic_en": "Triangulum Galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Triangulum Galaxy",
+      "Section": "Galaxies",
+      "Prompt1": "What is the catalogue designation of the Triangulum Galaxy?",
+      "Answer1": "M33 (also NGC 598).",
+      "Prompt2": "What broad galaxy type is M33?",
+      "Answer2": "A spiral galaxy, often classified as an unbarred or weakly barred spiral.",
+      "Context": "M33 is a member of the Local Group and is more difficult to see than M31 because of its low surface brightness.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000541,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000542,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000321,
+    "guid": "astra_ext_130_galaxies_122_8914eb6d",
+    "key": "sci_spiral",
+    "topic_en": "Spiral galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Spiral galaxy",
+      "Section": "Galaxies",
+      "Prompt1": "What are the main structural components of a typical spiral galaxy?",
+      "Answer1": "A flattened disk with spiral arms, a central bulge, and an extended halo.",
+      "Prompt2": "Where are young stars and active star formation commonly found?",
+      "Answer2": "In gas-rich spiral arms and star-forming regions of the disk.",
+      "Context": "Spiral galaxies contain gas and dust; old stars are also found in the bulge and halo.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000543,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000544,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000322,
+    "guid": "astra_ext_130_galaxies_123_9d5c4b1c",
+    "key": "sci_elliptical",
+    "topic_en": "Elliptical galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Elliptical galaxy",
+      "Section": "Galaxies",
+      "Prompt1": "What is an elliptical galaxy?",
+      "Answer1": "A galaxy with a smooth, rounded or elongated shape and little obvious spiral structure.",
+      "Prompt2": "What do giant elliptical galaxies commonly contain less of than gas-rich spirals?",
+      "Answer2": "Cold gas and dust available for ongoing star formation.",
+      "Context": "Ellipticals range from nearly spherical to highly elongated and often contain older stellar populations.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000545,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000546,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000323,
+    "guid": "astra_ext_130_galaxies_124_c43cf47f",
+    "key": "sci_irregular",
+    "topic_en": "Irregular galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Irregular galaxy",
+      "Section": "Galaxies",
+      "Prompt1": "What is an irregular galaxy?",
+      "Answer1": "A galaxy without a well-defined spiral or elliptical shape.",
+      "Prompt2": "Why can some irregular galaxies have active star formation?",
+      "Answer2": "They may retain gas and dust, sometimes with activity enhanced by gravitational interactions.",
+      "Context": "The Large and Small Magellanic Clouds are nearby examples of irregular dwarf galaxies.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000547,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000548,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000324,
+    "guid": "astra_ext_130_galaxies_125_43101730",
+    "key": "sci_lenticular",
+    "topic_en": "Lenticular galaxy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Lenticular galaxy",
+      "Section": "Galaxies",
+      "Prompt1": "What is a lenticular (S0) galaxy?",
+      "Answer1": "A disk galaxy with a central bulge but little or no prominent spiral-arm structure.",
+      "Prompt2": "How does it differ from a typical spiral galaxy?",
+      "Answer2": "It generally has less cold gas and less ongoing star formation, and lacks clear spiral arms.",
+      "Context": "Lenticular galaxies are often considered an intermediate morphological class between spirals and ellipticals.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000549,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000550,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000325,
+    "guid": "astra_ext_130_galaxies_126_ed694964",
+    "key": "sci_agn",
+    "topic_en": "Active galactic nucleus",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Active galactic nucleus",
+      "Section": "Galaxies",
+      "Prompt1": "What powers an active galactic nucleus (AGN)?",
+      "Answer1": "Accretion of matter onto a supermassive black hole at a galaxy’s centre.",
+      "Prompt2": "Does the black hole itself emit the AGN’s visible light?",
+      "Answer2": "Most of the radiation comes from hot accreting material and related regions, not from inside the event horizon.",
+      "Context": "AGN can emit across the electromagnetic spectrum and may launch powerful jets.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000551,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000552,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000326,
+    "guid": "astra_ext_130_galaxies_127_ecfbde59",
+    "key": "sci_quasar",
+    "topic_en": "Quasar",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Quasar",
+      "Section": "Galaxies",
+      "Prompt1": "What is a quasar?",
+      "Answer1": "An extremely luminous active galactic nucleus, often outshining the rest of its host galaxy.",
+      "Prompt2": "What powers a quasar’s enormous energy output?",
+      "Answer2": "Rapid accretion of gas onto a supermassive black hole.",
+      "Context": "Many quasars are observed at great distances, so we see them as they were in the early universe.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000553,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000554,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000327,
+    "guid": "astra_ext_130_galaxies_128_8550be5a",
+    "key": "sci_blazar",
+    "topic_en": "Blazar",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Blazar",
+      "Section": "Galaxies",
+      "Prompt1": "What is a blazar?",
+      "Answer1": "An active galaxy whose relativistic jet points close to our line of sight.",
+      "Prompt2": "Why can a blazar vary dramatically in brightness?",
+      "Answer2": "Relativistic beaming amplifies its jet emission toward the observer.",
+      "Context": "Blazars are a class of active galactic nuclei, not a separate basic galaxy shape.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000555,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 25
+      },
+      {
+        "id": 1799355000556,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000328,
+    "guid": "astra_ext_130_galaxies_129_abdcf1c0",
+    "key": "sci_merger",
+    "topic_en": "Galaxy interaction",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Galaxy interaction",
+      "Section": "Galaxies",
+      "Prompt1": "What can happen when two galaxies pass close to one another?",
+      "Answer1": "Their mutual gravity can distort their shapes, trigger star formation, and eventually lead to a merger.",
+      "Prompt2": "Do individual stars usually collide during a galaxy merger?",
+      "Answer2": "No. The distances between stars are enormous, so direct stellar collisions are rare.",
+      "Context": "Gas clouds can collide and lose energy, while the galaxies’ overall stellar structures are reshaped by gravity.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000557,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 27
+      },
+      {
+        "id": 1799355000558,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000329,
+    "guid": "astra_ext_130_galaxies_130_9093e268",
+    "key": "sci_cluster",
+    "topic_en": "Galaxy cluster",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Galaxy cluster",
+      "Section": "Galaxies",
+      "Prompt1": "What is a galaxy cluster?",
+      "Answer1": "A gravitationally bound system containing many galaxies, hot gas, and dark matter.",
+      "Prompt2": "What is the dominant mass component in a typical rich galaxy cluster?",
+      "Answer2": "Dark matter.",
+      "Context": "Clusters are among the largest gravitationally bound structures in the universe.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000559,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 29
+      },
+      {
+        "id": 1799355000560,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000330,
+    "guid": "astra_ext_130_galaxies_131_a92bacdd",
+    "key": "sci_cosmicweb",
+    "topic_en": "Cosmic web",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Galaxies"
+    ],
+    "fields": {
+      "Topic": "Cosmic web",
+      "Section": "Galaxies",
+      "Prompt1": "What is the cosmic web?",
+      "Answer1": "The large-scale network of galaxy filaments, sheets, clusters, and vast voids.",
+      "Prompt2": "What traces the underlying large-scale matter distribution?",
+      "Answer2": "Galaxies and gas arranged along gravitationally formed filaments and walls.",
+      "Context": "Dark matter plays a central role in forming the web’s gravitational scaffolding.",
+      "Source": "<a href=\"https://science.nasa.gov/universe/galaxies/\">NASA: Galaxies</a> · <a href=\"https://science.nasa.gov/universe/galaxies/types/\">NASA: Types of galaxies</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000561,
+        "did": 1984729551000,
+        "ord": 0,
+        "due": 31
+      },
+      {
+        "id": 1799355000562,
+        "did": 1984729551000,
+        "ord": 1,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000331,
+    "guid": "astra_ext_130_exoplanets_132_9179a8d3",
+    "key": "sci_exo_def",
+    "topic_en": "Exoplanet definition",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Exoplanet definition",
+      "Section": "Exoplanets",
+      "Prompt1": "What is an exoplanet?",
+      "Answer1": "A planet that orbits a star other than the Sun.",
+      "Prompt2": "Are all exoplanets in the Milky Way?",
+      "Answer2": "Almost all confirmed examples are in the Milky Way; extragalactic planet candidates are much harder to verify.",
+      "Context": "Exoplanets range from small rocky worlds to gas giants and include planets on very short or long-period orbits.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000563,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 1
+      },
+      {
+        "id": 1799355000564,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 2
+      }
+    ]
+  },
+  {
+    "id": 1799255000332,
+    "guid": "astra_ext_130_exoplanets_133_253b0377",
+    "key": "sci_transit",
+    "topic_en": "Transit method",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Transit method",
+      "Section": "Exoplanets",
+      "Prompt1": "How does the transit method detect an exoplanet?",
+      "Answer1": "It measures the small, repeated dip in a star’s brightness when a planet passes in front of it.",
+      "Prompt2": "What does the transit depth primarily constrain?",
+      "Answer2": "The planet-to-star radius ratio, assuming the transit geometry and stellar radius are known.",
+      "Context": "A transit is most likely to be observed when the planet’s orbit is aligned nearly edge-on to our line of sight.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000565,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 3
+      },
+      {
+        "id": 1799355000566,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 4
+      }
+    ]
+  },
+  {
+    "id": 1799255000333,
+    "guid": "astra_ext_130_exoplanets_134_0fc5f564",
+    "key": "sci_radvel",
+    "topic_en": "Radial velocity",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Radial velocity",
+      "Section": "Exoplanets",
+      "Prompt1": "How does the radial-velocity method detect exoplanets?",
+      "Answer1": "It measures periodic Doppler shifts in a star’s spectrum caused by the star’s motion around the system’s centre of mass.",
+      "Prompt2": "What does radial velocity provide most directly?",
+      "Answer2": "A minimum mass (M sin i) and orbital information.",
+      "Context": "Combining radial velocity with a measured transit can often yield a much better estimate of the planet’s true mass and density.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000567,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 5
+      },
+      {
+        "id": 1799355000568,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 6
+      }
+    ]
+  },
+  {
+    "id": 1799255000334,
+    "guid": "astra_ext_130_exoplanets_135_83ceb498",
+    "key": "sci_direct",
+    "topic_en": "Direct imaging",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Direct imaging",
+      "Section": "Exoplanets",
+      "Prompt1": "What is direct imaging of an exoplanet?",
+      "Answer1": "Separating and detecting light from the planet itself rather than inferring it only from the star’s motion or dimming.",
+      "Prompt2": "Why is direct imaging difficult?",
+      "Answer2": "The host star is usually vastly brighter than the planet and lies very close to it in the sky.",
+      "Context": "It is most effective for relatively young, hot, luminous planets at wider separations, though capabilities are improving.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000569,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 7
+      },
+      {
+        "id": 1799355000570,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 8
+      }
+    ]
+  },
+  {
+    "id": 1799255000335,
+    "guid": "astra_ext_130_exoplanets_136_f94d229d",
+    "key": "sci_microlens",
+    "topic_en": "Microlensing",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Microlensing",
+      "Section": "Exoplanets",
+      "Prompt1": "How can gravitational microlensing reveal an exoplanet?",
+      "Answer1": "A foreground star magnifies a background star; a planet around the foreground star can create a short additional distortion in the light curve.",
+      "Prompt2": "What kinds of planets can microlensing find especially well?",
+      "Answer2": "Planets at larger orbital separations and some free-floating planets.",
+      "Context": "The alignment event is usually not repeatable, so detailed follow-up can be difficult.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000571,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 9
+      },
+      {
+        "id": 1799355000572,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 10
+      }
+    ]
+  },
+  {
+    "id": 1799255000336,
+    "guid": "astra_ext_130_exoplanets_137_619e7ba5",
+    "key": "sci_astrometry",
+    "topic_en": "Astrometry",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Astrometry",
+      "Section": "Exoplanets",
+      "Prompt1": "How does astrometry detect exoplanets?",
+      "Answer1": "It measures the tiny positional wobble of a star on the sky caused by an orbiting planet.",
+      "Prompt2": "What can astrometry help determine?",
+      "Answer2": "The planet’s orbit and mass, especially when inclination information is available.",
+      "Context": "It is complementary to radial velocity, which measures motion along the line of sight.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000573,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 11
+      },
+      {
+        "id": 1799355000574,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 12
+      }
+    ]
+  },
+  {
+    "id": 1799255000337,
+    "guid": "astra_ext_130_exoplanets_138_48f46675",
+    "key": "sci_habzone",
+    "topic_en": "Habitable zone",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Habitable zone",
+      "Section": "Exoplanets",
+      "Prompt1": "What is the circumstellar habitable zone?",
+      "Answer1": "The range of distances where a rocky planet could, under suitable atmospheric conditions, maintain liquid water on its surface.",
+      "Prompt2": "Does being in the habitable zone prove a planet is habitable or inhabited?",
+      "Answer2": "No. Atmosphere, geology, stellar activity, and many other conditions matter.",
+      "Context": "The habitable zone is a first screening concept, not a detection of life.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000575,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 13
+      },
+      {
+        "id": 1799355000576,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 14
+      }
+    ]
+  },
+  {
+    "id": 1799255000338,
+    "guid": "astra_ext_130_exoplanets_139_ffac0ea3",
+    "key": "sci_hotjup",
+    "topic_en": "Hot Jupiter",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Hot Jupiter",
+      "Section": "Exoplanets",
+      "Prompt1": "What is a hot Jupiter?",
+      "Answer1": "A gas giant orbiting very close to its host star, often with an orbital period of only a few days.",
+      "Prompt2": "Why are hot Jupiters often easier to detect than Earth-like planets?",
+      "Answer2": "Their large size and close orbits can produce strong transits and radial-velocity signals.",
+      "Context": "Their existence challenged early expectations that giant planets would only orbit far from their stars.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000577,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 15
+      },
+      {
+        "id": 1799355000578,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 16
+      }
+    ]
+  },
+  {
+    "id": 1799255000339,
+    "guid": "astra_ext_130_exoplanets_140_e65024eb",
+    "key": "sci_superearth",
+    "topic_en": "Super-Earth",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Super-Earth",
+      "Section": "Exoplanets",
+      "Prompt1": "What does the term super-Earth usually describe?",
+      "Answer1": "A planet more massive than Earth but substantially less massive than the Solar System’s ice giants; definitions vary.",
+      "Prompt2": "Does “super-Earth” necessarily mean an Earth-like surface?",
+      "Answer2": "No. It describes a broad size or mass category, not a confirmed surface environment.",
+      "Context": "Some super-Earths may be rocky; others may have thick volatile envelopes.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000579,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 17
+      },
+      {
+        "id": 1799355000580,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 18
+      }
+    ]
+  },
+  {
+    "id": 1799255000340,
+    "guid": "astra_ext_130_exoplanets_141_37ec72e8",
+    "key": "sci_transspec",
+    "topic_en": "Atmospheric transmission spectroscopy",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Atmospheric transmission spectroscopy",
+      "Section": "Exoplanets",
+      "Prompt1": "How can astronomers study an exoplanet atmosphere during a transit?",
+      "Answer1": "By measuring how the star’s spectrum changes as starlight passes through the planet’s atmospheric limb.",
+      "Prompt2": "What can absorption features reveal?",
+      "Answer2": "The presence of atmospheric molecules or clouds, subject to signal quality and model assumptions.",
+      "Context": "JWST and other observatories use transmission and emission spectroscopy to characterize selected exoplanets.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000581,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 19
+      },
+      {
+        "id": 1799355000582,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 20
+      }
+    ]
+  },
+  {
+    "id": 1799255000341,
+    "guid": "astra_ext_130_exoplanets_142_e7c707a3",
+    "key": "sci_density",
+    "topic_en": "Planet density",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Planet density",
+      "Section": "Exoplanets",
+      "Prompt1": "How can astronomers estimate an exoplanet’s average density?",
+      "Answer1": "Combine a transit-derived radius with a radial-velocity-derived mass.",
+      "Prompt2": "What can density suggest about a planet’s composition?",
+      "Answer2": "Whether it is broadly consistent with a rocky, water-rich, or gas-rich world, though composition is not uniquely determined.",
+      "Context": "Density estimates depend on measurement uncertainties and interior models.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000583,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 21
+      },
+      {
+        "id": 1799355000584,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 22
+      }
+    ]
+  },
+  {
+    "id": 1799255000342,
+    "guid": "astra_ext_130_exoplanets_143_9c3ab410",
+    "key": "sci_51pegb",
+    "topic_en": "51 Pegasi b",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "51 Pegasi b",
+      "Section": "Exoplanets",
+      "Prompt1": "Why is 51 Pegasi b historically important?",
+      "Answer1": "It was the first exoplanet discovered orbiting a Sun-like star, announced in 1995.",
+      "Prompt2": "What kind of planet is 51 Pegasi b?",
+      "Answer2": "A hot Jupiter.",
+      "Context": "The discovery by Michel Mayor and Didier Queloz transformed the study of planetary systems beyond the Solar System.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000585,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 23
+      },
+      {
+        "id": 1799355000586,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 24
+      }
+    ]
+  },
+  {
+    "id": 1799255000343,
+    "guid": "astra_ext_130_exoplanets_144_25c25eed",
+    "key": "sci_kepler186f",
+    "topic_en": "Kepler-186f",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Kepler-186f",
+      "Section": "Exoplanets",
+      "Prompt1": "Why is Kepler-186f a landmark exoplanet?",
+      "Answer1": "It was the first Earth-size planet found in the habitable zone of another star.",
+      "Prompt2": "Does that discovery establish that Kepler-186f has a surface ocean or life?",
+      "Answer2": "No. Its atmosphere and surface conditions are not known well enough to conclude that.",
+      "Context": "Kepler-186 is a small, cool red dwarf star system.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000587,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 25
+      },
+      {
+        "id": 1799355000588,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 26
+      }
+    ]
+  },
+  {
+    "id": 1799255000344,
+    "guid": "astra_ext_130_exoplanets_145_21559230",
+    "key": "sci_proximab",
+    "topic_en": "Proxima Centauri b",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Proxima Centauri b",
+      "Section": "Exoplanets",
+      "Prompt1": "What is Proxima Centauri b?",
+      "Answer1": "A planet orbiting Proxima Centauri, the nearest star to the Sun, about 4.2 light-years away.",
+      "Prompt2": "Does proximity to its red-dwarf star guarantee a habitable climate?",
+      "Answer2": "No. Stellar flares, atmospheric retention, and climate conditions are important unknowns.",
+      "Context": "Proxima b was announced in 2016 and is a key nearby target for exoplanet research.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000589,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 27
+      },
+      {
+        "id": 1799355000590,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 28
+      }
+    ]
+  },
+  {
+    "id": 1799255000345,
+    "guid": "astra_ext_130_exoplanets_146_3b56e59c",
+    "key": "sci_trappist1",
+    "topic_en": "TRAPPIST-1 system",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "TRAPPIST-1 system",
+      "Section": "Exoplanets",
+      "Prompt1": "What makes the TRAPPIST-1 system notable?",
+      "Answer1": "It contains seven known roughly Earth-sized planets orbiting a small ultracool star about 40 light-years away.",
+      "Prompt2": "Why is TRAPPIST-1 useful for atmospheric studies?",
+      "Answer2": "Its compact system and transiting planets allow repeated observations of several rocky worlds.",
+      "Context": "The seven planets are designated b through h; their atmospheres and habitability remain under investigation.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a> · <a href=\"https://science.nasa.gov/mission/webb/science-overview/science-explainers/what-is-webb-revealing-about-the-trappist-1-system/\">NASA: TRAPPIST-1 and Webb</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000591,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 29
+      },
+      {
+        "id": 1799355000592,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 30
+      }
+    ]
+  },
+  {
+    "id": 1799255000346,
+    "guid": "astra_ext_130_exoplanets_147_f8399b3b",
+    "key": "sci_rogue",
+    "topic_en": "Rogue planet",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Rogue planet",
+      "Section": "Exoplanets",
+      "Prompt1": "What is a rogue (free-floating) planet?",
+      "Answer1": "A planetary-mass object that does not orbit a star.",
+      "Prompt2": "Can microlensing detect free-floating planet candidates?",
+      "Answer2": "Yes. Their gravity can briefly magnify the light of a background star.",
+      "Context": "Some may have been ejected from planetary systems; others may form in different ways.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000593,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 31
+      },
+      {
+        "id": 1799355000594,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 32
+      }
+    ]
+  },
+  {
+    "id": 1799255000347,
+    "guid": "astra_ext_130_exoplanets_148_cc9aa222",
+    "key": "sci_exocount",
+    "topic_en": "Confirmed exoplanet count",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Confirmed exoplanet count",
+      "Section": "Exoplanets",
+      "Prompt1": "How many confirmed exoplanets were listed by the NASA Exoplanet Archive on 10 December 2026?",
+      "Answer1": "6,477 confirmed planets (archive snapshot dated 2026-12-10).",
+      "Prompt2": "Why must a confirmed-planet total always include a date?",
+      "Answer2": "The total changes as new discoveries are validated and catalogue entries are revised.",
+      "Context": "This is a time-stamped archive count, not a permanent scientific constant.",
+      "Source": "<a href=\"https://exoplanetarchive.ipac.caltech.edu/\">NASA Exoplanet Archive</a>",
+      "UpdateDate": "Archive snapshot: 2026-12-10 (6,477 confirmed planets). Recheck before treating as current."
+    },
+    "cards": [
+      {
+        "id": 1799355000595,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 33
+      },
+      {
+        "id": 1799355000596,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 34
+      }
+    ]
+  },
+  {
+    "id": 1799255000348,
+    "guid": "astra_ext_130_exoplanets_149_a675aa40",
+    "key": "sci_life",
+    "topic_en": "Life evidence",
+    "mid": 1984729550005,
+    "tags": [
+      "Astra::Atlas",
+      "Astra::Atlas::Exoplanets"
+    ],
+    "fields": {
+      "Topic": "Life evidence",
+      "Section": "Exoplanets",
+      "Prompt1": "Does detecting an exoplanet in the habitable zone mean life has been found?",
+      "Answer1": "No. It only identifies an orbital region where surface liquid water may be possible under suitable conditions.",
+      "Prompt2": "What would scientists need to assess possible habitability?",
+      "Answer2": "Atmospheric composition, stellar environment, climate, surface conditions, and multiple independent lines of evidence.",
+      "Context": "No confirmed evidence of life beyond Earth has been established.",
+      "Source": "<a href=\"https://science.nasa.gov/exoplanets/\">NASA: Exoplanets</a> · <a href=\"https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/\">NASA: Detection methods</a>",
+      "UpdateDate": "Reviewed 2026-12-17"
+    },
+    "cards": [
+      {
+        "id": 1799355000597,
+        "did": 1984729551100,
+        "ord": 0,
+        "due": 35
+      },
+      {
+        "id": 1799355000598,
+        "did": 1984729551100,
+        "ord": 1,
+        "due": 36
+      }
+    ]
+  }
+]

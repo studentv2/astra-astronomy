@@ -41,5 +41,5 @@ jobs:
         run: |
           gh release create "${GITHUB_REF_NAME}" \
             dist/*.apkg CREDITS_AND_LICENSES.txt \
-            --title "Astra — Interactive 3D Astronomy ${GITHUB_REF_NAME}" \
+            --title "Astra — 3D Astronomy Extended ${GITHUB_REF_NAME}" \
             --generate-notes

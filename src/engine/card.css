@@ -1677,3 +1677,14 @@ body.a4-modal-open { overflow: hidden; }
 .a4-wseg ~ .a4-orr-stage .a4-crumbs { top: 41px; }
 .a4-set-foot { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 10.5px; color: var(--muted); text-align: center; line-height: 1.45; }
 .a4-fast-mode .a4-typebox { display: none !important; }
+
+/* Astra v1.4.0 Extended Unified UI */
+.a4-mseg.a4-mseg-6 { grid-template-columns: repeat(6, 1fr); }
+.a4-mseg.a4-mseg-6 button.a4-mseg-btn { font-size: 10px; padding: 6px 2px; }
+.a4-wseg ~ .a4-ext-sky-sub .a4-seg { top: 41px; }
+.a4-ext-sky-sub { width: 100%; }
+.a4-atlas-meta { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 11px; color: var(--muted); line-height: 1.45; }
+.a4-atlas-date { font-size: 10.5px; color: var(--muted); opacity: 0.85; margin-top: 2px; }
+.a4-fast-mode .a4-type-wrap { display: none !important; }
+
+.a4-wseg ~ .a4-stage .a4-crumbs { top: 41px; }
